@@ -133,17 +133,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AMD/transcripts",
   "origin": {
-    "leaf": "6211df957c3f230d4f596f7a02f36e6cdda6e09895227f4627524d6e5f9f661f",
+    "leaf": "6919c5025798c2f11de1181dc78ee388f9251efb042eb2637dd7c46cda7a2a96",
     "parent": "1b06c065650e1eca294ace348371e1ebc0e387db74bfa295d8eaea0b86efbfd7ccbb8194a13deb0aaf1335a998837f83",
-    "timestamp": "2026-05-04T06:15:18.539Z",
+    "timestamp": "2026-05-05T06:15:18.163Z",
     "source": "transcript:AMD_Q1%2724+gaap+and+non-gaap+earnings+tables.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6211df957c3f230d4f596f7a02f36e6cdda6e09895227f4627524d6e5f9f661f",
+    "verify": "https://origin.rootz.global/api/verify/6919c5025798c2f11de1181dc78ee388f9251efb042eb2637dd7c46cda7a2a96",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-04T06:15:18.539Z",
+    "exported_at": "2026-05-05T06:15:18.163Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

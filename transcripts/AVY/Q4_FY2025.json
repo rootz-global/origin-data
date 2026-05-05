@@ -343,17 +343,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AVY/transcripts",
   "origin": {
-    "leaf": "b3580bf8a06553114b662c53d44e881a20ef244b54fb78970aa9c265d6c7eb28",
+    "leaf": "92ecaa5b4888f0e452715a1c2c482c95cb0b6cc37e4fd169646e508124b9bfd3",
     "parent": "56f11086d2af12ae37327e9b3f7c46a21346bdb188833b127ffed1d69be77645363f1652b3f27ec743245b9fae1618c1",
-    "timestamp": "2026-05-04T06:15:18.703Z",
+    "timestamp": "2026-05-05T06:15:18.237Z",
     "source": "transcript:AVY_Q42025FinancialReviewAnalysis.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b3580bf8a06553114b662c53d44e881a20ef244b54fb78970aa9c265d6c7eb28",
+    "verify": "https://origin.rootz.global/api/verify/92ecaa5b4888f0e452715a1c2c482c95cb0b6cc37e4fd169646e508124b9bfd3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-04T06:15:18.703Z",
+    "exported_at": "2026-05-05T06:15:18.237Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
