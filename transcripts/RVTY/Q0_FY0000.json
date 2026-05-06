@@ -63,17 +63,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/RVTY/transcripts",
   "origin": {
-    "leaf": "e2ee2d5d000fb8ca25d93846ddcd005dead75c845b1f7b69366af3a164c523c0",
+    "leaf": "60baa47e4668e26ad76be9e655c69b1f72522081a83e7ebeda6ea56139e69242",
     "parent": "c154424f1ed10786b9fa245adce060f7d9e26edeebb2038efbd2069eae846f72069f7e62725fb1dfd5136673021b599a",
-    "timestamp": "2026-05-05T06:15:19.237Z",
+    "timestamp": "2026-05-06T06:15:19.111Z",
     "source": "transcript:RVTY_4Q25-Quarterly-Investor-Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e2ee2d5d000fb8ca25d93846ddcd005dead75c845b1f7b69366af3a164c523c0",
+    "verify": "https://origin.rootz.global/api/verify/60baa47e4668e26ad76be9e655c69b1f72522081a83e7ebeda6ea56139e69242",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-05T06:15:19.237Z",
+    "exported_at": "2026-05-06T06:15:19.111Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -388,17 +388,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/PYPL/transcripts",
   "origin": {
-    "leaf": "abc32f901e27161bad00f634d40b5eae74208f06b3434b9a955054fb8eeaaeb1",
+    "leaf": "5572ab8d6323c0f54cd864b931bfbbf76a0d7353dbe7161deafff52a8197fba9",
     "parent": "0011622cdf812248fad0015a84c2ac2107f9d1cf870b20f4e3c97c8f739ebc3eb305a253224ce8259978ed29a034b2bf",
-    "timestamp": "2026-05-05T06:15:19.206Z",
+    "timestamp": "2026-05-06T06:15:19.083Z",
     "source": "transcript:PYPL_PYPL-Q3-2025-10Q.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/abc32f901e27161bad00f634d40b5eae74208f06b3434b9a955054fb8eeaaeb1",
+    "verify": "https://origin.rootz.global/api/verify/5572ab8d6323c0f54cd864b931bfbbf76a0d7353dbe7161deafff52a8197fba9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-05T06:15:19.206Z",
+    "exported_at": "2026-05-06T06:15:19.083Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
