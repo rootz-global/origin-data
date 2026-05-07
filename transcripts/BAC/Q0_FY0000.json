@@ -268,17 +268,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BAC/transcripts",
   "origin": {
-    "leaf": "5011865119b50305cac638034b1ea66a1b213ae027090e34babe55620d780c75",
+    "leaf": "532025924ddf04367cfb2fa78020cf1c36ba5b68809da59f919c741d867b38d5",
     "parent": "b7817a7a740fb85bba91debb333ebd4c0e1dcb5b250d2254994604d57fd2c01dfd46ff8530eac81d7215fabd0ba00f1a",
-    "timestamp": "2026-05-06T06:15:18.171Z",
+    "timestamp": "2026-05-07T06:15:18.136Z",
     "source": "transcript:BAC_The+Press+Release_4Q25_ADA.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5011865119b50305cac638034b1ea66a1b213ae027090e34babe55620d780c75",
+    "verify": "https://origin.rootz.global/api/verify/532025924ddf04367cfb2fa78020cf1c36ba5b68809da59f919c741d867b38d5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-06T06:15:18.171Z",
+    "exported_at": "2026-05-07T06:15:18.136Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
