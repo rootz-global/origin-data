@@ -123,17 +123,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/WOLF/transcripts",
   "origin": {
-    "leaf": "07f4f3a6f669e9202e1de35913fb1e68cf8ed5d00170971b331e9446fc57a302",
+    "leaf": "d2d5f65450c1ed858767d94dcf4903293eca802e117f26a188ac57b862708f61",
     "parent": "1c16d3e29000c3d3730832edcc06638a3eebd23ec69a0da717a939f3666b2041db9e3341b27bc83b0353685718a6613c",
-    "timestamp": "2026-05-10T06:15:20.441Z",
+    "timestamp": "2026-05-11T06:15:21.090Z",
     "source": "transcript:WOLF_Wolfspeed_Q2_2026_Earnings_Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/07f4f3a6f669e9202e1de35913fb1e68cf8ed5d00170971b331e9446fc57a302",
+    "verify": "https://origin.rootz.global/api/verify/d2d5f65450c1ed858767d94dcf4903293eca802e117f26a188ac57b862708f61",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-10T06:15:20.441Z",
+    "exported_at": "2026-05-11T06:15:21.090Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

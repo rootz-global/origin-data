@@ -198,17 +198,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CARR/transcripts",
   "origin": {
-    "leaf": "e36565ea6578eb0aa140153aae969411016d948919711ca4bd98c449b4ebdd91",
+    "leaf": "c53c13f567c0f8782f5883910804187c171ad716d19c2cee99c50f62f1b2dd20",
     "parent": "2521c7456205d5256ec0153f3a803ab53fe57b275dd7446124b09f91142fbc7a25587bd0aed3d1b8768aea9656f15e62",
-    "timestamp": "2026-05-10T06:15:19.325Z",
+    "timestamp": "2026-05-11T06:15:19.906Z",
     "source": "transcript:CARR_2026-03-18-CARR-J-P-Morgan-Industrials-Conference-CORRECTED-TRANSCRIPT.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e36565ea6578eb0aa140153aae969411016d948919711ca4bd98c449b4ebdd91",
+    "verify": "https://origin.rootz.global/api/verify/c53c13f567c0f8782f5883910804187c171ad716d19c2cee99c50f62f1b2dd20",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-10T06:15:19.325Z",
+    "exported_at": "2026-05-11T06:15:19.906Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

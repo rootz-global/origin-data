@@ -128,17 +128,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/PRU/transcripts",
   "origin": {
-    "leaf": "0f66a93effb1ab0ab66d62edc517d4e5a4d22daa33902ae819a4d45d12e35b73",
+    "leaf": "b6875944ac239993d1749407e966736be70bb691b1343498661ed0d327ff7de3",
     "parent": "f2abd234b46c5a2a1ac72a9a3baa71bd38882a8ef46d15dfed3137a2cdc8807fac56da7549fc68dcf63fd0e93795c3a8",
-    "timestamp": "2026-05-10T06:15:20.132Z",
+    "timestamp": "2026-05-11T06:15:20.755Z",
     "source": "transcript:PRU_508_4Q25-Earnings-Call-Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0f66a93effb1ab0ab66d62edc517d4e5a4d22daa33902ae819a4d45d12e35b73",
+    "verify": "https://origin.rootz.global/api/verify/b6875944ac239993d1749407e966736be70bb691b1343498661ed0d327ff7de3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-10T06:15:20.132Z",
+    "exported_at": "2026-05-11T06:15:20.755Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
