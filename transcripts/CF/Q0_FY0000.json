@@ -103,17 +103,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CF/transcripts",
   "origin": {
-    "leaf": "328044ffd851a965be3ee87b9c9d24c6d41db4b5fa5507cbe8e89bcdc68e41b1",
+    "leaf": "b8d746b76e0cbf07729163fce73811678c87916e039c931637a0ada8f38a8d8d",
     "parent": "cce9e15e317d75792a45fc83a4226c3cde8d8ff603d3931b50be8cd46f728fab0e6cce93b63dc4c48f7b5e4eef298438",
-    "timestamp": "2026-05-11T06:15:19.918Z",
+    "timestamp": "2026-05-12T06:15:19.669Z",
     "source": "transcript:CF_4Q25-Earnings-Deck-vfinal140.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/328044ffd851a965be3ee87b9c9d24c6d41db4b5fa5507cbe8e89bcdc68e41b1",
+    "verify": "https://origin.rootz.global/api/verify/b8d746b76e0cbf07729163fce73811678c87916e039c931637a0ada8f38a8d8d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-11T06:15:19.918Z",
+    "exported_at": "2026-05-12T06:15:19.669Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

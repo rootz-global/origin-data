@@ -163,17 +163,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/KR/transcripts",
   "origin": {
-    "leaf": "23d449249005054ba150326975fdc1d035bde7326690a3076e5ea7c688094bdc",
+    "leaf": "055ee0fdeb85f99adbeabb71eb61684fca2d6220eedb1940129dda64567f5760",
     "parent": "499e2b5fbd4d55909b2ff28e11e528a5d2a492581a2381500852af07eaef8e3d06f9bdc22a4e0c22b36124f2b18e1ad6",
-    "timestamp": "2026-05-11T06:15:20.428Z",
+    "timestamp": "2026-05-12T06:15:20.225Z",
     "source": "transcript:KR_FINAL_v7-KR-Q4-25-Earnings-PR-tables.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/23d449249005054ba150326975fdc1d035bde7326690a3076e5ea7c688094bdc",
+    "verify": "https://origin.rootz.global/api/verify/055ee0fdeb85f99adbeabb71eb61684fca2d6220eedb1940129dda64567f5760",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-11T06:15:20.429Z",
+    "exported_at": "2026-05-12T06:15:20.225Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "ticker": "EA",
   "name": "ELECTRONIC ARTS INC.",
   "cik": "0000712515",
-  "summary": "Electronic Arts (EA) is a global digital interactive entertainment company that develops, markets, publishes, and delivers games, content, and services playable on consoles, PCs, and mobile devices. Key franchises include EA SPORTS FC, Madden NFL, EA SPORTS College Football, The Sims, Apex Legends, and Battlefield. Live services, including Ultimate Team extra content and subscriptions, represented 73% of total net revenue in fiscal year 2025.",
+  "summary": "Electronic Arts (EA) is a global digital interactive entertainment company that develops, markets, publishes, and delivers games, content, and services for game consoles, PCs, and mobile devices. Key franchises include EA SPORTS FC, Madden NFL, EA SPORTS College Football, The Sims, Apex Legends, and Battlefield. Live services, including Ultimate Team extra content and subscriptions, represented 71% of total net revenue in fiscal year 2026.",
   "products": [
     {
       "name": "EA SPORTS FC",
@@ -44,6 +44,46 @@
       "name": "EA App",
       "type": "platform",
       "description": "EA's proprietary digital storefront for PC game distribution."
+    },
+    {
+      "name": "EA SPORTS FC",
+      "type": "software",
+      "description": "Global football franchise available on console, PC, and mobile via purchase, subscription, and free-to-play models."
+    },
+    {
+      "name": "EA SPORTS Madden NFL",
+      "type": "software",
+      "description": "American football franchise with live services including Ultimate Team extra content."
+    },
+    {
+      "name": "EA SPORTS College Football",
+      "type": "software",
+      "description": "American college football franchise with live services offerings."
+    },
+    {
+      "name": "Apex Legends",
+      "type": "software",
+      "description": "Free-to-play first-person shooter with live services."
+    },
+    {
+      "name": "Battlefield",
+      "type": "software",
+      "description": "First-person shooter franchise with live services offerings."
+    },
+    {
+      "name": "The Sims",
+      "type": "software",
+      "description": "Life simulation franchise with live services and extra content."
+    },
+    {
+      "name": "Ultimate Team",
+      "type": "service",
+      "description": "Live service mode within sports franchises allowing players to collect and compete with personalized teams."
+    },
+    {
+      "name": "EA app",
+      "type": "platform",
+      "description": "EA's digital storefront for PC game downloads and services."
     }
   ],
   "partnerships": [
@@ -94,21 +134,69 @@
       "partnership_type": "strategic",
       "description": "Third-party online download store for EA's PC products and services.",
       "start_date": null
+    },
+    {
+      "partner_name": "Sony",
+      "partnership_type": "licensing",
+      "description": "Publishing agreement granting EA non-exclusive rights to publish games on PlayStation consoles; Sony represented ~39% of total net revenue in fiscal 2026.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "licensing",
+      "description": "Publishing agreement granting EA non-exclusive rights to publish games on Xbox consoles; Microsoft represented ~16% of total net revenue in fiscal 2026.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Apple",
+      "partnership_type": "OEM",
+      "description": "Distributor of EA mobile applications through the App Store storefront.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "OEM",
+      "description": "Distributor of EA mobile applications through the Google Play storefront.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tencent Holdings Limited",
+      "partnership_type": "strategic",
+      "description": "Publishes EA mobile and PC free-to-play games in certain countries.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nexon Co., Ltd",
+      "partnership_type": "strategic",
+      "description": "Publishes EA mobile and PC free-to-play games in certain countries.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Garena Online Private Limited",
+      "partnership_type": "strategic",
+      "description": "Publishes EA mobile and PC free-to-play games in certain countries.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Steam",
+      "partnership_type": "strategic",
+      "description": "Third-party online download store for EA PC products and services.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/EA/profile",
   "origin": {
-    "leaf": "3e731e3c504da415b54d9ee436cae67a396cb413768d26ed3e70524da766f17f",
+    "leaf": "4ba2970212b3ec19112bc0137085697a72e050688dfe63fda6fbcbbdb2567928",
     "parent": "7d2ef58f919791f828856f0353de658fb6755990e148b4c93bb33f3faccacfc3",
-    "timestamp": "2026-04-12T03:12:54.783Z",
+    "timestamp": "2026-05-12T06:15:10.738Z",
     "source": "profile:0000712515",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3e731e3c504da415b54d9ee436cae67a396cb413768d26ed3e70524da766f17f",
+    "verify": "https://origin.rootz.global/api/verify/4ba2970212b3ec19112bc0137085697a72e050688dfe63fda6fbcbbdb2567928",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.783Z",
+    "exported_at": "2026-05-12T06:15:10.738Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
