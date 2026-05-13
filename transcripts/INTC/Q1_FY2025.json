@@ -291,17 +291,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/INTC/transcripts",
   "origin": {
-    "leaf": "f48f71759c17116c25c821dcca631374cfbc82ceb1acd0cbefba12d3459e3bec",
+    "leaf": "7989e60602ae3e9973a9a7713e34ed4c06e041db864132ac6536698e9b0cc57e",
     "parent": "67f417249eb4470578e3c9da6c4d2d00aeb2ff001a8989f04ce772d210f042699a27a346b7d3209087c5a0d6057504a2",
-    "timestamp": "2026-05-12T06:15:19.983Z",
+    "timestamp": "2026-05-13T06:15:19.121Z",
     "source": "transcript:INTC_Q1-2025-Earnings-Call-Script-FINAL-FINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f48f71759c17116c25c821dcca631374cfbc82ceb1acd0cbefba12d3459e3bec",
+    "verify": "https://origin.rootz.global/api/verify/7989e60602ae3e9973a9a7713e34ed4c06e041db864132ac6536698e9b0cc57e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-12T06:15:19.983Z",
+    "exported_at": "2026-05-13T06:15:19.122Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

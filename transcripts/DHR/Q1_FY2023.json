@@ -123,17 +123,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/DHR/transcripts",
   "origin": {
-    "leaf": "2268e1004ed0a4cd4a40f8b77601d305f5655d07af4117079ff0bfe6464981ce",
+    "leaf": "c552ea861bc11c1d68d762fdcaf5e9ebe019c56bcbd26e68e44aefacf60e25bf",
     "parent": "6b30e9cb66c3939c90d819e7e6a69d82fd899e8ee4862fbd3380f224f591f08e59a8018c8475f4f4db97cd76d40e8102",
-    "timestamp": "2026-05-12T06:15:19.845Z",
+    "timestamp": "2026-05-13T06:15:18.978Z",
     "source": "transcript:DHR_Q1+2023+Earnings+Supplement.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2268e1004ed0a4cd4a40f8b77601d305f5655d07af4117079ff0bfe6464981ce",
+    "verify": "https://origin.rootz.global/api/verify/c552ea861bc11c1d68d762fdcaf5e9ebe019c56bcbd26e68e44aefacf60e25bf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-12T06:15:19.845Z",
+    "exported_at": "2026-05-13T06:15:18.978Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
