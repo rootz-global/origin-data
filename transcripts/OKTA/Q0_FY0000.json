@@ -183,17 +183,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/OKTA/transcripts",
   "origin": {
-    "leaf": "cd04b7b1950d098b395096ccfa2a30ebb6e206096ed26bf181704000ccaf4182",
+    "leaf": "4eb177da320a3dedfcc017655b0d16a6a16c08fba27d77031db1b2914feb2448",
     "parent": "a524a8ada20aa091fac726075372ec2e6e9b9c35eff283e296a4e0845f8a03c7ba02cc03e32f3124d2646373c42b777f",
-    "timestamp": "2026-05-15T06:15:19.293Z",
+    "timestamp": "2026-05-16T06:15:19.120Z",
     "source": "transcript:OKTA_Okta-Q4FY26-Earnings-Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cd04b7b1950d098b395096ccfa2a30ebb6e206096ed26bf181704000ccaf4182",
+    "verify": "https://origin.rootz.global/api/verify/4eb177da320a3dedfcc017655b0d16a6a16c08fba27d77031db1b2914feb2448",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-15T06:15:19.293Z",
+    "exported_at": "2026-05-16T06:15:19.120Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

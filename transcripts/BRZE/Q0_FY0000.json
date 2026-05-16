@@ -308,17 +308,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BRZE/transcripts",
   "origin": {
-    "leaf": "60b84412c3b3b9b188b15638b804f3c708b190268848890cd5003e1d126323b3",
+    "leaf": "a51a5a469180c7d374abc44e79cc91794ca58786daa679e45d04549035d4a0a3",
     "parent": "003968171992a97e1ff122f78b00061572d234c265c8cca5d2a5a673e05eb63e80a9df11cf20b35f54275b43ad437b23",
-    "timestamp": "2026-05-15T06:15:18.448Z",
+    "timestamp": "2026-05-16T06:15:18.305Z",
     "source": "transcript:BRZE_BRZE-USQ_Transcript_2026-03-24.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/60b84412c3b3b9b188b15638b804f3c708b190268848890cd5003e1d126323b3",
+    "verify": "https://origin.rootz.global/api/verify/a51a5a469180c7d374abc44e79cc91794ca58786daa679e45d04549035d4a0a3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-15T06:15:18.448Z",
+    "exported_at": "2026-05-16T06:15:18.305Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

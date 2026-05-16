@@ -133,17 +133,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ITW/transcripts",
   "origin": {
-    "leaf": "db70610b779a17cb8737127ed03e4b713da7e4e8393451ae3c3fa7f9dd630885",
+    "leaf": "fe83fda1bc3c33d2dc38c7aa8f234a7bf18b5bbeb90d483b45d97c63f96eba46",
     "parent": "fe3594a774549795fea9b83bcf1a7c533ea3d99fcea568befaf78387ddce0d90a65eeee2c23f7df509973b62db24230f",
-    "timestamp": "2026-05-15T06:15:18.828Z",
+    "timestamp": "2026-05-16T06:15:18.665Z",
     "source": "transcript:ITW_ITW-Reports-Fourth-Quarter-and-Full-Year-2025-Results.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db70610b779a17cb8737127ed03e4b713da7e4e8393451ae3c3fa7f9dd630885",
+    "verify": "https://origin.rootz.global/api/verify/fe83fda1bc3c33d2dc38c7aa8f234a7bf18b5bbeb90d483b45d97c63f96eba46",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-15T06:15:18.828Z",
+    "exported_at": "2026-05-16T06:15:18.665Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
