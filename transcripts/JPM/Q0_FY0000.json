@@ -173,17 +173,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/JPM/transcripts",
   "origin": {
-    "leaf": "8b552a5f119805e236ca979bdd469e35542e1166b76503d7c4799cbf32d8fe15",
+    "leaf": "c5fb25ef1f1fc1317ceeaffc047de49bea7df410240a148231e3bc226966a95b",
     "parent": "d2c90b58eacdac8c7118a3a2fd7114a13b7f35a2eb7d04eed0a464c3564ba437ee0ea010d2647d33f225695647d26f2b",
-    "timestamp": "2026-05-17T06:15:19.070Z",
+    "timestamp": "2026-05-18T06:15:19.383Z",
     "source": "transcript:JPM_jpmc-third-quarter-2024-earnings-conference-call-transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8b552a5f119805e236ca979bdd469e35542e1166b76503d7c4799cbf32d8fe15",
+    "verify": "https://origin.rootz.global/api/verify/c5fb25ef1f1fc1317ceeaffc047de49bea7df410240a148231e3bc226966a95b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-17T06:15:19.070Z",
+    "exported_at": "2026-05-18T06:15:19.383Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
