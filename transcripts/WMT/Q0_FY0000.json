@@ -143,17 +143,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/WMT/transcripts",
   "origin": {
-    "leaf": "647b08659fea3f1c105434d548bea35b26ec0ae6511742cb009325a62a9b1b27",
+    "leaf": "1db07321c500fa89f48c627dc5600f48ac2b155997a788830312b508a67586d3",
     "parent": "709b8b4def0ef17cf60095cd00a47e2cc48ec24ea0e8b295037411eb370bfab5c652aaf642225d5dca1212ff506cbd75",
-    "timestamp": "2026-05-20T06:15:19.870Z",
+    "timestamp": "2026-05-21T06:15:19.834Z",
     "source": "transcript:WMT_Q4+FY25+Buyside+Investor+Call.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/647b08659fea3f1c105434d548bea35b26ec0ae6511742cb009325a62a9b1b27",
+    "verify": "https://origin.rootz.global/api/verify/1db07321c500fa89f48c627dc5600f48ac2b155997a788830312b508a67586d3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-20T06:15:19.870Z",
+    "exported_at": "2026-05-21T06:15:19.834Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
