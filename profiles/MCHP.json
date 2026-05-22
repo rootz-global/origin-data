@@ -3,7 +3,7 @@
   "ticker": "MCHP",
   "name": "MICROCHIP TECHNOLOGY INC",
   "cik": "0000827054",
-  "summary": "Microchip Technology Incorporated designs, develops, manufactures, and sells semiconductor products including microcontrollers, mixed-signal, analog, and Flash-IP integrated circuits. The company serves original equipment manufacturers (OEMs) across various industries. It offers products such as EEPROM, EERAM, SRAM, FPGA, RF, and SiC-based solutions, supported by embedded solutions engineers (ESEs) and client engagement managers (CEMs).",
+  "summary": "Microchip Technology develops, manufactures and sells embedded control solutions including mixed-signal microcontrollers (8-bit, 16-bit, 32-bit), microprocessors (32-bit and 64-bit), FPGAs, analog products, and memory products (EEPROM, Serial Flash, SRAM). Products serve automotive, aerospace and defense, industrial, data center, communications, and consumer markets. The company owns wafer fabrication, assembly and test operations, and licenses SuperFlash and other non-volatile memory technologies to third parties worldwide.",
   "products": [
     {
       "name": "Microcontrollers",
@@ -49,6 +49,61 @@
       "name": "Mixed-Signal/Analog ICs",
       "type": "hardware",
       "description": "Mixed-signal and analog integrated circuits for various applications."
+    },
+    {
+      "name": "Mixed-signal Microcontrollers (8-bit, 16-bit, 32-bit)",
+      "type": "hardware",
+      "description": "General purpose and specialized microcontrollers with analog/digital peripherals for embedded control applications."
+    },
+    {
+      "name": "PIC64 Family",
+      "type": "hardware",
+      "description": "64-bit RISC-V multi-core microprocessors for industrial, aerospace, defense and space mission-critical applications with AI/ML acceleration."
+    },
+    {
+      "name": "Analog Products",
+      "type": "hardware",
+      "description": "Power management, linear, mixed-signal, RF, gate drivers, USB, ethernet, wireless and interface products."
+    },
+    {
+      "name": "FPGA Products",
+      "type": "hardware",
+      "description": "Mid-range and low-end FPGAs with low power, defense-grade security for industrial, automotive, defense, aviation and space markets."
+    },
+    {
+      "name": "Microchip Adaptec Storage Controllers",
+      "type": "hardware",
+      "description": "SAS/SATA and NVMe storage connectivity, data protection and workload offload for AI data center and enterprise infrastructure."
+    },
+    {
+      "name": "CXL and PCIe Memory Controllers",
+      "type": "hardware",
+      "description": "Compute Express Link and PCIe memory expansion and management devices for disaggregated and scalable memory architectures."
+    },
+    {
+      "name": "Switchtec PCIe Switches and Retimers",
+      "type": "hardware",
+      "description": "PCIe Gen 3 through Gen 6 high-speed, low-latency interconnect and fabric expansion for server and storage platforms."
+    },
+    {
+      "name": "Memory Products (EEPROM, Serial Flash, SRAM, EERAM)",
+      "type": "hardware",
+      "description": "Low-pin-count non-volatile and volatile memory products for embedded control markets."
+    },
+    {
+      "name": "SuperFlash Technology Licensing",
+      "type": "service",
+      "description": "License fees and royalties for embedded flash and non-volatile memory technology licensed to foundries and design partners worldwide."
+    },
+    {
+      "name": "Development Tools",
+      "type": "software",
+      "description": "Compilers, simulators, in-circuit emulators, code configurators, development boards and evaluation kits for microcontroller, FPGA and microprocessor design."
+    },
+    {
+      "name": "Manufacturing Services",
+      "type": "service",
+      "description": "Wafer foundry and assembly and test subcontracting services."
     }
   ],
   "partnerships": [
@@ -57,21 +112,33 @@
       "partnership_type": "strategic",
       "description": "Administrative agent for the Amended and Restated Credit Agreement and Senior Credit Facilities.",
       "start_date": null
+    },
+    {
+      "partner_name": "Third-party foundries and integrated device manufacturers",
+      "partnership_type": "licensing",
+      "description": "License SuperFlash and non-volatile memory technologies for use in advanced mixed-signal, RF, analog and neuromorphic products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party tool suppliers",
+      "partnership_type": "development",
+      "description": "Independent companies develop and market application development tools supporting Microchip microcontroller and microprocessor architectures.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/MCHP/profile",
   "origin": {
-    "leaf": "193a014bd35bf1c172795f17cd478da9c41e5a01094162131181a03d662fcdc6",
+    "leaf": "dc0dbb0cbd11cd3b0bf304f1e08006286be5ee67fff4addb46ef3fefc9a74619",
     "parent": "a7a72eb4089d8ec530e03a0962c801e664ec38a2db0dadbb45060f3284dec5e5",
-    "timestamp": "2026-04-12T03:12:54.822Z",
+    "timestamp": "2026-05-22T06:15:09.559Z",
     "source": "profile:0000827054",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/193a014bd35bf1c172795f17cd478da9c41e5a01094162131181a03d662fcdc6",
+    "verify": "https://origin.rootz.global/api/verify/dc0dbb0cbd11cd3b0bf304f1e08006286be5ee67fff4addb46ef3fefc9a74619",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.822Z",
+    "exported_at": "2026-05-22T06:15:09.559Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
