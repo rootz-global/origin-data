@@ -123,17 +123,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CVS/transcripts",
   "origin": {
-    "leaf": "47168535d072a9010de637ae04003cc95f404a439c91294246a9276d674d6c47",
+    "leaf": "89bb73c855ae99d73ab6a6771744fb24e9c2665ec32c4576b95381ad629f76db",
     "parent": "16559e43bcc96d318db877ab5f4c33d10c1f215ce41973a0ad90c12c533a1d6c0ef48bb4143f6658e9335995a1cd8b53",
-    "timestamp": "2026-05-23T06:15:18.439Z",
+    "timestamp": "2026-05-24T06:15:18.218Z",
     "source": "transcript:CVS_Q4-2025-Earnings-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47168535d072a9010de637ae04003cc95f404a439c91294246a9276d674d6c47",
+    "verify": "https://origin.rootz.global/api/verify/89bb73c855ae99d73ab6a6771744fb24e9c2665ec32c4576b95381ad629f76db",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-23T06:15:18.439Z",
+    "exported_at": "2026-05-24T06:15:18.218Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
