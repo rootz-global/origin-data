@@ -3,7 +3,7 @@
   "topic": "regulation",
   "label": "Regulation",
   "companies": 254,
-  "total_mentions": 1820,
+  "total_mentions": 1823,
   "results": [
     {
       "ticker": "JPM",
@@ -883,6 +883,15 @@
       "mentions": 4,
       "quarters": [
         "Q4_FY2025"
+      ]
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 4,
+      "quarters": [
+        "Q1_FY2025",
+        "Q2_FY2025"
       ]
     },
     {
@@ -1940,12 +1949,6 @@
       "quarters": []
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": []
-    },
-    {
       "ticker": "LHX",
       "company": "L3HARRIS TECHNOLOGIES, INC. /DE/",
       "mentions": 1,
@@ -2050,17 +2053,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=regulation",
   "origin": {
-    "leaf": "4ed4d0d6bdf11cc8329384a09a1d8d863ff3ed59b9940b3ca548092b48d27a56",
+    "leaf": "d2c02db91a0774dd17d18c87b518afd726583b5e0b5472a76d7553e0737374d3",
     "parent": "710e5deead09cbc5aadb607c051d70195281abd7402de3bea2d4685c8fd8ab1d",
-    "timestamp": "2026-04-18T06:15:12.518Z",
+    "timestamp": "2026-05-25T06:15:20.790Z",
     "source": "topic:regulation",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4ed4d0d6bdf11cc8329384a09a1d8d863ff3ed59b9940b3ca548092b48d27a56",
+    "verify": "https://origin.rootz.global/api/verify/d2c02db91a0774dd17d18c87b518afd726583b5e0b5472a76d7553e0737374d3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.518Z",
+    "exported_at": "2026-05-25T06:15:20.790Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

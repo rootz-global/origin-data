@@ -2,8 +2,8 @@
   "schema": "rootz.ai/topic-facts/v1",
   "topic": "quantum",
   "label": "Quantum",
-  "companies": 19,
-  "total_mentions": 53,
+  "companies": 20,
+  "total_mentions": 54,
   "results": [
     {
       "ticker": "PANW",
@@ -123,6 +123,12 @@
       "quarters": []
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 1,
+      "quarters": []
+    },
+    {
       "ticker": "MSTR",
       "company": "Strategy Inc",
       "mentions": 1,
@@ -139,17 +145,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=quantum",
   "origin": {
-    "leaf": "325809d0cdacbeec5763d7f7be9e9efb6ebbc2826b5cfdc9d56cc4531aace826",
+    "leaf": "8c65dbb0bc69b853ca97755500637181672fbc830bf9b8588f29fd86a4db109c",
     "parent": "6c4dc7ced18f5e0e87bb80dcfe67bf75f525e5f9ee9b61e009bb29824b62d698",
-    "timestamp": "2026-04-18T06:15:12.516Z",
+    "timestamp": "2026-05-25T06:15:20.783Z",
     "source": "topic:quantum",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/325809d0cdacbeec5763d7f7be9e9efb6ebbc2826b5cfdc9d56cc4531aace826",
+    "verify": "https://origin.rootz.global/api/verify/8c65dbb0bc69b853ca97755500637181672fbc830bf9b8588f29fd86a4db109c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.516Z",
+    "exported_at": "2026-05-25T06:15:20.783Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

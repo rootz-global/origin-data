@@ -3,7 +3,7 @@
   "topic": "automotive",
   "label": "Automotive",
   "companies": 231,
-  "total_mentions": 1807,
+  "total_mentions": 1812,
   "results": [
     {
       "ticker": "JPM",
@@ -642,6 +642,18 @@
       "mentions": 6,
       "quarters": [
         "Q4_FY2026"
+      ]
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 6,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
       ]
     },
     {
@@ -1737,14 +1749,6 @@
       "quarters": []
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": [
-        "Q4_FY2026"
-      ]
-    },
-    {
       "ticker": "LRCX",
       "company": "LAM RESEARCH CORP",
       "mentions": 1,
@@ -1845,17 +1849,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=automotive",
   "origin": {
-    "leaf": "345dd1a19dec0b1174c424d764b55c25fa5d36d4a30d995f2f0e0aeb864437a7",
+    "leaf": "865004a174b44e62ced09768e06dd9d68b8aaf482235294591c9105716f3813e",
     "parent": "69a4d05d022a0d21d870da9e2f9142a5c0d6ed6cdd37b5a9f21832fe39514538",
-    "timestamp": "2026-04-18T06:15:12.475Z",
+    "timestamp": "2026-05-25T06:15:20.692Z",
     "source": "topic:automotive",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/345dd1a19dec0b1174c424d764b55c25fa5d36d4a30d995f2f0e0aeb864437a7",
+    "verify": "https://origin.rootz.global/api/verify/865004a174b44e62ced09768e06dd9d68b8aaf482235294591c9105716f3813e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.475Z",
+    "exported_at": "2026-05-25T06:15:20.692Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

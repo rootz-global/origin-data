@@ -3,7 +3,7 @@
   "topic": "guidance",
   "label": "Guidance",
   "companies": 235,
-  "total_mentions": 14069,
+  "total_mentions": 14198,
   "results": [
     {
       "ticker": "MAR",
@@ -232,6 +232,18 @@
       "company": "BANK OF AMERICA CORP /DE/",
       "mentions": 160,
       "quarters": []
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 159,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
+      ]
     },
     {
       "ticker": "DIS",
@@ -773,14 +785,6 @@
     {
       "ticker": "GPN",
       "company": "GLOBAL PAYMENTS INC",
-      "mentions": 30,
-      "quarters": [
-        "Q4_FY2026"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
       "mentions": 30,
       "quarters": [
         "Q4_FY2026"
@@ -1891,17 +1895,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=guidance",
   "origin": {
-    "leaf": "ff497d5e6552184503160cabddc2870cce11f2a7b72c4580f8b62482c8698623",
+    "leaf": "a9df8df10040c3831f8d26e56b9c658ef53cbb82ccbd72be5b073dd5820d4416",
     "parent": "75223343d7f1861f2114cb58059ac0e7035b38d6e4034f47e89fe28246eca0c1",
-    "timestamp": "2026-04-18T06:15:12.508Z",
+    "timestamp": "2026-05-25T06:15:20.768Z",
     "source": "topic:guidance",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ff497d5e6552184503160cabddc2870cce11f2a7b72c4580f8b62482c8698623",
+    "verify": "https://origin.rootz.global/api/verify/a9df8df10040c3831f8d26e56b9c658ef53cbb82ccbd72be5b073dd5820d4416",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.508Z",
+    "exported_at": "2026-05-25T06:15:20.768Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

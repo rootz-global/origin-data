@@ -6,174 +6,23 @@
   "fiscal_quarter": null,
   "fiscal_year": null,
   "call_date": null,
-  "word_count": 6035,
+  "word_count": 65661,
   "speakers": [],
-  "facts": [
-    {
-      "fact_type": "topic_mention",
-      "subject": "KR",
-      "predicate": "discussed",
-      "object": "Healthcare & Bio",
-      "value": 19,
-      "unit": "mentions",
-      "confidence": 0.95,
-      "topic": "healthcare"
-    },
-    {
-      "fact_type": "topic_mention",
-      "subject": "KR",
-      "predicate": "discussed",
-      "object": "Blockchain & Crypto",
-      "value": 7,
-      "unit": "mentions",
-      "confidence": 0.9099999999999999,
-      "topic": "blockchain"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR gross margin",
-      "predicate": "reported",
-      "object": "$23.1 percent",
-      "value": 23.1,
-      "unit": "percent",
-      "confidence": 0.9,
-      "topic": "gross_margin"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR gross margin",
-      "predicate": "reported",
-      "object": "$22.9 percent",
-      "value": 22.9,
-      "unit": "percent",
-      "confidence": 0.9,
-      "topic": "gross_margin"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR EPS",
-      "predicate": "reported",
-      "object": "$1.35",
-      "value": 1.35,
-      "unit": null,
-      "confidence": 0.9,
-      "topic": "eps"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR EPS",
-      "predicate": "reported",
-      "object": "$1.28",
-      "value": 1.28,
-      "unit": null,
-      "confidence": 0.9,
-      "topic": "eps"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR EPS",
-      "predicate": "reported",
-      "object": "$1.54",
-      "value": 1.54,
-      "unit": null,
-      "confidence": 0.9,
-      "topic": "eps"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR EPS",
-      "predicate": "reported",
-      "object": "$4.85",
-      "value": 4.85,
-      "unit": null,
-      "confidence": 0.9,
-      "topic": "eps"
-    },
-    {
-      "fact_type": "metric",
-      "subject": "KR EPS",
-      "predicate": "reported",
-      "object": "$5.10",
-      "value": 5.1,
-      "unit": null,
-      "confidence": 0.9,
-      "topic": "eps"
-    },
-    {
-      "fact_type": "guidance",
-      "subject": "KR",
-      "predicate": "guided",
-      "object": "expected to deliver $400 million",
-      "value": 400,
-      "unit": "million",
-      "confidence": 0.85,
-      "topic": "guidance"
-    },
-    {
-      "fact_type": "outlook",
-      "subject": "KR",
-      "predicate": "stated",
-      "object": "we expect identical sales without fuel growth of 1",
-      "value": null,
-      "unit": null,
-      "confidence": 0.85,
-      "topic": "guidance"
-    },
-    {
-      "fact_type": "topic_mention",
-      "subject": "KR",
-      "predicate": "discussed",
-      "object": "Supply Chain",
-      "value": 4,
-      "unit": "mentions",
-      "confidence": 0.82,
-      "topic": "supply_chain"
-    },
-    {
-      "fact_type": "topic_mention",
-      "subject": "KR",
-      "predicate": "discussed",
-      "object": "Regulation",
-      "value": 3,
-      "unit": "mentions",
-      "confidence": 0.7899999999999999,
-      "topic": "regulation"
-    },
-    {
-      "fact_type": "topic_mention",
-      "subject": "KR",
-      "predicate": "discussed",
-      "object": "Cybersecurity",
-      "value": 1,
-      "unit": "mentions",
-      "confidence": 0.73,
-      "topic": "cybersecurity"
-    },
-    {
-      "fact_type": "topic_mention",
-      "subject": "KR",
-      "predicate": "discussed",
-      "object": "Sovereign & Government",
-      "value": 1,
-      "unit": "mentions",
-      "confidence": 0.73,
-      "topic": "sovereign"
-    }
-  ],
-  "qa_count": 0,
+  "facts": [],
+  "qa_count": null,
   "live_api": "https://origin.rootz.global/api/company/KR/transcripts",
   "origin": {
-    "leaf": "5363ced213ae0ebd5af725adf515b3f7d89196c8ecc214e69bbe5e07f19ff690",
-    "parent": "499e2b5fbd4d55909b2ff28e11e528a5d2a492581a2381500852af07eaef8e3d06f9bdc22a4e0c22b36124f2b18e1ad6",
-    "timestamp": "2026-05-24T06:15:18.630Z",
-    "source": "transcript:KR_FINAL_v7-KR-Q4-25-Earnings-PR-tables.pdf",
+    "leaf": "39c60d943715430647b1d69962416a4f835283123c3c104ca3a27718f608ddc7",
+    "parent": "4ff6db559813e4892d364c3dc4fe8b8be892853af954c04270050d65eb51a3a4891337cf2f4d7d1cfe284b606ddede06",
+    "timestamp": "2026-05-25T06:15:19.195Z",
+    "source": "transcript:KR_7b99445c-4ee6-4439-a8b3-45165487d1e0.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5363ced213ae0ebd5af725adf515b3f7d89196c8ecc214e69bbe5e07f19ff690",
+    "verify": "https://origin.rootz.global/api/verify/39c60d943715430647b1d69962416a4f835283123c3c104ca3a27718f608ddc7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-24T06:15:18.630Z",
+    "exported_at": "2026-05-25T06:15:19.195Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

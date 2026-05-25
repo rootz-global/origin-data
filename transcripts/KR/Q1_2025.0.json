@@ -1,0 +1,31 @@
+{
+  "schema": "rootz.ai/sec-transcript/v1",
+  "ticker": "KR",
+  "company": "KROGER CO",
+  "title": "KR Q1 FY2025 Earnings Call Transcript",
+  "fiscal_quarter": "Q1",
+  "fiscal_year": "2025.0",
+  "call_date": "2025-06-20",
+  "word_count": null,
+  "speakers": [],
+  "facts": [],
+  "qa_count": null,
+  "live_api": "https://origin.rootz.global/api/company/KR/transcripts",
+  "origin": {
+    "leaf": "659ac43d7239791442031e4c47f7fdf9b9366a98795cff76abbf4584c32cad47",
+    "parent": "45e4c890110cf9d6982283f4c17de37a70d243f9c95e2a454ea8b0cb4f7dcefa5788b029cbfb886b6b329032a843fded",
+    "timestamp": "2026-05-25T06:15:19.192Z",
+    "source": "transcript:KR-Q1-FY2025-earnings-call.pdf",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/659ac43d7239791442031e4c47f7fdf9b9366a98795cff76abbf4584c32cad47",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-05-25T06:15:19.192Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

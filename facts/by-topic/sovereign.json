@@ -3,7 +3,7 @@
   "topic": "sovereign",
   "label": "Sovereign",
   "companies": 179,
-  "total_mentions": 1423,
+  "total_mentions": 1425,
   "results": [
     {
       "ticker": "JPM",
@@ -793,6 +793,14 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 3,
+      "quarters": [
+        "Q3_FY2025"
+      ]
+    },
+    {
       "ticker": "LHX",
       "company": "L3HARRIS TECHNOLOGIES, INC. /DE/",
       "mentions": 3,
@@ -1362,12 +1370,6 @@
       "quarters": []
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": []
-    },
-    {
       "ticker": "MCK",
       "company": "MCKESSON CORP",
       "mentions": 1,
@@ -1456,17 +1458,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=sovereign",
   "origin": {
-    "leaf": "450da6f94108338f0157050e350a2295117ffd217f70dde012a3e1ee0e172c30",
+    "leaf": "cc4fe5b7237e15a53af03abb6eb0f374edfd75d2a6e389eb9bb3272118598c27",
     "parent": "24de994e7d8a7a0d94f4b1753daa3088dd645a221afea80e31ec61eb4c3ae0a1",
-    "timestamp": "2026-04-18T06:15:12.523Z",
+    "timestamp": "2026-05-25T06:15:20.802Z",
     "source": "topic:sovereign",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/450da6f94108338f0157050e350a2295117ffd217f70dde012a3e1ee0e172c30",
+    "verify": "https://origin.rootz.global/api/verify/cc4fe5b7237e15a53af03abb6eb0f374edfd75d2a6e389eb9bb3272118598c27",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.523Z",
+    "exported_at": "2026-05-25T06:15:20.802Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

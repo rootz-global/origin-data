@@ -2,8 +2,8 @@
   "schema": "rootz.ai/topic-facts/v1",
   "topic": "autonomous",
   "label": "Autonomous",
-  "companies": 65,
-  "total_mentions": 269,
+  "companies": 66,
+  "total_mentions": 270,
   "results": [
     {
       "ticker": "JPM",
@@ -376,6 +376,12 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 1,
+      "quarters": []
+    },
+    {
       "ticker": "MCK",
       "company": "MCKESSON CORP",
       "mentions": 1,
@@ -474,17 +480,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=autonomous",
   "origin": {
-    "leaf": "c95cba2a579f925935a44b4e5e3a4ca5bcc0c5a37aad2cfd9443fd1c7a7b0d0e",
+    "leaf": "e52498ab3e4ebefcba7cef8b6cb02b5658c8627087b0c906b3b38997682b0607",
     "parent": "db00a95101f3b096d77e9bcea6a2a6a6745db86b84ca7c70a1257779dcc34209",
-    "timestamp": "2026-04-14T06:15:12.722Z",
+    "timestamp": "2026-05-25T06:15:20.696Z",
     "source": "topic:autonomous",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c95cba2a579f925935a44b4e5e3a4ca5bcc0c5a37aad2cfd9443fd1c7a7b0d0e",
+    "verify": "https://origin.rootz.global/api/verify/e52498ab3e4ebefcba7cef8b6cb02b5658c8627087b0c906b3b38997682b0607",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.722Z",
+    "exported_at": "2026-05-25T06:15:20.696Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

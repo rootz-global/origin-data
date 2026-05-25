@@ -3,7 +3,7 @@
   "topic": "ai_compute",
   "label": "Ai Compute",
   "companies": 109,
-  "total_mentions": 472,
+  "total_mentions": 474,
   "results": [
     {
       "ticker": "JPM",
@@ -289,6 +289,15 @@
       "company": "HUNTINGTON INGALLS INDUSTRIES, INC.",
       "mentions": 3,
       "quarters": []
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 3,
+      "quarters": [
+        "Q4_FY2026",
+        "Q4_FY2025"
+      ]
     },
     {
       "ticker": "NTAP",
@@ -669,14 +678,6 @@
       ]
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": [
-        "Q4_FY2026"
-      ]
-    },
-    {
       "ticker": "LHX",
       "company": "L3HARRIS TECHNOLOGIES, INC. /DE/",
       "mentions": 1,
@@ -793,17 +794,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=ai_compute",
   "origin": {
-    "leaf": "201ecd6e6267cd4e8e8e036ebbc2a3f22a07836f68b1bfe24d16caee980dae00",
+    "leaf": "a4c16e48fa168565428b6bb91d295db209761be42c4b68b6418488b3cef9beea",
     "parent": "fce5d3b350081a142bd927a2332d4ea19dfa7a8bf37a16c2b47642b426f1059e",
-    "timestamp": "2026-04-14T06:15:12.717Z",
+    "timestamp": "2026-05-25T06:15:20.684Z",
     "source": "topic:ai_compute",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/201ecd6e6267cd4e8e8e036ebbc2a3f22a07836f68b1bfe24d16caee980dae00",
+    "verify": "https://origin.rootz.global/api/verify/a4c16e48fa168565428b6bb91d295db209761be42c4b68b6418488b3cef9beea",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.717Z",
+    "exported_at": "2026-05-25T06:15:20.684Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

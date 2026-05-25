@@ -2,8 +2,8 @@
   "schema": "rootz.ai/topic-facts/v1",
   "topic": "trusted_computing",
   "label": "Trusted Computing",
-  "companies": 24,
-  "total_mentions": 32,
+  "companies": 25,
+  "total_mentions": 33,
   "results": [
     {
       "ticker": "JPM",
@@ -90,6 +90,12 @@
       "quarters": []
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 1,
+      "quarters": []
+    },
+    {
       "ticker": "LOW",
       "company": "LOWES COMPANIES INC",
       "mentions": 1,
@@ -162,17 +168,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=trusted_computing",
   "origin": {
-    "leaf": "0d51e188754d55b7f46c65fe530e2fed70e22d7a481da0ae30fedc33660982fb",
+    "leaf": "84c47265d55dd2d89688eaf0cef894178ca07f3d67507478cb060888c94a9f39",
     "parent": "1586a1cbbb1cf84ef3ae1edef80cabc8221ffe0d3b32b7dc181cfdaf274c6a66",
-    "timestamp": "2026-04-17T06:15:12.917Z",
+    "timestamp": "2026-05-25T06:15:20.813Z",
     "source": "topic:trusted_computing",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0d51e188754d55b7f46c65fe530e2fed70e22d7a481da0ae30fedc33660982fb",
+    "verify": "https://origin.rootz.global/api/verify/84c47265d55dd2d89688eaf0cef894178ca07f3d67507478cb060888c94a9f39",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-17T06:15:12.917Z",
+    "exported_at": "2026-05-25T06:15:20.813Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

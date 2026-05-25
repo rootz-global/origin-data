@@ -2,8 +2,8 @@
   "schema": "rootz.ai/topic-facts/v1",
   "topic": "cloud",
   "label": "Cloud",
-  "companies": 59,
-  "total_mentions": 323,
+  "companies": 60,
+  "total_mentions": 324,
   "results": [
     {
       "ticker": "PANW",
@@ -361,6 +361,12 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 1,
+      "quarters": []
+    },
+    {
       "ticker": "LITE",
       "company": "Lumentum Holdings Inc.",
       "mentions": 1,
@@ -439,17 +445,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=cloud",
   "origin": {
-    "leaf": "a78a8d96f354363709eb1deb13100ca7a89c28c96b0c19ed0a35fc221534fa8d",
+    "leaf": "0dc60ce0a6c7bdf94aa9c337396e395c809fc7717b19a33e96a65a19e19d41cd",
     "parent": "8b3c70aef3d429674c828393ed0a6e7b4569c6e2cef5a6242c6576ca043bc053",
-    "timestamp": "2026-04-14T06:15:12.728Z",
+    "timestamp": "2026-05-25T06:15:20.710Z",
     "source": "topic:cloud",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a78a8d96f354363709eb1deb13100ca7a89c28c96b0c19ed0a35fc221534fa8d",
+    "verify": "https://origin.rootz.global/api/verify/0dc60ce0a6c7bdf94aa9c337396e395c809fc7717b19a33e96a65a19e19d41cd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.728Z",
+    "exported_at": "2026-05-25T06:15:20.710Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

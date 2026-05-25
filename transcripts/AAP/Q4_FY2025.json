@@ -192,17 +192,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AAP/transcripts",
   "origin": {
-    "leaf": "3bbdd60c35ee8e08ab0329d65ea265fd93838aa5cb510c3669b48d9678b8e4bc",
+    "leaf": "a634f24a93cb47da1efd897e45b6a173860ac65119f1ddf6c4cf253384b1ecb7",
     "parent": "9ddd9ecc5fdcc148bb8462ffd9be7aa6d9cf7b627514f89c03ffdebec0a317a27b34e238d6bafab18624a5fe20a3c5d7",
-    "timestamp": "2026-05-24T06:15:17.794Z",
+    "timestamp": "2026-05-25T06:15:18.300Z",
     "source": "transcript:AAP_Q4-2025-Earnings-Slides-vFinal.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3bbdd60c35ee8e08ab0329d65ea265fd93838aa5cb510c3669b48d9678b8e4bc",
+    "verify": "https://origin.rootz.global/api/verify/a634f24a93cb47da1efd897e45b6a173860ac65119f1ddf6c4cf253384b1ecb7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-24T06:15:17.794Z",
+    "exported_at": "2026-05-25T06:15:18.300Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "topic": "eps",
   "label": "Eps",
   "companies": 147,
-  "total_mentions": 1965,
+  "total_mentions": 1970,
   "results": [
     {
       "ticker": "JPM",
@@ -340,6 +340,18 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 12,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "MAR",
       "company": "MARRIOTT INTERNATIONAL INC /MD/",
       "mentions": 12,
@@ -608,14 +620,6 @@
       "mentions": 7,
       "quarters": [
         "Q4_FY2025"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 7,
-      "quarters": [
-        "Q4_FY2026"
       ]
     },
     {
@@ -1170,17 +1174,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=eps",
   "origin": {
-    "leaf": "9bdf8a1b109330688402d5e707aafcb48e43753e2b9d2196daacc3afa000927d",
+    "leaf": "289279b2cf2a1fda3cbe791fe3728f26474fca4b024583588f319a50a02299d1",
     "parent": "0d3c1b5a0a5c6556cfa92ec0bf6e75068606e4b0efac5347f8aebd38be6c7c5b",
-    "timestamp": "2026-04-14T06:15:12.737Z",
+    "timestamp": "2026-05-25T06:15:20.733Z",
     "source": "topic:eps",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9bdf8a1b109330688402d5e707aafcb48e43753e2b9d2196daacc3afa000927d",
+    "verify": "https://origin.rootz.global/api/verify/289279b2cf2a1fda3cbe791fe3728f26474fca4b024583588f319a50a02299d1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.737Z",
+    "exported_at": "2026-05-25T06:15:20.733Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

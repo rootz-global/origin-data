@@ -2,8 +2,8 @@
   "schema": "rootz.ai/topic-facts/v1",
   "topic": "robotics",
   "label": "Robotics",
-  "companies": 48,
-  "total_mentions": 165,
+  "companies": 49,
+  "total_mentions": 166,
   "results": [
     {
       "ticker": "JPM",
@@ -302,6 +302,12 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 1,
+      "quarters": []
+    },
+    {
       "ticker": "LHX",
       "company": "L3HARRIS TECHNOLOGIES, INC. /DE/",
       "mentions": 1,
@@ -360,17 +366,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=robotics",
   "origin": {
-    "leaf": "47a703b87f01a3abe2780b13b0968aba434caa11a4629a4b4a440e9214dc291b",
+    "leaf": "9ed3e22837677c52f0f98cd74fa62372b3fa05749307d609dbc30c902e48d04a",
     "parent": "af7cb56b787dac99a12618399b7d2b6330bd82370dae799bbcb4f195dd5df8e4",
-    "timestamp": "2026-04-18T06:15:12.520Z",
+    "timestamp": "2026-05-25T06:15:20.794Z",
     "source": "topic:robotics",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47a703b87f01a3abe2780b13b0968aba434caa11a4629a4b4a440e9214dc291b",
+    "verify": "https://origin.rootz.global/api/verify/9ed3e22837677c52f0f98cd74fa62372b3fa05749307d609dbc30c902e48d04a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.520Z",
+    "exported_at": "2026-05-25T06:15:20.794Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

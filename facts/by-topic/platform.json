@@ -3,7 +3,7 @@
   "topic": "platform",
   "label": "Platform",
   "companies": 192,
-  "total_mentions": 1372,
+  "total_mentions": 1377,
   "results": [
     {
       "ticker": "JPM",
@@ -528,6 +528,18 @@
         "Q1_FY2019",
         "Q2_FY2019",
         "Q3_FY2019"
+      ]
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 6,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
       ]
     },
     {
@@ -1432,14 +1444,6 @@
       ]
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": [
-        "Q4_FY2026"
-      ]
-    },
-    {
       "ticker": "MO",
       "company": "ALTRIA GROUP, INC.",
       "mentions": 1,
@@ -1564,17 +1568,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=platform",
   "origin": {
-    "leaf": "256d6dd83dac4ae4beb655e88a5de03c6ca2f0f2d318d09185a24a60ef2c17a5",
+    "leaf": "be52c272d614b0cf8a229e1c87d51edaed6c17979c663447d17677018877bbaf",
     "parent": "dc21c349579969094041190654c2bb9cc6b8dbaf4c012b8ac525179b00fa244c",
-    "timestamp": "2026-04-18T06:15:12.514Z",
+    "timestamp": "2026-05-25T06:15:20.781Z",
     "source": "topic:platform",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/256d6dd83dac4ae4beb655e88a5de03c6ca2f0f2d318d09185a24a60ef2c17a5",
+    "verify": "https://origin.rootz.global/api/verify/be52c272d614b0cf8a229e1c87d51edaed6c17979c663447d17677018877bbaf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.514Z",
+    "exported_at": "2026-05-25T06:15:20.781Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

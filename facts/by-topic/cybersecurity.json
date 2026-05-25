@@ -3,7 +3,7 @@
   "topic": "cybersecurity",
   "label": "Cybersecurity",
   "companies": 201,
-  "total_mentions": 1299,
+  "total_mentions": 1304,
   "results": [
     {
       "ticker": "JPM",
@@ -480,6 +480,18 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 7,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "MSI",
       "company": "Motorola Solutions, Inc.",
       "mentions": 7,
@@ -940,14 +952,6 @@
       "mentions": 2,
       "quarters": [
         "Q1_FY2026"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 2,
-      "quarters": [
-        "Q4_FY2026"
       ]
     },
     {
@@ -1562,17 +1566,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=cybersecurity",
   "origin": {
-    "leaf": "4d1a132b95783e00d74aef7feb4d65d73ca9bfe661780c5aa6da27b871e964f1",
+    "leaf": "4335e6947bb9d4e907c4076a6d9d04781c99b24cb51fd3e60e0dede5807ce5e0",
     "parent": "dfab51b5537313b22f4e55fda4235c3bc1bb276015d644f1b28cf50c9b2638b4",
-    "timestamp": "2026-04-18T06:15:12.487Z",
+    "timestamp": "2026-05-25T06:15:20.717Z",
     "source": "topic:cybersecurity",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4d1a132b95783e00d74aef7feb4d65d73ca9bfe661780c5aa6da27b871e964f1",
+    "verify": "https://origin.rootz.global/api/verify/4335e6947bb9d4e907c4076a6d9d04781c99b24cb51fd3e60e0dede5807ce5e0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.487Z",
+    "exported_at": "2026-05-25T06:15:20.718Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

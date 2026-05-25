@@ -3,7 +3,7 @@
   "topic": "gross_margin",
   "label": "Gross Margin",
   "companies": 167,
-  "total_mentions": 3437,
+  "total_mentions": 3438,
   "results": [
     {
       "ticker": "JPM",
@@ -975,6 +975,12 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 4,
+      "quarters": []
+    },
+    {
       "ticker": "AN",
       "company": "AUTONATION, INC.",
       "mentions": 3,
@@ -1048,12 +1054,6 @@
     {
       "ticker": "KEYS",
       "company": "Keysight Technologies, Inc.",
-      "mentions": 3,
-      "quarters": []
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
       "mentions": 3,
       "quarters": []
     },
@@ -1385,17 +1385,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=gross_margin",
   "origin": {
-    "leaf": "94387de7c850a9635ed8d9b64d2bea5d054001f93200412cdff3613df87a19ed",
+    "leaf": "1d829bef27928f9cf6d5f8a7c21da8d921145eff425659c97960163a7155387d",
     "parent": "9af002a2d5be936f0c648222084b51118cc5bba630181879b2c847a0b4b1ae9a",
-    "timestamp": "2026-04-14T06:15:12.743Z",
+    "timestamp": "2026-05-25T06:15:20.750Z",
     "source": "topic:gross_margin",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/94387de7c850a9635ed8d9b64d2bea5d054001f93200412cdff3613df87a19ed",
+    "verify": "https://origin.rootz.global/api/verify/1d829bef27928f9cf6d5f8a7c21da8d921145eff425659c97960163a7155387d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.743Z",
+    "exported_at": "2026-05-25T06:15:20.750Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

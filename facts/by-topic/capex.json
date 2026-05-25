@@ -3,7 +3,7 @@
   "topic": "capex",
   "label": "Capex",
   "companies": 193,
-  "total_mentions": 1121,
+  "total_mentions": 1124,
   "results": [
     {
       "ticker": "AMD",
@@ -580,6 +580,16 @@
       "company": "Datadog, Inc.",
       "mentions": 4,
       "quarters": []
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 4,
+      "quarters": [
+        "Q4_FY2026",
+        "Q3_FY2025",
+        "Q4_FY2025"
+      ]
     },
     {
       "ticker": "NKE",
@@ -1339,14 +1349,6 @@
       "quarters": []
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": [
-        "Q4_FY2026"
-      ]
-    },
-    {
       "ticker": "LNT",
       "company": "ALLIANT ENERGY CORP",
       "mentions": 1,
@@ -1523,17 +1525,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=capex",
   "origin": {
-    "leaf": "7edefdfba50ce47381362596ba316a91bc0d01665f915602b65bbf47a5d2fc68",
+    "leaf": "7adf5ca871f0b5e9f73f723e0204b4aa2974509c1324fdf0231b7e277148c5ef",
     "parent": "5a091790466c503a70ba3271b184ef039905933f694baa7f053094f55d40980a",
-    "timestamp": "2026-04-14T06:15:12.727Z",
+    "timestamp": "2026-05-25T06:15:20.708Z",
     "source": "topic:capex",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7edefdfba50ce47381362596ba316a91bc0d01665f915602b65bbf47a5d2fc68",
+    "verify": "https://origin.rootz.global/api/verify/7adf5ca871f0b5e9f73f723e0204b4aa2974509c1324fdf0231b7e277148c5ef",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.727Z",
+    "exported_at": "2026-05-25T06:15:20.708Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

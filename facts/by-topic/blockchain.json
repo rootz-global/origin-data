@@ -3,7 +3,7 @@
   "topic": "blockchain",
   "label": "Blockchain",
   "companies": 249,
-  "total_mentions": 1867,
+  "total_mentions": 1871,
   "results": [
     {
       "ticker": "JPM",
@@ -624,6 +624,17 @@
       "quarters": []
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 7,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "MA",
       "company": "Mastercard Inc",
       "mentions": 7,
@@ -1035,14 +1046,6 @@
       "mentions": 3,
       "quarters": [
         "Q1_FY2026"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 3,
-      "quarters": [
-        "Q4_FY2026"
       ]
     },
     {
@@ -1979,17 +1982,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=blockchain",
   "origin": {
-    "leaf": "4003bd32255edcd869518a14a24f06d7df307009016968360b2b0af63cb93e80",
+    "leaf": "520929655b127884fffff7a110df03dedff071f7055cef5a7ba78e61590cc2a9",
     "parent": "ba196f5f127998579af0f8d811024672eafeb248836f345fb18bd32ea97adb5d",
-    "timestamp": "2026-04-18T06:15:12.480Z",
+    "timestamp": "2026-05-25T06:15:20.704Z",
     "source": "topic:blockchain",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4003bd32255edcd869518a14a24f06d7df307009016968360b2b0af63cb93e80",
+    "verify": "https://origin.rootz.global/api/verify/520929655b127884fffff7a110df03dedff071f7055cef5a7ba78e61590cc2a9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.480Z",
+    "exported_at": "2026-05-25T06:15:20.704Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

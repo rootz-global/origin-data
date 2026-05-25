@@ -3,7 +3,7 @@
   "topic": "healthcare",
   "label": "Healthcare",
   "companies": 134,
-  "total_mentions": 613,
+  "total_mentions": 618,
   "results": [
     {
       "ticker": "JPM",
@@ -213,6 +213,18 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 9,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "AGO",
       "company": "ASSURED GUARANTY LTD",
       "mentions": 7,
@@ -351,14 +363,6 @@
       "mentions": 4,
       "quarters": [
         "Q4_FY2025"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 4,
-      "quarters": [
-        "Q4_FY2026"
       ]
     },
     {
@@ -1012,17 +1016,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=healthcare",
   "origin": {
-    "leaf": "db7ccdfbd29659266fc4cbc389957dcdc644fe6b3e56952c162242701083db7b",
+    "leaf": "9450f7f03f405ac03047f1a83585ee262c448da12aae0040af112453dc6ae384",
     "parent": "464af74c511eb9586b1f9e146f7a78144e51f302c18b853ee181d347af4e0254",
-    "timestamp": "2026-04-18T06:15:12.510Z",
+    "timestamp": "2026-05-25T06:15:20.772Z",
     "source": "topic:healthcare",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db7ccdfbd29659266fc4cbc389957dcdc644fe6b3e56952c162242701083db7b",
+    "verify": "https://origin.rootz.global/api/verify/9450f7f03f405ac03047f1a83585ee262c448da12aae0040af112453dc6ae384",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-18T06:15:12.510Z",
+    "exported_at": "2026-05-25T06:15:20.772Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

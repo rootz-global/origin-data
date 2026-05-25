@@ -3,7 +3,7 @@
   "topic": "supply_chain",
   "label": "Supply Chain",
   "companies": 206,
-  "total_mentions": 1336,
+  "total_mentions": 1341,
   "results": [
     {
       "ticker": "JPM",
@@ -531,6 +531,18 @@
       ]
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 8,
+      "quarters": [
+        "Q4_FY2026",
+        "Q1_FY2025",
+        "Q2_FY2025",
+        "Q3_FY2025",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "REGN",
       "company": "REGENERON PHARMACEUTICALS, INC.",
       "mentions": 8,
@@ -793,14 +805,6 @@
       "mentions": 3,
       "quarters": [
         "Q4_FY2025"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 3,
-      "quarters": [
-        "Q4_FY2026"
       ]
     },
     {
@@ -1675,17 +1679,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=supply_chain",
   "origin": {
-    "leaf": "3eccfe2749050186eb4c97afe6f6df4f0b33626b688af4e8cf05c8c9ee4dbffb",
+    "leaf": "9223f8b14f5d3baac3d058dc7737b8cc41b05b3bdb362199fff1ae4944dc5176",
     "parent": "5abea0c4dc3f1b55fc824e4b6529687f2b110f6b0fab420e293a49051f77c359",
-    "timestamp": "2026-04-14T06:15:12.768Z",
+    "timestamp": "2026-05-25T06:15:20.808Z",
     "source": "topic:supply_chain",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3eccfe2749050186eb4c97afe6f6df4f0b33626b688af4e8cf05c8c9ee4dbffb",
+    "verify": "https://origin.rootz.global/api/verify/9223f8b14f5d3baac3d058dc7737b8cc41b05b3bdb362199fff1ae4944dc5176",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.768Z",
+    "exported_at": "2026-05-25T06:15:20.809Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "topic": "free_cash_flow",
   "label": "Free Cash Flow",
   "companies": 53,
-  "total_mentions": 238,
+  "total_mentions": 240,
   "results": [
     {
       "ticker": "SLB",
@@ -144,6 +144,15 @@
       "quarters": []
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 4,
+      "quarters": [
+        "Q4_FY2026",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "MMM",
       "company": "3M CO",
       "mentions": 4,
@@ -221,14 +230,6 @@
       "mentions": 2,
       "quarters": [
         "Q2_FY0124"
-      ]
-    },
-    {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 2,
-      "quarters": [
-        "Q4_FY2026"
       ]
     },
     {
@@ -404,17 +405,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=free_cash_flow",
   "origin": {
-    "leaf": "078cc676138ab1c9a0c5ae98febbee6c49ef563572e3b003b30443de06af5d00",
+    "leaf": "1a54bfa936191fb4edf3518f8a050ae478d4bc43fed0f96c587870570e6f5bc3",
     "parent": "cb31c9d249e8b75789b0fd713e11329fa038d1fd75b909861cccce376f169ea1",
-    "timestamp": "2026-04-14T06:15:12.738Z",
+    "timestamp": "2026-05-25T06:15:20.735Z",
     "source": "topic:free_cash_flow",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/078cc676138ab1c9a0c5ae98febbee6c49ef563572e3b003b30443de06af5d00",
+    "verify": "https://origin.rootz.global/api/verify/1a54bfa936191fb4edf3518f8a050ae478d4bc43fed0f96c587870570e6f5bc3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.738Z",
+    "exported_at": "2026-05-25T06:15:20.735Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

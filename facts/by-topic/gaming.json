@@ -3,7 +3,7 @@
   "topic": "gaming",
   "label": "Gaming",
   "companies": 64,
-  "total_mentions": 397,
+  "total_mentions": 398,
   "results": [
     {
       "ticker": "AMD",
@@ -290,6 +290,15 @@
       "quarters": []
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "mentions": 2,
+      "quarters": [
+        "Q4_FY2026",
+        "Q4_FY2025"
+      ]
+    },
+    {
       "ticker": "META",
       "company": "Meta Platforms, Inc.",
       "mentions": 2,
@@ -434,14 +443,6 @@
       "quarters": []
     },
     {
-      "ticker": "KR",
-      "company": "KROGER CO",
-      "mentions": 1,
-      "quarters": [
-        "Q4_FY2026"
-      ]
-    },
-    {
       "ticker": "MMM",
       "company": "3M CO",
       "mentions": 1,
@@ -532,17 +533,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/search/transcripts?topic=gaming",
   "origin": {
-    "leaf": "f441c5f19140b610cde4be4a28bd12a886519d619e550ede891352807a6665aa",
+    "leaf": "c429489d9c907cf48ae4209f70cae1ef5784173a88103a1a24eb221382a5b4ad",
     "parent": "e81e3efb3108c6320f98d2ca1c9baf6fe6f9dc3378957b7a9dee513d77ca2b73",
-    "timestamp": "2026-04-14T06:15:12.738Z",
+    "timestamp": "2026-05-25T06:15:20.737Z",
     "source": "topic:gaming",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f441c5f19140b610cde4be4a28bd12a886519d619e550ede891352807a6665aa",
+    "verify": "https://origin.rootz.global/api/verify/c429489d9c907cf48ae4209f70cae1ef5784173a88103a1a24eb221382a5b4ad",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-14T06:15:12.738Z",
+    "exported_at": "2026-05-25T06:15:20.737Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
