@@ -198,17 +198,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BRKR/transcripts",
   "origin": {
-    "leaf": "914f77a807b029f32634624cce61e0dbea69d0803a1e57df821fa338093db61a",
+    "leaf": "79dd6bdbcbb2f3e0246db9f958f68a9608cd176bbcdb455ed8a3118f050688db",
     "parent": "66021acdf09584a4576b0757e4b17363dab30bc17e21ba0e42ca2f9cc9fa67890eb174298f2bb4b0e2a923b2f1e4c204",
-    "timestamp": "2026-05-25T06:15:18.591Z",
+    "timestamp": "2026-05-26T06:15:17.537Z",
     "source": "transcript:BRKR_BRKR-4Q25-Earnings-Press-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/914f77a807b029f32634624cce61e0dbea69d0803a1e57df821fa338093db61a",
+    "verify": "https://origin.rootz.global/api/verify/79dd6bdbcbb2f3e0246db9f958f68a9608cd176bbcdb455ed8a3118f050688db",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-25T06:15:18.591Z",
+    "exported_at": "2026-05-26T06:15:17.537Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
