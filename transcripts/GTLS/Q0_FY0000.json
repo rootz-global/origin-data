@@ -241,17 +241,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/GTLS/transcripts",
   "origin": {
-    "leaf": "38c1e6f71ac264229fab77406bfb6a930e2e642858b969fffa78bf2c18103bd3",
+    "leaf": "44f0a6dd319547a5b6b083f1782b7e915e6e9b1e29e7deee9a1f0f81a30f2964",
     "parent": "9ed36d6bcf826de1cd0d5e01f3401ef8062e0d46fadbfd9017336586300d2747bfe1c95cf0bc78b074b589679aba9342",
-    "timestamp": "2026-05-26T06:15:17.900Z",
+    "timestamp": "2026-05-27T06:15:20.100Z",
     "source": "transcript:GTLS_EARNINGS-SLIDES_09-30-2023_Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/38c1e6f71ac264229fab77406bfb6a930e2e642858b969fffa78bf2c18103bd3",
+    "verify": "https://origin.rootz.global/api/verify/44f0a6dd319547a5b6b083f1782b7e915e6e9b1e29e7deee9a1f0f81a30f2964",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-26T06:15:17.900Z",
+    "exported_at": "2026-05-27T06:15:20.101Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

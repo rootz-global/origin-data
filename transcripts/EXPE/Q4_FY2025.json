@@ -143,17 +143,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/EXPE/transcripts",
   "origin": {
-    "leaf": "52210fcf337bde2e493806cf4c62ec8ed50c88f927dff8755affc656a71ec1fd",
+    "leaf": "d65e094221f5f159548d143f67717814047a42b83917c4071b8d25d8201dc205",
     "parent": "1ace5f47ccdeee999d822c1e621b96f3492a0e45a43791c703d067a9a4326b3d8b1b4f409aed7f271146cf58091dc9eb",
-    "timestamp": "2026-05-26T06:15:17.855Z",
+    "timestamp": "2026-05-27T06:15:20.041Z",
     "source": "transcript:EXPE_EXPE-Q4-2025-Earnings-Presentation-FINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/52210fcf337bde2e493806cf4c62ec8ed50c88f927dff8755affc656a71ec1fd",
+    "verify": "https://origin.rootz.global/api/verify/d65e094221f5f159548d143f67717814047a42b83917c4071b8d25d8201dc205",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-26T06:15:17.855Z",
+    "exported_at": "2026-05-27T06:15:20.041Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -143,17 +143,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BLND/transcripts",
   "origin": {
-    "leaf": "55caff7bd904861694b2c766a651e8e29128be86785824b09c6e033a4e725165",
+    "leaf": "bb87cbad1b0cc2565808a6f2508dd546d70c868db717308a833234fe28c27a9e",
     "parent": "92b6cf9857365d61aaac7805e066e14b1ba372965529754e5fd116ab9fce7798c56d048ef239e444b1563c696a1d4d8d",
-    "timestamp": "2026-05-26T06:15:17.516Z",
+    "timestamp": "2026-05-27T06:15:19.612Z",
     "source": "transcript:BLND_Q4-2025-Supplemental-Slides-Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/55caff7bd904861694b2c766a651e8e29128be86785824b09c6e033a4e725165",
+    "verify": "https://origin.rootz.global/api/verify/bb87cbad1b0cc2565808a6f2508dd546d70c868db717308a833234fe28c27a9e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-26T06:15:17.516Z",
+    "exported_at": "2026-05-27T06:15:19.612Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
