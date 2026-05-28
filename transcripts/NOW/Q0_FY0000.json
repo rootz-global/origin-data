@@ -323,17 +323,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/NOW/transcripts",
   "origin": {
-    "leaf": "dcc51eac1ec425c2ac725494ecb418e8f3668c5d952d2191d3e2239bb7a9f340",
+    "leaf": "c6c39d2c51d4a54bde456b0dfff73a30fdc2245392c821e91e341bca4018d184",
     "parent": "f4dcae0ea2e838e7da59f3a787018f22301b1966fe5306f084a7da41b6445c628eab4914257c189cff1d6cbbc106b5b0",
-    "timestamp": "2026-05-27T06:15:20.760Z",
+    "timestamp": "2026-05-28T06:15:19.639Z",
     "source": "transcript:NOW_ServiceNow-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dcc51eac1ec425c2ac725494ecb418e8f3668c5d952d2191d3e2239bb7a9f340",
+    "verify": "https://origin.rootz.global/api/verify/c6c39d2c51d4a54bde456b0dfff73a30fdc2245392c821e91e341bca4018d184",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-27T06:15:20.760Z",
+    "exported_at": "2026-05-28T06:15:19.639Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
