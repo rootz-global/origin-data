@@ -368,17 +368,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/NTAP/transcripts",
   "origin": {
-    "leaf": "404819d099d4f7afcf5fe10866caa0209a04f719a9822b96e3d897a2a162bd46",
+    "leaf": "051bd9bfbff581320d7ccbe58679faca0f42c12c61a85d0ca8b7447993378565",
     "parent": "5eb7b2688778bdb5e6b3c630587c9a02e2891e9abd0432ec5b651f3eff11d0cb1db7711b9216644eeefdc16d9d308133",
-    "timestamp": "2026-05-29T06:15:22.114Z",
+    "timestamp": "2026-05-30T06:15:24.613Z",
     "source": "transcript:NTAP_q3-transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/404819d099d4f7afcf5fe10866caa0209a04f719a9822b96e3d897a2a162bd46",
+    "verify": "https://origin.rootz.global/api/verify/051bd9bfbff581320d7ccbe58679faca0f42c12c61a85d0ca8b7447993378565",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-29T06:15:22.114Z",
+    "exported_at": "2026-05-30T06:15:24.613Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -279,17 +279,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ALTG/transcripts",
   "origin": {
-    "leaf": "c4eb494600c404fff4d72be70798ed63149ea1171b7a199f6231922370e529b7",
+    "leaf": "30d9ffabfbc6aeb4ef94daf0fd6b71c93db99bf07bb88d553930eaebed02be84",
     "parent": "3722e7b3bb8d34629c186726ca470e9716f0e40c7dbd6de1d5fcb6f4b7e88178d3c72b0dadf7324fedb6b475d5d85e9a",
-    "timestamp": "2026-05-29T06:15:20.576Z",
+    "timestamp": "2026-05-30T06:15:23.223Z",
     "source": "transcript:ALTG_ALTG-Q4-2025-Earnings-Presentation-Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c4eb494600c404fff4d72be70798ed63149ea1171b7a199f6231922370e529b7",
+    "verify": "https://origin.rootz.global/api/verify/30d9ffabfbc6aeb4ef94daf0fd6b71c93db99bf07bb88d553930eaebed02be84",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-29T06:15:20.576Z",
+    "exported_at": "2026-05-30T06:15:23.223Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
