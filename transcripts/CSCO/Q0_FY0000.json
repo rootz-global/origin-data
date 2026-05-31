@@ -443,17 +443,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CSCO/transcripts",
   "origin": {
-    "leaf": "369cf155f28f908b717baec966a8b9d9cdb3919c82461496b5e09f43413dd1a0",
+    "leaf": "5fdb026554c6c8bc3a8859cce5d8cfec2b77393d9cf17cbd6054fcdefc109dd1",
     "parent": "4dbb67e3a63de0906af0b40776b15263f63f0bcdcc0c524088abfa4e4dfbc846e7266849ec1b5a2f7f6a9beaaf110af6",
-    "timestamp": "2026-05-30T06:15:23.794Z",
+    "timestamp": "2026-05-31T06:15:22.518Z",
     "source": "transcript:CSCO_Q4FY25-Press-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/369cf155f28f908b717baec966a8b9d9cdb3919c82461496b5e09f43413dd1a0",
+    "verify": "https://origin.rootz.global/api/verify/5fdb026554c6c8bc3a8859cce5d8cfec2b77393d9cf17cbd6054fcdefc109dd1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-30T06:15:23.794Z",
+    "exported_at": "2026-05-31T06:15:22.518Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
