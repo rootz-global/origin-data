@@ -233,17 +233,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/F/transcripts",
   "origin": {
-    "leaf": "12adcf3522a51594e355aef3ad3fceefc33734bb3f0109443e539974293fdd55",
+    "leaf": "1aa04dac9550532efe3870c081310bcbfc9e0cf0ac64ac8fefae0e31d06b139e",
     "parent": "47fa6854e45659844d730aaa77246d62aa9cd48a141617ae2129dfe85f7377070332e0e21c0806bd69c7b56e82b07be9",
-    "timestamp": "2026-05-31T06:15:22.739Z",
+    "timestamp": "2026-06-02T06:15:20.727Z",
     "source": "transcript:F_Ford-4Q2020-Earnings-Transcript-(1).pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/12adcf3522a51594e355aef3ad3fceefc33734bb3f0109443e539974293fdd55",
+    "verify": "https://origin.rootz.global/api/verify/1aa04dac9550532efe3870c081310bcbfc9e0cf0ac64ac8fefae0e31d06b139e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-31T06:15:22.739Z",
+    "exported_at": "2026-06-02T06:15:20.727Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

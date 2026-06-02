@@ -213,17 +213,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/PYPL/transcripts",
   "origin": {
-    "leaf": "db373fd98adec5caceec833ad373047a345f21a2c8ecfeba210d66cc9422bf03",
+    "leaf": "78933a445ec4bc6e553c4d664e42959fb4ac6cbf10d0f4da5b1a98d7f2dd84f4",
     "parent": "a03b91f2e0042abbedeeaeac9a9aecf8ebe2e5525fe08612d98ccc64b1304c6191ac3a1e52c1658fa5915c3ebf37a140",
-    "timestamp": "2026-05-31T06:15:23.460Z",
+    "timestamp": "2026-06-02T06:15:21.391Z",
     "source": "transcript:PYPL_PYPL-4Q-25-Earnings-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db373fd98adec5caceec833ad373047a345f21a2c8ecfeba210d66cc9422bf03",
+    "verify": "https://origin.rootz.global/api/verify/78933a445ec4bc6e553c4d664e42959fb4ac6cbf10d0f4da5b1a98d7f2dd84f4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-31T06:15:23.460Z",
+    "exported_at": "2026-06-02T06:15:21.391Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
