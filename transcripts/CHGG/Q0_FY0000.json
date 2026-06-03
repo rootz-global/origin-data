@@ -303,17 +303,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CHGG/transcripts",
   "origin": {
-    "leaf": "56c4cf7ffddde6ef25aa4632dec4616220e57348c7da8bc848c3ad5a0733711e",
+    "leaf": "eb3cc438db57abc5b2e2bc674883e4855b224b15a87b8b4587cf453ad2c83c4d",
     "parent": "c69fd197f3e9a51543ca0c2678064af3b09ed80ccdbc1f6f91faa0de47adfe0a7108f41ff8128dd01fc3aafca79fe7c9",
-    "timestamp": "2026-06-02T06:15:20.502Z",
+    "timestamp": "2026-06-03T06:15:19.160Z",
     "source": "transcript:CHGG_Q4-24-Chegg-Earnings-Release-Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/56c4cf7ffddde6ef25aa4632dec4616220e57348c7da8bc848c3ad5a0733711e",
+    "verify": "https://origin.rootz.global/api/verify/eb3cc438db57abc5b2e2bc674883e4855b224b15a87b8b4587cf453ad2c83c4d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-02T06:15:20.502Z",
+    "exported_at": "2026-06-03T06:15:19.160Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
