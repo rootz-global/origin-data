@@ -83,17 +83,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/SYK/transcripts",
   "origin": {
-    "leaf": "dd641544955ef566eb513d48268bb41eef81a0cb1e3b39129377a496bd02531f",
+    "leaf": "5e741dda56a59a015dbf76d7bd9d3fbf3cf206dcdc63d1867ec78c8557cd3103",
     "parent": "5f6bc2a4729abbb0e46e681d67adde0e663be0464cfffddc398205499c4df4f356ddea3c841bfaccee0eb4024573e8c7",
-    "timestamp": "2026-06-07T06:15:24.062Z",
+    "timestamp": "2026-06-08T06:15:25.120Z",
     "source": "transcript:SYK_Vocera-Investor-Update-FINAL-Jan-05-2022.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dd641544955ef566eb513d48268bb41eef81a0cb1e3b39129377a496bd02531f",
+    "verify": "https://origin.rootz.global/api/verify/5e741dda56a59a015dbf76d7bd9d3fbf3cf206dcdc63d1867ec78c8557cd3103",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-07T06:15:24.062Z",
+    "exported_at": "2026-06-08T06:15:25.120Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
