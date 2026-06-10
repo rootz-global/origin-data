@@ -548,17 +548,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/DAL/transcripts",
   "origin": {
-    "leaf": "47e426450e1b26c5d1eb974be09da44d27b27715ad37f774e3039ea4714559aa",
+    "leaf": "bbe90282c8be41a64f1b135c162a096d2b0df80ea97d79a08823da05fa868d66",
     "parent": "1d7c8d9614d27425643fe51254055f67989ef554a65932eea93a8832e770f2d1f17e9948787fe16001c6d6278b331773",
-    "timestamp": "2026-06-09T06:15:19.063Z",
+    "timestamp": "2026-06-10T06:15:19.335Z",
     "source": "transcript:DAL_CORRECTED-TRANSCRIPT_-Delta-Air-Lines-Inc-DAL-US-Q4-2023-Earnings-Call.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47e426450e1b26c5d1eb974be09da44d27b27715ad37f774e3039ea4714559aa",
+    "verify": "https://origin.rootz.global/api/verify/bbe90282c8be41a64f1b135c162a096d2b0df80ea97d79a08823da05fa868d66",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-09T06:15:19.063Z",
+    "exported_at": "2026-06-10T06:15:19.335Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
