@@ -123,17 +123,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/UNH/transcripts",
   "origin": {
-    "leaf": "3c6606eb82c5e45c9038ad291df625da8ce40c56651a124cc3420edae37dcca8",
+    "leaf": "de6489a18112ed494db99b89bfaea129466d97ac765d5416ebd751335108d750",
     "parent": "4b8b232f288a23d678876ee0446b72f1c229c44288f453451d068de131748fb468bf57072ef42841bbe36d0a84ad9e14",
-    "timestamp": "2026-06-10T06:15:20.243Z",
+    "timestamp": "2026-06-11T06:15:27.017Z",
     "source": "transcript:UNH_UNH-Q2-2021-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3c6606eb82c5e45c9038ad291df625da8ce40c56651a124cc3420edae37dcca8",
+    "verify": "https://origin.rootz.global/api/verify/de6489a18112ed494db99b89bfaea129466d97ac765d5416ebd751335108d750",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-10T06:15:20.243Z",
+    "exported_at": "2026-06-11T06:15:27.017Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

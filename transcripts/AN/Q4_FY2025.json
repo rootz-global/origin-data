@@ -142,17 +142,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AN/transcripts",
   "origin": {
-    "leaf": "38772fcd248686cf3c575ff68641e939854b0cba05de64a6923771f414099f9a",
+    "leaf": "e03813f91fced7bdf1965f02582f295aaae6958a4dedf17af7fd5a10c74f109f",
     "parent": "ec83f94dd11d8b9ed8fb93c7a706798eee367f028263488a044da3e5084ff40a2364ff599492f88790992e3f16c60a48",
-    "timestamp": "2026-06-10T06:15:19.014Z",
+    "timestamp": "2026-06-11T06:15:25.402Z",
     "source": "transcript:AN_Q4-2025-IR-Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/38772fcd248686cf3c575ff68641e939854b0cba05de64a6923771f414099f9a",
+    "verify": "https://origin.rootz.global/api/verify/e03813f91fced7bdf1965f02582f295aaae6958a4dedf17af7fd5a10c74f109f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-10T06:15:19.014Z",
+    "exported_at": "2026-06-11T06:15:25.403Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

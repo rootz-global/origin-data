@@ -133,17 +133,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/EOG/transcripts",
   "origin": {
-    "leaf": "a522c2164ef2c76ff0b48e304806c204d72cc9a9f3f329c1cbe37bbacfe17573",
+    "leaf": "abf7568795a79dfdb760fc9024fb4086db213cc52eebb8e6049b4e3953718316",
     "parent": "96728117e2401a1bc6502e6887adbe586ccfaef503e21bb8c74539bb60f5fc48af2bb98082810ad360df7bc049b60ef2",
-    "timestamp": "2026-06-10T06:15:19.435Z",
+    "timestamp": "2026-06-11T06:15:26.015Z",
     "source": "transcript:EOG_4Q_2025_Earnings_Press_Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a522c2164ef2c76ff0b48e304806c204d72cc9a9f3f329c1cbe37bbacfe17573",
+    "verify": "https://origin.rootz.global/api/verify/abf7568795a79dfdb760fc9024fb4086db213cc52eebb8e6049b4e3953718316",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-10T06:15:19.435Z",
+    "exported_at": "2026-06-11T06:15:26.015Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
