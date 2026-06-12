@@ -121,17 +121,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/WFC/transcripts",
   "origin": {
-    "leaf": "7015d71d447ecb34efe7af9cd81b3ee8cf19eff533bdaf175a38ef8958f65cd9",
+    "leaf": "85f6b5152ec253c40c4c5179b257eaa0ea0379cffe2b96ab58c46835ec16353c",
     "parent": "e2346b2ea8c3118f3be2e889351b56e92d93da6d8dc01d059b3a5187e36182d27022277af6f8226305e52ae1b3c096d4",
-    "timestamp": "2026-06-11T06:15:27.183Z",
+    "timestamp": "2026-06-12T06:15:20.459Z",
     "source": "transcript:WFC_third-quarter-2025-presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7015d71d447ecb34efe7af9cd81b3ee8cf19eff533bdaf175a38ef8958f65cd9",
+    "verify": "https://origin.rootz.global/api/verify/85f6b5152ec253c40c4c5179b257eaa0ea0379cffe2b96ab58c46835ec16353c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-11T06:15:27.183Z",
+    "exported_at": "2026-06-12T06:15:20.459Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

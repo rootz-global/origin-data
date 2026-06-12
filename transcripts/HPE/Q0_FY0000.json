@@ -528,17 +528,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/HPE/transcripts",
   "origin": {
-    "leaf": "4abd31eb377685733e74cf1c406039307ccea9fad2a75586edb19685967455ee",
+    "leaf": "5801c17456e0f7ddb3b58fd2e23ea3a16e390269bc4ee372ef6f68ecfb16e57d",
     "parent": "1363f95c47f316b5d3c9b14ddcdb859c0c7d193059fd8d1a07cd2fc4968c1ffefcdecf8c143b2e4671b4a38574cac18a",
-    "timestamp": "2026-06-11T06:15:26.086Z",
+    "timestamp": "2026-06-12T06:15:19.526Z",
     "source": "transcript:HPE_q4-earnings-transcript-final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4abd31eb377685733e74cf1c406039307ccea9fad2a75586edb19685967455ee",
+    "verify": "https://origin.rootz.global/api/verify/5801c17456e0f7ddb3b58fd2e23ea3a16e390269bc4ee372ef6f68ecfb16e57d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-11T06:15:26.086Z",
+    "exported_at": "2026-06-12T06:15:19.526Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
