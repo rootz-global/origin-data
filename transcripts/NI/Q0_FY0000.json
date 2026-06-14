@@ -73,17 +73,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/NI/transcripts",
   "origin": {
-    "leaf": "793186b19ae03ebd58fbaa6b733e41beeb0b058a0f86649a4b92743077b8eee3",
+    "leaf": "583582244ec33602d904190386c9700a4faf9cb79502f3e9050f17d1fd1d6611",
     "parent": "63a5150d9792bbf60dfec6563fe234ffb2f7c72dc0bbaec5f9d608aa77839f7c90688706e7f30eef1367e9ddfd7733bb",
-    "timestamp": "2026-06-13T06:15:19.643Z",
+    "timestamp": "2026-06-14T06:15:21.982Z",
     "source": "transcript:NI_NiSource_NI-4Q-2025-Earnings-Press-Release-FINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/793186b19ae03ebd58fbaa6b733e41beeb0b058a0f86649a4b92743077b8eee3",
+    "verify": "https://origin.rootz.global/api/verify/583582244ec33602d904190386c9700a4faf9cb79502f3e9050f17d1fd1d6611",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-13T06:15:19.643Z",
+    "exported_at": "2026-06-14T06:15:21.982Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

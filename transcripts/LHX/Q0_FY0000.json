@@ -83,17 +83,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/LHX/transcripts",
   "origin": {
-    "leaf": "a8c297cb470e9c61c6bd39b613924a23f80e740cbdc676f88d3f2582cd434fa5",
+    "leaf": "6d17c7343f9bc06238a7cc3ad8aac739ae5c62c756127ca64401f24fe1f45e82",
     "parent": "81d93eb95a639602a82e9eb7a8f8df556bb4270b1eb41520897744192fb6575220d15e5af3961d813ae41a70506345d6",
-    "timestamp": "2026-06-13T06:15:19.410Z",
+    "timestamp": "2026-06-14T06:15:21.722Z",
     "source": "transcript:LHX_L3Harris-4QCY25-Earnings-Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a8c297cb470e9c61c6bd39b613924a23f80e740cbdc676f88d3f2582cd434fa5",
+    "verify": "https://origin.rootz.global/api/verify/6d17c7343f9bc06238a7cc3ad8aac739ae5c62c756127ca64401f24fe1f45e82",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-13T06:15:19.410Z",
+    "exported_at": "2026-06-14T06:15:21.722Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

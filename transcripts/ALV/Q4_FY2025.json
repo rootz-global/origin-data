@@ -629,17 +629,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ALV/transcripts",
   "origin": {
-    "leaf": "db9ada18929a007b0787cee81469b3ba8fad8c026184a355d159fd719a15333d",
+    "leaf": "858347e4c31a6edcb86cde7301922ee48199972ee7479dbbe9dce086f12e559a",
     "parent": "6acd072debfa6e86cff5a7a46960478aa1d6933d6c26d2e32ab12a9d51d2f9b1b311abcab07deacf824a606a93aecd51",
-    "timestamp": "2026-06-13T06:15:18.571Z",
+    "timestamp": "2026-06-14T06:15:20.797Z",
     "source": "transcript:ALV_Autoliv%20Inc.%20Earnings%20Call%20Q4%202025_transcript%20Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db9ada18929a007b0787cee81469b3ba8fad8c026184a355d159fd719a15333d",
+    "verify": "https://origin.rootz.global/api/verify/858347e4c31a6edcb86cde7301922ee48199972ee7479dbbe9dce086f12e559a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-13T06:15:18.571Z",
+    "exported_at": "2026-06-14T06:15:20.797Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
