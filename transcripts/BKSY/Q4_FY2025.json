@@ -103,17 +103,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BKSY/transcripts",
   "origin": {
-    "leaf": "dd6bb29ddfa804dea9bc85cce779665c85bf0454d647bd43723b2b5b8340918b",
+    "leaf": "67d1f276259f75f7fa531d662e55cf57dffe61882fe348e049e46e5cedcc5832",
     "parent": "87b0a68f607aeadb4befee303056bd3af4be2d78c7c759fe095f78bd158bae731c6b889d09ad70eccbc5a33aabf839ea",
-    "timestamp": "2026-06-15T06:15:20.127Z",
+    "timestamp": "2026-06-16T06:15:19.500Z",
     "source": "transcript:BKSY_BlackSky-Q4-2025-Earnings-Release-Final-v3.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dd6bb29ddfa804dea9bc85cce779665c85bf0454d647bd43723b2b5b8340918b",
+    "verify": "https://origin.rootz.global/api/verify/67d1f276259f75f7fa531d662e55cf57dffe61882fe348e049e46e5cedcc5832",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-15T06:15:20.127Z",
+    "exported_at": "2026-06-16T06:15:19.500Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
