@@ -241,17 +241,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/PFE/transcripts",
   "origin": {
-    "leaf": "25ba317b2cb96056236d1b64b6f3ae2ae7595c17f67cfdf8fe4420d526d02b48",
+    "leaf": "6e43f5831b7ddea4873581dfb81b9ca78ff60b7eea3146a7b8329f7af59a6cc8",
     "parent": "98e9975751e25a155cd4e3741227b2b1270054bf5ce365aa2ed578732ceb2f919b7dc8b903b1db5718a4db47fb62536a",
-    "timestamp": "2026-06-17T06:15:32.830Z",
+    "timestamp": "2026-06-18T06:15:26.284Z",
     "source": "transcript:PFE_Q4-2025-PFE-Earnings-Release-FINAL2.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/25ba317b2cb96056236d1b64b6f3ae2ae7595c17f67cfdf8fe4420d526d02b48",
+    "verify": "https://origin.rootz.global/api/verify/6e43f5831b7ddea4873581dfb81b9ca78ff60b7eea3146a7b8329f7af59a6cc8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-17T06:15:32.830Z",
+    "exported_at": "2026-06-18T06:15:26.284Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
