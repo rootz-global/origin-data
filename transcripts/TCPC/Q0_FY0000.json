@@ -93,17 +93,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/TCPC/transcripts",
   "origin": {
-    "leaf": "02b726bc2145d0fea862cc8d458b885a1f1e2716b9e107d843e9fe6947541bce",
+    "leaf": "540f1f832ab39c8c3407d19fb7dc2d586730e22c8db555feef63e3129736bb4e",
     "parent": "ca52ad3c09d7236bc3c996beb6ae4188543779d0e395e2dd7f1d92a60e4b88773e0df09c18716df3a279c3a54735d960",
-    "timestamp": "2026-06-20T06:15:19.161Z",
+    "timestamp": "2026-06-21T06:15:19.731Z",
     "source": "transcript:TCPC_BLK-4Q25-Earnings-Supplement.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/02b726bc2145d0fea862cc8d458b885a1f1e2716b9e107d843e9fe6947541bce",
+    "verify": "https://origin.rootz.global/api/verify/540f1f832ab39c8c3407d19fb7dc2d586730e22c8db555feef63e3129736bb4e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-20T06:15:19.161Z",
+    "exported_at": "2026-06-21T06:15:19.731Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

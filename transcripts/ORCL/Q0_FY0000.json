@@ -83,17 +83,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ORCL/transcripts",
   "origin": {
-    "leaf": "011fa243d30ceaafe5a010afc8c741a56869996c45e49a8956b3a9978b47afd4",
+    "leaf": "3f62033130ddc8866c7a3d9a6f6340a624fa657992061e09844e3c9025ed1074",
     "parent": "a55a334af81c2cea1496fe0acb305597d50341101e71d080c935064ee6e6c751179bc9f74d59706129fe928c3d4062ec",
-    "timestamp": "2026-06-20T06:15:18.931Z",
+    "timestamp": "2026-06-21T06:15:19.489Z",
     "source": "transcript:ORCL_Q326_Form8K_Exhibit99-1_Earnings_Release_Tables_FINAL-V1.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/011fa243d30ceaafe5a010afc8c741a56869996c45e49a8956b3a9978b47afd4",
+    "verify": "https://origin.rootz.global/api/verify/3f62033130ddc8866c7a3d9a6f6340a624fa657992061e09844e3c9025ed1074",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-20T06:15:18.931Z",
+    "exported_at": "2026-06-21T06:15:19.489Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

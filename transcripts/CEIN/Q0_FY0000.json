@@ -233,17 +233,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CEIN/transcripts",
   "origin": {
-    "leaf": "973094e1dc838df660d728bad90907c9117e5e486d38afb6483268b06fa89deb",
+    "leaf": "6e1ec256ebbca3354b4a8861de4b639ff7092e07381084ff7182403838d9e309",
     "parent": "8cc9065eb226959472499725ff7fa572a5430e17fc4fba49f12088c78762da0a01c597b8371a9accebb0fdb29eed6343",
-    "timestamp": "2026-06-20T06:15:18.165Z",
+    "timestamp": "2026-06-21T06:15:18.710Z",
     "source": "transcript:CEIN_Q425-HII-Press-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/973094e1dc838df660d728bad90907c9117e5e486d38afb6483268b06fa89deb",
+    "verify": "https://origin.rootz.global/api/verify/6e1ec256ebbca3354b4a8861de4b639ff7092e07381084ff7182403838d9e309",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-20T06:15:18.165Z",
+    "exported_at": "2026-06-21T06:15:18.710Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
