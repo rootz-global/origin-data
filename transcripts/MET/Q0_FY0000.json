@@ -83,17 +83,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/MET/transcripts",
   "origin": {
-    "leaf": "10fd724e6e065cf82e9c17e1d0854b13c598eee3148c66c19143f7b8e84e1793",
+    "leaf": "569504cb125bd39060bd76b4d0efa6b0520d072c7f9ef9b969c8da96907c3cd8",
     "parent": "454209f6710a1eecab48823cbf3e34ca802fdf39b7567f805b7be4e903715c4005eb63cc43b48d8da2b7e484834a403f",
-    "timestamp": "2026-06-21T06:15:19.355Z",
+    "timestamp": "2026-06-22T06:15:26.877Z",
     "source": "transcript:MET_MET_4Q25_QFS-Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/10fd724e6e065cf82e9c17e1d0854b13c598eee3148c66c19143f7b8e84e1793",
+    "verify": "https://origin.rootz.global/api/verify/569504cb125bd39060bd76b4d0efa6b0520d072c7f9ef9b969c8da96907c3cd8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-21T06:15:19.355Z",
+    "exported_at": "2026-06-22T06:15:26.877Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
