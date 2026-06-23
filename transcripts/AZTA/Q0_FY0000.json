@@ -131,17 +131,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AZTA/transcripts",
   "origin": {
-    "leaf": "092161c4f4246aa4950190074e1fff715072ad33e658eda0cb76f6b691eabc61",
+    "leaf": "9adbb1448bef30ba5a09e744b2f6877c79f4062234bf8f8d625247aa509236ac",
     "parent": "0ff66f4cb8a015506810ccd977c8723e0b16179d2d1811f44a4ffca5725cda6f2e3aace6d7ed80bb77d166ce34b3cad5",
-    "timestamp": "2026-06-22T06:15:25.825Z",
+    "timestamp": "2026-06-23T06:15:33.608Z",
     "source": "transcript:AZTA_AZTA_Q1-26_Earnings_Release_final_02.03.26.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/092161c4f4246aa4950190074e1fff715072ad33e658eda0cb76f6b691eabc61",
+    "verify": "https://origin.rootz.global/api/verify/9adbb1448bef30ba5a09e744b2f6877c79f4062234bf8f8d625247aa509236ac",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-22T06:15:25.825Z",
+    "exported_at": "2026-06-23T06:15:33.608Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

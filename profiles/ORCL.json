@@ -3,7 +3,7 @@
   "ticker": "ORCL",
   "name": "ORACLE CORP",
   "cik": "0001341439",
-  "summary": "Oracle Corporation provides enterprise IT products and services including cloud applications (OCA), cloud infrastructure (OCI), database software, middleware, hardware (Engineered Systems, servers, storage), and professional services. Offerings are delivered via on-premise, cloud-based, and hybrid deployment models. Customers include businesses, government agencies, and educational institutions worldwide. Oracle invested $9.9 billion in R&D in fiscal 2025 to enhance existing offerings and develop new technologies including AI integration.",
+  "summary": "Oracle provides enterprise IT products and services including cloud applications (OCA) and cloud infrastructure (OCI), database and middleware software, hardware systems, and professional services. Key offerings include Oracle Fusion Cloud ERP, HCM, CX, NetSuite, Oracle Health, and Oracle Exadata. Products are delivered via cloud, on-premise, and hybrid deployment models with embedded AI capabilities. Oracle serves businesses, government agencies, and educational institutions worldwide through direct sales and the Oracle Partner Network.",
   "products": [
     {
       "name": "Oracle Cloud Applications (OCA)",
@@ -49,6 +49,81 @@
       "name": "Oracle Professional Services",
       "type": "service",
       "description": "Consulting and implementation services to maximize customer performance of Oracle investments."
+    },
+    {
+      "name": "Oracle Cloud Applications (OCA)",
+      "type": "platform",
+      "description": "Cloud-based subscription applications suite spanning ERP, HCM, CX, NetSuite, and Oracle Health."
+    },
+    {
+      "name": "Oracle Cloud Infrastructure (OCI)",
+      "type": "platform",
+      "description": "Cloud infrastructure services providing compute, storage, networking, and database capabilities."
+    },
+    {
+      "name": "Oracle Fusion Cloud ERP",
+      "type": "software",
+      "description": "Cloud ERP including financial, project, risk management, EPM, and SCM modules."
+    },
+    {
+      "name": "Oracle Fusion Cloud HCM",
+      "type": "software",
+      "description": "Cloud human capital management for talent acquisition, development, retention, and workforce insights."
+    },
+    {
+      "name": "Oracle Fusion Cloud CX",
+      "type": "software",
+      "description": "Cloud customer experience platform with sales, service, and marketing modules."
+    },
+    {
+      "name": "NetSuite Applications Suite",
+      "type": "software",
+      "description": "Unified cloud ERP suite for small to medium-sized businesses covering financials, CRM, and commerce."
+    },
+    {
+      "name": "Oracle Health",
+      "type": "software",
+      "description": "Cloud applications enabling medical professionals to deliver better patient and community healthcare."
+    },
+    {
+      "name": "Oracle AI Database",
+      "type": "software",
+      "description": "Database software with AI capabilities available for cloud and on-premise deployments."
+    },
+    {
+      "name": "Oracle Middleware",
+      "type": "software",
+      "description": "Middleware software license offerings for integration and application development."
+    },
+    {
+      "name": "Oracle Exadata Cloud@Customer",
+      "type": "hardware",
+      "description": "Hybrid cloud engineered system deployed on-premise but managed as a cloud service."
+    },
+    {
+      "name": "Oracle Engineered Systems",
+      "type": "hardware",
+      "description": "Integrated hardware and software systems optimized for Oracle workloads."
+    },
+    {
+      "name": "Oracle Autonomous Database",
+      "type": "software",
+      "description": "Self-driving, self-securing, self-repairing database service using machine learning automation."
+    },
+    {
+      "name": "Oracle MySQL HeatWave",
+      "type": "software",
+      "description": "Cloud database service combining MySQL with in-memory analytics and machine learning."
+    },
+    {
+      "name": "Oracle Java",
+      "type": "software",
+      "description": "Industry-standard programming platform and runtime environment used across enterprise applications."
+    },
+    {
+      "name": "Oracle University",
+      "type": "service",
+      "description": "Training and certification learning subscriptions for Oracle applications and infrastructure technologies."
     }
   ],
   "partnerships": [
@@ -69,21 +144,27 @@
       "partnership_type": "strategic",
       "description": "Pending acquisition of Ampere Computing Holdings LLC, in which Oracle holds an investment.",
       "start_date": null
+    },
+    {
+      "partner_name": "Oracle Partner Network",
+      "partnership_type": "strategic",
+      "description": "Broad ecosystem of resellers, integrators, and technology partners for marketing and selling Oracle products.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/ORCL/profile",
   "origin": {
-    "leaf": "7d3668b54c846480fc905ecc1b621774b28612999365431cb69e5aa22e50f175",
+    "leaf": "80f8099d95295e36d1a0aabdaeecb4f68404db001c6cd9a61982d1ff374147b4",
     "parent": "cd1acc74386ae0fadc5c089ee5b38df1b913b0c3acc39c7330045629ecafe8c2",
-    "timestamp": "2026-04-12T02:42:23.004Z",
+    "timestamp": "2026-06-23T06:15:19.508Z",
     "source": "profile:0001341439",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7d3668b54c846480fc905ecc1b621774b28612999365431cb69e5aa22e50f175",
+    "verify": "https://origin.rootz.global/api/verify/80f8099d95295e36d1a0aabdaeecb4f68404db001c6cd9a61982d1ff374147b4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:23.004Z",
+    "exported_at": "2026-06-23T06:15:19.508Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
