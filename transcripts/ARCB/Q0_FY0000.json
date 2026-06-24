@@ -141,17 +141,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ARCB/transcripts",
   "origin": {
-    "leaf": "5cdade81a8d934587a44f451e9dd1a1c09faad3deac88b5b2f27c144f630b47c",
+    "leaf": "d970f58ca4cd97e72df06c00cc746b9b5d13d44567d5abdb78cf58cbd053e6f0",
     "parent": "7038b8f2411e287562f687113d4945a79e6a08b243c45b309efaf503e5b7c42465548a67e8f1099015d48ba9a9eb1d40",
-    "timestamp": "2026-06-23T06:15:33.537Z",
+    "timestamp": "2026-06-24T06:15:29.343Z",
     "source": "transcript:ARCB_4Q-25-Earnings-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5cdade81a8d934587a44f451e9dd1a1c09faad3deac88b5b2f27c144f630b47c",
+    "verify": "https://origin.rootz.global/api/verify/d970f58ca4cd97e72df06c00cc746b9b5d13d44567d5abdb78cf58cbd053e6f0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-23T06:15:33.538Z",
+    "exported_at": "2026-06-24T06:15:29.343Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
