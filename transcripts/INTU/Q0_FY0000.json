@@ -233,17 +233,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/INTU/transcripts",
   "origin": {
-    "leaf": "d76e919d93375b62d6fc4903596ae2020551c917dd27085f80d4447979e4a817",
+    "leaf": "09035e033fcc4f4541388015193e4915ebff47266a102795430050ebc69f8b7c",
     "parent": "915d573b8a8e287bd474863430856da6edc8a116fe0c2faa239c987eca153c80258517729a1b03d302f2fb289c2a61d4",
-    "timestamp": "2026-06-29T06:15:35.734Z",
+    "timestamp": "2026-06-30T06:15:33.416Z",
     "source": "transcript:INTU_Q4+FY25+Earnings+Script+%281%29.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d76e919d93375b62d6fc4903596ae2020551c917dd27085f80d4447979e4a817",
+    "verify": "https://origin.rootz.global/api/verify/09035e033fcc4f4541388015193e4915ebff47266a102795430050ebc69f8b7c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-29T06:15:35.734Z",
+    "exported_at": "2026-06-30T06:15:33.416Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

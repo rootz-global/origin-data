@@ -173,17 +173,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/MA/transcripts",
   "origin": {
-    "leaf": "1300c0bf6cc5def95c34987f477b468304b5315df51994b2ec60772ca63a5cc2",
+    "leaf": "b627ac4b19e34a8c483826564269c5b5dd01863e5d4e5442496cea1d362740a0",
     "parent": "e3a703e5bfb27b3247c46f9ca3f6e451a1d17a475dc4c20f02b3dada5323b8593695f6b76a67fb7450ba3aa7754760e6",
-    "timestamp": "2026-06-29T06:15:36.157Z",
+    "timestamp": "2026-06-30T06:15:33.752Z",
     "source": "transcript:MA_4Q25-Mastercard-Earnings-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1300c0bf6cc5def95c34987f477b468304b5315df51994b2ec60772ca63a5cc2",
+    "verify": "https://origin.rootz.global/api/verify/b627ac4b19e34a8c483826564269c5b5dd01863e5d4e5442496cea1d362740a0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-06-29T06:15:36.157Z",
+    "exported_at": "2026-06-30T06:15:33.752Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
