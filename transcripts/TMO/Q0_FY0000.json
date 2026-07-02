@@ -331,17 +331,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/TMO/transcripts",
   "origin": {
-    "leaf": "af6317361ae8ed56c94fb14cf9ba482578c163592aea64e2597aebe53bf59f7a",
+    "leaf": "17c123db5a3774ad597ebb663f8c5efd1e241e00491be819b8cc01316e7917ee",
     "parent": "b5fef7ac5bedc2f36d1716c7b2564c22af67c58db5f34ebac7f052f0df8a449cc6901c10df6dc8145e5a21836d33b496",
-    "timestamp": "2026-07-01T06:15:32.783Z",
+    "timestamp": "2026-07-02T06:15:30.472Z",
     "source": "transcript:TMO_q422-10k.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/af6317361ae8ed56c94fb14cf9ba482578c163592aea64e2597aebe53bf59f7a",
+    "verify": "https://origin.rootz.global/api/verify/17c123db5a3774ad597ebb663f8c5efd1e241e00491be819b8cc01316e7917ee",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-01T06:15:32.783Z",
+    "exported_at": "2026-07-02T06:15:30.472Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
