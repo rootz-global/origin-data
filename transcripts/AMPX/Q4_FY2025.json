@@ -253,17 +253,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AMPX/transcripts",
   "origin": {
-    "leaf": "6212bd0fa91a30ed3867e380745eb1278659e609c6da206c996fde071706198f",
+    "leaf": "01dfa4624549d9294ce2c46ab38ea3d1deb9d21b4602a20f68d342aed248b643",
     "parent": "5c02ef7565de002bdcd0069fcca6e58f6fe4ef204ba768cfa983921513940d2f79d98933fce217f686ce23c9a165714b",
-    "timestamp": "2026-07-04T06:15:37.476Z",
+    "timestamp": "2026-07-05T06:15:32.351Z",
     "source": "transcript:AMPX_AMPX+Q4+and+FY+2025+Earnings+Call+Transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6212bd0fa91a30ed3867e380745eb1278659e609c6da206c996fde071706198f",
+    "verify": "https://origin.rootz.global/api/verify/01dfa4624549d9294ce2c46ab38ea3d1deb9d21b4602a20f68d342aed248b643",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-04T06:15:37.476Z",
+    "exported_at": "2026-07-05T06:15:32.351Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
