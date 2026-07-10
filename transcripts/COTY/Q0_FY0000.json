@@ -521,17 +521,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/COTY/transcripts",
   "origin": {
-    "leaf": "c330b2218dc5984e3d56ed83363e9a5c2c352214807d698e1002a348e59abe8f",
+    "leaf": "b13ef68fd749b914acb9d99f2d3608fcd443ac976c8e070bcf7904633f5fb14a",
     "parent": "3c14f6edb86eb9d9f8879e027325ffda88880c57d71fb8de50ec28c4ad9c558758f8d0b055bde48494558ff175d5a6a4",
-    "timestamp": "2026-07-09T06:15:33.897Z",
+    "timestamp": "2026-07-10T06:15:30.303Z",
     "source": "transcript:COTY_Earnings-Release-Q2FY26-vFINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c330b2218dc5984e3d56ed83363e9a5c2c352214807d698e1002a348e59abe8f",
+    "verify": "https://origin.rootz.global/api/verify/b13ef68fd749b914acb9d99f2d3608fcd443ac976c8e070bcf7904633f5fb14a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-09T06:15:33.897Z",
+    "exported_at": "2026-07-10T06:15:30.303Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
