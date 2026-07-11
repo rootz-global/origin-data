@@ -253,17 +253,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/UBER/transcripts",
   "origin": {
-    "leaf": "d93517dbc204bb55d1bdd35afbd23c0565341e88d99bedb6b203056c858dad50",
+    "leaf": "f25e68d6bd42c0f64d5a71f8ebbb98c93ac572a1fbadbae1aa94e7a993550faa",
     "parent": "e111abd8d0cde58a84052f414505cd301103087ce770629548c223905c303a185aa8f21e96275a7ddf861b6d58ea4817",
-    "timestamp": "2026-07-10T06:15:31.979Z",
+    "timestamp": "2026-07-11T06:15:30.000Z",
     "source": "transcript:UBER_Uber-Q4-25-Prepared-Remarks.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d93517dbc204bb55d1bdd35afbd23c0565341e88d99bedb6b203056c858dad50",
+    "verify": "https://origin.rootz.global/api/verify/f25e68d6bd42c0f64d5a71f8ebbb98c93ac572a1fbadbae1aa94e7a993550faa",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-10T06:15:31.979Z",
+    "exported_at": "2026-07-11T06:15:30.000Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

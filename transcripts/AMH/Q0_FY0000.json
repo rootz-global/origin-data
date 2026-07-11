@@ -123,17 +123,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AMH/transcripts",
   "origin": {
-    "leaf": "e453a0a1c96217c974dc68cf882f5c5425c1aa34d150120534168236f01ff580",
+    "leaf": "abf96f8d1cc2771a31f7959fba737cef888bbcf971dd5faf3b3ff5e2ce52565a",
     "parent": "064cac74530058f6c2768b82e8dd9bda6adc26bc8049c7b2fd56090993b52bda59ddd5acb52ca0dac1972649d7ec8e6a",
-    "timestamp": "2026-07-10T06:15:29.890Z",
+    "timestamp": "2026-07-11T06:15:28.107Z",
     "source": "transcript:AMH_AMH-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-and-Operating-Results.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e453a0a1c96217c974dc68cf882f5c5425c1aa34d150120534168236f01ff580",
+    "verify": "https://origin.rootz.global/api/verify/abf96f8d1cc2771a31f7959fba737cef888bbcf971dd5faf3b3ff5e2ce52565a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-10T06:15:29.890Z",
+    "exported_at": "2026-07-11T06:15:28.107Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
