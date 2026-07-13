@@ -173,17 +173,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CPF/transcripts",
   "origin": {
-    "leaf": "1a2b68a6d1ab1e2ed7e3ca4bba3317cac52fdbc0ce03f732153f42781bd4fb8a",
+    "leaf": "88297cf3326d133d930b4ceb5b2bb9038ee0aabaa8d13883b01ec077efeb27ad",
     "parent": "1b1780ee7fbbc52de5d9e30d7bf9eb3131100d4a0ed9f4dbcd7dd694a3005b00c2e91c8ea72edacc578ea27bbe1f0a0d",
-    "timestamp": "2026-07-12T06:15:27.104Z",
+    "timestamp": "2026-07-13T06:15:31.789Z",
     "source": "transcript:CPF_Central+Garden+%26+Pet+Company_Earnings+Call_2026-02-04T00_00_00_English.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1a2b68a6d1ab1e2ed7e3ca4bba3317cac52fdbc0ce03f732153f42781bd4fb8a",
+    "verify": "https://origin.rootz.global/api/verify/88297cf3326d133d930b4ceb5b2bb9038ee0aabaa8d13883b01ec077efeb27ad",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-12T06:15:27.104Z",
+    "exported_at": "2026-07-13T06:15:31.789Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
