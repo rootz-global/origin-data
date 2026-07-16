@@ -12,14 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0531",
-  "summary": "NIKE, Inc., incorporated in 1967 in Oregon, is the largest seller of athletic footwear and apparel in the world. The company designs, develops, markets and sells athletic footwear, apparel, equipment, accessories and services under the NIKE, Jordan and Converse brands. Products are sold through NIKE Direct operations (retail stores and digital platforms) and wholesale accounts including independent distributors, licensees and sales representatives in nearly all countries worldwide. Nearly all products are manufactured by independent contractors.",
+  "summary": "NIKE, Inc. designs, develops, markets, and sells athletic footwear, apparel, equipment, and accessories worldwide. The company contracts manufacturing primarily outside the United States, with products sold globally through retail stores, digital commerce, and third-party retailers. NIKE serves athletes and consumers across multiple sports and lifestyle categories, operating internationally with significant exposure to global trade, supply chain, and manufacturing risks.",
   "tags": [
     "athletic-footwear",
-    "sports-apparel",
+    "athletic-apparel",
     "sports-equipment-and-accessories",
-    "casual-and-lifestyle-footwear",
-    "digital-fitness-and-wellness-services",
-    "licensed-sports-merchandise"
+    "direct-to-consumer-retail",
+    "international-consumer-markets",
+    "digital-commerce"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -32,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NKE",
   "origin": {
-    "leaf": "9a28e9acc6324378e7b48c5802df4a4d98bff3b1987a261c86e80cc309717e57",
-    "parent": "d49a156bb1c4c30b625a779abe1eb4a5b9a0fbfee50b054c186b89d2b90d21e5",
-    "timestamp": "2026-04-12T02:42:22.967Z",
-    "source": "0000320187-25-000047",
+    "leaf": "bb307e4d5671c504e0b7b7f152da656eee81a633a53698efc3de884291881121",
+    "parent": "8cf3f707ab3fd93246d475d9d2ff4d290bd2722c06d0ae4a8656db1fa78e3704",
+    "timestamp": "2026-07-16T06:15:02.587Z",
+    "source": "0000320187-25-000047, 0000320187-26-000088",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9a28e9acc6324378e7b48c5802df4a4d98bff3b1987a261c86e80cc309717e57",
+    "verify": "https://origin.rootz.global/api/verify/bb307e4d5671c504e0b7b7f152da656eee81a633a53698efc3de884291881121",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:22.967Z",
+    "exported_at": "2026-07-16T06:15:02.587Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

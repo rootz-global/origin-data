@@ -3,7 +3,7 @@
   "ticker": "NKE",
   "name": "NIKE, Inc.",
   "cik": "0000320187",
-  "summary": "NIKE, Inc., incorporated in 1967 in Oregon, is the largest seller of athletic footwear and apparel in the world. The company designs, develops, markets and sells athletic footwear, apparel, equipment, accessories and services under the NIKE, Jordan and Converse brands. Products are sold through NIKE Direct operations (retail stores and digital platforms) and wholesale accounts including independent distributors, licensees and sales representatives in nearly all countries worldwide. Nearly all products are manufactured by independent contractors.",
+  "summary": "NIKE, Inc. designs, develops, markets, and sells athletic footwear, apparel, equipment, and accessories worldwide. The company contracts manufacturing primarily outside the United States, with products sold globally through retail stores, digital commerce, and third-party retailers. NIKE serves athletes and consumers across multiple sports and lifestyle categories, operating internationally with significant exposure to global trade, supply chain, and manufacturing risks.",
   "products": [
     {
       "name": "Athletic Footwear",
@@ -44,6 +44,31 @@
       "name": "Licensed Apparel",
       "type": "hardware",
       "description": "Apparel marketed with licensed college and professional team and league logos."
+    },
+    {
+      "name": "Athletic Footwear",
+      "type": "hardware",
+      "description": "Contracted manufactured footwear for athletic and lifestyle use, produced primarily outside the United States."
+    },
+    {
+      "name": "Athletic Apparel",
+      "type": "hardware",
+      "description": "Contracted manufactured apparel for athletic and lifestyle use, produced primarily outside the United States."
+    },
+    {
+      "name": "Equipment and Accessories",
+      "type": "hardware",
+      "description": "Athletic equipment and accessories sold alongside footwear and apparel products."
+    },
+    {
+      "name": "Digital Commerce",
+      "type": "platform",
+      "description": "Online retail channel for direct-to-consumer sales of NIKE products."
+    },
+    {
+      "name": "Retail Stores",
+      "type": "service",
+      "description": "Company-operated physical retail locations selling NIKE products directly to consumers."
     }
   ],
   "partnerships": [
@@ -68,17 +93,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/NKE/profile",
   "origin": {
-    "leaf": "1c89a8b8f0e18de2370a8e55a64a7e0794e5137569210bef29d21642d3717200",
+    "leaf": "fed4202742bf7c74ff41cb77ef79d7b19b96ca414d9ec436b136bbf7b66a34e2",
     "parent": "512be7fc8957a816411d77cc5caf12080dba33aa2fb5cc720fe3e7e0d4366e3d",
-    "timestamp": "2026-04-12T02:42:23.012Z",
+    "timestamp": "2026-07-16T06:15:16.076Z",
     "source": "profile:0000320187",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1c89a8b8f0e18de2370a8e55a64a7e0794e5137569210bef29d21642d3717200",
+    "verify": "https://origin.rootz.global/api/verify/fed4202742bf7c74ff41cb77ef79d7b19b96ca414d9ec436b136bbf7b66a34e2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:23.012Z",
+    "exported_at": "2026-07-16T06:15:16.076Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
