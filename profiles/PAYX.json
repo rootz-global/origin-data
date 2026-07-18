@@ -3,7 +3,7 @@
   "ticker": "PAYX",
   "name": "PAYCHEX INC",
   "cik": "0000723531",
-  "summary": "Paychex, Inc. is an industry-leading human capital management (HCM) company providing a full suite of technology and advisory solutions including HR, payroll processing, employee benefits, and insurance. As of May 31, 2025, it served approximately 800,000 clients across the U.S. and parts of Europe. Key platforms include SurePayroll, Paychex Flex, and recently acquired Paycor HCM. Over 50% of revenues come from solutions other than payroll processing.",
+  "summary": "Paychex is a leading human capital management (HCM) company providing technology and advisory solutions for HR, payroll processing, employee benefits, and insurance. Serving approximately 840,000 customers across the U.S. and parts of Europe, the company offers three HCM platforms—SurePayroll, Paychex Flex, and Paycor—alongside retirement recordkeeping for 130,000+ customers managing $66 billion in assets, HR outsourcing (ASO/PEO), talent acquisition, workforce management, and AI-powered capabilities through its WISE intelligence engine.",
   "products": [
     {
       "name": "SurePayroll",
@@ -39,21 +39,101 @@
       "name": "Insurance Solutions",
       "type": "service",
       "description": "Workers compensation and health insurance solutions for clients."
+    },
+    {
+      "name": "SurePayroll",
+      "type": "platform",
+      "description": "Self-service HCM platform targeting digitally driven small businesses."
+    },
+    {
+      "name": "Paychex Flex",
+      "type": "platform",
+      "description": "Proprietary SaaS HCM platform designed for small and medium-sized businesses."
+    },
+    {
+      "name": "Paycor",
+      "type": "platform",
+      "description": "SaaS-based HCM platform for larger businesses with complex needs, acquired April 2025."
+    },
+    {
+      "name": "WISE (Workforce Intelligence Strengthened by Expertise)",
+      "type": "software",
+      "description": "AI-powered intelligence engine powering approximately 600 AI features and agents across solutions, drawing on 26 trillion data points."
+    },
+    {
+      "name": "ASO HR Outsourcing",
+      "type": "service",
+      "description": "Administrative services organization offering bundled HR outsourcing, compliance support, and advisory services."
+    },
+    {
+      "name": "PEO Solutions",
+      "type": "service",
+      "description": "Professional employer organization solution supporting approximately 2.6 million worksite employees."
+    },
+    {
+      "name": "Retirement Solutions",
+      "type": "service",
+      "description": "401(k) recordkeeping and retirement plan administration for 130,000+ customers managing $66 billion in assets."
+    },
+    {
+      "name": "Perks Marketplace",
+      "type": "platform",
+      "description": "Curated digital marketplace offering employee benefits including earned wage access and financial wellness solutions."
+    },
+    {
+      "name": "Talent Acquisition",
+      "type": "software",
+      "description": "Tools to streamline hiring, sourcing, recruiting management, and data-driven workforce decisions."
+    },
+    {
+      "name": "Talent Management",
+      "type": "software",
+      "description": "Tools for performance management, HR compliance, career development, and compensation change workflows."
+    },
+    {
+      "name": "Workforce Management",
+      "type": "software",
+      "description": "Integrated time and attendance, scheduling, labor forecasting, and AI-powered workforce optimization tools."
+    },
+    {
+      "name": "Benefits Administration",
+      "type": "software",
+      "description": "Platform for benefits plan setup, open enrollment, COBRA administration, and direct carrier connectivity."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Channel partners (unspecified)",
+      "partnership_type": "strategic",
+      "description": "Referral and go-to-market channel partnerships supporting customer acquisition and sales.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Financial advisors (unspecified)",
+      "partnership_type": "strategic",
+      "description": "Relationships with financial advisors for large-market retirement solutions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party application providers (unspecified)",
+      "partnership_type": "strategic",
+      "description": "Partner marketplaces providing integrations with best-in-breed HR, accounting, ERP, and point-of-sale applications.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/PAYX/profile",
   "origin": {
-    "leaf": "07ba92bba27e3dfa9341615870f081e429da2d1203cd2a01ac4757355b896d93",
+    "leaf": "27c4e9591d6e657562331eeee470728f7b53c205496b0674322ed342c5680cba",
     "parent": "1acd0c98b529da496efe36d758d5d41301a0345944c2d4714a5907f065e647ec",
-    "timestamp": "2026-04-12T03:12:54.829Z",
+    "timestamp": "2026-07-18T06:15:17.759Z",
     "source": "profile:0000723531",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/07ba92bba27e3dfa9341615870f081e429da2d1203cd2a01ac4757355b896d93",
+    "verify": "https://origin.rootz.global/api/verify/27c4e9591d6e657562331eeee470728f7b53c205496b0674322ed342c5680cba",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.829Z",
+    "exported_at": "2026-07-18T06:15:17.759Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
