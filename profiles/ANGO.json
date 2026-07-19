@@ -3,20 +3,92 @@
   "ticker": "ANGO",
   "name": "ANGIODYNAMICS INC",
   "cik": "0001275187",
-  "summary": ". OVERVIEW AngioDynamics is a dynamic, diversified medical technology company committed to expanding treatment options and improving patient outcomes and quality of life by designing, manufacturing and selling products and technologies which aid clinicians in the treatment of patients with cardiovascular disease and cancer diagnoses. Our execution strategy is built on innovative R&D, clinical and regulatory pathway expansion and customer centric sales performance. HISTORY AngioDynamics was found...",
+  "summary": "AngioDynamics is a medical technology company that designs, manufactures, and sells products for treating cardiovascular disease and cancer. Its Med Tech segment includes the Auryon Atherectomy System for peripheral arterial disease, NanoKnife IRE Ablation System, and thrombectomy devices (AngioVac, AlphaVac). Its Med Device segment includes angiographic catheters, guidewires, drainage products, micropuncture kits, and implantable ports. Headquartered in Latham, NY, the company trades on NASDAQ under ANGO.",
+  "products": [
+    {
+      "name": "Auryon Atherectomy System",
+      "type": "hardware",
+      "description": "Laser atherectomy system using 355nm wavelength to treat peripheral arterial disease across various lesion types and anatomical locations."
+    },
+    {
+      "name": "NanoKnife IRE Ablation System",
+      "type": "hardware",
+      "description": "Irreversible electroporation ablation system using low energy direct current pulses for surgical ablation of soft tissue, including prostate."
+    },
+    {
+      "name": "AngioVac",
+      "type": "hardware",
+      "description": "Venous drainage cannula and extracorporeal circuit for removal of fresh, soft thrombi or emboli during extracorporeal bypass."
+    },
+    {
+      "name": "AlphaVac",
+      "type": "hardware",
+      "description": "Mechanical aspiration thrombectomy device in 22F and 18F configurations; AlphaVac F18 indicated for pulmonary embolism treatment."
+    },
+    {
+      "name": "Uni-Fuse Infusion Catheter",
+      "type": "hardware",
+      "description": "Thrombolytic catheter with proprietary slit technology for consistent, even fluid distribution along the infusion pattern length."
+    },
+    {
+      "name": "Soft-Vu Angiographic Catheters",
+      "type": "hardware",
+      "description": "Angiographic catheters with soft, atraumatic super-radiopaque tips in various shapes, lengths, and French sizes for flush and selective procedures."
+    },
+    {
+      "name": "Mariner Hydrophilic Catheters",
+      "type": "hardware",
+      "description": "Angiographic catheters with hydrophilic coating on distal 20cm to reduce friction during advancement in vasculature."
+    },
+    {
+      "name": "Accu-Vu Sizing Catheters",
+      "type": "hardware",
+      "description": "Flush catheters with radiopaque marker bands for accurate anatomical measurements within +/-1mm for stent or IVC filter placement."
+    },
+    {
+      "name": "ADx Peripheral Vascular Guidewires",
+      "type": "hardware",
+      "description": "Diagnostic guidewires in multiple fixed core configurations with proprietary PTFE pre-coat process for high quality performance."
+    },
+    {
+      "name": "NiT-Vu High Performance Micro Guidewires",
+      "type": "hardware",
+      "description": "Kink-resistant nitinol interventional guidewires with radiopaque tungsten tip and lubricious coating for torque control and flexibility."
+    },
+    {
+      "name": "Total Abscession Drainage Catheters",
+      "type": "hardware",
+      "description": "Percutaneous drainage catheters in Multipurpose, Biliary, and Nephrostomy configurations with Vault Locking Mechanism."
+    },
+    {
+      "name": "Mini Stick MAX Coaxial Microintroducer Kits",
+      "type": "hardware",
+      "description": "Micropuncture kits with containment clip, coaxial introducer, 21G needle, and 0.018 access wire for vascular access."
+    },
+    {
+      "name": "SmartPort / SmartPort+",
+      "type": "hardware",
+      "description": "Power-injectable implantable ports with Vortex technology for central venous administration of medications and power-injected CT contrast."
+    },
+    {
+      "name": "AlphaVac MMA System",
+      "type": "hardware",
+      "description": "Mechanical thrombectomy aspiration system handle indicated as vacuum source for the AlphaVac system."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/ANGO/profile",
   "origin": {
-    "leaf": "6e22f6593a9c80ee0abe1ab7247f2729411a981dbd93d6ca7461ccacbaf74966",
+    "leaf": "fe7bf3cdebc0ceac8d3a7cdfc007e936f4caec46bda25c62a2565a4a2953e411",
     "parent": "726a014adbffb3e6042c1dc76fa5a5dd809413f91107643651508866a67b71b6",
-    "timestamp": "2026-04-12T03:12:56.410Z",
+    "timestamp": "2026-07-19T06:15:19.486Z",
     "source": "profile:0001275187",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6e22f6593a9c80ee0abe1ab7247f2729411a981dbd93d6ca7461ccacbaf74966",
+    "verify": "https://origin.rootz.global/api/verify/fe7bf3cdebc0ceac8d3a7cdfc007e936f4caec46bda25c62a2565a4a2953e411",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.410Z",
+    "exported_at": "2026-07-19T06:15:19.486Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

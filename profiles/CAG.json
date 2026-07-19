@@ -3,20 +3,115 @@
   "ticker": "CAG",
   "name": "CONAGRA BRANDS INC.",
   "cik": "0000023217",
-  "summary": "General Development of Business Conagra Brands,Inc. (the Company, Conagra Brands, we, us, or our), headquartered in Chicago, is one of North Americas leading branded food companies. We combine a 100-year history of making quality food with agility and a relentless focus on collaboration and innovation. The companys portfolio is continuously evolving to satisfy consumers ever-changing food preferences. Conagras brands include Birds Eye , Duncan Hines , Healthy Choice , Marie Callenders , Reddi-wi...",
+  "summary": "Conagra Brands, Inc. is a North American branded consumer packaged goods food company headquartered in Chicago. Its portfolio includes Birds Eye, Duncan Hines, Healthy Choice, Marie Callenders, Reddi-wip, Slim Jim, and Angies BOOMCHICKAPOP, among others. The company sells branded shelf-stable, refrigerated, and frozen food products through retail and foodservice channels in the U.S. and internationally, and operates an equity investment in Ardent Mills, a milling joint venture.",
+  "products": [
+    {
+      "name": "Birds Eye",
+      "type": "service",
+      "description": "Branded frozen vegetable and meal products sold in retail channels."
+    },
+    {
+      "name": "Duncan Hines",
+      "type": "service",
+      "description": "Branded baking mixes and frosting products sold in retail channels."
+    },
+    {
+      "name": "Healthy Choice",
+      "type": "service",
+      "description": "Branded frozen meals and entrees focused on health-conscious consumers."
+    },
+    {
+      "name": "Marie Callenders",
+      "type": "service",
+      "description": "Branded frozen meals and pies sold in retail channels."
+    },
+    {
+      "name": "Reddi-wip",
+      "type": "service",
+      "description": "Branded whipped cream product sold in retail channels."
+    },
+    {
+      "name": "Slim Jim",
+      "type": "service",
+      "description": "Branded meat snack product sold in retail channels."
+    },
+    {
+      "name": "Angies BOOMCHICKAPOP",
+      "type": "service",
+      "description": "Branded popcorn snack product sold in retail channels."
+    },
+    {
+      "name": "P.F. Changs",
+      "type": "service",
+      "description": "Licensed branded frozen meals sold under the P.F. Changs trademark."
+    },
+    {
+      "name": "Bertolli",
+      "type": "service",
+      "description": "Licensed branded food products sold under the Bertolli trademark."
+    },
+    {
+      "name": "Wendys",
+      "type": "service",
+      "description": "Licensed branded food products sold under the Wendys trademark."
+    },
+    {
+      "name": "Libbys",
+      "type": "service",
+      "description": "Licensed branded food products sold under the Libbys trademark."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ardent Mills",
+      "partnership_type": "strategic",
+      "description": "Joint venture equity investment in a flour milling business.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dolly Parton",
+      "partnership_type": "licensing",
+      "description": "Licensing arrangement for use of Dolly Partons name/brand on products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "P.F. Changs",
+      "partnership_type": "licensing",
+      "description": "License of the P.F. Changs trademark for branded food products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Bertolli",
+      "partnership_type": "licensing",
+      "description": "License of the Bertolli trademark for branded food products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Wendys",
+      "partnership_type": "licensing",
+      "description": "License of the Wendys trademark for branded food products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Libbys",
+      "partnership_type": "licensing",
+      "description": "License of the Libbys trademark for branded food products.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CAG/profile",
   "origin": {
-    "leaf": "ec078e6475993dda9aaf561527c956f95875fd3c163ff8c634250265b6baaee8",
+    "leaf": "cda9757bcbb41efcc04694b46c070eaa09c7d05fdf1c1b0ee70ec4a84b1776f8",
     "parent": "2137fb4f2668299f6f58708da88d23f41d1026485d77a190f7687a261ad03347",
-    "timestamp": "2026-04-12T03:12:55.129Z",
+    "timestamp": "2026-07-19T06:15:15.669Z",
     "source": "profile:0000023217",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ec078e6475993dda9aaf561527c956f95875fd3c163ff8c634250265b6baaee8",
+    "verify": "https://origin.rootz.global/api/verify/cda9757bcbb41efcc04694b46c070eaa09c7d05fdf1c1b0ee70ec4a84b1776f8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.129Z",
+    "exported_at": "2026-07-19T06:15:15.669Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

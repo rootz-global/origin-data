@@ -12,12 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": "Nordicus Partners Corporation is a U.S. publicly listed business accelerator and holding company focused on Nordic life sciences companies. It acquires and accelerates preclinical biotechnology firms targeting unmet medical needs. Its portfolio includes Orocidin A/S, developing QR-01 for aggressive periodontitis, and Bio-Convert A/S, developing QR-02 for oral leukoplakia treatment. The company also holds a 4.99% interest in Mag Mile Capital, a commercial real estate mortgage banking firm.",
+  "summary": "Nordicus Partners Corporation is a U.S.-listed biotech company that acquires and develops breakthrough therapeutics for diseases with unmet medical needs, focusing on Nordic biotech companies. Its portfolio includes Orocidin A/S, developing QR-01 for aggressive periodontitis; Bio-Convert A/S, developing QR-02 for oral leukoplakia; and NoviThera ApS, developing QR-04 monoclonal antibody therapy for psoriasis. The company also holds a 4.99% interest in Mag Mile Capital, a commercial real estate mortgage banking firm.",
   "tags": [
-    "life-sciences-/-biotechnology",
+    "oral-disease-therapeutics",
     "periodontitis-treatment",
     "oral-leukoplakia-treatment",
-    "commercial-real-estate-mortgage-banking"
+    "psoriasis-treatment",
+    "preclinical-stage-biotechnology",
+    "commercial-real-estate-mortgage-banking",
+    "gmp-(good-manufacturing-practice)"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -30,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NORD",
   "origin": {
-    "leaf": "c0417b2ff1a4f46f32fa85c1bdce8a070d3f89b7af1379052f0caf7537d78e92",
-    "parent": "90b6cd0df4c19d417c61040a42587c104f30d746f366157e0f7938c4aab3ce6f",
-    "timestamp": "2026-04-12T03:12:52.443Z",
-    "source": "0001641172-25-021335",
+    "leaf": "0c4ac0218cc69b48af186f80d17a24de478be631bb7c1122d11972731df674fc",
+    "parent": "377bba38a1dab40fa9c25092a7c8e49b509bbf77f1e48a4bd873150d3e51fdef",
+    "timestamp": "2026-07-19T06:15:08.600Z",
+    "source": "0001641172-25-021335, 0001493152-26-033203",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c0417b2ff1a4f46f32fa85c1bdce8a070d3f89b7af1379052f0caf7537d78e92",
+    "verify": "https://origin.rootz.global/api/verify/0c4ac0218cc69b48af186f80d17a24de478be631bb7c1122d11972731df674fc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.443Z",
+    "exported_at": "2026-07-19T06:15:08.600Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

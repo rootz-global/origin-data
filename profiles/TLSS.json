@@ -3,20 +3,61 @@
   "ticker": "TLSS",
   "name": "Transportation & Logistics Systems, Inc.",
   "cik": "0001463208",
-  "summary": "PART I Item 1. Description of Business. Overview Transportation and Logistics Systems, Inc. is a publicly-traded holding company on OTCID tier which became effective in July 2025. As of February 26, 2025, our shares of common stock resumed trading on the OTC PINK (the OTC PINK) market after having been downgraded from the OTC PINK to the OTC Expert Market on July 17, 2024. Until February 2024, the Subsidiaries provided a full suite of asset-based logistics and transportation services, specializi...",
+  "summary": "Transportation and Logistics Systems, Inc. (TLSS) was a publicly-traded holding company that, until February 2024, operated asset-based logistics and transportation services through subsidiaries specializing in ecommerce fulfillment, last mile deliveries, two-person home delivery, mid-mile, and long-haul services. Operating warehouses in New York, New Jersey, Connecticut, and Massachusetts, all subsidiaries have since ceased operations, with key entities filing Chapter 7 bankruptcy. The company is currently insolvent with no active revenue-generating operations.",
+  "products": [
+    {
+      "name": "Ecommerce Fulfillment",
+      "type": "service",
+      "description": "Asset-based ecommerce fulfillment services operated through subsidiaries until February 2024."
+    },
+    {
+      "name": "Last Mile Delivery",
+      "type": "service",
+      "description": "Last mile and two-person home delivery services in the northeastern United States."
+    },
+    {
+      "name": "Mid-Mile and Long-Haul Services",
+      "type": "service",
+      "description": "Mid-mile and long-haul transportation services offered through subsidiary operations."
+    },
+    {
+      "name": "LTL Trucking",
+      "type": "service",
+      "description": "Less-than-truckload trucking services throughout New England via Severance entities."
+    },
+    {
+      "name": "Warehousing and Distribution",
+      "type": "service",
+      "description": "Warehousing, consolidating, distribution, and local cartage services in the NY tri-state area."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amazon Logistics, Inc.",
+      "partnership_type": "strategic",
+      "description": "Prime EFS operated under Amazon's Delivery Service Provider program until termination effective September 30, 2020.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Amazon.com, Inc.",
+      "partnership_type": "strategic",
+      "description": "Shypdirect conducted business as a carrier under a relay program service agreement with Amazon until May 14, 2021.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/TLSS/profile",
   "origin": {
-    "leaf": "d6671991a91c896906ce5131888b03aecc38efa6223e69ba0d4f960bd4e3e0c3",
+    "leaf": "5e7e7bd73f6807eebf3fdeb3df1360cd5b3934f508be6e6edb744784fccad86d",
     "parent": "81b11adb45f99499269981a7c6bb278e32fbc0eba885c4404729282de53b0aac",
-    "timestamp": "2026-04-12T03:12:59.192Z",
+    "timestamp": "2026-07-19T06:15:27.408Z",
     "source": "profile:0001463208",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d6671991a91c896906ce5131888b03aecc38efa6223e69ba0d4f960bd4e3e0c3",
+    "verify": "https://origin.rootz.global/api/verify/5e7e7bd73f6807eebf3fdeb3df1360cd5b3934f508be6e6edb744784fccad86d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:59.192Z",
+    "exported_at": "2026-07-19T06:15:27.408Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

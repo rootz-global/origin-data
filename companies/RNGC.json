@@ -8,12 +8,15 @@
   "sic_description": "Gold and Silver Ores",
   "state_of_incorporation": null,
   "headquarters": null,
-  "founded": null,
+  "founded": "2007",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": "PART I General History Ranger Gold Corp. (we, us, or the Company) was incorporated on May 11, 2007 under the laws of the State of Nevada under the name Fenario, Inc. The Company was formed to develop and license proprietary software solutions for healthcare providers, health care professionals and health insurance companies. The Company did not conduct substantive operations but filed a registration statement with the SEC by which it registered all then outstanding shares of common stock and bec...",
-  "tags": [],
+  "summary": "Ranger Gold Corp. is a Nevada-incorporated natural resource exploration company with no current operations or revenue. The company aims to acquire, explore, and develop gold and other mineral properties in the United States. It currently holds no mining properties, has no employees with mining experience, and has not disclosed any mineral resources or reserves. Its ability to operate depends entirely on raising external capital.",
+  "tags": [
+    "gold-mining-and-exploration",
+    "natural-resource-property-acquisition"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RNGC",
   "origin": {
-    "leaf": "ba2af3b358595d22adfc49c5b26d8e0bec0455c333451b732e41807a6c855d26",
-    "parent": "bfd78dd0620de54ff643915a401d5a2ae19f27420ee32d734352ececa7d623bb",
-    "timestamp": "2026-04-12T03:12:54.431Z",
-    "source": "0001477932-25-005018",
+    "leaf": "2fa5bfac0c5976f081ac2ca7735e8cf64f399b3313b458754cd8ee814e98eb2d",
+    "parent": "3439ab2bb9be3e26ac812b1f1d154e0da1f829a2b8eea845ae50defdb1b477ff",
+    "timestamp": "2026-07-19T06:15:13.793Z",
+    "source": "0001477932-25-005018, 0001477932-26-004299",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ba2af3b358595d22adfc49c5b26d8e0bec0455c333451b732e41807a6c855d26",
+    "verify": "https://origin.rootz.global/api/verify/2fa5bfac0c5976f081ac2ca7735e8cf64f399b3313b458754cd8ee814e98eb2d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.431Z",
+    "exported_at": "2026-07-19T06:15:13.793Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

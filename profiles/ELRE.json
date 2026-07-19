@@ -3,20 +3,27 @@
   "ticker": "ELRE",
   "name": "Yinfu Gold Corp.",
   "cik": "0001438461",
-  "summary": "Corporate Overview Yinfu Gold Corporation (the Company) is a Wyoming corporation incorporated on September 1, 2005, as a for-profit company, and has a fiscal year end of March 31. The Companys business office is located at Suite 2313, Dongfang Science and Technology Mansion, Nanshan District, Shenzhen, China 518000. The telephone number is (86)755-8316-0998. The Company has limited cash on hand. We have sustained losses for year ended March 31, 2025 and has relied solely upon the funding obtaine...",
+  "summary": "Yinfu Gold Corporation is a Wyoming corporation with offices in Shenzhen, China, currently operating without a source of revenue. Originally an exploration-stage mineral company (Ace Lock & Security, Inc.), it transitioned through multiple business plans. In 2014, it acquired China Enterprise Overseas Investment & Finance Group Limited (CEI), gaining the domain dahuacheng.com and a 31-million-member customer database. The company relies on director funding and private placements to sustain operations.",
+  "products": [
+    {
+      "name": "dahuacheng.com",
+      "type": "platform",
+      "description": "Online platform with a customer database of 31 million members, acquired via CEI purchase in 2014."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/ELRE/profile",
   "origin": {
-    "leaf": "2fd73014106cab7ca661fdafb358d3758fd56de567ea37bbc1429a73a58a7a52",
+    "leaf": "61e6c16d284e1583fb6baf908b40348876ee3941e5a95608a537191d4fa564c7",
     "parent": "21a8e428c28f9e78c36fcecfbeddc3773d819f56b3588e71694f93c5a8afab09",
-    "timestamp": "2026-04-12T03:12:57.288Z",
+    "timestamp": "2026-07-19T06:15:22.220Z",
     "source": "profile:0001438461",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2fd73014106cab7ca661fdafb358d3758fd56de567ea37bbc1429a73a58a7a52",
+    "verify": "https://origin.rootz.global/api/verify/61e6c16d284e1583fb6baf908b40348876ee3941e5a95608a537191d4fa564c7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.288Z",
+    "exported_at": "2026-07-19T06:15:22.220Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

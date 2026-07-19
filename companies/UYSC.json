@@ -8,12 +8,15 @@
   "sic_description": "Blank Checks",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2024",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": "PART I General We are a blank check company originally formed as a Cayman Islands exempted company on January 18, 2024, for the purpose of effecting a merger, share exchange, asset acquisition, share purchase, reorganization or similar business combination with one or more businesses, which we refer to as our initial business combination. The Company has not commenced any operations nor generated any revenues to date. All activity for the period from January 18, 2024 (inception) through March31,...",
-  "tags": [],
+  "summary": "UY Scuti Acquisition Corp. is a blank check SPAC company incorporated in the Cayman Islands on January 18, 2024, formed to effect a business combination. It raised $57,500,000 in its IPO selling 5,750,000 Units at $10.00 each. It has entered into a Merger Agreement with Isdera Group Limited, a company connected to Xinghui Automotive Technology, a Chinese automobile design company, targeting a $1 billion valuation business combination.",
+  "tags": [
+    "blank-check-/-spac-companies",
+    "automobile-design-(via-target-xinghui-automotive-technology)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UYSC",
   "origin": {
-    "leaf": "bdba87392d68c774872d31bdc650f7c44c79c88f84eae8105b8ae6da5d7bd435",
-    "parent": null,
-    "timestamp": "2026-04-13T06:15:03.293Z",
-    "source": null,
+    "leaf": "563dc5f7504d9751d107f5e759dd99231734b23e206130183a5e0f0e9ab9ed53",
+    "parent": "0c7f25681cdf85f102bd6d040108f208e5ff84292b7c04edf053ef3c06cee977",
+    "timestamp": "2026-07-19T06:15:08.275Z",
+    "source": "0001185185-26-002932",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bdba87392d68c774872d31bdc650f7c44c79c88f84eae8105b8ae6da5d7bd435",
+    "verify": "https://origin.rootz.global/api/verify/563dc5f7504d9751d107f5e759dd99231734b23e206130183a5e0f0e9ab9ed53",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-13T06:15:03.293Z",
+    "exported_at": "2026-07-19T06:15:08.275Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

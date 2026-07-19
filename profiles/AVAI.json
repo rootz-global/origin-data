@@ -3,20 +3,51 @@
   "ticker": "AVAI",
   "name": "AVAI BIO, INC.",
   "cik": "0001740797",
-  "summary": "PART I Item 1. Description of Business. Overview Avant Technologies Inc.(f/k/a Trend Innovations Holding Inc.) is a technology company specializing in acquiring, creating, and developing innovative and advanced technologies utilizing artificial intelligence (AI) as well as providing a host of information technology consulting services. The Company considers itself a native expert in the field of information technology based on artificial intelligence. The Companys key acquisitions include Avant!...",
+  "summary": "Avai Bio, Inc. (formerly Avant Technologies Inc.) is a technology company specializing in acquiring, creating, and developing AI-based technologies and providing IT consulting services. Key assets include Avant! AI, a text-generation deep learning self-training model with unsupervised learning capabilities, and the Instant Fame Assets covering digital rating and virtual reality platforms. The company also owns Thy News LLC, a customizable news application with 149,000 processed sources available on Apple AppStore and Google Play.",
+  "products": [
+    {
+      "name": "Avant! AI",
+      "type": "software",
+      "description": "Text-generation deep learning self-training model with unsupervised and supervised learning capabilities developed by GBT Tokenize Corp."
+    },
+    {
+      "name": "Thy News App",
+      "type": "platform",
+      "description": "Customizable news application with 149,000 processed sources available on Apple AppStore and Google Play Market."
+    },
+    {
+      "name": "Instant Fame Assets",
+      "type": "software",
+      "description": "Technology portfolio for digital rating, secured sales of digital works, and virtual reality open bid auction platforms."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ainnova Tech Inc.",
+      "partnership_type": "licensing",
+      "description": "Joint Venture and License Agreement providing AI technology resources to the Company.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Elentina Group, LLC",
+      "partnership_type": "strategic",
+      "description": "Service agreement for capital markets services at a flat quarterly fee of $75,000 paid in common stock.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/AVAI/profile",
   "origin": {
-    "leaf": "47cb46a89a254fc9618e631a7b2d6635b07a91d3f8140e863887ec4f9a9d93d2",
+    "leaf": "44edd878403d9f2f87c9d4eb72242688126f9e3bb9beeb13c0cbfd05b6f04bb2",
     "parent": "f324f2fdf368ea74ed6d28c9782e188bbea17818f022aa9a9e40205f645cc8dd",
-    "timestamp": "2026-04-12T03:12:57.912Z",
+    "timestamp": "2026-07-19T06:15:23.691Z",
     "source": "profile:0001740797",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47cb46a89a254fc9618e631a7b2d6635b07a91d3f8140e863887ec4f9a9d93d2",
+    "verify": "https://origin.rootz.global/api/verify/44edd878403d9f2f87c9d4eb72242688126f9e3bb9beeb13c0cbfd05b6f04bb2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.912Z",
+    "exported_at": "2026-07-19T06:15:23.691Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -93,17 +93,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/SMCI/transcripts",
   "origin": {
-    "leaf": "b1cb80180d9d8d00fb52f704c6e5d827bff2b93e59a64e06a61e0c7620f0a945",
+    "leaf": "a42ccbe45d041639377fd7d3ebc4be185bb885572e0af6a052f56e09577fca8f",
     "parent": "0393e5b5a79e588b406a2935a1c993731b6692d611870ee1c6cf32a5c247c9621af85acc126887ab9c132e400c918691",
-    "timestamp": "2026-07-18T06:15:32.733Z",
+    "timestamp": "2026-07-19T06:15:31.743Z",
     "source": "transcript:SMCI_Supermicro_Q415_Earnings_Presentation_Slides_8-4-15.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b1cb80180d9d8d00fb52f704c6e5d827bff2b93e59a64e06a61e0c7620f0a945",
+    "verify": "https://origin.rootz.global/api/verify/a42ccbe45d041639377fd7d3ebc4be185bb885572e0af6a052f56e09577fca8f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-18T06:15:32.733Z",
+    "exported_at": "2026-07-19T06:15:31.743Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

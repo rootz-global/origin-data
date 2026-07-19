@@ -3,7 +3,7 @@
   "ticker": "FEIM",
   "name": "FREQUENCY ELECTRONICS INC",
   "cik": "0000039020",
-  "summary": "Frequency Electronics, Inc. (FEIM) is a world leader in precision time and frequency generation technology, designing, developing, and manufacturing products for commercial and U.S. Government satellites, C4ISR, and Electronic Warfare systems. Products include master timing systems, rubidium atomic frequency standards, GPS-based clocks, RF microwave modules, DC-DC power converters, and frequency synthesizers operating from 1 Hz to 46 GHz, serving satellite payload, defense, and secure communications markets.",
+  "summary": "Frequency Electronics, Inc. is a precision time and frequency generation technology company serving commercial and U.S. Government satellites, C4ISR, and Electronic Warfare systems. Founded in 1961, it designs, develops, and manufactures master timing systems, rubidium atomic frequency standards, quartz oscillators, DC-DC power converters, GPS-based timing products, RF microwave modules, and quantum sensors (magnetometers, Rydberg sensors) for satellite payloads, military platforms, and secure communications systems.",
   "products": [
     {
       "name": "Master Timing Systems (Quartz/Rubidium)",
@@ -44,6 +44,51 @@
       "name": "Ruggedized Subsystems for Mobile Military Platforms",
       "type": "hardware",
       "description": "Ruggedized clocks and subsystems for mobile U.S. military land, sea, and airborne platforms."
+    },
+    {
+      "name": "Rubidium Atomic Frequency Standard",
+      "type": "hardware",
+      "description": "High-precision digital atomic clock for GPS III satellites and space applications"
+    },
+    {
+      "name": "Oven-Controlled Quartz Crystal Oscillators",
+      "type": "hardware",
+      "description": "Cost-effective precision frequency sources for satellite communications, airborne and terrestrial datalinks"
+    },
+    {
+      "name": "Master Timing Systems",
+      "type": "hardware",
+      "description": "Quartz and rubidium timing systems for navigation, communication and intelligence satellites"
+    },
+    {
+      "name": "DC-DC Power Converters",
+      "type": "hardware",
+      "description": "Space-qualified power converters for satellite assemblies and stand-alone space applications"
+    },
+    {
+      "name": "RF Microwave Modules",
+      "type": "hardware",
+      "description": "Modules and subsystems up to 60 GHz including synthesizers, converters, receivers and oscillators"
+    },
+    {
+      "name": "GPS-Based Timing Products",
+      "type": "hardware",
+      "description": "Precision time references incorporating GPS technology for terrestrial secure communications and C4ISR"
+    },
+    {
+      "name": "Magnetometers",
+      "type": "hardware",
+      "description": "Quantum magnetic sensors utilizing atomic clock physics for emerging quantum sensing market"
+    },
+    {
+      "name": "Rydberg Sensors",
+      "type": "hardware",
+      "description": "Compact receiving antennae using quantum physics phenomena for sensing applications"
+    },
+    {
+      "name": "Frequency Generation and Distribution Systems",
+      "type": "hardware",
+      "description": "Synthesis and distribution systems for satellite payloads and ground-based communications, 1 Hz to 46 GHz"
     }
   ],
   "partnerships": [
@@ -56,17 +101,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/FEIM/profile",
   "origin": {
-    "leaf": "51075297b4c742e996cb283d4004853a89ad1e28949256cc9d4400ce1a521483",
+    "leaf": "4bd9da84fd535aada57babd842ed6d576e71879ba732f078f2adf0b72a6744dc",
     "parent": "3fb79faa37f158e03f524ce607b4b996b141d45a6f0727c382331c39bcb7f592",
-    "timestamp": "2026-04-12T03:12:56.463Z",
+    "timestamp": "2026-07-19T06:15:19.568Z",
     "source": "profile:0000039020",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/51075297b4c742e996cb283d4004853a89ad1e28949256cc9d4400ce1a521483",
+    "verify": "https://origin.rootz.global/api/verify/4bd9da84fd535aada57babd842ed6d576e71879ba732f078f2adf0b72a6744dc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.463Z",
+    "exported_at": "2026-07-19T06:15:19.568Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

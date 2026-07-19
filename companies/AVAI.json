@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": "PART I Item 1. Description of Business. Overview Avant Technologies Inc.(f/k/a Trend Innovations Holding Inc.) is a technology company specializing in acquiring, creating, and developing innovative and advanced technologies utilizing artificial intelligence (AI) as well as providing a host of information technology consulting services. The Company considers itself a native expert in the field of information technology based on artificial intelligence. The Companys key acquisitions include Avant!...",
-  "tags": [],
+  "summary": "Avai Bio, Inc. (formerly Avant Technologies Inc.) is a technology company specializing in acquiring, creating, and developing AI-based technologies and providing IT consulting services. Key assets include Avant! AI, a text-generation deep learning self-training model with unsupervised learning capabilities, and the Instant Fame Assets covering digital rating and virtual reality platforms. The company also owns Thy News LLC, a customizable news application with 149,000 processed sources available on Apple AppStore and Google Play.",
+  "tags": [
+    "artificial-intelligence",
+    "information-technology-consulting",
+    "digital-media-/-news-applications",
+    "digital-auctions-and-virtual-reality-platforms",
+    "unsupervised-clustering",
+    "supervised-learning",
+    "transfer-learning"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AVAI",
   "origin": {
-    "leaf": "947e8e5948195ee67139dc185284c069c1932e00cdd6b035e7ad8f85cf41c7f1",
-    "parent": "9397809d833371ef16c1a4cb5fd71aab1aab7327a92b8cb0c7688b24f98fa19b",
-    "timestamp": "2026-04-12T03:12:52.611Z",
-    "source": "0001740797-25-000038",
+    "leaf": "e01fd63ab24cb9ec0b3ddf8be12cd0c6cb892c167e27999390d3da8d99bf97c8",
+    "parent": "2008f62e7d7be9fd90d297521c520b816057711026660e0afd8f513f3c05f8ee",
+    "timestamp": "2026-07-19T06:15:09.124Z",
+    "source": "0001740797-25-000038, 0001740797-26-000017",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/947e8e5948195ee67139dc185284c069c1932e00cdd6b035e7ad8f85cf41c7f1",
+    "verify": "https://origin.rootz.global/api/verify/e01fd63ab24cb9ec0b3ddf8be12cd0c6cb892c167e27999390d3da8d99bf97c8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.611Z",
+    "exported_at": "2026-07-19T06:15:09.124Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

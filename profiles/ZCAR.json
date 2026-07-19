@@ -3,12 +3,37 @@
   "ticker": "ZCAR",
   "name": "Zoomcar Holdings, Inc.",
   "cik": "0001854275",
-  "summary": "Zoomcar Holdings, Inc. operates a peer-to-peer car sharing marketplace platform targeting emerging markets, connecting vehicle owners (Hosts) with individuals seeking short and medium-term vehicle rentals (Guests). The company facilitates vehicle bookings through a scalable digital platform, primarily operating in India via its subsidiary Zoomcar India Private Limited. Zoomcar completed a Business Combination with IOAC (Innovative International Acquisition Corp) on December 28, 2023, becoming a publicly traded Delaware corporation.",
+  "summary": "Zoomcar Holdings, Inc. is a Bangalore-based online peer-to-peer car sharing marketplace focused on emerging markets, primarily India. Founded in 2012, its digital platform connects vehicle owners (Hosts) with persons needing short-to-medium-term transportation (Guests). As of March 31, 2026, the platform had approximately 33,383 registered Host vehicles and 2.5 million active Guests across 100+ Indian cities, offering keyless entry, AI-driven pricing, GPS tracking, and mobile booking via Android and iOS apps.",
   "products": [
     {
       "name": "Zoomcar Peer-to-Peer Car Sharing Platform",
       "type": "platform",
       "description": "Digital marketplace connecting vehicle owners (Hosts) with individuals (Guests) seeking short and medium-term vehicle rentals in emerging markets."
+    },
+    {
+      "name": "Zoomcar Peer-to-Peer Car Sharing Platform",
+      "type": "platform",
+      "description": "Online marketplace connecting car owners (Hosts) with short-term vehicle renters (Guests) via mobile app and website."
+    },
+    {
+      "name": "Keyless Entry IoT Device",
+      "type": "hardware",
+      "description": "Customized IoT device installed in Host vehicles enabling GPS tracking and contactless smartphone-based vehicle access for Guests."
+    },
+    {
+      "name": "Zoomcar Mobile App",
+      "type": "software",
+      "description": "Android and iOS application for vehicle browsing, booking, keyless entry, Host-Guest messaging, and trip management."
+    },
+    {
+      "name": "AI/ML Pricing and Ranking Algorithms",
+      "type": "software",
+      "description": "Artificial intelligence and machine-learning models optimizing pricing, damage coverage, driver scores, and personalized vehicle recommendations."
+    },
+    {
+      "name": "Guest Loyalty and Rewards Program",
+      "type": "service",
+      "description": "Referral credits and loyalty discounts redeemable on subsequent platform bookings to encourage repeat transactions."
     }
   ],
   "partnerships": [
@@ -21,17 +46,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/ZCAR/profile",
   "origin": {
-    "leaf": "75266dd0abb7228ab5bad7a04e09062000a5b1ba4fc16190d748eaf581e0d1fc",
+    "leaf": "a4ea7ace5dc85f6e6b8ae61b5470a65b66621d9bbfb266ab52d0a64cc499f078",
     "parent": "c9dc381f22698555c109bff7390ceb0ece61adbb31e85d0955e38f38107d0883",
-    "timestamp": "2026-04-12T03:12:59.185Z",
+    "timestamp": "2026-07-19T06:15:27.395Z",
     "source": "profile:0001854275",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/75266dd0abb7228ab5bad7a04e09062000a5b1ba4fc16190d748eaf581e0d1fc",
+    "verify": "https://origin.rootz.global/api/verify/a4ea7ace5dc85f6e6b8ae61b5470a65b66621d9bbfb266ab52d0a64cc499f078",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:59.185Z",
+    "exported_at": "2026-07-19T06:15:27.395Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

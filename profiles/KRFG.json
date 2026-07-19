@@ -3,20 +3,67 @@
   "ticker": "KRFG",
   "name": "King Resources, Inc.",
   "cik": "0000774415",
-  "summary": "PART I ITEM 1. DESCRIPTION OF BUSINESS . Overview Heavenly Grace Limited (Heaven Grace), our primary operating subsidiary, is engaged in the arts and collectibles business. Heavenly Grace commenced operations in Hong Kong in April 2025 and operates both an online and physical arts and collectibles trading business. Heavenly Grace utilizes blockchain and NFT technologies to create title documentation and a transparent ledger for each artwork or collectible to enhance the overall experience of eac...",
+  "summary": "King Resources, Inc. is a Delaware holding company operating through its primary subsidiary Heavenly Grace Limited, a Hong Kong-based arts and collectibles business. Heavenly Grace provides authentication, valuation, certification, sale, hire purchase, financing, custody, security, and exhibition services for art and collectibles. It utilizes blockchain and NFT technologies to create Digital Ownership Tokens (DOTs) as title documentation, operating both an online trading platform and physical business, primarily sourcing collectibles from China and Hong Kong.",
+  "products": [
+    {
+      "name": "Digital Ownership Tokens (DOTs)",
+      "type": "platform",
+      "description": "Blockchain-based digital ownership title documents for physical artworks and collectibles using NFT technology."
+    },
+    {
+      "name": "Authentication, Valuation and Certification (AVC) Service",
+      "type": "service",
+      "description": "Professional authentication, valuation, and certification services for art and collectibles buyers."
+    },
+    {
+      "name": "Online Arts and Collectibles Trading Platform",
+      "type": "platform",
+      "description": "Online platform hosted in Hong Kong enabling trading of arts and collectibles."
+    },
+    {
+      "name": "Custody, Security and Exhibition (CSE) Services",
+      "type": "service",
+      "description": "Physical custody, security, and exhibition services for art and collectibles."
+    },
+    {
+      "name": "Hire Purchase and Financing",
+      "type": "service",
+      "description": "Financing and hire purchase services for art and collectibles buyers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party auction houses in Hong Kong",
+      "partnership_type": "strategic",
+      "description": "Work with Hong Kong-based auction houses to sell collectibles.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party auction houses in France",
+      "partnership_type": "strategic",
+      "description": "Work with France-based auction houses to sell collectibles.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party DOT minters",
+      "partnership_type": "strategic",
+      "description": "Third parties mint and hold DOTs on behalf of the company.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/KRFG/profile",
   "origin": {
-    "leaf": "f17d6b41f1eadafb92bd028b52eabc5268a88ce4a3db14beee849c26e1b9786d",
+    "leaf": "0793b18d1624c9894c5983185a45fb49547a164b0c27db51201f723f8e11a26c",
     "parent": "954e0693c9441966f1e8ff797a280a60d8878b9073ecfe9ff22ddc60afc6b1de",
-    "timestamp": "2026-04-12T03:12:57.786Z",
+    "timestamp": "2026-07-19T06:15:23.412Z",
     "source": "profile:0000774415",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f17d6b41f1eadafb92bd028b52eabc5268a88ce4a3db14beee849c26e1b9786d",
+    "verify": "https://origin.rootz.global/api/verify/0793b18d1624c9894c5983185a45fb49547a164b0c27db51201f723f8e11a26c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.786Z",
+    "exported_at": "2026-07-19T06:15:23.412Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

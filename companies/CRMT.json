@@ -12,11 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "Americas Car-Mart, Inc. is a publicly held automotive retailer focused exclusively on the Integrated Auto Sales and Finance segment of the used car market. Operating through subsidiaries Car-Mart of Arkansas and Colonial Auto Finance, the Company sells older model used vehicles and provides in-house financing to customers with limited credit histories. As of April 30, 2025, it operated 154 dealerships primarily in small cities throughout the South-Central United States.",
+  "summary": "Americas Car-Mart, Inc. is one of the largest publicly held automotive retailers in the United States, focused exclusively on the Integrated Auto Sales and Finance segment of the used car market. The Company sells older model used vehicles and provides financing for substantially all customers, primarily those with limited credit histories or past credit problems, operating 94 dealerships in small cities throughout the South-Central United States.",
   "tags": [
+    "subprime-used-vehicle-buyers",
     "integrated-auto-sales-and-finance",
-    "subprime-used-vehicle-market",
-    "small-and-mid-size-communities-in-south-central-united-states"
+    "small-cities-in-south-central-united-states",
+    "communities-with-populations-of-50,000-or-fewer"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -29,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CRMT",
   "origin": {
-    "leaf": "e3da1f7e98fa7e69592a5da45892cc5083d40bf5033bccbc2c5280e2d6d91339",
-    "parent": "7ac66b36810756b2f1241e7a5dd5ff8abf1ea8fcd5f1fc6cbc85ce84250c536b",
-    "timestamp": "2026-04-12T03:12:52.192Z",
-    "source": "0001628280-25-039026",
+    "leaf": "e88f0faf77ea23b99196f76ea4d71a6403958a5ccd024f5478904fafd6451027",
+    "parent": "1c793559030f0b2c0935deebfbd82623598d1cb20c047f1ed5098a8ec21dce26",
+    "timestamp": "2026-07-19T06:15:07.932Z",
+    "source": "0001628280-25-039026, 0001628280-26-048191",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e3da1f7e98fa7e69592a5da45892cc5083d40bf5033bccbc2c5280e2d6d91339",
+    "verify": "https://origin.rootz.global/api/verify/e88f0faf77ea23b99196f76ea4d71a6403958a5ccd024f5478904fafd6451027",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.192Z",
+    "exported_at": "2026-07-19T06:15:07.932Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

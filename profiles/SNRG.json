@@ -3,20 +3,66 @@
   "ticker": "SNRG",
   "name": "SusGlobal Energy Corp.",
   "cik": "0001652539",
-  "summary": ". OVERVIEW The following organization chart sets forth our wholly owned subsidiaries: General On February 4, 2019, the Company registered its common stock, having a par value of $.0001 per share, pursuant to Section 12(g) of the Securities Exchange Act of 1934, as amended (the \"Exchange Act\") and is effective pursuant to General Instruction A.(d). SusGlobal Energy Corp. (\"SusGlobal\") was formed by articles of amalgamation on December 3, 2014, in the Province of Ontario, Canada and its executive ...",
+  "summary": "SusGlobal Energy Corp. is a renewables company focused on acquiring, developing, and monetizing proprietary technologies in waste-to-energy and regenerative products. The company processes Source Separated Organics (SSO) via anaerobic digestion and composting to produce biogas, organic liquid fertilizer (SusGro), and compost. Primary customers are municipalities in Ontario, Canada. Operations have been suspended since January 2024 due to regulatory compliance issues and financial constraints.",
+  "products": [
+    {
+      "name": "SusGro Organic Liquid Fertilizer",
+      "type": "hardware",
+      "description": "Organic liquid fertilizer produced from processed SSO and digestate, targeting agriculture, wine, cannabis, and consumer lawn and garden markets."
+    },
+    {
+      "name": "Biogas Production",
+      "type": "service",
+      "description": "Processing SSO in anaerobic digesters to recover biogas convertible to electricity, gaseous fuel, or compressed renewable gas."
+    },
+    {
+      "name": "Organic Compost",
+      "type": "service",
+      "description": "Processing SSO and digestate to produce pathogen-free dry organic compost for agricultural and consumer use."
+    },
+    {
+      "name": "Anaerobic Digestion Services",
+      "type": "service",
+      "description": "Processing and maximizing capacity of anaerobic digesters to handle organic waste and increase biogas yield."
+    },
+    {
+      "name": "Leachate Management",
+      "type": "service",
+      "description": "Management of leachate from organic waste processing facilities."
+    },
+    {
+      "name": "Biosolids Heat Treatment",
+      "type": "service",
+      "description": "Heat treatment of biosolids as part of organic waste processing operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Travellers International Inc.",
+      "partnership_type": "strategic",
+      "description": "Company controlled by CEO providing executive consulting services and participating in private placements of common shares.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Haute Inc.",
+      "partnership_type": "strategic",
+      "description": "Ontario company controlled by CEO that provided a loan of C$329,670 to SusGlobal in January 2024.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/SNRG/profile",
   "origin": {
-    "leaf": "f9f60c7e15e7446572e3facda19a03f28cd40fe897547f058aabe773a9f90448",
+    "leaf": "c82eb3503448fa2e38f678886e95421c0deb9a3ed1f4a3e19e257df659484618",
     "parent": "2781c3d1cedb584a628bf79165b23d0655581042c4d04d1317560f85e6a18c65",
-    "timestamp": "2026-04-12T03:12:58.920Z",
+    "timestamp": "2026-07-19T06:15:26.830Z",
     "source": "profile:0001652539",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f9f60c7e15e7446572e3facda19a03f28cd40fe897547f058aabe773a9f90448",
+    "verify": "https://origin.rootz.global/api/verify/c82eb3503448fa2e38f678886e95421c0deb9a3ed1f4a3e19e257df659484618",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.920Z",
+    "exported_at": "2026-07-19T06:15:26.830Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

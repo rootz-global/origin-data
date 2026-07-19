@@ -3,7 +3,7 @@
   "ticker": "NORD",
   "name": "Nordicus Partners Corp",
   "cik": "0001011060",
-  "summary": "Nordicus Partners Corporation is a U.S. publicly listed business accelerator and holding company focused on Nordic life sciences companies. It acquires and accelerates preclinical biotechnology firms targeting unmet medical needs. Its portfolio includes Orocidin A/S, developing QR-01 for aggressive periodontitis, and Bio-Convert A/S, developing QR-02 for oral leukoplakia treatment. The company also holds a 4.99% interest in Mag Mile Capital, a commercial real estate mortgage banking firm.",
+  "summary": "Nordicus Partners Corporation is a U.S.-listed biotech company that acquires and develops breakthrough therapeutics for diseases with unmet medical needs, focusing on Nordic biotech companies. Its portfolio includes Orocidin A/S, developing QR-01 for aggressive periodontitis; Bio-Convert A/S, developing QR-02 for oral leukoplakia; and NoviThera ApS, developing QR-04 monoclonal antibody therapy for psoriasis. The company also holds a 4.99% interest in Mag Mile Capital, a commercial real estate mortgage banking firm.",
   "products": [
     {
       "name": "QR-01",
@@ -24,6 +24,21 @@
       "name": "QR-02",
       "type": "platform",
       "description": "Novel proprietary mucoadhesive oral topical formulation to treat and reduce dysplasia in oral leukoplakia, developed by Bio-Convert A/S."
+    },
+    {
+      "name": "QR-01",
+      "type": "platform",
+      "description": "Proprietary first-of-its-kind mucoadhesive treatment for aggressive periodontitis, developed by Orocidin A/S, with efficacy demonstrated in beagle dog and rat studies."
+    },
+    {
+      "name": "QR-02",
+      "type": "platform",
+      "description": "Proprietary mucoadhesive oral gel targeting oral leukoplakia, developed by Bio-Convert A/S, with antitumor and antiviral effects; Phase IIa trials anticipated in 2027."
+    },
+    {
+      "name": "QR-04",
+      "type": "platform",
+      "description": "Novel monoclonal antibody treatment in development by NoviThera ApS targeting psoriasis; biological proof of concept demonstrated in mice study."
     }
   ],
   "partnerships": [
@@ -44,21 +59,39 @@
       "partnership_type": "development",
       "description": "Bio-Convert A/S received positive scientific advice from DKMA regarding QR-02, paving the way toward a First in Human trial.",
       "start_date": null
+    },
+    {
+      "partner_name": "University of Copenhagen",
+      "partnership_type": "development",
+      "description": "Planned site for Orocidin A/S Phase IIa clinical trial in patients, anticipated to start first half of 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Alteral Therapeutics",
+      "partnership_type": "development",
+      "description": "Related party that contributed intellectual property to NoviThera ApS in exchange for a 49.9% ownership interest; Allan Wehnert of Alteral appointed NoviThera CEO.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mag Mile Capital, Inc.",
+      "partnership_type": "strategic",
+      "description": "Nordicus acquired a 4.99% interest in this Chicago-based commercial real estate mortgage banking firm on June 1, 2023.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/NORD/profile",
   "origin": {
-    "leaf": "f5e02d2e6997bcd2e14bbe003aa2e0bccbbcc9259a25b570692c5938d03239d8",
+    "leaf": "5e217bd66153aa4c36e7023f81384295409da0cd064615c71a0596fc3b70c1c7",
     "parent": "5f4ff5ae4e685aebddb46c8d00c973691b485d7ebabfc091dfcd30f6987aafc7",
-    "timestamp": "2026-04-12T03:12:57.699Z",
+    "timestamp": "2026-07-19T06:15:23.226Z",
     "source": "profile:0001011060",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f5e02d2e6997bcd2e14bbe003aa2e0bccbbcc9259a25b570692c5938d03239d8",
+    "verify": "https://origin.rootz.global/api/verify/5e217bd66153aa4c36e7023f81384295409da0cd064615c71a0596fc3b70c1c7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.699Z",
+    "exported_at": "2026-07-19T06:15:23.226Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,20 +3,66 @@
   "ticker": "CAHO",
   "name": "Caro Holdings Inc.",
   "cik": "0001678105",
-  "summary": "PART I Item 1. Description of Business. Our Company This annual report contains forward-looking statements. These statements relate to future events or our future financial performance. In some cases, you can identify forward-looking statements by terminology such as may, should, expects, plans, anticipates, believes, estimates, predicts, potential or continue or the negative of these terms or other comparable terminology. These statements are only predictions and involve known and unknown risks...",
+  "summary": "Caro Holdings Inc. is an early-stage development company incorporated in Nevada in 2016. Originally a sock subscription box business, it has pivoted to deploying integrated B2B, B2C, and D2C digital solutions for small to mid-sized retailers, including marketing, analytics, and e-commerce platforms. It also operates specialized service-provider marketplaces, an AI automation framework for SMBs, AI agents for public company investor relations and compliance, and has acquired a 49% interest in Tanzanian mining properties.",
+  "products": [
+    {
+      "name": "B2B/B2C/D2C Digital Platform",
+      "type": "platform",
+      "description": "Integrated marketing, analytics, and e-commerce functionality for small to mid-sized retailers with data-driven personalization."
+    },
+    {
+      "name": "Specialized Marketplaces",
+      "type": "platform",
+      "description": "Industry-specific marketplaces helping consumers find service providers, with initial focus on the spirits industry."
+    },
+    {
+      "name": "AI Automation Framework for SMBs",
+      "type": "software",
+      "description": "Handles complete customer journey from outreach to conversion, integrating with existing CRM platforms."
+    },
+    {
+      "name": "AI Agents for Public Companies",
+      "type": "software",
+      "description": "Automates investor relations, reporting, compliance, and stakeholder communications for public companies."
+    },
+    {
+      "name": "Unified Communications Platform",
+      "type": "platform",
+      "description": "Licensed multi-party communications platform enabling communication between brands and consumers."
+    },
+    {
+      "name": "Proprietary Multi-Tenant Platform",
+      "type": "platform",
+      "description": "AI-powered voice communications, CRM, customer support tooling, and billing infrastructure in a unified architecture."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Noise Comms Ltd.",
+      "partnership_type": "licensing",
+      "description": "Software license agreement for acquisition of a Unified Communications Platform in exchange for 20,000,000 shares valued at $258,000.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Goldrange Resources Corp.",
+      "partnership_type": "acquisition",
+      "description": "Asset purchase of 49% undivided interest in Tanzanian mining properties in exchange for 20,000,000 shares at $0.50 per share.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CAHO/profile",
   "origin": {
-    "leaf": "f1d96b224cb47b2e1e5fb0c21e0cec4f8b01329a3aeaa92d7ac3a2e4ca4fac3b",
+    "leaf": "6178c4fc33cbf55c46d87728db566c8cab6ea480126a3e91a8d0b7fe9fabe7ea",
     "parent": "de685952b6332317bb14b1b0e683a860a3769a57f73db6243678104be240b4c9",
-    "timestamp": "2026-04-12T03:12:58.478Z",
+    "timestamp": "2026-07-19T06:15:25.596Z",
     "source": "profile:0001678105",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f1d96b224cb47b2e1e5fb0c21e0cec4f8b01329a3aeaa92d7ac3a2e4ca4fac3b",
+    "verify": "https://origin.rootz.global/api/verify/6178c4fc33cbf55c46d87728db566c8cab6ea480126a3e91a8d0b7fe9fabe7ea",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.478Z",
+    "exported_at": "2026-07-19T06:15:25.596Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

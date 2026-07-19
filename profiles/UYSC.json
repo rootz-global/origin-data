@@ -3,20 +3,58 @@
   "ticker": "UYSC",
   "name": "UY Scuti Acquisition Corp.",
   "cik": "0002036973",
-  "summary": "PART I General We are a blank check company originally formed as a Cayman Islands exempted company on January 18, 2024, for the purpose of effecting a merger, share exchange, asset acquisition, share purchase, reorganization or similar business combination with one or more businesses, which we refer to as our initial business combination. The Company has not commenced any operations nor generated any revenues to date. All activity for the period from January 18, 2024 (inception) through March31,...",
+  "summary": "UY Scuti Acquisition Corp. is a blank check SPAC company incorporated in the Cayman Islands on January 18, 2024, formed to effect a business combination. It raised $57,500,000 in its IPO selling 5,750,000 Units at $10.00 each. It has entered into a Merger Agreement with Isdera Group Limited, a company connected to Xinghui Automotive Technology, a Chinese automobile design company, targeting a $1 billion valuation business combination.",
+  "products": [
+    {
+      "name": "IPO Units",
+      "type": "service",
+      "description": "Units consisting of one ordinary share and one right to receive one-fifth of one ordinary share, sold at $10.00 per unit."
+    },
+    {
+      "name": "Private Placement Units",
+      "type": "service",
+      "description": "240,848 placement units sold to Sponsor at $10.00 each, generating $2,408,480 in proceeds."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Continental Stock Transfer & Trust Company",
+      "partnership_type": "strategic",
+      "description": "Serves as trustee for the $57,500,000 trust account holding IPO proceeds.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Isdera Group Limited",
+      "partnership_type": "strategic",
+      "description": "Target of proposed business combination merger agreement signed July 18, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Isdera HK Limited",
+      "partnership_type": "strategic",
+      "description": "Affiliate of Isdera Group that loaned $450,000 for the second three-month trust extension.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sun Peisha",
+      "partnership_type": "strategic",
+      "description": "Designee of Sponsor who loaned $450,000 for the first three-month trust extension.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/UYSC/profile",
   "origin": {
-    "leaf": "fb2fb44b22fe282ab63804f399a2eab1d808a8080071bd2f3ec090fe216f89cb",
+    "leaf": "05ab5e0c77854c1960b7ef3e1df3233e79f52331093eb6dd5e5664606654db8a",
     "parent": "508de16b6560e2393f9e4b849852c2044a23c6d06c15e8253a69b5ac8f9e40cf",
-    "timestamp": "2026-04-13T06:15:08.759Z",
+    "timestamp": "2026-07-19T06:15:22.874Z",
     "source": "profile:0002036973",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fb2fb44b22fe282ab63804f399a2eab1d808a8080071bd2f3ec090fe216f89cb",
+    "verify": "https://origin.rootz.global/api/verify/05ab5e0c77854c1960b7ef3e1df3233e79f52331093eb6dd5e5664606654db8a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-13T06:15:08.759Z",
+    "exported_at": "2026-07-19T06:15:22.874Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

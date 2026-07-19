@@ -3,20 +3,71 @@
   "ticker": "BTCY",
   "name": "BIOTRICITY INC.",
   "cik": "0001630113",
-  "summary": "PART I Biotricity Inc. (the Company, Biotricity, we, us, our) is a medical technology company focused on biometric data monitoring solutions. Our aim is to deliver innovative, remote monitoring solutions to the medical, healthcare, and consumer markets, with a focus on diagnostic and post-diagnostic solutions for lifestyle and chronic illnesses. We approach the diagnostic side of remote patient monitoring by applying innovation within existing business models where reimbursement is established. ...",
+  "summary": "Biotricity Inc. is a medical technology company focused on biometric data monitoring solutions for cardiac diagnostics and chronic disease management. Its products include the Bioflux cardiac outpatient monitoring device, Biocore Pro three-lead ECG patch, and Bioheart consumer heart monitor. The company operates an insourcing model, charging technology service fees to physicians and clinics, and has expanded sales to 35 states.",
+  "products": [
+    {
+      "name": "Bioflux",
+      "type": "hardware",
+      "description": "FDA-cleared Mobile Cardiac Outpatient Monitoring device with software for ambulatory cardiac studies."
+    },
+    {
+      "name": "Bioflux Software II System",
+      "type": "software",
+      "description": "FDA 510(k)-cleared software improving workflow and reducing ECG review time to 30 seconds."
+    },
+    {
+      "name": "Biocore Pro",
+      "type": "hardware",
+      "description": "Cellular three-lead ECG and arrhythmia monitoring patch device for lower-risk patients; flagship product."
+    },
+    {
+      "name": "Biocore",
+      "type": "hardware",
+      "description": "Three-lead patch device for connected Holter monitoring with improved arrhythmia detection accuracy."
+    },
+    {
+      "name": "Bioheart",
+      "type": "hardware",
+      "description": "Direct-to-consumer continuous heart monitor using clinical-grade cardiac monitoring technology."
+    },
+    {
+      "name": "Biocare",
+      "type": "platform",
+      "description": "Chronic care management technology piloted in cardiac care facilities serving over 60,000 patients."
+    },
+    {
+      "name": "Biosphere",
+      "type": "platform",
+      "description": "Unified ecosystem integrating cardiac diagnostic and chronic care management technologies and applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amazon (AWS)",
+      "partnership_type": "strategic",
+      "description": "AWS infrastructure used in Biotricity's proprietary cardiac AI model development.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Google TensorFlow integrated into Biotricity's cardiac AI model for predictive monitoring.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/BTCY/profile",
   "origin": {
-    "leaf": "e48702d9a99bc85b0b6d0fc3969825947486569eea8f0e596505193966fe1c55",
+    "leaf": "0f0b87d3059898b4586bc2ec1ecba12c720fde2856bd74e51f61b7720bd57c84",
     "parent": "78d7c3bfa1b6fcd40406cf5eea41f1481264ec2cc6d3330ed5bb6cf481c1eb25",
-    "timestamp": "2026-04-12T03:12:58.671Z",
+    "timestamp": "2026-07-19T06:15:26.093Z",
     "source": "profile:0001630113",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e48702d9a99bc85b0b6d0fc3969825947486569eea8f0e596505193966fe1c55",
+    "verify": "https://origin.rootz.global/api/verify/0f0b87d3059898b4586bc2ec1ecba12c720fde2856bd74e51f61b7720bd57c84",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.671Z",
+    "exported_at": "2026-07-19T06:15:26.093Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

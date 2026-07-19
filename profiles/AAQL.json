@@ -3,20 +3,37 @@
   "ticker": "AAQL",
   "name": "Antiaging Quantum Living Inc.",
   "cik": "0001672571",
-  "summary": "PART I History and Overview Antiaging Quantum Living Inc., previously known as Achison Inc., (the Company) is a New York corporation formed on December 29, 2014. Our current principal executive office is 135-27 38th Ave #388, Flushing, NY 11354, New York. Tel: 929-990-3255. On July 1, 2019 Lansdale Inc, the principal stockholder of the Company (Seller) and controlled by the Companys prior President, Mr. Wanjun Xie, entered into a Stock Purchase Agreement (the Agreement) with Dazhong 368 Inc, (th...",
+  "summary": "Antiaging Quantum Living Inc. (AAQL) is a New York corporation operating an online advertising platform at www.dazhong368.com, serving professional individuals and small companies in the Greater New York area across real estate, accounting, legal, and other services. The company expanded in late 2023 into Asia-Pacific markets through subsidiaries in the British Virgin Islands, Hong Kong, and China (Zhejiang and Huzhou), providing technical development, health consulting, and big data services under the Dao Ling Doctor brand.",
+  "products": [
+    {
+      "name": "dazhong368.com",
+      "type": "platform",
+      "description": "Online advertising platform targeting professionals and small companies in the Greater New York area for real estate, legal, accounting, and other services."
+    },
+    {
+      "name": "Dao Ling Doctor Technical Services",
+      "type": "service",
+      "description": "Professional technical development and maintenance services for distributors of the Dao Ling Doctor brand in Zhejiang, China."
+    },
+    {
+      "name": "Dao Ling Doctor Health Consulting",
+      "type": "service",
+      "description": "Health consulting services, network and information security software development, and big data services offered in Huzhou, China."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/AAQL/profile",
   "origin": {
-    "leaf": "eecdc7888089be51bb95298c04fb7ab5e3cf2c07503d62f5c116a31d4127e2fe",
+    "leaf": "425144c53b7e560f83b9e54c4ca5d45aa4d7544355d0cf52967506cfd2cde639",
     "parent": "c9dd3f570c4b03218088425501411fa0e318003b3b0ef384b0b3a0014611462b",
-    "timestamp": "2026-04-12T03:12:58.043Z",
+    "timestamp": "2026-07-19T06:15:24.122Z",
     "source": "profile:0001672571",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/eecdc7888089be51bb95298c04fb7ab5e3cf2c07503d62f5c116a31d4127e2fe",
+    "verify": "https://origin.rootz.global/api/verify/425144c53b7e560f83b9e54c4ca5d45aa4d7544355d0cf52967506cfd2cde639",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.043Z",
+    "exported_at": "2026-07-19T06:15:24.122Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

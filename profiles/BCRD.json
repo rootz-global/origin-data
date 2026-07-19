@@ -3,20 +3,56 @@
   "ticker": "BCRD",
   "name": "BlueOne Card, Inc.",
   "cik": "0001496690",
-  "summary": "PART I Overview BlueOne Card Inc. (OTQX: BCRD), a Nevada corporation (the Company or BlueOne), is a publicly traded financial technology company undergoing a significant strategic transformation. Following the acquisition of Millennium EBS Inc. (Millennium), a sophisticated fintech platform provider, we have evolved from our foundational business in prepaid card program management to now a diversified, global provider of advanced payment infrastructure solutions for banks, financial institutions...",
+  "summary": "BlueOne Technologies, Inc. (BCRD) is a Nevada-based financial technology company that provides payment infrastructure solutions for banks, financial institutions, and fintechs. Following its acquisition of Millennium EBS Inc., it offers a Payment Hub and Orchestration Platform, ISO 20022 migration services, and Remittance-as-a-Service. It also intends to launch BlueOne Pay, a platform converting USDT stablecoin to USD via bank transfers, prepaid cards, or cash pickup.",
+  "products": [
+    {
+      "name": "Payment Hub and Orchestration Platform",
+      "type": "platform",
+      "description": "Centralized hub allowing banks and FIs to streamline ACH, wire, card, and real-time payments through a single integrated platform."
+    },
+    {
+      "name": "ISO 20022 Migration and Compliance",
+      "type": "service",
+      "description": "Accelerates banks' adoption of the ISO 20022 messaging standard to meet compliance deadlines and leverage enriched data."
+    },
+    {
+      "name": "Remittance-as-a-Service (RaaS)",
+      "type": "platform",
+      "description": "Turnkey platform enabling fintechs and businesses to launch and operate cross-border remittance services."
+    },
+    {
+      "name": "BlueOne Pay",
+      "type": "platform",
+      "description": "Planned platform converting USDT stablecoin to USD, delivering funds via bank transfers, prepaid cards, or cash pickup with KYC compliance."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Abeam Consulting",
+      "partnership_type": "strategic",
+      "description": "Global business consulting firm engaged to promote and implement ISO 20022 and Payment Hub solutions through their banking client network.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unnamed Fortune 500 company",
+      "partnership_type": "strategic",
+      "description": "In discussions to expand global reach of ISO 20022-compliant Payment Hub platform; serves over 600 financial institutions in 140+ countries.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/BCRD/profile",
   "origin": {
-    "leaf": "13c92e48e06c1c2be01b270c0de2a4e8eadf339e965cf1a547d6210629fed5be",
+    "leaf": "cdb78914ad597fabe8fd994b9db3faef7f38f9e7c3ff36d868502fe2fe4ced3a",
     "parent": "6bb9c2ee7dcb78af492e70682cf33fdca5273b769afddadac4540cbb364d2dc6",
-    "timestamp": "2026-04-12T03:12:57.409Z",
+    "timestamp": "2026-07-19T06:15:22.625Z",
     "source": "profile:0001496690",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/13c92e48e06c1c2be01b270c0de2a4e8eadf339e965cf1a547d6210629fed5be",
+    "verify": "https://origin.rootz.global/api/verify/cdb78914ad597fabe8fd994b9db3faef7f38f9e7c3ff36d868502fe2fe4ced3a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.409Z",
+    "exported_at": "2026-07-19T06:15:22.625Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,20 +3,34 @@
   "ticker": "GDST",
   "name": "Goldenstone Acquisition Ltd.",
   "cik": "0001858007",
-  "summary": "PART I Overview Goldenstone Acquisition Limited (we, us, our, Goldenstone or the Company) is a Delaware corporation incorporated as a blank check company for the purpose of entering into a merger, share exchange, asset acquisition, share purchase, recapitalization, reorganization or similar business combination with one or more businesses or entities, which we refer to herein as our initial business combination. Our efforts to identify a prospective target business will not be limited to a parti...",
+  "summary": "Chi Special Acquisition Corp. (formerly Goldenstone Acquisition Ltd.) is a Delaware blank check company formed to identify and complete a merger, share exchange, asset acquisition, or similar business combination with one or more businesses. The company completed its IPO on March 21, 2022, raising $57,500,000 gross proceeds. It has no specific industry or geographic focus and is sponsored by Goldenstone Holdings, LLC, controlled by Eddie Ni.",
+  "partnerships": [
+    {
+      "partner_name": "Maxim",
+      "partnership_type": "strategic",
+      "description": "Underwriter for IPO; sold a Unit Purchase Option (UPO) to Maxim; underwriter agreed to waive deferred underwriting commission if no business combination completed.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Continental Stock Transfer & Trust Company",
+      "partnership_type": "strategic",
+      "description": "Trust account administrator under the Investment Management Trust Agreement dated March 16, 2022.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/GDST/profile",
   "origin": {
-    "leaf": "e3d330603d5a1a841c769563c7c3d3bcaa6efe14d498964a995e4e81fb1af3fa",
+    "leaf": "de01f6ab24bd6aea2762a2b4e2b7621ae99f2c8e711bff7f277683029301e8bc",
     "parent": "2cf6b1d90050c6a01affc05473274e8ee5d5a6f392fd94b0007d3e4e04df7333",
-    "timestamp": "2026-04-12T03:12:58.076Z",
+    "timestamp": "2026-07-19T06:15:24.242Z",
     "source": "profile:0001858007",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e3d330603d5a1a841c769563c7c3d3bcaa6efe14d498964a995e4e81fb1af3fa",
+    "verify": "https://origin.rootz.global/api/verify/de01f6ab24bd6aea2762a2b4e2b7621ae99f2c8e711bff7f277683029301e8bc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.076Z",
+    "exported_at": "2026-07-19T06:15:24.242Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

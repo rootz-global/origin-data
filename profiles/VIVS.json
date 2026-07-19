@@ -3,20 +3,68 @@
   "ticker": "VIVS",
   "name": "VivoSim Labs, INC.",
   "cik": "0001497253",
-  "summary": "PART I Item 1. Bu siness. Overview VivoSim Labs, Inc., formerly known as Organovo Holdings, Inc. (\"VivoSim,\" we, us, our, the Company and our Company), is a pharmaceutical and biotechnology services company that is focused on providing testing of drugs and drug candidates in three-dimensional (3D) human tissue models of liver and intestine. We offer partners liver and intestinal toxicology insights using our new approach methodologies (\"NAM\") models. We anticipate accelerated adoption of human t...",
+  "summary": "VivoSim Labs, Inc. (formerly Organovo) is a pharmaceutical and biotechnology services company providing drug testing in 3D human tissue models of liver and intestine. The company offers liver toxicology predictive screening (NAMkind Human Liver Tissue) and intestinal side effect profiling services to pharmaceutical and biotech clients. Its platform demonstrated 87.5% sensitivity and 100% specificity for liver toxicity prediction. The company sold its FXR314 drug program to Eli Lilly in March 2025 for up to $60 million.",
+  "products": [
+    {
+      "name": "NAMkind Human Liver Tissue",
+      "type": "platform",
+      "description": "3D human liver tissue model for predictive liver toxicology screening with 87.5% sensitivity and 100% specificity."
+    },
+    {
+      "name": "Intestinal Toxicology Model",
+      "type": "platform",
+      "description": "3D human intestinal tissue model for predicting and studying intestinal side effect profiles of drug candidates."
+    },
+    {
+      "name": "NovoGen Bioprinter",
+      "type": "hardware",
+      "description": "Proprietary bioprinter for creating multicellular 3D engineered tissues with complex architecture."
+    },
+    {
+      "name": "Liver Toxicology Predictive Screening Service",
+      "type": "service",
+      "description": "Commercial service offering liver toxicity risk assessment for pharmaceutical and biotech drug candidates."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "University of Missouri-Columbia",
+      "partnership_type": "licensing",
+      "description": "Exclusive worldwide license to foundational 3D bioprinting intellectual property including 5 issued U.S. patents.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Medical University of South Carolina",
+      "partnership_type": "licensing",
+      "description": "Exclusive worldwide license to intellectual property related to cellular aggregates and engineered tissues.",
+      "start_date": null
+    },
+    {
+      "partner_name": "BICO Group AB (Cellink AB)",
+      "partnership_type": "licensing",
+      "description": "Non-exclusive license granted to BICO Group AB for foundational 3D bioprinting patent portfolio, announced February 2022.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eli Lilly and Company",
+      "partnership_type": "strategic",
+      "description": "Sale of FXR program and related assets for up to $60 million including upfront payment and milestone payments.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/VIVS/profile",
   "origin": {
-    "leaf": "c1d174b7db549a0871064cd1a68149f30e2671c9b6f26fd499614b05750e3c7d",
+    "leaf": "b899d89d8af9f60c42d04557edf593fb5b50140a2d2e98f1d86473b6b6234f19",
     "parent": "ce2acbb1f25d49bb00b209441ecf4db9eb4c35bb3f3a6fc16caf40c639b8bbdc",
-    "timestamp": "2026-04-12T03:12:58.897Z",
+    "timestamp": "2026-07-19T06:15:26.784Z",
     "source": "profile:0001497253",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c1d174b7db549a0871064cd1a68149f30e2671c9b6f26fd499614b05750e3c7d",
+    "verify": "https://origin.rootz.global/api/verify/b899d89d8af9f60c42d04557edf593fb5b50140a2d2e98f1d86473b6b6234f19",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.897Z",
+    "exported_at": "2026-07-19T06:15:26.784Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,20 +3,32 @@
   "ticker": "KMTS",
   "name": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
   "cik": "0001877184",
-  "summary": "3 Item 1A. Risk Factors 36 Item 1B. Unresolved Staff Comments 91 Item 1C. Cybersecurity 91 Item 2. Properties 92 Item 3. Legal Proceedings 93 Item 4. Mine Safety Disclosures 93 PART II Item 5. Market for Registrants Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 94 Item 6. [Reserved] 94 Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations 95 Item 7A. Quantitative and Qualitative Disclosures About Market Risk 107 Item 8...",
+  "summary": "Kestra Medical Technologies, Ltd. is a medical device company focused on cardiac care. Its primary product is the ASSURE Wearable Cardioverter Defibrillator (WCD), which is commercialized as part of its Cardiac Recovery System platform. Prior to its March 2025 IPO, the business was conducted through West Affum Intermediate Holdings Corp. The company focuses on expanding commercialization of the ASSURE WCD and associated products and services.",
+  "products": [
+    {
+      "name": "ASSURE WCD",
+      "type": "hardware",
+      "description": "Wearable Cardioverter Defibrillator commercialized as part of the Cardiac Recovery System platform for cardiac care patients."
+    },
+    {
+      "name": "Cardiac Recovery System",
+      "type": "platform",
+      "description": "A platform encompassing the ASSURE WCD and associated products and services for cardiac recovery."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/KMTS/profile",
   "origin": {
-    "leaf": "ea7f847130ca4634f151e71851ea4f8cfbce9dfb901645204c911d74cb0ed159",
+    "leaf": "833e4816b005dd0db51016dc3c4a789d2383fc67cd536ab39e8001765d02f1f6",
     "parent": "1acf0bd374f93ccfff721f44c954179f1abe2bb97403a09dc503786d78809a7b",
-    "timestamp": "2026-04-12T03:12:55.929Z",
+    "timestamp": "2026-07-19T06:15:17.922Z",
     "source": "profile:0001877184",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ea7f847130ca4634f151e71851ea4f8cfbce9dfb901645204c911d74cb0ed159",
+    "verify": "https://origin.rootz.global/api/verify/833e4816b005dd0db51016dc3c4a789d2383fc67cd536ab39e8001765d02f1f6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.929Z",
+    "exported_at": "2026-07-19T06:15:17.923Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

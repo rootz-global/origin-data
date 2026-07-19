@@ -3,20 +3,55 @@
   "ticker": "WAST",
   "name": "WASTE ENERGY CORP.",
   "cik": "0001515139",
-  "summary": "PART I Forward-Looking Statements This annual report contains forward-looking statements. Forward-looking statements are projections of events, revenues, income, future economic performance or managements plans and objectives for future operations. In some cases, forward-looking statements can be identified by the use of terminology such as may, should, expect, plan, anticipate, believe, estimate, predict, potential or continues or the negative of these terms or other comparable terminology. Exa...",
+  "summary": "Waste Energy Corp. is an early-stage clean-energy company focused on converting non-recyclable waste tires and plastics into usable fuel and reusable commodities via a thermal, oxygen-restricted process. Primary outputs include Tire-Derived Oil (TDO), Recovered Carbon Black (rCB), Recovered Steel, and Synthetic Gas (Syngas). The company is also developing a patent-pending AI-based platform for emissions monitoring, feedstock analysis, PFAS identification, and automated carbon credit creation, with its first planned commercial facility in Midland, Texas.",
+  "products": [
+    {
+      "name": "Tire-Derived Oil (TDO)",
+      "type": "hardware",
+      "description": "Liquid fuel product from waste tire processing, sold for industrial use or refined into diesel-like fuel fractions."
+    },
+    {
+      "name": "Recovered Carbon Black (rCB)",
+      "type": "hardware",
+      "description": "Reusable carbon material from waste tires, suitable for rubber, plastics, pigments, and coatings manufacturing."
+    },
+    {
+      "name": "Recovered Steel",
+      "type": "hardware",
+      "description": "Steel recovered from waste tires, sold into scrap and recycling markets."
+    },
+    {
+      "name": "Synthetic Gas (Syngas)",
+      "type": "hardware",
+      "description": "Gaseous fuel generated during processing, reused internally to help power the waste conversion system."
+    },
+    {
+      "name": "AI-Based Emissions Monitoring and Carbon Credit Platform",
+      "type": "platform",
+      "description": "Patent-pending platform for emissions monitoring, feedstock analysis, PFAS identification, and automated carbon credit creation and tracking."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Midland County, Texas",
+      "partnership_type": "strategic",
+      "description": "Registered vendor relationship supporting early feedstock development efforts for the Midland, Texas facility.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/WAST/profile",
   "origin": {
-    "leaf": "d3f73d23b56b1fee06b364dfb603fe0fdffd71364ec4df89966640a0830f95d8",
+    "leaf": "d91d23d1412e517d1c185df6dd693a7952b46b9842865a2b8eed26c2dbf304a8",
     "parent": "1ee504c1c19c6e52ffdce03b200cf275717b1ba7da6412a7654de5faab88cd52",
-    "timestamp": "2026-04-12T03:12:58.843Z",
+    "timestamp": "2026-07-19T06:15:26.676Z",
     "source": "profile:0001515139",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d3f73d23b56b1fee06b364dfb603fe0fdffd71364ec4df89966640a0830f95d8",
+    "verify": "https://origin.rootz.global/api/verify/d91d23d1412e517d1c185df6dd693a7952b46b9842865a2b8eed26c2dbf304a8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.843Z",
+    "exported_at": "2026-07-19T06:15:26.676Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
