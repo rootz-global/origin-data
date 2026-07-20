@@ -260,17 +260,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BRX/transcripts",
   "origin": {
-    "leaf": "008b825fc220ffc258d90d4c25aa7d53864ef8f5ff6eeafc94800faafab202ca",
+    "leaf": "a4c4dbd3e9e00852217f7bc5300315be264e0cd1853d35eca9fb3e1d30a447ae",
     "parent": "54f0263731f424fb6aeda7dae657db9d02ccd0dbcba70a3e1221462206b2fad39a99e81d4bcd0e2108340835ff161103",
-    "timestamp": "2026-07-19T06:15:30.323Z",
+    "timestamp": "2026-07-20T06:15:39.090Z",
     "source": "transcript:BRX_BRX-4Q25-Supplemental-Disclosure.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/008b825fc220ffc258d90d4c25aa7d53864ef8f5ff6eeafc94800faafab202ca",
+    "verify": "https://origin.rootz.global/api/verify/a4c4dbd3e9e00852217f7bc5300315be264e0cd1853d35eca9fb3e1d30a447ae",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-19T06:15:30.323Z",
+    "exported_at": "2026-07-20T06:15:39.090Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

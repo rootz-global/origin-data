@@ -213,17 +213,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CARR/transcripts",
   "origin": {
-    "leaf": "6431ff7fba7b861ca96856955c1e5e58ef34d03855ba4eff62cba9eec1faa5eb",
+    "leaf": "b817cdc8c7e1c706245c71ce662e5c58522b678b2eaa6bd60a9c0207f200fb39",
     "parent": "0f4df6143ca6f2eaea2d1a9cc30f9b06d72c1532063431c007b00e9650527bf2108f87021306c8501d96d0f89a722f56",
-    "timestamp": "2026-07-19T06:15:30.401Z",
+    "timestamp": "2026-07-20T06:15:39.160Z",
     "source": "transcript:CARR_Q42025-Earnings-Press-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6431ff7fba7b861ca96856955c1e5e58ef34d03855ba4eff62cba9eec1faa5eb",
+    "verify": "https://origin.rootz.global/api/verify/b817cdc8c7e1c706245c71ce662e5c58522b678b2eaa6bd60a9c0207f200fb39",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-19T06:15:30.401Z",
+    "exported_at": "2026-07-20T06:15:39.161Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
