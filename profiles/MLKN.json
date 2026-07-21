@@ -3,20 +3,107 @@
   "ticker": "MLKN",
   "name": "MILLERKNOLL, INC.",
   "cik": "0000066382",
-  "summary": "PART I Overview MillerKnoll is a collective of dynamic brands that comes together to design the world we live in. From the spaces we make that help us live and work better, to how we manufacture our products, to the ways we solve challenges facing our customers and global community, design is our tool for creating positive impact. Our optimism leads us as we redefine modern for the 21st century, shaping a future thats more sustainable, caring, and beautiful for all people and our planet. The Com...",
+  "summary": "MillerKnoll, Inc. researches, designs, manufactures, and distributes interior furnishings including seating, furniture systems, freestanding furniture, storage, casegoods, textiles, leather, felt, acoustic products, and home furnishings for office, residential, healthcare, educational, and institutional environments worldwide. Its portfolio of brands includes Herman Miller, Knoll, Design Within Reach, HAY, Muuto, Maharam, Holly Hunt, Geiger, NaughtOne, and others, sold through dealers, retail stores, eCommerce, and direct sales channels.",
+  "products": [
+    {
+      "name": "Aeron Chair",
+      "type": "hardware",
+      "description": "Ergonomic seating product, one of the company's most recognized and trademarked designs."
+    },
+    {
+      "name": "Embody Chair",
+      "type": "hardware",
+      "description": "Award-winning ergonomic office seating product sold under the Herman Miller brand."
+    },
+    {
+      "name": "Eames Lounge Chair and Ottoman",
+      "type": "hardware",
+      "description": "Iconic residential and commercial lounge seating with protected trade dress rights."
+    },
+    {
+      "name": "Barcelona Lounge Chair",
+      "type": "hardware",
+      "description": "Iconic lounge chair with registered trademark and trade dress protection."
+    },
+    {
+      "name": "Womb Chair",
+      "type": "hardware",
+      "description": "Trademarked residential and commercial lounge seating product."
+    },
+    {
+      "name": "Furniture Systems",
+      "type": "hardware",
+      "description": "Modular office furniture systems for institutional, office, and related environments."
+    },
+    {
+      "name": "KnollTextiles",
+      "type": "hardware",
+      "description": "Textile products sold under the KnollTextiles brand for commercial and residential use."
+    },
+    {
+      "name": "Maharam Textiles",
+      "type": "hardware",
+      "description": "Textile and fabric products marketed under the Maharam brand."
+    },
+    {
+      "name": "Spinneybeck / Edelman Leather",
+      "type": "hardware",
+      "description": "Leather products sold under the Spinneybeck and Edelman brand names."
+    },
+    {
+      "name": "FilzFelt",
+      "type": "hardware",
+      "description": "Felt-based acoustic and design products sold under the FilzFelt brand."
+    },
+    {
+      "name": "Colebrook Bosson Saunders Products",
+      "type": "hardware",
+      "description": "Monitor arms and ergonomic accessories sold under the Colebrook Bosson Saunders brand."
+    },
+    {
+      "name": "eCommerce Platforms",
+      "type": "platform",
+      "description": "Online sales channels for direct-to-consumer sales of MillerKnoll brand products."
+    },
+    {
+      "name": "Interior Design and Product Specification Software",
+      "type": "software",
+      "description": "Proprietary tools supporting customer-centered design and product specification processes."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Independent contract furniture dealers",
+      "partnership_type": "strategic",
+      "description": "Approximately 53.6% of sales made through independent dealers who concentrate on MillerKnoll products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Independent designers/royalty arrangements",
+      "partnership_type": "licensing",
+      "description": "Royalties paid to independent product designers as their designed products are sold.",
+      "start_date": null
+    },
+    {
+      "partner_name": "General Services Administration (GSA)",
+      "partnership_type": "strategic",
+      "description": "Company sells to U.S. Government through GSA Multiple Award Schedule Contracts and competitive bids.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/MLKN/profile",
   "origin": {
-    "leaf": "b6492be5944b3700c26a5889c734fac8c3d468b6d052c4804b9514e9571c4b52",
+    "leaf": "d0e91d74c9c50d73b5de6df3ec8dee2a2fe89ef0199d24819fe26ed7886909ca",
     "parent": "7cd897f535e54fe1728ef72357d34d7ee6e57efc2cf54e40f429cf627b1d31e9",
-    "timestamp": "2026-04-12T03:12:56.009Z",
+    "timestamp": "2026-07-21T06:15:18.258Z",
     "source": "profile:0000066382",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b6492be5944b3700c26a5889c734fac8c3d468b6d052c4804b9514e9571c4b52",
+    "verify": "https://origin.rootz.global/api/verify/d0e91d74c9c50d73b5de6df3ec8dee2a2fe89ef0199d24819fe26ed7886909ca",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.009Z",
+    "exported_at": "2026-07-21T06:15:18.258Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "ticker": "FDX",
   "name": "FEDEX CORP",
   "cik": "0001048911",
-  "summary": "FedEx Corporation is a Delaware-incorporated holding company providing transportation, e-commerce, and business services worldwide. Its portfolio includes Federal Express (integrated air-ground express network), FedEx Freight (LTL freight), FedEx Logistics (customs brokerage, freight forwarding, supply chain), FedEx Office (document and business services), and FedEx Dataworks (digital solutions). FedEx operates a global network and pursues efficiency through its DRIVE program, Network 2.0, and the one FedEx consolidation initiative.",
+  "summary": "FedEx Corp is a global transportation, e-commerce, and business services company. It operates through Federal Express and legacy FedEx Ground networks, which are being integrated under a transformation initiative called Network 2.0. Services include pickup-and-delivery, linehaul operations, and intermodal support. The company is also adopting AI and machine learning technologies to optimize its operations and cost structure.",
   "products": [
     {
       "name": "Federal Express",
@@ -54,6 +54,40 @@
       "name": "Tricolor",
       "type": "service",
       "description": "Redesign of the Federal Express international air network to improve efficiency and asset utilization."
+    },
+    {
+      "name": "Federal Express Network",
+      "type": "service",
+      "description": "Express shipping and pickup-and-delivery operations being integrated with legacy FedEx Ground network."
+    },
+    {
+      "name": "FedEx Ground Network",
+      "type": "service",
+      "description": "Ground-based pickup-and-delivery and linehaul operations historically operated separately from Federal Express."
+    },
+    {
+      "name": "FedEx Enterprise Automation Platforms",
+      "type": "platform",
+      "description": "Enterprise-wide automation and IT infrastructure consolidating operating company functionality."
+    },
+    {
+      "name": "Network 2.0",
+      "type": "platform",
+      "description": "Transformation initiative to integrate Federal Express and FedEx Ground physical networks and operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party service providers (linehaul and pickup-and-delivery)",
+      "partnership_type": "strategic",
+      "description": "Service providers used in linehaul and pickup-and-delivery operations under contractor arrangements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Railroads",
+      "partnership_type": "strategic",
+      "description": "Intermodal support through access to railroad networks for freight transportation.",
+      "start_date": null
     }
   ],
   "people": [
@@ -67,17 +101,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/FDX/profile",
   "origin": {
-    "leaf": "8dfb550d7b5fb9b9b38819ede2ab78c69e42009c42bfa8ebfda6cd260db14b13",
+    "leaf": "2e8e17b41e87bab570f18462487448942aa29e3ed794b54226622b2266fa0836",
     "parent": "93e2ffd72dc858115ebe1f904f4c754db884d81e954c6139e6cb39a795e40536",
-    "timestamp": "2026-05-01T06:15:09.612Z",
+    "timestamp": "2026-07-21T06:15:15.067Z",
     "source": "profile:0001048911",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8dfb550d7b5fb9b9b38819ede2ab78c69e42009c42bfa8ebfda6cd260db14b13",
+    "verify": "https://origin.rootz.global/api/verify/2e8e17b41e87bab570f18462487448942aa29e3ed794b54226622b2266fa0836",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-01T06:15:09.612Z",
+    "exported_at": "2026-07-21T06:15:15.068Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
