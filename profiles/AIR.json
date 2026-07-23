@@ -3,20 +3,108 @@
   "ticker": "AIR",
   "name": "AAR CORP",
   "cik": "0000001750",
-  "summary": "PART I General AAR CORP. and its subsidiaries are referred to herein collectively as AAR, Company, we, us, and our unless the context indicates otherwise. AAR was incorporated in 1955 and we are a leading independent provider of solutions to the global aviation aftermarket. We offer a broad line of products and services to commercial and government aerospace customers. We operate globally in over 20 countries through four business segments: Parts Supply, Repair & Engineering, Integrated Solution...",
+  "summary": "AAR CORP is a leading independent provider of aviation aftermarket solutions, incorporated in 1955, operating in over 20 countries. The company offers new parts distribution, used serviceable material (USM) sales, airframe and component MRO, aviation software platforms (Trax, Aerostrat, Airvoyant, Airinmar), government fleet management, mobility systems engineering, and legacy commercial component pool programs to commercial airlines and government/defense customers globally.",
+  "products": [
+    {
+      "name": "Parts Distribution",
+      "type": "service",
+      "description": "Aftermarket distribution of new OEM-supplied replacement parts and USM for narrow-body, wide-body, and regional aircraft."
+    },
+    {
+      "name": "Airframe MRO",
+      "type": "service",
+      "description": "Major airframe inspection, maintenance, repair, overhaul, painting, modifications, avionics, and engineering services for commercial and military aircraft."
+    },
+    {
+      "name": "Component MRO",
+      "type": "service",
+      "description": "Repair and overhaul of structural components, engine and airframe accessories, and interior refurbishment."
+    },
+    {
+      "name": "Trax",
+      "type": "software",
+      "description": "Cloud-based system of record for aircraft maintenance supporting MRO workflows including engineering, planning, procurement, and inventory management."
+    },
+    {
+      "name": "Aerostrat",
+      "type": "software",
+      "description": "Advanced long-range heavy maintenance planning platform automating complex scheduling and minimizing aircraft out-of-service time."
+    },
+    {
+      "name": "Airvoyant",
+      "type": "platform",
+      "description": "AI-powered aviation procurement platform automating end-to-end procurement workflow from requisition to invoice using data science and agentic AI."
+    },
+    {
+      "name": "Airinmar",
+      "type": "software",
+      "description": "Warranty claim management software supporting airline customers' maintenance activities."
+    },
+    {
+      "name": "PMA Parts",
+      "type": "hardware",
+      "description": "FAA-approved proprietary parts for aftermarket aircraft component applications designed as non-OEM cost-efficient alternatives."
+    },
+    {
+      "name": "Mobility Systems",
+      "type": "service",
+      "description": "Engineering, design, integration, manufacture, and repair of pallets, shelters, and containers for government customers."
+    },
+    {
+      "name": "PAARTS Store",
+      "type": "platform",
+      "description": "Online platform facilitating electronic fulfillment of aircraft parts orders for customers."
+    },
+    {
+      "name": "Government Fleet Management",
+      "type": "service",
+      "description": "Fleet management and operations of customer-owned aircraft and performance-based supply chain logistics for U.S. and foreign government customers."
+    },
+    {
+      "name": "Legacy Commercial Programs",
+      "type": "service",
+      "description": "Asset-heavy flight hour-based component pool and repair programs for commercial airlines and distribution of consumables; being wound down."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "U.S. Department of War (DoW)",
+      "partnership_type": "strategic",
+      "description": "Customized performance-based supply chain logistics programs in support of government operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "U.S. Department of State (DoS)",
+      "partnership_type": "strategic",
+      "description": "Customized performance-based supply chain logistics programs in support of government operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "OEM suppliers (20+ leading OEMs)",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor for more than 30 product lines covering over 300 Federal Supply Class codes from 20+ OEMs.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Asia joint venture partner",
+      "partnership_type": "strategic",
+      "description": "Joint venture supporting distribution of OEM parts to customers in Asia.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/AIR/profile",
   "origin": {
-    "leaf": "46c053892031496e11fd23cd482a8e7c284b3e208bad715b5740c576c0a1f338",
+    "leaf": "130518442381e51c7597a2dd95ab95052f6b284a9132aa9a4d1364e2a5978e69",
     "parent": "fb885c3208ee30ce6ff275b955e9dc9abd56b0ebdc5d23f9be35f5ca0212f62c",
-    "timestamp": "2026-04-12T03:12:55.327Z",
+    "timestamp": "2026-07-23T06:15:19.622Z",
     "source": "profile:0000001750",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/46c053892031496e11fd23cd482a8e7c284b3e208bad715b5740c576c0a1f338",
+    "verify": "https://origin.rootz.global/api/verify/130518442381e51c7597a2dd95ab95052f6b284a9132aa9a4d1364e2a5978e69",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.327Z",
+    "exported_at": "2026-07-23T06:15:19.622Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

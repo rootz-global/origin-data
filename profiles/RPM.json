@@ -3,20 +3,122 @@
   "ticker": "RPM",
   "name": "RPM INTERNATIONAL INC/DE/",
   "cik": "0000110621",
-  "summary": "PART I . THE COMPANY RPM International Inc., a Delaware corporation, succeeded to the reporting obligations of RPM, Inc., an Ohio corporation, following a 2002 reincorporation transaction. RPM, Inc. was originally incorporated in 1947 under the name Republic Powdered Metals, Inc. and changed its name to RPM, Inc. in 1971. As used herein, the terms RPM, the Company, we, our and us refer to RPM International Inc. and all our consolidated subsidiaries, unless the context indicates otherwise. Our pr...",
+  "summary": "RPM International Inc. manufactures, markets, and sells specialty chemical products including high-quality specialty paints, protective coatings, roofing systems, sealants, adhesives, and infrastructure repair products. Operating through three segments—CPG, PCG, and Consumer—RPM serves construction, industrial, and consumer markets under brands such as Rust-Oleum, Tremco, Carboline, DAP, Dryvit, Stonhard, and Euclid. Products are sold in approximately 167 countries, with manufacturing in roughly 120 locations worldwide. Fiscal year 2026 net sales totaled $7.9 billion.",
+  "products": [
+    {
+      "name": "Rust-Oleum",
+      "type": "hardware",
+      "description": "Rust-preventative, decorative, and special purpose paints and coatings for DIY and professional markets."
+    },
+    {
+      "name": "Tremco",
+      "type": "hardware",
+      "description": "Roofing systems, sealants, air barriers, waterproofing, and weatherproofing solutions for construction applications."
+    },
+    {
+      "name": "Carboline",
+      "type": "hardware",
+      "description": "Heavy-duty corrosion-control coatings, containment linings, fireproofing, and insulation products for industrial infrastructure."
+    },
+    {
+      "name": "Dryvit",
+      "type": "hardware",
+      "description": "Exterior insulating and finishing systems (EIFS), MCM/ACM wall panels, and architectural coatings for building exteriors."
+    },
+    {
+      "name": "Stonhard",
+      "type": "service",
+      "description": "High-performance polymer flooring products and turnkey installation services for industrial and commercial facilities."
+    },
+    {
+      "name": "Euclid/EUCO",
+      "type": "hardware",
+      "description": "Concrete admixtures, repair products, structural grouts, epoxy adhesives, and restoration materials for construction."
+    },
+    {
+      "name": "DAP",
+      "type": "hardware",
+      "description": "Caulks, sealants, and adhesives for consumer and construction markets."
+    },
+    {
+      "name": "Day-Glo",
+      "type": "hardware",
+      "description": "Specialty colorants and fluorescent pigments for consumer and industrial applications."
+    },
+    {
+      "name": "Fibergrate",
+      "type": "hardware",
+      "description": "FRP composite grating and structures for industrial platforms, staircases, and rooftop safety."
+    },
+    {
+      "name": "Nudura",
+      "type": "hardware",
+      "description": "Insulated concrete form (ICF) and industrial concrete panel wall systems and engineered buck framing systems."
+    },
+    {
+      "name": "illbruck",
+      "type": "hardware",
+      "description": "Sealants, tapes, foams, and membranes for sealing and insulating joints in construction assemblies."
+    },
+    {
+      "name": "Flowcrete",
+      "type": "hardware",
+      "description": "High-performance resin flooring systems, polyurethane and MMA waterproof coatings for industrial and commercial applications."
+    },
+    {
+      "name": "Dri-Eaz",
+      "type": "hardware",
+      "description": "Fire and water damage restoration products and professional carpet cleaning equipment."
+    },
+    {
+      "name": "Mantrose-Haeuser",
+      "type": "hardware",
+      "description": "Shellac-based specialty coatings, edible glazes, and food industry coatings for industrial and pharmaceutical uses."
+    },
+    {
+      "name": "Kalzip",
+      "type": "hardware",
+      "description": "Aluminum flat, pitched, and composite roof and facade systems for building construction."
+    },
+    {
+      "name": "Mohawk",
+      "type": "hardware",
+      "description": "Wood coatings and touch-up products for furniture and interior wood applications."
+    },
+    {
+      "name": "Dymonic/ExoAir/Spectrem",
+      "type": "hardware",
+      "description": "Sealants and air barriers for glazing assemblies and construction joints under Tremco brand family."
+    },
+    {
+      "name": "Prime Resins",
+      "type": "hardware",
+      "description": "Specialty construction products for bridge decks, trenchless pipe rehabilitation, and concrete repair."
+    },
+    {
+      "name": "TCI",
+      "type": "hardware",
+      "description": "Powder coatings for exterior and interior applications in industrial markets."
+    },
+    {
+      "name": "ValvTect",
+      "type": "hardware",
+      "description": "Fuel additives marketed for specialized industrial applications."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/RPM/profile",
   "origin": {
-    "leaf": "e2b6c575aab3e5da6590e68f4c10112866202aacf71491aa220b700123ccaa7f",
+    "leaf": "8ba5735f79db64ae476450d13c2fe049bbed6705d3c7b7ba25e85cf39aa38c29",
     "parent": "66449eafffb25bac73a6160d241157fe96af12d34909c76a578cf696e1bb7f14",
-    "timestamp": "2026-04-12T03:12:54.989Z",
+    "timestamp": "2026-07-23T06:15:17.687Z",
     "source": "profile:0000110621",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e2b6c575aab3e5da6590e68f4c10112866202aacf71491aa220b700123ccaa7f",
+    "verify": "https://origin.rootz.global/api/verify/8ba5735f79db64ae476450d13c2fe049bbed6705d3c7b7ba25e85cf39aa38c29",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.989Z",
+    "exported_at": "2026-07-23T06:15:17.687Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

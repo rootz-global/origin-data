@@ -12,11 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "Star Gold Corp. is an exploration stage mineral company focused on acquiring and exploring precious metal deposit properties, primarily gold and silver, in the western United States. The Company's primary asset is the Longstreet Property in Nevada, comprising 142 mineral claims covering approximately 2,500 acres. It has no producing mines and conducts operations through independent contractors.",
+  "summary": "Star Gold Corp. is an exploration stage mineral company focused on acquiring and exploring precious metal properties, primarily gold and silver, in the western United States. The Company holds the Longstreet Property in Nevada, comprising 142 mineral claims covering approximately 2,500 acres. It conducts geological fieldwork, sampling, mapping, and drilling to identify economic mineralization. The Company has no producing mines and operates through independent contractors.",
   "tags": [
     "precious-metals-exploration",
-    "mineral-property-acquisition",
-    "general-mining-law-of-1872"
+    "mining-and-mineral-acquisition",
+    "general-mining-law-of-1872",
+    "bureau-of-land-management-claim-recording-regulations",
+    "nevada-department-of-environmental-protection-reclamation-permits"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -29,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SRGZ",
   "origin": {
-    "leaf": "0732df2d5e917ae588282abab541467d1d4ad4ee60ff5719347f26d9ae876786",
-    "parent": "b17c34a71965114dd23b8698607ea8f409c1e92567d0ffb72c4debc8a0b036ac",
-    "timestamp": "2026-04-12T03:12:52.775Z",
-    "source": "0001437749-25-028701",
+    "leaf": "b20d20e1365cf3bb022bd92160a61de3987d8b3f7ad69120e4f353b2cf6d3898",
+    "parent": "421a7921bf6cac6a47f4eac7b028e4d0b266fa509539847b8d2db93a917f81ec",
+    "timestamp": "2026-07-23T06:15:09.830Z",
+    "source": "0001437749-25-028701, 0001437749-26-024054",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0732df2d5e917ae588282abab541467d1d4ad4ee60ff5719347f26d9ae876786",
+    "verify": "https://origin.rootz.global/api/verify/b20d20e1365cf3bb022bd92160a61de3987d8b3f7ad69120e4f353b2cf6d3898",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.775Z",
+    "exported_at": "2026-07-23T06:15:09.830Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

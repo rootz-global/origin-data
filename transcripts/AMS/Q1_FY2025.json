@@ -101,17 +101,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AMS/transcripts",
   "origin": {
-    "leaf": "7117b0d2b4d082b8a8f5f2c5339d272dd8c625ae6b48d5a1dadb9f0d15be6e53",
+    "leaf": "25f442afb178dc7374a9dbd699df5539cd05f1f6edeb20978eecba5143e3577b",
     "parent": "92a282340b702ba0af35bf413f7eebc71dfe6cbdc7ad894dc1e1ea8304e8fe201bbb8514b4e4ff202c76e08dc1fbca75",
-    "timestamp": "2026-07-22T06:15:30.966Z",
+    "timestamp": "2026-07-23T06:15:32.000Z",
     "source": "transcript:AMS_earnings-call-presentation-ams-osram-q1-2025.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7117b0d2b4d082b8a8f5f2c5339d272dd8c625ae6b48d5a1dadb9f0d15be6e53",
+    "verify": "https://origin.rootz.global/api/verify/25f442afb178dc7374a9dbd699df5539cd05f1f6edeb20978eecba5143e3577b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-22T06:15:30.966Z",
+    "exported_at": "2026-07-23T06:15:32.000Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

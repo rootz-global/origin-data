@@ -3,20 +3,52 @@
   "ticker": "ALZN",
   "name": "Alzamend Neuro, Inc.",
   "cik": "0001677077",
-  "summary": "PART I In this Annual Report, unless the context requires otherwise, references to the Company, Alzamend, we, our company and us refer to Alzamend Neuro, Inc., a Delaware corporation and its subsidiary. Company Overview We are a clinical-stage biopharmaceutical company focused on developing novel products for the treatment of Alzheimers disease (Alzheimers), bipolar disorder (BD), major depressive disorder (MDD) and post-traumatic stress disorder (PTSD). With our two product candidates, we aim t...",
+  "summary": "Alzamend Neuro, Inc. is a clinical-stage biopharmaceutical company focused on developing novel treatments for Alzheimer's disease, bipolar disorder, major depressive disorder, and post-traumatic stress disorder. Its two product candidates are AL001, an ionic cocrystal of lithium licensed from the University of South Florida Research Foundation, and ALZN002, a mutant peptide sensitized cell-based therapeutic vaccine targeting Alzheimer's. Both candidates are in clinical development, with AL001 as the lead product pursuing multiple Phase II trials.",
+  "products": [
+    {
+      "name": "AL001",
+      "type": "platform",
+      "description": "Ionic cocrystal of lithium delivering lithium, salicylate, and proline for treatment of Alzheimer's, BD, MDD, and PTSD; in Phase II clinical trials."
+    },
+    {
+      "name": "ALZN002",
+      "type": "platform",
+      "description": "Mutant peptide sensitized cell-based therapeutic vaccine seeking to restore immunological response against Alzheimer's disease; in Phase I/IIA clinical trial."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "University of South Florida Research Foundation, Inc.",
+      "partnership_type": "licensing",
+      "description": "Three royalty-bearing exclusive worldwide licenses for AL001 technology and one for ALZN002 mutant peptide vaccine technology.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Massachusetts General Hospital",
+      "partnership_type": "development",
+      "description": "Partnership to conduct five Phase II imaging clinical trials assessing lithium brain penetration across Alzheimer's, BD, MDD, PTSD, and healthy subjects.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Harvard Medical School",
+      "partnership_type": "development",
+      "description": "Collaborating with MGH on five Phase II imaging clinical trials for AL001 across multiple indications.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/ALZN/profile",
   "origin": {
-    "leaf": "82495af22c75cd78624129f8e85e3d01c94aec614e40041fe8b808fe47f14394",
+    "leaf": "52fe4ca1cdc2f233338f8cc32128eb0f700391f14ea0c33df60d107cfb525c01",
     "parent": "2752c15b753495ef4f72e0609f07af0735d08e94fcdeb7cdcc196608361ff67e",
-    "timestamp": "2026-04-12T03:12:58.865Z",
+    "timestamp": "2026-07-23T06:15:28.203Z",
     "source": "profile:0001677077",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/82495af22c75cd78624129f8e85e3d01c94aec614e40041fe8b808fe47f14394",
+    "verify": "https://origin.rootz.global/api/verify/52fe4ca1cdc2f233338f8cc32128eb0f700391f14ea0c33df60d107cfb525c01",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.865Z",
+    "exported_at": "2026-07-23T06:15:28.203Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
