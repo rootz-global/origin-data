@@ -3,20 +3,67 @@
   "ticker": "FLYE",
   "name": "Fly-E Group, Inc.",
   "cik": "0001975940",
-  "summary": "Part I Overview Fly-E Group, Inc. (Fly-E Group, and collectively with its subsidiaries, the Company, we or similar terminology), is an electric vehicle (EV) company that is principally engaged in designing, installing and selling smart electric motorcycles (E-motorcycles), electric bikes (E-bikes), electric scooters (E-scooters) and related accessories under the brand Fly E-Bike. At Fly E-Bike, our commitment is to encourage people to incorporate eco-friendly transportation into their active lif...",
+  "summary": "Fly-E Group, Inc. is an electric vehicle company that designs, installs, and sells smart electric motorcycles, e-bikes, e-scooters, and related accessories under the brand Fly E-Bike. Founded in 2018 in New York, the company operates 4 U.S. retail stores, an online store at flyebike.com, and a rental program via the Go Fly app in New York City and Los Angeles, serving food delivery workers and general urban commuters.",
+  "products": [
+    {
+      "name": "E-motorcycles",
+      "type": "hardware",
+      "description": "Smart electric motorcycles sold online and in retail stores; 27 products offered as of July 23, 2026."
+    },
+    {
+      "name": "E-bikes",
+      "type": "hardware",
+      "description": "Electric bikes including food-delivery-specific models with long battery life, stable backseats, and easy battery swap; 37 products offered."
+    },
+    {
+      "name": "E-scooters",
+      "type": "hardware",
+      "description": "Electric scooters sold via retail and online channels; 38 products offered as of July 23, 2026."
+    },
+    {
+      "name": "Go Fly Rental Service",
+      "type": "service",
+      "description": "E-bike rental program available via mobile app and select stores in New York City and Los Angeles."
+    },
+    {
+      "name": "Fly-11 PRO",
+      "type": "hardware",
+      "description": "E-bike model selected as the official model for the NYC DOT $2 million trade-in program for food delivery workers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "NYC Department of Transportation",
+      "partnership_type": "strategic",
+      "description": "Fly-11 PRO chosen as official model for NYC DOT's $2 million trade-in program for food delivery workers.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Peapack-Gladstone Bank",
+      "partnership_type": "strategic",
+      "description": "Provided a $5 million revolving credit facility to the Company under a Loan and Security Agreement signed August 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "The Benchmark Company, LLC",
+      "partnership_type": "strategic",
+      "description": "Served as representative of IPO underwriters; received warrants to purchase 1,294 shares of common stock.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/FLYE/profile",
   "origin": {
-    "leaf": "43ff71c2477ff09639082f5524c47b1f06c99698e78112a936ecc5272609e457",
+    "leaf": "f9babc64081a951963c313920117669fc50a991f7bb448230125781d5c48d8a8",
     "parent": "57521d1680f71d4b36c5925f67413128e0f6a0927ef8b08a4753438bbe21c439",
-    "timestamp": "2026-04-12T03:12:58.919Z",
+    "timestamp": "2026-07-24T06:15:28.593Z",
     "source": "profile:0001975940",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/43ff71c2477ff09639082f5524c47b1f06c99698e78112a936ecc5272609e457",
+    "verify": "https://origin.rootz.global/api/verify/f9babc64081a951963c313920117669fc50a991f7bb448230125781d5c48d8a8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.919Z",
+    "exported_at": "2026-07-24T06:15:28.593Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

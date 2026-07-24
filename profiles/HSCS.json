@@ -3,20 +3,46 @@
   "ticker": "HSCS",
   "name": "HeartSciences Inc.",
   "cik": "0001468492",
-  "summary": "PART I Item 1. B usiness. Company Overview We are a medical technology company focused on applying innovative AI-based technology to an ECG, also known as an EKG, to expand and improve an ECGs clinical usefulness. Our objective is to make an ECG a far more valuable cardiac screening tool by expanding its clinical capability to detect a broader range of heart disease conditions through the development of AI-based ECG algorithms (AI-ECG). We are seeking to provide AI-ECG solutions in any care sett...",
+  "summary": "HeartSciences Inc. is a healthcare IT company focused on advancing electrocardiography through artificial intelligence. Its primary commercial product is MyoVista Insights, a cloud-native, vendor- and device-agnostic ECG management platform classified as an MDDS and exempt from FDA 510(k) requirements. The company also developed the MyoVista wavECG device, a 12-lead ECG system submitted to the FDA for 510(k) clearance in December 2025. Revenue is expected from installation fees, SaaS usage fees, and AI-ECG algorithm marketplace fees.",
+  "products": [
+    {
+      "name": "MyoVista Insights",
+      "type": "platform",
+      "description": "Cloud-native, vendor- and device-agnostic ECG management platform supporting AI-ECG algorithm integration, workflow optimization, and interoperability; classified as MDDS and exempt from FDA 510(k)."
+    },
+    {
+      "name": "MyoVista wavECG",
+      "type": "hardware",
+      "description": "12-lead ECG device with conventional ECG functionality including Glasgow ECG Interpretation Algorithm, designed to host embedded AI-ECG algorithms; under FDA 510(k) review."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Icahn School of Medicine at Mount Sinai",
+      "partnership_type": "licensing",
+      "description": "Multiple license agreements entered in 2023 covering a range of AI-ECG algorithms, including an aortic stenosis algorithm that received FDA Breakthrough Device Designation in 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Epic Systems Corporation",
+      "partnership_type": "strategic",
+      "description": "MyoVista Insights received Epic Toolbox designation for the ECG Management System category in March 2026, supporting integration within Epic-enabled health systems.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/HSCS/profile",
   "origin": {
-    "leaf": "a7475c75b0d283f4a9e06c739e830230642b59007a5f28f8f1c12e5ed1eb3559",
+    "leaf": "6fff872f69c3fb54b5f861ee4391ebbbfed5ff73c3a07f2188f066be29625170",
     "parent": "f4c69cc910a5abfddcdee87c2668f15997130a0a8a5f232fc32b140c36c6050c",
-    "timestamp": "2026-04-12T03:12:58.615Z",
+    "timestamp": "2026-07-24T06:15:27.993Z",
     "source": "profile:0001468492",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a7475c75b0d283f4a9e06c739e830230642b59007a5f28f8f1c12e5ed1eb3559",
+    "verify": "https://origin.rootz.global/api/verify/6fff872f69c3fb54b5f861ee4391ebbbfed5ff73c3a07f2188f066be29625170",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.615Z",
+    "exported_at": "2026-07-24T06:15:27.993Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
