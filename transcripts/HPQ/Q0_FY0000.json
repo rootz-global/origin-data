@@ -161,17 +161,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/HPQ/transcripts",
   "origin": {
-    "leaf": "741fc08720c79147f8c069742265540b257ba2f3500b864accb09a52a92f9054",
+    "leaf": "bc73d9d8d43ca7ff8d866826e652998d64e29742054c00e067a7348d8b618763",
     "parent": "93966eed253d3bf13dba77f26f135bdb23ef1de07ad6905d98134da4be93d46a6ee13317a737ecd491323ab245e16139",
-    "timestamp": "2026-07-24T06:15:33.531Z",
+    "timestamp": "2026-07-25T06:15:32.826Z",
     "source": "transcript:HPQ_Q126-HP-Inc-Earnings-Press-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/741fc08720c79147f8c069742265540b257ba2f3500b864accb09a52a92f9054",
+    "verify": "https://origin.rootz.global/api/verify/bc73d9d8d43ca7ff8d866826e652998d64e29742054c00e067a7348d8b618763",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-24T06:15:33.531Z",
+    "exported_at": "2026-07-25T06:15:32.826Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

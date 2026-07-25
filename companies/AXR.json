@@ -12,17 +12,18 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "AMREP Corporation, organized in 1961 as an Oklahoma corporation, operates through two business segments: land development and homebuilding, primarily in Rio Rancho and Sandoval County, New Mexico. The company sells developed and undeveloped residential lots and commercial/industrial sites, provides landscaping services, and builds single-family detached and attached homes. As of April 30, 2025, it owned approximately 16,600 acres in Sandoval County and employed 49 people.",
+  "summary": "AMREP Corporation, organized in 1961 as an Oklahoma corporation, operates two business segments: land development and homebuilding. The company develops residential lots and commercial/industrial sites primarily in Rio Rancho and Sandoval County, New Mexico. It sells developed and undeveloped land to homebuilders and developers, provides landscaping services, owns mineral rights, and builds single-family detached and attached homes through its internal homebuilding subsidiary.",
   "tags": [
-    "residential-land-development",
-    "commercial-and-industrial-land-development",
+    "residential-real-estate",
+    "commercial-and-industrial-real-estate",
+    "land-development",
     "homebuilding",
     "new-mexico-real-estate-market"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": 49,
+    "employees": 52,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -30,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AXR",
   "origin": {
-    "leaf": "d27a683382ba7d4ff080713a867ea3acb6d93ab51fc07058abd6d70ec406559f",
-    "parent": "b94440901ea56a1c143db7a7cc6091b177f99ec5f23b196eb00e7ca3e53689bb",
-    "timestamp": "2026-04-12T03:12:52.050Z",
-    "source": "0001410578-25-001515",
+    "leaf": "24b769c12e96b58dc3bee49129ed64b5854984e526e7f2be2bb88c2977fc8c6d",
+    "parent": "014db47ceb05be1f8c3b4c84b54fb3843285a378b1ae4305e5c7623fe7c9ffd6",
+    "timestamp": "2026-07-25T06:15:09.090Z",
+    "source": "0001410578-25-001515, 0001104659-26-086659",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d27a683382ba7d4ff080713a867ea3acb6d93ab51fc07058abd6d70ec406559f",
+    "verify": "https://origin.rootz.global/api/verify/24b769c12e96b58dc3bee49129ed64b5854984e526e7f2be2bb88c2977fc8c6d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.050Z",
+    "exported_at": "2026-07-25T06:15:09.090Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

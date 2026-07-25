@@ -3,20 +3,85 @@
   "ticker": "DRI",
   "name": "DARDEN RESTAURANTS INC",
   "cik": "0000940944",
-  "summary": "PART I Introduction Darden Restaurants, Inc. is a full-service restaurant company, and as of May25, 2025, we owned and operated 2,159 restaurants through subsidiaries in the United States and Canada under the Olive Garden , LongHorn Steakhouse , Cheddars Scratch Kitchen , Chuys , Yard House , Ruths Chris Steak House (Ruths Chris), The Capital Grille , Seasons 52 , Eddie Vs Prime Seafood (Eddie Vs), Bahama Breeze , and The Capital Burger trademarks. As of May25, 2025, we also had 154 restaurants ...",
+  "summary": "Darden Restaurants, Inc. is a full-service restaurant company operating 2,202 company-owned restaurants in the United States under eleven brands: Olive Garden, LongHorn Steakhouse, Yard House, Ruth's Chris Steak House, Cheddar's Scratch Kitchen, The Capital Grille, Chuy's, Seasons 52, Eddie V's Prime Seafood, Bahama Breeze, and The Capital Burger. As of May 31, 2026, Darden also had 167 franchised restaurants and four contractually operated locations globally. The company generates revenue primarily from food and beverage sales across casual, polished casual, and fine dining segments.",
+  "products": [
+    {
+      "name": "Olive Garden",
+      "type": "service",
+      "description": "Full-service Italian casual dining restaurant chain, largest in the U.S., average check ~$25.00 per person."
+    },
+    {
+      "name": "LongHorn Steakhouse",
+      "type": "service",
+      "description": "Full-service steakhouse chain primarily in eastern U.S., average check ~$28.50 per person."
+    },
+    {
+      "name": "Yard House",
+      "type": "service",
+      "description": "Full-service restaurant known for 100+ draft beers and American menu, average check ~$37.00 per person."
+    },
+    {
+      "name": "Ruth's Chris Steak House",
+      "type": "service",
+      "description": "Fine dining steakhouse chain with USDA Prime/Choice steaks, average check ~$104.00 per person."
+    },
+    {
+      "name": "Cheddar's Scratch Kitchen",
+      "type": "service",
+      "description": "Casual full-service dining with scratch-cooked American classics, average check ~$19.50 per person."
+    },
+    {
+      "name": "The Capital Grille",
+      "type": "service",
+      "description": "Fine dining steakhouse with dry-aged steaks and 350+ wine selections, average check ~$107.00 per person."
+    },
+    {
+      "name": "Chuy's",
+      "type": "service",
+      "description": "Full-service Mexican and Tex-Mex restaurant brand, average check ~$20.00 per person."
+    },
+    {
+      "name": "Seasons 52",
+      "type": "service",
+      "description": "Casually sophisticated fresh grill and wine bar with seasonally changing menu under 595 calories, average check ~$53.00."
+    },
+    {
+      "name": "Eddie V's Prime Seafood",
+      "type": "service",
+      "description": "Fine dining brand featuring seasonal seafood and prime steaks with live music, average check ~$126.00 per person."
+    },
+    {
+      "name": "Bahama Breeze",
+      "type": "service",
+      "description": "Full-service Caribbean-inspired restaurant brand primarily in eastern U.S., undergoing strategic review and brand conversions."
+    },
+    {
+      "name": "The Capital Burger",
+      "type": "service",
+      "description": "Full-service burger restaurant brand with three company-owned locations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Recipe Unlimited Corporation",
+      "partnership_type": "licensing",
+      "description": "Area development and franchise agreement for Olive Garden restaurants in Canada following sale of eight Canadian locations in July 2025.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/DRI/profile",
   "origin": {
-    "leaf": "89cd747ada07dc575a9a01bfb13a489080da406a758059506e7cbafa861a7ffb",
+    "leaf": "f88c653e419ab6bfcf30bf35dd67d9622be1190fcc6006cf5eac16a4ff7d43b6",
     "parent": "5637a2e53e47631292e18f3f86a2fc3a1eb1bd4f77e2450e29a55c208ec98f5e",
-    "timestamp": "2026-04-12T03:12:54.882Z",
+    "timestamp": "2026-07-25T06:15:17.847Z",
     "source": "profile:0000940944",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/89cd747ada07dc575a9a01bfb13a489080da406a758059506e7cbafa861a7ffb",
+    "verify": "https://origin.rootz.global/api/verify/f88c653e419ab6bfcf30bf35dd67d9622be1190fcc6006cf5eac16a4ff7d43b6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.882Z",
+    "exported_at": "2026-07-25T06:15:17.847Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

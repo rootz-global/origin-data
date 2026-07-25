@@ -3,20 +3,90 @@
   "ticker": "SCHL",
   "name": "SCHOLASTIC CORP",
   "cik": "0000866729",
-  "summary": "Part I Item 1 | Business Overview Scholastic Corporation (the Corporation and together with its subsidiaries, Scholastic or the Company) is the worlds largest publisher and distributor of childrens books, a leading provider of print and digital instructional materials for grades pre-kindergarten (\"pre-K\") to grade 12 and a producer of entertaining literary and educational childrens media. The Company creates quality print, digital and audio books, learning materials and programs, classroom magaz...",
+  "summary": "Scholastic Corporation is the world's largest publisher and distributor of children's books, operating school-based book clubs and book fairs across the United States. The company produces print, digital, and audio books, classroom magazines, and instructional materials for pre-K through grade 12. It also develops and produces children's film and television content through its Entertainment segment, including animated properties via Brown Bag Films and 9 Story Media Group.",
+  "products": [
+    {
+      "name": "Scholastic Book Fairs",
+      "type": "service",
+      "description": "School-based book fair events distributing books and educational materials to children in all 50 U.S. states."
+    },
+    {
+      "name": "Scholastic Book Clubs",
+      "type": "service",
+      "description": "School-based reading clubs for pre-K through grade 8 offering curated books at discounted prices."
+    },
+    {
+      "name": "Scholastic Magazines+",
+      "type": "platform",
+      "description": "Portfolio of 31 classroom magazines for grades pre-K through 12 with print and digital editions."
+    },
+    {
+      "name": "Ready4Reading",
+      "type": "software",
+      "description": "Research-based phonics curriculum offering literacy instruction for early grades."
+    },
+    {
+      "name": "PreK On My Way",
+      "type": "service",
+      "description": "Comprehensive early childhood educational program for pre-K students."
+    },
+    {
+      "name": "Knowledge Library",
+      "type": "service",
+      "description": "Structured literacy solution supporting knowledge building and differentiation for classroom use."
+    },
+    {
+      "name": "Weston Woods Studios",
+      "type": "service",
+      "description": "Creates audiovisual adaptations of classic children's picture books for school and retail markets."
+    },
+    {
+      "name": "Scholastic Audio",
+      "type": "service",
+      "description": "Produces audiobook versions of popular children's titles."
+    },
+    {
+      "name": "Klutz",
+      "type": "service",
+      "description": "Publishes books-plus and novelty activity products for children including craft and LEGO titles."
+    },
+    {
+      "name": "Make Believe Ideas",
+      "type": "service",
+      "description": "Publishes novelty children's books including the Never Touch series."
+    },
+    {
+      "name": "Brown Bag Films",
+      "type": "service",
+      "description": "In-house animation studio producing award-winning children's animated content."
+    },
+    {
+      "name": "Scholastic Family and Community Engagement (FACE)",
+      "type": "service",
+      "description": "Program engaging families and communities to support children's reading and literacy development."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "9 Story Media Group Inc.",
+      "partnership_type": "acquisition",
+      "description": "Acquired June 20, 2024; operates animation studios in Canada, Ireland, and Indonesia for kids and family content.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/SCHL/profile",
   "origin": {
-    "leaf": "c8996d48a57f38067007c5751d1b90aeacdf53683a2d61be2d4dc4fcdaea20c9",
+    "leaf": "4ae685c3afdd5ef48ed49a6902f6c97bf8b2a4faba39b45acaa4de17990163a6",
     "parent": "143f3370e90e7d92f62352a26dd21c46dbf9a483fad8c0a17586e990c0194931",
-    "timestamp": "2026-04-12T03:12:56.008Z",
+    "timestamp": "2026-07-25T06:15:21.420Z",
     "source": "profile:0000866729",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c8996d48a57f38067007c5751d1b90aeacdf53683a2d61be2d4dc4fcdaea20c9",
+    "verify": "https://origin.rootz.global/api/verify/4ae685c3afdd5ef48ed49a6902f6c97bf8b2a4faba39b45acaa4de17990163a6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.008Z",
+    "exported_at": "2026-07-25T06:15:21.420Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -153,17 +153,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CI/transcripts",
   "origin": {
-    "leaf": "02f6f7223edb844cee262d4cce9222a5116fecdbbefeb84322b984bdc573eaf4",
+    "leaf": "f8776296def5bf8010adbd44a283ac3e532602df29643ed717495c5963436150",
     "parent": "bd50b3f5b6a1934b6668b552285cfc61e8fa581a28823963dfa2d82041ebc57b421489241a4a3a7c1302802a1377c7ad",
-    "timestamp": "2026-07-24T06:15:32.844Z",
+    "timestamp": "2026-07-25T06:15:32.501Z",
     "source": "transcript:CI_the-cigna-group-investor-presentation-q4.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/02f6f7223edb844cee262d4cce9222a5116fecdbbefeb84322b984bdc573eaf4",
+    "verify": "https://origin.rootz.global/api/verify/f8776296def5bf8010adbd44a283ac3e532602df29643ed717495c5963436150",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-24T06:15:32.844Z",
+    "exported_at": "2026-07-25T06:15:32.501Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

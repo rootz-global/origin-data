@@ -3,7 +3,7 @@
   "ticker": "AXR",
   "name": "AMREP CORP.",
   "cik": "0000006207",
-  "summary": "AMREP Corporation, organized in 1961 as an Oklahoma corporation, operates through two business segments: land development and homebuilding, primarily in Rio Rancho and Sandoval County, New Mexico. The company sells developed and undeveloped residential lots and commercial/industrial sites, provides landscaping services, and builds single-family detached and attached homes. As of April 30, 2025, it owned approximately 16,600 acres in Sandoval County and employed 49 people.",
+  "summary": "AMREP Corporation, organized in 1961 as an Oklahoma corporation, operates two business segments: land development and homebuilding. The company develops residential lots and commercial/industrial sites primarily in Rio Rancho and Sandoval County, New Mexico. It sells developed and undeveloped land to homebuilders and developers, provides landscaping services, owns mineral rights, and builds single-family detached and attached homes through its internal homebuilding subsidiary.",
   "products": [
     {
       "name": "Developed Residential Lots",
@@ -29,21 +29,46 @@
       "name": "Impact Fee Credits",
       "type": "service",
       "description": "Credits, allowances and offsets applicable to impact fees sold to homebuilders."
+    },
+    {
+      "name": "Residential Land Development",
+      "type": "service",
+      "description": "Development of residential lots including entitlement, utility installation, road construction, and community amenities in Sandoval County, New Mexico."
+    },
+    {
+      "name": "Commercial and Industrial Land Development",
+      "type": "service",
+      "description": "Development and sale of commercial and industrial sites in New Mexico subdivisions."
+    },
+    {
+      "name": "Homebuilding",
+      "type": "service",
+      "description": "Construction and sale of single-family detached and attached homes in New Mexico, including built-to-order and speculative homes."
+    },
+    {
+      "name": "Landscaping Services",
+      "type": "service",
+      "description": "Landscaping services provided primarily to homebuilders operating in the company's developments."
+    },
+    {
+      "name": "Impact Fee Credits",
+      "type": "service",
+      "description": "Sale of impact fee credits, allowances, and vested rate benefits to homebuilders derived from subdivision development activities."
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/AXR/profile",
   "origin": {
-    "leaf": "6e9d09e9880318d0775547d1173c8690673725a31d1f5ff56a8df2056f7922f0",
+    "leaf": "968b4d46619f0e9896c47dd53ebbab70450045dd7a98099006930294fc9dd904",
     "parent": "3d45a7c62cfa38d56926ac4b391b2bbb0efc33ba447cd7fe6a83d22cc91ed014",
-    "timestamp": "2026-04-12T03:12:57.199Z",
+    "timestamp": "2026-07-25T06:15:25.442Z",
     "source": "profile:0000006207",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6e9d09e9880318d0775547d1173c8690673725a31d1f5ff56a8df2056f7922f0",
+    "verify": "https://origin.rootz.global/api/verify/968b4d46619f0e9896c47dd53ebbab70450045dd7a98099006930294fc9dd904",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.199Z",
+    "exported_at": "2026-07-25T06:15:25.442Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

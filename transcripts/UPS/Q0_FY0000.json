@@ -153,17 +153,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/UPS/transcripts",
   "origin": {
-    "leaf": "60a404120e7bdfc2fb184f38c9945ccdc680f36c409fa2569efd073f94983d30",
+    "leaf": "bdec57b4cd0d8a7feb8d1bc0bb4c72a870e14f5b0032cb6c45c4ab633e9db5f0",
     "parent": "1a3dd373eab7054b58a8da5a3b4deeb44c69b613aa07493e770824607c7cde5215a8b8b6488e53ea944817bcfbd7e869",
-    "timestamp": "2026-07-24T06:15:34.827Z",
+    "timestamp": "2026-07-25T06:15:33.875Z",
     "source": "transcript:UPS_UPS_Q1_Earnings_Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/60a404120e7bdfc2fb184f38c9945ccdc680f36c409fa2569efd073f94983d30",
+    "verify": "https://origin.rootz.global/api/verify/bdec57b4cd0d8a7feb8d1bc0bb4c72a870e14f5b0032cb6c45c4ab633e9db5f0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-24T06:15:34.827Z",
+    "exported_at": "2026-07-25T06:15:33.875Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

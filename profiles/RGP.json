@@ -3,27 +3,52 @@
   "ticker": "RGP",
   "name": "RESOURCES CONNECTION, INC.",
   "cik": "0001084765",
-  "summary": "Resources Connection, Inc. (doing business as Resources Global Professionals) is a professional services firm providing consulting services to businesses. The company operates through subsidiaries and offers expertise in areas such as finance, accounting, risk management, and business transformation. Its fiscal year ends on the Saturday in May closest to May 31, and it files under ticker RGP on U.S. exchanges.",
+  "summary": "Resources Connection, Inc. (RGP) is a global professional services firm headquartered in Dallas, Texas, offering On-Demand Talent, Consulting, and Outsourced Services to over 1,500 clients worldwide. The company serves predominantly CFOs and C-suite leaders across finance, accounting, risk, compliance, digital transformation, and supply chain management. Operating from 35 physical offices, RGP serves approximately 3,000 professionals and has served 90% of the Fortune 100 as of May 2026.",
   "products": [
     {
       "name": "Professional Consulting Services",
       "type": "service",
       "description": "Consulting and professional services provided to businesses under the Resources Global Professionals brand."
+    },
+    {
+      "name": "On-Demand Talent",
+      "type": "service",
+      "description": "Provides businesses with expert professionals on demand, predominantly serving the office of the CFO."
+    },
+    {
+      "name": "Consulting",
+      "type": "service",
+      "description": "Drives transformation across finance, technology, digital, risk, compliance, and operational performance domains."
+    },
+    {
+      "name": "Europe & Asia Pacific",
+      "type": "service",
+      "description": "Geographically defined segment offering on-demand and consulting services throughout Europe and Asia Pacific."
+    },
+    {
+      "name": "Countsy by RGP",
+      "type": "platform",
+      "description": "Outsourced finance, accounting, and HR services for startups, spinouts, and scale-up enterprises using a technology platform."
+    },
+    {
+      "name": "Sitrick",
+      "type": "service",
+      "description": "Crisis communications and public relations firm providing corporate, financial, transactional and crisis communication services; divested May 2, 2026."
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/RGP/profile",
   "origin": {
-    "leaf": "9c8560480293e0f90e92bff213d9bc7343b845edf9df9708c63f2b2423f55d2f",
+    "leaf": "13380e432e0222536916bcaa053111e59454d9cbefc3da400b4883557af452c4",
     "parent": "7065cbe5df2ffb24eca77019594e278e1a9215847129437217923457c9703c90",
-    "timestamp": "2026-04-12T03:12:57.285Z",
+    "timestamp": "2026-07-25T06:15:25.644Z",
     "source": "profile:0001084765",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9c8560480293e0f90e92bff213d9bc7343b845edf9df9708c63f2b2423f55d2f",
+    "verify": "https://origin.rootz.global/api/verify/13380e432e0222536916bcaa053111e59454d9cbefc3da400b4883557af452c4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.285Z",
+    "exported_at": "2026-07-25T06:15:25.644Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

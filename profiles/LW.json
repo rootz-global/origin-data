@@ -3,20 +3,61 @@
   "ticker": "LW",
   "name": "Lamb Weston Holdings, Inc.",
   "cik": "0001679273",
-  "summary": "PART I Lamb Weston Holdings, Inc. (we, us, our, the Company, or Lamb Weston) is a leading global producer, distributor, and marketer of value-added frozen potato products and is headquartered in Eagle, Idaho. We are the number one supplier of value-added frozen potato products in North America and a leading supplier of value-added frozen potato products internationally, with a strong presence in high-growth emerging markets. We offer a broad product portfolio to a diverse channel and customer ba...",
+  "summary": "Lamb Weston Holdings, Inc. is a leading global producer, distributor, and marketer of value-added frozen potato products, headquartered in Eagle, Idaho. The company is the number one supplier of value-added frozen potato products in North America and sells in over 100 countries. Its product portfolio includes french fries, frozen potatoes, commercial ingredients, and appetizers sold under brands including Lamb Weston, Grown in Idaho, and Alexia to restaurants, foodservice distributors, and retailers.",
+  "products": [
+    {
+      "name": "Frozen Potato Products (French Fries)",
+      "type": "hardware",
+      "description": "Value-added frozen french fries and potato products sold under Lamb Weston and other brands globally."
+    },
+    {
+      "name": "Commercial Ingredients",
+      "type": "hardware",
+      "description": "Frozen potato-based commercial ingredients sold to foodservice and restaurant customers."
+    },
+    {
+      "name": "Appetizers",
+      "type": "hardware",
+      "description": "Frozen appetizer products sold under the Lamb Weston brand and customer labels."
+    },
+    {
+      "name": "Grown in Idaho",
+      "type": "hardware",
+      "description": "Licensed brand for frozen potato products sold in North America."
+    },
+    {
+      "name": "Alexia",
+      "type": "hardware",
+      "description": "Licensed brand for frozen potato products sold in North America."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "RDO Frozen Co.",
+      "partnership_type": "strategic",
+      "description": "50% joint venture (Lamb-Weston/RDO Frozen) operating a single potato processing facility in the U.S.; Lamb Weston provides all sales and marketing services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Austria joint venture partner",
+      "partnership_type": "strategic",
+      "description": "75% ownership interest in an Austrian joint venture whose financials are consolidated into Lamb Weston's statements.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/LW/profile",
   "origin": {
-    "leaf": "90530e4b3095a1346eb05c4fcc398abec59c2aa7fba8a5c924541d055b8384a2",
+    "leaf": "c2341a59655976d7eaae6abd18b8409305f638faa8017607cc1f863c5ece1d33",
     "parent": "c3346e286391debcb20e1cdfcc16ddf6de1fc77f63e09bb4539b791d21184e01",
-    "timestamp": "2026-04-12T03:12:55.212Z",
+    "timestamp": "2026-07-25T06:15:18.758Z",
     "source": "profile:0001679273",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/90530e4b3095a1346eb05c4fcc398abec59c2aa7fba8a5c924541d055b8384a2",
+    "verify": "https://origin.rootz.global/api/verify/c2341a59655976d7eaae6abd18b8409305f638faa8017607cc1f863c5ece1d33",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.212Z",
+    "exported_at": "2026-07-25T06:15:18.758Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

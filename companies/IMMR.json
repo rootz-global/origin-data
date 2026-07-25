@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "6 Item 1A. Risk Factors 18 Item 1B. Unresolved Staff Comments 38 Item 1C. Cybersecurity 38 Item 2. Properties 39 Item 3. Legal Proceedings 40 Item 4. Mine Safety Disclosures 42 PART II Item 5. Market for Registrants Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 43 Item 6. Reserved 44 Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations 45 Item 7A. Quantitative and Qualitative Disclosures about Market Risk 58 Item 8. F...",
-  "tags": [],
+  "summary": "Immersion Corporation (IMMR) is a technology company focused on the development and licensing of haptic technology, which enables touch feedback in digital devices. The company licenses its intellectual property and haptic technology solutions to manufacturers across multiple industries including mobile, gaming, automotive, and medical devices. Immersion generates revenue primarily through licensing fees and royalties from its patent portfolio.",
+  "tags": [
+    "mobile-devices",
+    "gaming",
+    "automotive",
+    "medical-devices"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IMMR",
   "origin": {
-    "leaf": "a31690272bf7b23d5c69f871bcaa327e7839e0f81ce56660ed683466130b54c3",
-    "parent": "d1f45ea007203bf0d4ff2c2539c0d19df9cefd83924c9fc8ec66a8025598f0ff",
-    "timestamp": "2026-04-12T03:12:51.947Z",
-    "source": "0001193125-26-102681",
+    "leaf": "58948e3671a05afa5e37d36980ed0692a6967cc3062029256c1c18b45b31d66d",
+    "parent": "ce7a2c516f9f1915b9b2ad4bc15b681ab20e4b0e82348906f4ae45ea427769cf",
+    "timestamp": "2026-07-25T06:15:08.809Z",
+    "source": "0001193125-26-102681, 0001193125-26-316089",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a31690272bf7b23d5c69f871bcaa327e7839e0f81ce56660ed683466130b54c3",
+    "verify": "https://origin.rootz.global/api/verify/58948e3671a05afa5e37d36980ed0692a6967cc3062029256c1c18b45b31d66d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.947Z",
+    "exported_at": "2026-07-25T06:15:08.809Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
