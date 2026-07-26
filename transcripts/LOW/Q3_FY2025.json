@@ -23,17 +23,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/LOW/transcripts",
   "origin": {
-    "leaf": "998866823843cec963ad097443720a1e181bb4672472528009e16fbe55148c52",
+    "leaf": "56b29cc65a58ac4d4e5e42486afed88b9f6d55bb37006dae046303c00d884da6",
     "parent": "ec1855666b714bcceb90732a7ff6af97331adc5058ee74fee7df54d9b4d28214bc8adba68b645829fec0bd41a832bfef",
-    "timestamp": "2026-07-25T06:15:33.242Z",
+    "timestamp": "2026-07-26T06:15:44.131Z",
     "source": "transcript:LOW_q3-2025-webcast-press-release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/998866823843cec963ad097443720a1e181bb4672472528009e16fbe55148c52",
+    "verify": "https://origin.rootz.global/api/verify/56b29cc65a58ac4d4e5e42486afed88b9f6d55bb37006dae046303c00d884da6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-25T06:15:33.242Z",
+    "exported_at": "2026-07-26T06:15:44.131Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

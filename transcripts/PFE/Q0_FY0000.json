@@ -98,17 +98,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/PFE/transcripts",
   "origin": {
-    "leaf": "261eb1b7b7937b49827e60002b85abfa06d08283e28b402bc5698971c0fb76bc",
+    "leaf": "a8c9abadb594d6467c3874334fbd0b8dd2046814b82e3de1ceff59b4970bcf90",
     "parent": "1fad5a3e52deb4e7f20eb50d1fe824bad7263d217992b0007a41a2e88f82f7574362c1ed346c61c6bb675fb74ca19aa6",
-    "timestamp": "2026-07-25T06:15:33.563Z",
+    "timestamp": "2026-07-26T06:15:44.657Z",
     "source": "transcript:PFE_PFE-USQ_Transcript_2026-03-02.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/261eb1b7b7937b49827e60002b85abfa06d08283e28b402bc5698971c0fb76bc",
+    "verify": "https://origin.rootz.global/api/verify/a8c9abadb594d6467c3874334fbd0b8dd2046814b82e3de1ceff59b4970bcf90",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-25T06:15:33.563Z",
+    "exported_at": "2026-07-26T06:15:44.657Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
