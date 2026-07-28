@@ -3,20 +3,82 @@
   "ticker": "AEHR",
   "name": "AEHR TEST SYSTEMS",
   "cik": "0001040470",
-  "summary": "PART I OVERVIEW Aehr Test Systems, Inc. (Aehr Test, Aehr, or we) was incorporated in the state of California on May 25, 1977 and is headquartered in Fremont, California. We are a leading provider of test solutions for testing, burning-in, and stabilizing semiconductor devices in wafer level, singulated die, and package part form, and have installed thousands of systems worldwide. Mission critical applications are driving increased quality, reliability, safety, and security needs of semiconductor...",
+  "summary": "Aehr Test Systems, Inc. (founded 1977, headquartered in Fremont, California) is a provider of semiconductor test, burn-in, and stabilization solutions at wafer, singulated die, and package levels. Key products include the FOX-XP, FOX-NP, FOX-CP systems, FOX WaferPak Contactors, FOX DiePak Carriers, and Sonoma/Tahoe/Echo package-level burn-in systems. The company serves markets including AI, silicon carbide/gallium nitride power semiconductors, silicon photonics, data storage, memory, and automotive sensors.",
+  "products": [
+    {
+      "name": "FOX-XP",
+      "type": "hardware",
+      "description": "Full wafer contact and singulated die/module test and burn-in system supporting up to 18 wafers simultaneously."
+    },
+    {
+      "name": "FOX-NP",
+      "type": "hardware",
+      "description": "Full wafer contact and singulated die/module test and burn-in system for various semiconductor devices."
+    },
+    {
+      "name": "FOX-CP",
+      "type": "hardware",
+      "description": "Low-cost single-wafer compact test solution for logic, memory, and photonic devices."
+    },
+    {
+      "name": "FOX WaferPak Contactor",
+      "type": "hardware",
+      "description": "Full wafer contactor supporting wafers up to 300mm for test, burn-in, and stabilization on FOX-P systems."
+    },
+    {
+      "name": "FOX WaferPak Aligner",
+      "type": "hardware",
+      "description": "Alignment system used in conjunction with FOX WaferPak Contactor for wafer-level test and burn-in."
+    },
+    {
+      "name": "FOX DiePak Carrier",
+      "type": "hardware",
+      "description": "Carrier enabling test, burn-in, and stabilization of singulated bare die and modules up to 1,024 devices per DiePak."
+    },
+    {
+      "name": "FOX DiePak Loader",
+      "type": "hardware",
+      "description": "Loading system for FOX DiePak Carriers used in singulated die test and burn-in operations."
+    },
+    {
+      "name": "High Power FOX-XP",
+      "type": "hardware",
+      "description": "High-power variant of the FOX-XP system supporting wafer level and package level burn-in for AI accelerators and HPC processors."
+    },
+    {
+      "name": "Sonoma Ultra",
+      "type": "hardware",
+      "description": "High-power package level reliability and burn-in test solution for AI accelerators, GPUs, and HPC processors."
+    },
+    {
+      "name": "Sonoma Ultra Automated Loader and Unloader",
+      "type": "hardware",
+      "description": "Automated loading and unloading system for the Sonoma Ultra package level burn-in solution."
+    },
+    {
+      "name": "Tahoe",
+      "type": "hardware",
+      "description": "Package level burn-in system as part of Aehr's full range of semiconductor burn-in solutions."
+    },
+    {
+      "name": "Echo",
+      "type": "hardware",
+      "description": "Package level burn-in system as part of Aehr's full range of semiconductor burn-in solutions."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/AEHR/profile",
   "origin": {
-    "leaf": "335cb6552545fb059468392dd1ac59b76fdd284c5469439687f1e82a9a27292c",
+    "leaf": "c2b3550421fc2d1727cf61ff10c051f161590bcc95c3bf0de04d744ba51229cb",
     "parent": "b3488f9ebe74d4ed0b21d99767021812047aab2037901893e9dba753b622fe6f",
-    "timestamp": "2026-04-12T03:12:55.941Z",
+    "timestamp": "2026-07-28T06:15:37.510Z",
     "source": "profile:0001040470",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/335cb6552545fb059468392dd1ac59b76fdd284c5469439687f1e82a9a27292c",
+    "verify": "https://origin.rootz.global/api/verify/c2b3550421fc2d1727cf61ff10c051f161590bcc95c3bf0de04d744ba51229cb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.941Z",
+    "exported_at": "2026-07-28T06:15:37.510Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

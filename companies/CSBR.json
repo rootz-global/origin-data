@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "PART I Overview We are a technology-enabled research organization engaged in creating technology solutions to be utilized in drug discovery and development. Our research center operates in both regulatory and non-regulatory environments and consists of a comprehensive set of computational and experimental research platforms. Our pharmacology, biomarker, and data platforms are designed to facilitate drug discovery and development at lower costs and increased speeds. At the core of our research pl...",
-  "tags": [],
+  "summary": "Champions Oncology is a technology-enabled research organization focused on drug discovery and development in oncology. The company operates a proprietary bank of approximately 1,500 Patient Derived Xenograft (PDX) models, offers research services to pharmaceutical and biotechnology companies, licenses PDX model data, and sells a SaaS bioinformatics platform called Lumin Bioinformatics. For fiscal year ended April 30, 2026, revenues totaled approximately $59.4 million, a 4% increase year-over-year.",
+  "tags": [
+    "oncology-preclinical-research-services",
+    "pharmaceutical-and-biotechnology-drug-development",
+    "bioinformatics-saas",
+    "oncology-drug-discovery-and-development",
+    "radiopharmaceutical-therapy-research",
+    "good-clinical-regulatory-practice-(gclp)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CSBR",
   "origin": {
-    "leaf": "814697f9857e5978e375d5f820ee39c165776cf0b33452c5b0699de460dbc1f4",
-    "parent": "06ba61611d0d3c7dd52e724f9e957806a60aa73067bde65c2cb68c038adf53aa",
-    "timestamp": "2026-04-12T03:12:52.299Z",
-    "source": "0001628280-25-035765",
+    "leaf": "b020c4247bf38a0b5e12a6ea84c75eabcf1fac832b7db36f2b1bc6d005d4de8a",
+    "parent": "0680496ae41be6f00fc8e7547e462a6ef3999bf6d7c381b22e1c156ebf964a08",
+    "timestamp": "2026-07-28T06:15:17.990Z",
+    "source": "0001628280-25-035765, 0001628280-26-049834",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/814697f9857e5978e375d5f820ee39c165776cf0b33452c5b0699de460dbc1f4",
+    "verify": "https://origin.rootz.global/api/verify/b020c4247bf38a0b5e12a6ea84c75eabcf1fac832b7db36f2b1bc6d005d4de8a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.299Z",
+    "exported_at": "2026-07-28T06:15:17.990Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

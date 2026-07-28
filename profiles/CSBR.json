@@ -3,20 +3,52 @@
   "ticker": "CSBR",
   "name": "CHAMPIONS ONCOLOGY, INC.",
   "cik": "0000771856",
-  "summary": "PART I Overview We are a technology-enabled research organization engaged in creating technology solutions to be utilized in drug discovery and development. Our research center operates in both regulatory and non-regulatory environments and consists of a comprehensive set of computational and experimental research platforms. Our pharmacology, biomarker, and data platforms are designed to facilitate drug discovery and development at lower costs and increased speeds. At the core of our research pl...",
+  "summary": "Champions Oncology is a technology-enabled research organization focused on drug discovery and development in oncology. The company operates a proprietary bank of approximately 1,500 Patient Derived Xenograft (PDX) models, offers research services to pharmaceutical and biotechnology companies, licenses PDX model data, and sells a SaaS bioinformatics platform called Lumin Bioinformatics. For fiscal year ended April 30, 2026, revenues totaled approximately $59.4 million, a 4% increase year-over-year.",
+  "products": [
+    {
+      "name": "Lumin Bioinformatics",
+      "type": "software",
+      "description": "SaaS platform leveraging Champions' Datacenter with AI and analytics for computational cancer research, sold on annual subscription basis."
+    },
+    {
+      "name": "TumorBank",
+      "type": "platform",
+      "description": "Proprietary bank of approximately 1,500 PDX models characterized at molecular, phenotypic, and pharmacological levels for oncology research."
+    },
+    {
+      "name": "Datacenter",
+      "type": "platform",
+      "description": "Proprietary oncology dataset combining ~3,500 molecular datasets, ~3,000 clinical drug responses, ~3,500 in vivo drug responses, and ~20,000 public datasets."
+    },
+    {
+      "name": "Translational Oncology Solutions (TOS) Research Services",
+      "type": "service",
+      "description": "Preclinical in vivo, ex vivo, and computational studies for pharmaceutical and biotechnology companies to support drug development."
+    },
+    {
+      "name": "PDX Model Data Licenses",
+      "type": "service",
+      "description": "Licensing agreements providing access to PDX model multi-omic data for pharmaceutical and biotechnology customers."
+    },
+    {
+      "name": "Drug Discovery and Development",
+      "type": "service",
+      "description": "Nascent business leveraging AI and experimental platforms to identify and validate novel oncology therapeutic targets in three focus areas."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CSBR/profile",
   "origin": {
-    "leaf": "b43518012ac8a47f64490b6c7f35e80f740f9292d96521302750c0a95cc400bf",
+    "leaf": "d7cca214cb279c3865cea7c78603ff43da4611fe16fbb6d40cd79647988064b2",
     "parent": "b82e250b0d0f9491403e765803739eab3514a71289a85dc4f0c122eae79502dd",
-    "timestamp": "2026-04-12T03:12:57.516Z",
+    "timestamp": "2026-07-28T06:15:42.526Z",
     "source": "profile:0000771856",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b43518012ac8a47f64490b6c7f35e80f740f9292d96521302750c0a95cc400bf",
+    "verify": "https://origin.rootz.global/api/verify/d7cca214cb279c3865cea7c78603ff43da4611fe16fbb6d40cd79647988064b2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.516Z",
+    "exported_at": "2026-07-28T06:15:42.526Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
