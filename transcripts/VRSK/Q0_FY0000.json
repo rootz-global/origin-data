@@ -143,17 +143,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/VRSK/transcripts",
   "origin": {
-    "leaf": "de2f208658fbb218f3f974b84617697ce3d02560522815a3858208fe153f2938",
+    "leaf": "c0404fa6b2dd7932506f77034303e297a4d4b8ea7ee32ccfc977076dedaf77aa",
     "parent": "ad0951401a8b9069229466a6df8650f05bb021e75ae290eb5c48d814f1886f296ad8fb81bcf946da088ccf0e0d611396",
-    "timestamp": "2026-07-28T06:15:58.448Z",
+    "timestamp": "2026-07-29T06:15:41.277Z",
     "source": "transcript:VRSK_4Q25_Earnings-Presentation.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/de2f208658fbb218f3f974b84617697ce3d02560522815a3858208fe153f2938",
+    "verify": "https://origin.rootz.global/api/verify/c0404fa6b2dd7932506f77034303e297a4d4b8ea7ee32ccfc977076dedaf77aa",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-28T06:15:58.448Z",
+    "exported_at": "2026-07-29T06:15:41.278Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

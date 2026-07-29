@@ -3,20 +3,45 @@
   "ticker": "GFMH",
   "name": "Goliath Film & Media Holdings",
   "cik": "0000820771",
-  "summary": "PART I Background. The Company was incorporated in Nevada on February 16, 2010 under the name China Advanced Technology as the successor by merger to Vitalcare Diabetes Treatment Centers, Inc. (Vitalcare). In February and March 2010, Vitalcare underwent a holding company reorganization under Delaware law, pursuant to which it became a wholly-owned subsidiary of Vitalcare Holding Corporation, and Vitalcare, together with its assets and liabilities, was sold to a non-affiliated third party. Vitalc...",
+  "summary": "Goliath Film and Media Holdings (GFMH) is a Nevada corporation that develops, produces, and licenses digital content for domestic and international distribution, focusing on niche markets including faith-based, horror, education, and socially responsible minority content. The company produces feature motion pictures and television content, distributing through partners such as Mar Vista Entertainment. Notable films include Bridal Bootcamp, Girlfriends of Christmas Past, and Terror Birds. The company does not engage in significant domestic theatrical distribution.",
+  "products": [
+    {
+      "name": "Bridal Bootcamp",
+      "type": "service",
+      "description": "Romantic comedy feature film produced by Goliath and distributed by Mar Vista Entertainment for a 25-year term."
+    },
+    {
+      "name": "Girlfriends of Christmas Past (Merry Exes)",
+      "type": "service",
+      "description": "Christmas holiday feature film produced by Goliath, distributed by Mar Vista to UPTV for a 25-year term."
+    },
+    {
+      "name": "Terror Birds",
+      "type": "service",
+      "description": "Science fiction feature film produced by Goliath and distributed by Mar Vista Entertainment for a 25-year term."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Mar Vista Entertainment, LLC",
+      "partnership_type": "licensing",
+      "description": "Distribution agreements for Bridal Bootcamp, Girlfriends of Christmas Past, and Terror Birds; Mar Vista receives 30-35% of gross proceeds over 25 years.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/GFMH/profile",
   "origin": {
-    "leaf": "2dcd1bd65471e3ddc705221b2f7f59d9ab19c873af2e262a0d47621763297226",
+    "leaf": "772db296d325eb371642f05f24294c4136288d9f2e1e188b960fc2bdb77b13f6",
     "parent": "001b5fef7e220c5a46f43578685437200020a260a36bf890dae37c408f025708",
-    "timestamp": "2026-04-12T03:12:59.218Z",
+    "timestamp": "2026-07-29T06:15:35.027Z",
     "source": "profile:0000820771",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2dcd1bd65471e3ddc705221b2f7f59d9ab19c873af2e262a0d47621763297226",
+    "verify": "https://origin.rootz.global/api/verify/772db296d325eb371642f05f24294c4136288d9f2e1e188b960fc2bdb77b13f6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:59.218Z",
+    "exported_at": "2026-07-29T06:15:35.027Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

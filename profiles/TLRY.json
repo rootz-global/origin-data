@@ -3,20 +3,136 @@
   "ticker": "TLRY",
   "name": "Tilray Brands, Inc.",
   "cik": "0001731348",
-  "summary": ". Our Company Tilray Brands, Inc., a Delaware corporation (collectively, along with its subsidiaries, the Company, Tilray, we, us and our) is a leading global lifestyleconsumer products company, which was incorporated on January 24, 2018 and is headquartered in Leamington and New York, with operations in Canada, the United States, Europe, Australia, and Latin Americathat is leading as a transformative force at the nexus of cannabis, beverage, wellness, and entertainment, elevating lives through ...",
+  "summary": "Tilray Brands, Inc. is a global lifestyle consumer products company operating in cannabis, beverage, wellness, and distribution. It produces and sells adult-use and medical cannabis in Canada and internationally, craft beers and spirits under brands including SweetWater, Montauk, BrewDog, Shock Top, Breckenridge Brewery, and Blue Point, hemp-based foods under Manitoba Harvest, and distributes pharmaceutical and wellness products primarily through CC Pharma in Europe. It is the 4th largest craft brewer in the U.S.",
+  "products": [
+    {
+      "name": "SweetWater Brewing",
+      "type": "hardware",
+      "description": "Craft beer brand sold in the U.S. beverage segment."
+    },
+    {
+      "name": "Montauk Brewing",
+      "type": "hardware",
+      "description": "Craft beer brand in the U.S. beverage segment."
+    },
+    {
+      "name": "BrewDog",
+      "type": "hardware",
+      "description": "Global craft beer brand acquired in March-April 2026 with operations in UK, Australia, and U.S."
+    },
+    {
+      "name": "Shock Top",
+      "type": "hardware",
+      "description": "Beer brand in Tilray's U.S. beverage portfolio."
+    },
+    {
+      "name": "10 Barrel",
+      "type": "hardware",
+      "description": "Craft beer brand in Tilray's beverage portfolio."
+    },
+    {
+      "name": "Breckenridge Brewery",
+      "type": "hardware",
+      "description": "Craft beer brand in Tilray's U.S. beverage portfolio."
+    },
+    {
+      "name": "Blue Point Brewing",
+      "type": "hardware",
+      "description": "Craft beer brand in Tilray's U.S. beverage portfolio."
+    },
+    {
+      "name": "Breckenridge Distillery",
+      "type": "hardware",
+      "description": "Spirits brand in Tilray's U.S. beverage portfolio."
+    },
+    {
+      "name": "Revolver",
+      "type": "hardware",
+      "description": "Beverage brand in Tilray's portfolio."
+    },
+    {
+      "name": "Terrapin",
+      "type": "hardware",
+      "description": "Craft beer brand in Tilray's beverage portfolio."
+    },
+    {
+      "name": "Manitoba Harvest",
+      "type": "hardware",
+      "description": "Hemp-based food and wellness products leader in the U.S., part of Wellness segment."
+    },
+    {
+      "name": "Hi-Ball",
+      "type": "hardware",
+      "description": "Beverage brand in Tilray's portfolio."
+    },
+    {
+      "name": "Broken Coast",
+      "type": "hardware",
+      "description": "Canadian cannabis brand in adult-use and medical segments."
+    },
+    {
+      "name": "Good Supply",
+      "type": "hardware",
+      "description": "Canadian adult-use cannabis brand."
+    },
+    {
+      "name": "Redecan",
+      "type": "hardware",
+      "description": "Canadian cannabis brand."
+    },
+    {
+      "name": "Solei",
+      "type": "hardware",
+      "description": "Canadian cannabis brand."
+    },
+    {
+      "name": "Tilray (cannabis)",
+      "type": "hardware",
+      "description": "Medical and adult-use cannabis brand sold in Canada and internationally."
+    },
+    {
+      "name": "ARX",
+      "type": "hardware",
+      "description": "Cannabis brand in Tilray's portfolio."
+    },
+    {
+      "name": "XMG",
+      "type": "hardware",
+      "description": "Cannabis beverage brand in Tilray's Canadian portfolio."
+    },
+    {
+      "name": "Lyphe",
+      "type": "platform",
+      "description": "UK-based medical cannabis clinic and digital pharmacy platform acquired April 2026."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Carlsberg Group",
+      "partnership_type": "licensing",
+      "description": "Multi-year license to produce, market, sell and distribute Carlsberg, Carlsberg Elephant, 1664, and Kronenbourg 1664 Blanc in the U.S. starting January 1, 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Solana Life Group",
+      "partnership_type": "strategic",
+      "description": "25% equity interest in Panamanian joint venture for importation, distribution, and commercialization of medical cannabis in Panama.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/TLRY/profile",
   "origin": {
-    "leaf": "07e7e498765b2f8cde836e93a48428d7da138acae3347c083a0259e612c98a60",
+    "leaf": "e1204486d2925f35f0c3e6152fa85707b4036432b9929cdf6723ce1841921151",
     "parent": "9a97b0aa1e7363063fbda28cde9b9bc5edd21916da2a7fd7b2e84791cba47a92",
-    "timestamp": "2026-04-12T03:12:56.139Z",
+    "timestamp": "2026-07-29T06:15:26.218Z",
     "source": "profile:0001731348",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/07e7e498765b2f8cde836e93a48428d7da138acae3347c083a0259e612c98a60",
+    "verify": "https://origin.rootz.global/api/verify/e1204486d2925f35f0c3e6152fa85707b4036432b9929cdf6723ce1841921151",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.139Z",
+    "exported_at": "2026-07-29T06:15:26.218Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
