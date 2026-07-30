@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "PART I . We are a biotechnology company focused on developing cellular therapies for cancer based upon a proprietary cellulose-based live cell encapsulation technology known as Cell-in-a-Box. The Cell-in-a-Box technology is intended to be used as a platform upon which therapies for several types of cancer, including LAPC, will be developed. The current generation of our product candidate is referred to as CypCaps. During the year ended April 30, 2024, we determined that research and development ...",
-  "tags": [],
+  "summary": "PharmaCyte Biotech, Inc. is a biotechnology company developing cellular therapies for cancer using its proprietary Cell-in-a-Box live cell encapsulation technology. Its lead product candidate, CypCaps, encapsulates genetically engineered human cells that convert a cancer prodrug into its active cancer-killing form, targeting locally advanced, inoperable, non-metastatic pancreatic cancer (LAPC). The company submitted an IND to the FDA in 2020, which was placed on clinical hold pending resolution of nonclinical and manufacturing requirements.",
+  "tags": [
+    "oncology",
+    "pancreatic-cancer-treatment",
+    "cellular-therapy",
+    "surgical-resection-enablement-for-lapc"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PMCB",
   "origin": {
-    "leaf": "481ca1cb0500e9dfbf4d06c75d5d4694bc2d70e866fb3f2f20e2feb1c3146b38",
-    "parent": "5fedfe65ff56e25ee57be2b9597c35fee1f27274975fbbac13e36cd802ac0581",
-    "timestamp": "2026-04-12T03:12:53.259Z",
-    "source": "0001683168-25-005821",
+    "leaf": "54f9aa1ece2a59735087871b007039b6e51d6db6a6025621a89583a307d4988b",
+    "parent": "73a750127137f4ae93a0724833272711f2505531e165fb43c55beb2634742ae3",
+    "timestamp": "2026-07-30T06:15:24.681Z",
+    "source": "0001683168-25-005821, 0001683168-26-005836",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/481ca1cb0500e9dfbf4d06c75d5d4694bc2d70e866fb3f2f20e2feb1c3146b38",
+    "verify": "https://origin.rootz.global/api/verify/54f9aa1ece2a59735087871b007039b6e51d6db6a6025621a89583a307d4988b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.259Z",
+    "exported_at": "2026-07-30T06:15:24.681Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "ticker": "CTAS",
   "name": "CINTAS CORP",
   "cik": "0000723254",
-  "summary": "Cintas Corporation provides uniform rental and facility services, first aid and safety products, fire protection services, and uniform direct sales to over one million businesses primarily in the U.S., Canada, and Latin America. Products and services include uniforms, mats, mops, shop towels, restroom supplies, workplace water services, first aid products, eye-wash stations, safety training, fire extinguishers, sprinkler systems, and alarm testing.",
+  "summary": "Cintas Corporation provides uniform rental and facility services, first aid and safety products, fire protection services, and uniform direct sales to over one million businesses primarily in the U.S., Canada, and Latin America. Products and services include uniforms, mats, mops, shop towels, restroom supplies, workplace water services, AEDs, eye-wash stations, safety training, fire extinguishers, sprinkler systems, and alarm testing.",
   "products": [
     {
       "name": "Uniform Rental and Facility Services",
@@ -34,21 +34,41 @@
       "name": "Eye-wash Stations",
       "type": "hardware",
       "description": "Eye-wash station products provided to workplace customers."
+    },
+    {
+      "name": "Uniform Rental and Facility Services",
+      "type": "service",
+      "description": "Rental and servicing of uniforms, flame resistant clothing, mats, mops, shop towels, restroom cleaning services and supplies."
+    },
+    {
+      "name": "First Aid and Safety Services",
+      "type": "service",
+      "description": "First aid and safety products, workplace water services, AEDs, eye-wash stations, and safety training."
+    },
+    {
+      "name": "Fire Protection Services",
+      "type": "service",
+      "description": "Fire extinguishers, sprinkler systems, and alarm testing services."
+    },
+    {
+      "name": "Uniform Direct Sale",
+      "type": "service",
+      "description": "Direct sale of uniforms and related items from catalogs to customers."
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/CTAS/profile",
   "origin": {
-    "leaf": "9376bab7a4d89431de09f4050b9f30c8696cd20e729b5956ebde469cf4b43af3",
+    "leaf": "ac94f089d4e75402e569389581cd87c5ed887a734e85c06c96d121ac24f1d635",
     "parent": "a49c9740f457197f9c228c5e9871dd4f80360976d9f90ddbee5a5984061fe934",
-    "timestamp": "2026-04-12T03:12:54.761Z",
+    "timestamp": "2026-07-30T06:15:31.455Z",
     "source": "profile:0000723254",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9376bab7a4d89431de09f4050b9f30c8696cd20e729b5956ebde469cf4b43af3",
+    "verify": "https://origin.rootz.global/api/verify/ac94f089d4e75402e569389581cd87c5ed887a734e85c06c96d121ac24f1d635",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.761Z",
+    "exported_at": "2026-07-30T06:15:31.455Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "3 Item 1A. Risk Factors 5 Item 1B. Unresolved Staff Comments 5 Item 1C. Cybersecurity 5 Item 2. Properties 5 Item 3. Legal Proceedings 5 Item 4. Mine Safety Disclosures 5 PART II Item 5. Market for Registrants Common Equity, Related Stockholder Mattersand Issuer Purchases of Equity Securities 6 Item 6. [Reserved] 7 Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations 8 Item 7A. Quantitative and Qualitative Disclosures About Market Risk 11 Item 8. Financial...",
-  "tags": [],
+  "summary": "MMEX Resources Corp is a development-stage energy company focused on building clean fuels infrastructure projects powered by renewable energy. Since 2021, the company shifted from crude oil distillation and refining in the Permian Basin, West Texas, to developing ultra-clean fuel production with carbon capture, hydrogen production, and natural gas-to-power projects. Through April 30, 2026, the company has generated no revenues and operates through two special purpose subsidiaries.",
+  "tags": [
+    "clean-energy-production",
+    "hydrogen-production",
+    "renewable-energy-infrastructure",
+    "oil-refining-and-clean-fuels",
+    "carbon-capture"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MMEX",
   "origin": {
-    "leaf": "3c0756b957e09e70ecb473d736f464615e19706d32166cbbf5e85be5ecab4ee2",
-    "parent": "f8d619140de384f3cfde9d9dbdc5af5a347da3b675f1ff9d1fc2a45a2053e97d",
-    "timestamp": "2026-04-12T03:12:53.556Z",
-    "source": "0001477932-25-005291",
+    "leaf": "751fd194ecd21cb406e7924fee10a2f497832e7d88fd1f1b585bb50466145ed3",
+    "parent": "f701f1f31458de5f6aad2fefc34ca5ac07fc12d50500171a210e85333b1dd14c",
+    "timestamp": "2026-07-30T06:15:26.127Z",
+    "source": "0001477932-25-005291, 0001477932-26-004593",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3c0756b957e09e70ecb473d736f464615e19706d32166cbbf5e85be5ecab4ee2",
+    "verify": "https://origin.rootz.global/api/verify/751fd194ecd21cb406e7924fee10a2f497832e7d88fd1f1b585bb50466145ed3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.556Z",
+    "exported_at": "2026-07-30T06:15:26.127Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

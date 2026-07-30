@@ -3,7 +3,7 @@
   "ticker": "VALU",
   "name": "VALUE LINE INC",
   "cik": "0000717720",
-  "summary": "Value Line, Inc. is a New York-based investment research company that produces investment periodicals, publications, and proprietary research including The Value Line Investment Survey. It markets research tools, investment analysis software, and financial databases to individual investors, professionals, and institutions. The company also holds non-voting revenue and profits interests in EULAV Asset Management (EAM), which manages the Value Line Mutual Funds and provides distribution, marketing, and administrative services.",
+  "summary": "Value Line, Inc. is a New York-based investment research company that produces investment periodicals, publications, and related services, including The Value Line Investment Survey, niche newsletters, investment analysis software, and institutional financial databases. The company also holds substantial non-voting revenues and profits interests in EULAV Asset Management (EAM), which manages the Value Line Funds. Products are marketed to individual investors, professionals, and institutions.",
   "products": [
     {
       "name": "The Value Line Investment Survey",
@@ -89,6 +89,86 @@
       "name": "Mutual Funds",
       "type": "service",
       "description": "Mutual fund financial database for institutional and professional subscribers available via Internet."
+    },
+    {
+      "name": "The Value Line Investment Survey",
+      "type": "service",
+      "description": "Weekly print and daily digital investment research service providing Timeliness and Safety ranks for equity securities."
+    },
+    {
+      "name": "The Value Line Investment Survey - Small and Mid-Cap",
+      "type": "service",
+      "description": "Monthly print and weekly digital investment research tool for small and medium-capitalization stocks introduced in 1995."
+    },
+    {
+      "name": "The Value Line Fund Advisor Plus",
+      "type": "service",
+      "description": "Monthly mutual fund ranking and analysis service covering approximately 19,000 load, no-load, and low-load funds."
+    },
+    {
+      "name": "The Value Line Special Situations Service",
+      "type": "service",
+      "description": "Publication focusing on smaller companies with exceptional appreciation potential, introduced in 1951."
+    },
+    {
+      "name": "The Value Line Daily Options Survey",
+      "type": "service",
+      "description": "Daily digital service evaluating and ranking approximately 600,000 U.S. equity and equity index options."
+    },
+    {
+      "name": "Value Line Select",
+      "type": "service",
+      "description": "Monthly stock selection service highlighting one high-quality company with superior risk/reward ratio, first published in 1998."
+    },
+    {
+      "name": "Value Line Select: Dividend Income & Growth",
+      "type": "service",
+      "description": "Monthly stock selection service focused on dividend-paying stocks with good growth potential, introduced June 2011."
+    },
+    {
+      "name": "Value Line Select ETFs",
+      "type": "service",
+      "description": "Monthly ETF selection service launched May 2017, focusing on ETFs poised to outperform the broader market."
+    },
+    {
+      "name": "The Value Line ETFs Service",
+      "type": "software",
+      "description": "Online analysis software providing data, analysis, and screening capabilities on more than 2,700 publicly traded ETFs."
+    },
+    {
+      "name": "The Value Line 600",
+      "type": "service",
+      "description": "Monthly publication containing full-page research reports on approximately 600 equity securities."
+    },
+    {
+      "name": "Value Line Information You Should Know Wealth Newsletter",
+      "type": "service",
+      "description": "Monthly general interest newsletter covering investing and personal finance topics, started January 2020."
+    },
+    {
+      "name": "The Value Line M&A Service",
+      "type": "service",
+      "description": "Monthly service identifying potential acquisition candidates, launched September 2020."
+    },
+    {
+      "name": "The Value Line Climate Change Investing Service",
+      "type": "service",
+      "description": "Monthly service providing climate news and a managed portfolio of twenty stocks benefiting from climate change responses, introduced April 2021."
+    },
+    {
+      "name": "Value Line Investment Analyzer",
+      "type": "software",
+      "description": "Menu-driven software with filtering, ranking, reporting, and graphing capabilities utilizing over 200 data fields for stocks covered by Value Line."
+    },
+    {
+      "name": "Value Line DataFile Products",
+      "type": "service",
+      "description": "Institutional FTP-delivered current and historical financial data for equities, mutual funds, and ETFs."
+    },
+    {
+      "name": "The Value Line Research Center",
+      "type": "platform",
+      "description": "Comprehensive online platform allowing subscribers to access most Value Line research and publications at a packaged price."
     }
   ],
   "partnerships": [
@@ -103,21 +183,27 @@
       "partnership_type": "strategic",
       "description": "Wholly-owned subsidiary of EAM serving as distributor for the Value Line Funds.",
       "start_date": null
+    },
+    {
+      "partner_name": "EULAV Asset Management Trust (EAM)",
+      "partnership_type": "strategic",
+      "description": "EAM provides investment management, distribution, marketing, and administrative services to Value Line Funds; Value Line holds non-voting revenues and profits interests.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/VALU/profile",
   "origin": {
-    "leaf": "5b62085aaba24c9e6ebbabc8aa8a26af083fb26e837b863bf496363ebe296c4c",
+    "leaf": "7d46fd5a1d6702a82e5a9d1c0e7a2992b27858999662b087c5e0897aab94dc75",
     "parent": "74034c551b9485555578570f99be08cbbaaf41cb23f51ee518c83a91923305b0",
-    "timestamp": "2026-04-12T03:12:56.660Z",
+    "timestamp": "2026-07-30T06:15:38.950Z",
     "source": "profile:0000717720",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5b62085aaba24c9e6ebbabc8aa8a26af083fb26e837b863bf496363ebe296c4c",
+    "verify": "https://origin.rootz.global/api/verify/7d46fd5a1d6702a82e5a9d1c0e7a2992b27858999662b087c5e0897aab94dc75",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.660Z",
+    "exported_at": "2026-07-30T06:15:38.950Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -497,17 +497,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AXON/transcripts",
   "origin": {
-    "leaf": "db4d9ee259bb31bc89db4b38b90d867fb93671ae19d8ecaf846cb5a6789d49d8",
+    "leaf": "2bfa6796d74561d1ce31a7adce5eb2293bffe8c6fc4843acd9272e7cb70ccece",
     "parent": "8aec681858dafa19a70b8125f0da6ac0258c4d35351f8218dde87d15ff9a2c1ebb4410879008e787e936d8c1a4377a84",
-    "timestamp": "2026-07-29T06:15:39.086Z",
+    "timestamp": "2026-07-30T06:15:51.792Z",
     "source": "transcript:AXON_Axon_Q4_2025_Earnings_Call_Transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db4d9ee259bb31bc89db4b38b90d867fb93671ae19d8ecaf846cb5a6789d49d8",
+    "verify": "https://origin.rootz.global/api/verify/2bfa6796d74561d1ce31a7adce5eb2293bffe8c6fc4843acd9272e7cb70ccece",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-07-29T06:15:39.087Z",
+    "exported_at": "2026-07-30T06:15:51.792Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

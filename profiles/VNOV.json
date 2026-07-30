@@ -3,7 +3,7 @@
   "ticker": "VNOV",
   "name": "VitaNova Life Sciences Corp",
   "cik": "0001699709",
-  "summary": "Yijia Group Corp. (operating as VitaNova Life Sciences Corp) is a Nevada corporation providing two business segments: consulting advisory services in management, accounting, and finance; and healthcare products and services through its wholly owned subsidiary Nutripeak Trading Corporation. Core healthcare products are anti-aging supplements that boost NAD+ levels to promote anti-aging, energy metabolism, cognitive function, and cellular repair, complemented by personalized health consultation and nutrition planning services.",
+  "summary": "VitaNova Life Sciences Corp (formerly Yijia Group Corp, formerly Soldino Group Corp) is a U.S.-focused consumer health, beauty, and lifestyle company that develops, markets, and sells branded nutritional supplements, functional beverages, and complementary lifestyle products under the GeneCode and AMZ brands through subsidiary NutriPeak Trading Corporation. The company also provides business consulting services and, starting in fiscal year 2026, sells healthy food products including olive juice, white sesame oil, and aloe vera drinks through subsidiary VitaNova Global Foods Corporation.",
   "products": [
     {
       "name": "NAD+ Anti-Aging Products",
@@ -19,21 +19,55 @@
       "name": "Consulting Advisory Services",
       "type": "service",
       "description": "Management business, accounting, and finance consulting services for domestic and international clients."
+    },
+    {
+      "name": "GeneCode",
+      "type": "hardware",
+      "description": "Science-informed wellness dietary supplement line targeting cellular energy metabolism, general vitality, and overall well-being."
+    },
+    {
+      "name": "AMZ",
+      "type": "hardware",
+      "description": "Functional-nutrition dietary supplement line for metabolic balance, digestive wellness, and general vitality via e-commerce."
+    },
+    {
+      "name": "Healthy Food Products",
+      "type": "hardware",
+      "description": "Food product line including olive juice, white sesame oil, and aloe vera drink sold via VitaNova Global Foods Corporation."
+    },
+    {
+      "name": "Business Consulting Services",
+      "type": "service",
+      "description": "General business-advisory and administrative support services including funding and financial consulting to domestic and international clients."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Regional distributors and channel partners",
+      "partnership_type": "strategic",
+      "description": "B2B partnerships leveraging partner traffic and sales infrastructure including Douyin Cross-border and Weidian Cross-border channels for market expansion.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party contract manufacturers and logistics partners",
+      "partnership_type": "OEM",
+      "description": "Asset-light model outsourcing production, packaging, and fulfillment to qualified third-party manufacturers and logistics providers.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/VNOV/profile",
   "origin": {
-    "leaf": "edea27f584084e41a51eb9ef877dbd3482cf2c4ba5b4e3aadea14e50e79ee781",
+    "leaf": "2dcd76f4f3d6e1eb5a101574bdcf071582ee26b8a8e2c946796659a4ac88f71a",
     "parent": "8f44c80ee9fa2a8908bee505ba1c1c81179b1cf0ec26faa7059c6d985df1ba18",
-    "timestamp": "2026-04-12T03:12:57.910Z",
+    "timestamp": "2026-07-30T06:15:43.323Z",
     "source": "profile:0001699709",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/edea27f584084e41a51eb9ef877dbd3482cf2c4ba5b4e3aadea14e50e79ee781",
+    "verify": "https://origin.rootz.global/api/verify/2dcd76f4f3d6e1eb5a101574bdcf071582ee26b8a8e2c946796659a4ac88f71a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.910Z",
+    "exported_at": "2026-07-30T06:15:43.323Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

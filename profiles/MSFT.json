@@ -3,7 +3,7 @@
   "ticker": "MSFT",
   "name": "MICROSOFT CORP",
   "cik": "0000789019",
-  "summary": "Microsoft is a technology company founded in 1975 that develops and supports software, services, devices, and solutions. Key offerings include Microsoft 365, Windows, Azure cloud platform, LinkedIn, Dynamics 365, Xbox gaming, and AI-powered tools like Microsoft 365 Copilot. The company operates across three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing, serving individuals, businesses, and governments globally.",
+  "summary": "Microsoft is a technology company founded in 1975 that develops and supports software, services, devices, and solutions. Key offerings include Microsoft 365, Azure cloud platform, LinkedIn, Dynamics 365, Windows, Xbox gaming, and AI services including Microsoft 365 Copilot. The company operates across three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing, serving individuals, enterprises, and developers globally.",
   "products": [
     {
       "name": "Microsoft 365 Commercial",
@@ -94,6 +94,91 @@
       "name": "OneDrive",
       "type": "service",
       "description": "Cloud storage service integrated with Microsoft 365 for individuals and businesses."
+    },
+    {
+      "name": "Microsoft 365 Commercial",
+      "type": "platform",
+      "description": "AI-powered business productivity platform combining Office, Windows, Copilot, and Enterprise Mobility + Security for organizations."
+    },
+    {
+      "name": "Microsoft 365 Consumer",
+      "type": "software",
+      "description": "Personal productivity and creativity suite including Office apps, OneDrive, and Outlook.com subscriptions."
+    },
+    {
+      "name": "Azure",
+      "type": "platform",
+      "description": "Comprehensive cloud services platform for computing, networking, storage, AI, and IoT for developers and enterprises."
+    },
+    {
+      "name": "LinkedIn",
+      "type": "platform",
+      "description": "Professional network offering Talent Solutions, Marketing Solutions, Premium Subscriptions, and Sales Solutions."
+    },
+    {
+      "name": "Dynamics 365",
+      "type": "software",
+      "description": "Cloud-based intelligent business applications spanning ERP, CRM, Power Apps, and Power Automate."
+    },
+    {
+      "name": "Windows",
+      "type": "software",
+      "description": "Operating system for PCs and devices, supporting cloud services and personal computing."
+    },
+    {
+      "name": "Xbox",
+      "type": "hardware",
+      "description": "Gaming and entertainment console platform including Xbox Game Pass subscription service."
+    },
+    {
+      "name": "Microsoft 365 Copilot",
+      "type": "service",
+      "description": "AI-powered productivity assistant integrated into Microsoft 365 applications for individuals and enterprises."
+    },
+    {
+      "name": "Microsoft Defender for Endpoint",
+      "type": "software",
+      "description": "Endpoint security solution competing with other security vendors across cloud and on-premises environments."
+    },
+    {
+      "name": "GitHub",
+      "type": "platform",
+      "description": "Cloud-based developer platform offering code hosting, collaboration, and CI/CD services."
+    },
+    {
+      "name": "SQL Server",
+      "type": "software",
+      "description": "On-premises relational database management system for enterprise data workloads."
+    },
+    {
+      "name": "Windows Server",
+      "type": "software",
+      "description": "Server operating system for enterprise data center and hybrid cloud environments."
+    },
+    {
+      "name": "Visual Studio",
+      "type": "software",
+      "description": "Integrated development environment for building applications across platforms."
+    },
+    {
+      "name": "Microsoft Bing",
+      "type": "service",
+      "description": "Online search engine delivering relevant advertising to a global audience."
+    },
+    {
+      "name": "Microsoft Edge",
+      "type": "software",
+      "description": "Web browser integrated with Windows and Microsoft services including Bing and Copilot."
+    },
+    {
+      "name": "Power BI",
+      "type": "software",
+      "description": "Business analytics and data visualization tool included in Microsoft 365 Commercial offerings."
+    },
+    {
+      "name": "Enterprise Mobility + Security",
+      "type": "service",
+      "description": "Identity, security, and device management solution for enterprise customers."
     }
   ],
   "partnerships": [
@@ -114,21 +199,27 @@
       "partnership_type": "OEM",
       "description": "OEM partners pre-install Windows and other Microsoft software on PCs and devices sold to consumers and businesses.",
       "start_date": null
+    },
+    {
+      "partner_name": "LinkedIn",
+      "partnership_type": "strategic",
+      "description": "LinkedIn operates as part of Microsoft's Productivity and Business Processes segment offering professional networking and AI-enabled services.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/MSFT/profile",
   "origin": {
-    "leaf": "75057aa19c1e3d1a2d63f6c2f599aca4d1c73f39b0185625581e109f7a372b2b",
+    "leaf": "ea72b2099e23428fcf7881b76f8b8490fcf3695210374ca0fdf54c67ea408b35",
     "parent": "c56dca6a4aec509c851cb287cf5e06475692401bc8c19d91a93f68c8d6573296",
-    "timestamp": "2026-04-12T02:42:22.980Z",
+    "timestamp": "2026-07-30T06:15:31.003Z",
     "source": "profile:0000789019",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/75057aa19c1e3d1a2d63f6c2f599aca4d1c73f39b0185625581e109f7a372b2b",
+    "verify": "https://origin.rootz.global/api/verify/ea72b2099e23428fcf7881b76f8b8490fcf3695210374ca0fdf54c67ea408b35",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:22.980Z",
+    "exported_at": "2026-07-30T06:15:31.003Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

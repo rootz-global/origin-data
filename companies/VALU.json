@@ -12,14 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "Value Line, Inc. is a New York-based investment research company that produces investment periodicals, publications, and proprietary research including The Value Line Investment Survey. It markets research tools, investment analysis software, and financial databases to individual investors, professionals, and institutions. The company also holds non-voting revenue and profits interests in EULAV Asset Management (EAM), which manages the Value Line Mutual Funds and provides distribution, marketing, and administrative services.",
+  "summary": "Value Line, Inc. is a New York-based investment research company that produces investment periodicals, publications, and related services, including The Value Line Investment Survey, niche newsletters, investment analysis software, and institutional financial databases. The company also holds substantial non-voting revenues and profits interests in EULAV Asset Management (EAM), which manages the Value Line Funds. Products are marketed to individual investors, professionals, and institutions.",
   "tags": [
     "individual-investors",
     "professional-investors",
     "institutional-investors",
     "municipal-and-university-libraries",
     "investment-firms",
-    "mutual-fund-investment-management"
+    "u.s.-generally-accepted-accounting-principles-(gaap)",
+    "ftp-(file-transfer-protocol)-for-datafile-product-delivery"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -32,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VALU",
   "origin": {
-    "leaf": "a2f9ffe8a949547aeed7496f8123818a422f9e22a3165b699dfac214a238533a",
-    "parent": "5edeae7927f46f75a17ead283f6f7f431e4a1463aa7d0c2c69007d5f4bc83be0",
-    "timestamp": "2026-04-12T03:12:51.619Z",
-    "source": "0001437749-25-023754",
+    "leaf": "2003e968606a59f8b2e63d26ea0368244aea03fa2c1ab79a831840df2d8c785d",
+    "parent": "dff5789a49f3c19f820fb87428c9703cf2c8e4361d8239f4887c24feb4627d84",
+    "timestamp": "2026-07-30T06:15:15.738Z",
+    "source": "0001437749-25-023754, 0001437749-26-024817",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a2f9ffe8a949547aeed7496f8123818a422f9e22a3165b699dfac214a238533a",
+    "verify": "https://origin.rootz.global/api/verify/2003e968606a59f8b2e63d26ea0368244aea03fa2c1ab79a831840df2d8c785d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.619Z",
+    "exported_at": "2026-07-30T06:15:15.738Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

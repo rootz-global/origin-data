@@ -3,7 +3,7 @@
   "ticker": "USAU",
   "name": "U.S. GOLD CORP.",
   "cik": "0000027093",
-  "summary": "U.S. Gold Corp. is a gold, copper, and precious metals development and exploration company operating primarily in Wyoming, Nevada, and Idaho. Its key asset is the CK Gold Project in Wyoming, a development-stage open-pit mine targeting copper concentrate containing gold, copper, and silver from porphyry-style mineralization. The company also holds the Keystone Project in Nevada and the Challis Gold Project in Idaho, both at the exploration stage. It has no current revenue-producing activities.",
+  "summary": "U.S. Gold Corp. is a gold and precious metals exploration company. It owns mining leases and mineral rights comprising three properties: the CK Gold Project in Wyoming (development stage with proven and probable mineral reserves), the Keystone Project in Nevada, and the Challis Gold Project in Idaho. All activities outside CK Gold are exploratory in nature. The company conducts exploration and pre-development activities and has not yet reached production stage.",
   "products": [
     {
       "name": "CK Gold Project",
@@ -19,6 +19,21 @@
       "name": "Challis Gold Project",
       "type": "service",
       "description": "Gold exploration property comprising 77 unpatented lode mining claims covering approximately 1,710 acres in Lemhi County, Idaho."
+    },
+    {
+      "name": "CK Gold Project",
+      "type": "service",
+      "description": "Gold and precious metals development-stage mineral property in Wyoming with proven and probable reserves."
+    },
+    {
+      "name": "Keystone Project",
+      "type": "service",
+      "description": "Exploratory gold and precious metals mineral property located in Nevada."
+    },
+    {
+      "name": "Challis Gold Project",
+      "type": "service",
+      "description": "Exploratory gold and precious metals mineral property located in Idaho."
     }
   ],
   "partnerships": [
@@ -43,17 +58,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/USAU/profile",
   "origin": {
-    "leaf": "3b92ab443a9e8c2ec8f06216e6753f3ad5cb8f9edf4d0e2d90f7711f043d502c",
+    "leaf": "f57e617447d7ddc0fe8ae9e5f0fe6bb48c4fe2fe1e22d4c490af27815cf191d7",
     "parent": "41d8213fa45af0c012c5965fead8d1a278a95d54f1e4034ea19e3e8479832ff3",
-    "timestamp": "2026-04-12T03:12:56.869Z",
+    "timestamp": "2026-07-30T06:15:39.762Z",
     "source": "profile:0000027093",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3b92ab443a9e8c2ec8f06216e6753f3ad5cb8f9edf4d0e2d90f7711f043d502c",
+    "verify": "https://origin.rootz.global/api/verify/f57e617447d7ddc0fe8ae9e5f0fe6bb48c4fe2fe1e22d4c490af27815cf191d7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.869Z",
+    "exported_at": "2026-07-30T06:15:39.762Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
