@@ -3,20 +3,47 @@
   "ticker": "MWYN",
   "name": "Marwynn Holdings, Inc.",
   "cik": "0002030522",
-  "summary": "PART I . BUSINESS Overview Marwynn Holdings, Inc., or Marwynn, was incorporated on February27, 2024 in Nevada, as a holding company and operates in two business segments to provide food and beverage supply chain and brand management services, and indoor home improvement products to dealers and retail customers. Our Services and Products Food and Beverage Supply Chain and Brand Management Solutions FuAn is a food and beverage supply chain company that specializes in connecting businesses between ...",
+  "summary": "Marwynn Holdings, Inc. is a Nevada holding company incorporated in February 2024 operating in three business areas: (1) electronic waste recycling through EcoLoopX Corporation, currently purchasing and selling scrapped copper from e-waste plants with plans to produce black mass from lithium-ion batteries; (2) AI application development and infrastructure services through NexaCore Technologies, Inc., currently in development stage; and (3) food and non-alcoholic beverage supply chain and brand management through FuAn Enterprise, Inc., sourcing and distributing frozen foods, dry groceries, snacks, and beverages primarily to U.S. wholesalers.",
+  "products": [
+    {
+      "name": "E-Waste Recycling / Scrapped Copper Sales",
+      "type": "service",
+      "description": "Purchase and resale of scrapped copper from e-waste recycling plants; planned expansion into black mass production from lithium-ion batteries."
+    },
+    {
+      "name": "Black Mass Production",
+      "type": "service",
+      "description": "Planned intermediate material production from processed lithium-ion batteries containing recoverable metals such as lithium, nickel, cobalt, and copper."
+    },
+    {
+      "name": "Enterprise AI Application Platform",
+      "type": "platform",
+      "description": "Planned AI computing platforms, custom software, managed cloud, and IaaS solutions optimized for high-throughput data-intensive AI workloads."
+    },
+    {
+      "name": "Clean Energy Infrastructure & Solar Power Development",
+      "type": "service",
+      "description": "Planned planning, sourcing, construction, and operation of commercial solar power plants to support data center energy needs."
+    },
+    {
+      "name": "Food and Beverage Supply Chain & Brand Management",
+      "type": "service",
+      "description": "Sourcing, logistics, customs clearance, warehousing, and distribution of frozen foods, dry groceries, snacks, and non-alcoholic beverages to U.S. wholesalers."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/MWYN/profile",
   "origin": {
-    "leaf": "c2d6a57c76035914c5b9b8468e6927fcbf87d03f7c40fd4287bfb9fff506cfe3",
+    "leaf": "28583f2de7fb7f10301c835df4011fa61b602873126b506c62dc473f4127af22",
     "parent": "3216a1d42fa55889383556e61de77c3ae345eee542c5fd55dcc705ade6c48473",
-    "timestamp": "2026-04-12T03:12:58.368Z",
+    "timestamp": "2026-07-31T06:15:46.445Z",
     "source": "profile:0002030522",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c2d6a57c76035914c5b9b8468e6927fcbf87d03f7c40fd4287bfb9fff506cfe3",
+    "verify": "https://origin.rootz.global/api/verify/28583f2de7fb7f10301c835df4011fa61b602873126b506c62dc473f4127af22",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.368Z",
+    "exported_at": "2026-07-31T06:15:46.445Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

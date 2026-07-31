@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SIFY",
+  "name": "SIFY TECHNOLOGIES LTD",
+  "cik": "0001094324",
+  "summary": "Sify Technologies Limited is an India-based technology services company providing network-centric IT services including data center services, cloud services, managed services, network services, and digital transformation services. Originally incorporated as Satyam Infoway Limited, the company trades on NASDAQ under the symbol SIFY via American Depositary Shares. It operates under IFRS and its functional currency is the Indian rupee.",
+  "products": [
+    {
+      "name": "Data Center Services",
+      "type": "service",
+      "description": "Colocation and managed data center infrastructure services offered to enterprise customers in India."
+    },
+    {
+      "name": "Cloud Services",
+      "type": "platform",
+      "description": "Cloud computing services provided as part of Sify's network-centric IT portfolio."
+    },
+    {
+      "name": "Managed Services",
+      "type": "service",
+      "description": "IT managed services including infrastructure and network management for enterprise clients."
+    },
+    {
+      "name": "Network Services",
+      "type": "service",
+      "description": "Connectivity and network-centric services including wireless and wired telecommunications services."
+    },
+    {
+      "name": "Digital Transformation Services",
+      "type": "service",
+      "description": "IT services supporting enterprise digital transformation initiatives."
+    },
+    {
+      "name": "SifyMax.in",
+      "type": "platform",
+      "description": "Online platform operated by Sify, registered trademark in India."
+    },
+    {
+      "name": "Sify e-ports",
+      "type": "service",
+      "description": "Service offering by Sify, registered trademark in India."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SIFY/profile",
+  "origin": {
+    "leaf": "b8cb5eed2d751c21fea5b05ebcb3984c779d95bc8639c871e6bc3e8bf23147d2",
+    "parent": "450ca088b6b9e91d53cbeb4de705bff0861db885b782110242f3cceb7a563feb",
+    "timestamp": "2026-07-31T06:15:34.908Z",
+    "source": "profile:0001094324",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b8cb5eed2d751c21fea5b05ebcb3984c779d95bc8639c871e6bc3e8bf23147d2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.908Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

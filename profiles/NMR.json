@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NMR",
+  "name": "NOMURA HOLDINGS INC",
+  "cik": "0001163653",
+  "summary": "Nomura Holdings, Inc. is a leading Japanese financial services group operating worldwide through subsidiaries. It provides wealth management, investment management, wholesale (global markets and investment banking), and banking services. Clients include individuals, corporations, financial institutions, governments, and governmental agencies. Key products and services include equity and fixed income trading, asset management, investment trusts, M&A advisory, underwriting, and structured financing, primarily through Nomura Securities Co., Ltd. and other subsidiaries.",
+  "products": [
+    {
+      "name": "Wealth Management Services",
+      "type": "service",
+      "description": "Financial products and investment services for individuals and corporations in Japan via 104 branches and online platforms."
+    },
+    {
+      "name": "Investment Trusts",
+      "type": "service",
+      "description": "Public and private market investment trust products for individual and institutional investors globally."
+    },
+    {
+      "name": "Global Markets",
+      "type": "service",
+      "description": "Trading, sales, and structuring of fixed income, equity, derivatives, ETFs, and securitized products in OTC and listed markets."
+    },
+    {
+      "name": "Investment Banking - Financing & Solutions",
+      "type": "service",
+      "description": "Underwriting of shares, debt, convertible securities, private placements, and structured securities across Asian, European, and U.S. markets."
+    },
+    {
+      "name": "Investment Banking - Financial Advisory",
+      "type": "service",
+      "description": "Advisory on M&A, divestitures, spin-offs, leveraged buyouts, capital structuring, and corporate restructurings."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Fee-based asset management across traditional assets (stocks, bonds) and alternatives (private equity, private debt, real assets)."
+    },
+    {
+      "name": "Banking Division Services",
+      "type": "service",
+      "description": "Trust and banking services for asset building and estate planning via Nomura Trust and Banking Co., Ltd. and Nomura Bank (Luxembourg) S.A."
+    },
+    {
+      "name": "Prime Services",
+      "type": "service",
+      "description": "Equity financing and agency execution services using advanced trading technology for institutional clients."
+    },
+    {
+      "name": "Capital Markets Research",
+      "type": "service",
+      "description": "Integrated global research covering economics, equities, fixed income, credit, FX, and politics from offices in Tokyo, Hong Kong, London, and New York."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NMR/profile",
+  "origin": {
+    "leaf": "f6ebb88162a7c60353e16d9264942999481347ec8f34798b4f5f3dbd8a637219",
+    "parent": "19196acb3e803400443fed2b23494d03675748dfa13712be318ae8da9776349e",
+    "timestamp": "2026-07-31T06:15:28.905Z",
+    "source": "profile:0001163653",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f6ebb88162a7c60353e16d9264942999481347ec8f34798b4f5f3dbd8a637219",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.905Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

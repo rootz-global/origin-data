@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Lytus Technologies Holdings PTV. Ltd. is a foreign private issuer operating a streaming and internet services platform primarily in India. The company offers an integrated online platform for streaming, internet services, and healthcare services. It reported approximately 1 million paid home subscribers, equating to a claimed 4 million user base calculated using an industry average of 4.4 users per household in India.",
+  "tags": [
+    "streaming-and-internet-services",
+    "healthcare-services",
+    "information-technology-(it)",
+    "india"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LYTHF",
   "origin": {
-    "leaf": "9e47e6610a7ade9992ececc5192e58172912b6958ee348155f7694a9987db940",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.476Z",
-    "source": null,
+    "leaf": "d5d3ea05047397bc92934824a08d8f00c018982fc19ae39e314044b2f4890efc",
+    "parent": "6459bf10c5220b1cc63921281efc8018bd179445a32f5444621ba77b08023982",
+    "timestamp": "2026-07-31T06:15:04.663Z",
+    "source": "0001213900-25-076810",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9e47e6610a7ade9992ececc5192e58172912b6958ee348155f7694a9987db940",
+    "verify": "https://origin.rootz.global/api/verify/d5d3ea05047397bc92934824a08d8f00c018982fc19ae39e314044b2f4890efc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.476Z",
+    "exported_at": "2026-07-31T06:15:04.663Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

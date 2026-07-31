@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Capital Clean Energy Carriers Corp. (CCEC) is a shipping company operating a fleet of LNG carriers, container carriers, and dry bulk vessels under long-term time and voyage charters. The company charters vessels to major energy and shipping companies including BP, Cheniere, Hapag-Lloyd, Hartree, and Engie. Revenue is primarily generated through time charter agreements with third-party charterers.",
+  "tags": [
+    "lng-shipping",
+    "container-shipping",
+    "dry-bulk-shipping",
+    "energy-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CCEC",
   "origin": {
-    "leaf": "43c01c40423607332082926eafd4ea688227adc673ea0588673c7993556c36d9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.056Z",
-    "source": null,
+    "leaf": "fea1efa0051ec4c793fe43e0746158d2c431c77a4c10983ccb466cca04013ab0",
+    "parent": "b5385db4dbfd39d83d82f8df3834e0dcba2af09ae97aae4f4189114a1b28c3d0",
+    "timestamp": "2026-07-31T06:15:08.687Z",
+    "source": "0001193125-25-084452",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/43c01c40423607332082926eafd4ea688227adc673ea0588673c7993556c36d9",
+    "verify": "https://origin.rootz.global/api/verify/fea1efa0051ec4c793fe43e0746158d2c431c77a4c10983ccb466cca04013ab0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.056Z",
+    "exported_at": "2026-07-31T06:15:08.687Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

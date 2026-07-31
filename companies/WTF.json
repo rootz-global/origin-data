@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Waton Financial Ltd is a British Virgin Islands holding company that conducts operations in Hong Kong through its subsidiaries. The company operates as a Hong Kong-based financial services issuer. Its subsidiary WSI serves clients including a minimal portion of Mainland China nationals. Specific products and services are not detailed in this section of the filing.",
+  "tags": [
+    "financial-services",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WTF",
   "origin": {
-    "leaf": "41c7a8ed17b835912a3919f96b168de82bd1c90ae2fd441d0eef82de88ef6153",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.007Z",
-    "source": null,
+    "leaf": "01f1744b87615713e8e7c1a9487816c8451f6197139ec1721078f82e00c7869a",
+    "parent": "bd32a2e63424d0bd55b27dc745c88eeba98c3301621cc26dc27d277ba463e48e",
+    "timestamp": "2026-07-31T06:15:14.080Z",
+    "source": "0001140361-25-027147",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/41c7a8ed17b835912a3919f96b168de82bd1c90ae2fd441d0eef82de88ef6153",
+    "verify": "https://origin.rootz.global/api/verify/01f1744b87615713e8e7c1a9487816c8451f6197139ec1721078f82e00c7869a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.007Z",
+    "exported_at": "2026-07-31T06:15:14.080Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

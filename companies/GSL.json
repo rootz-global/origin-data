@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Global Ship Lease, Inc. is a containership leasing company that owns and charters out containerships to leading liner companies under time charters. As of December 31, 2025, the company operated a fleet of 71 vessels with an average age weighted by TEU capacity of 17.9 years. The company generates all revenues in U.S. dollars through time charter arrangements with major container shipping operators.",
+  "tags": [
+    "container-shipping-leasing",
+    "international-maritime-transport",
+    "containership-time-charter-market",
+    "imo-sulfur-emissions-regulations-(effective-january-1,-2020)",
+    "ballast-water-treatment-regulations",
+    "decarbonization-and-emission-control-requirements"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GSL",
   "origin": {
-    "leaf": "ca8eeec351ef973aa23ac16bf9d5cdd60393aa3ff5a490351dac76d6ae180102",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.013Z",
-    "source": null,
+    "leaf": "77fee2b0f769b0e330d3d5b322b59c414df070e1e588f8953f3172c8ca9ef489",
+    "parent": "d5add30e9e41868ce05d25d2128fe944d52655405e6eb37ffa3d8f6673293449",
+    "timestamp": "2026-07-31T06:15:07.995Z",
+    "source": "0001140361-26-009637",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ca8eeec351ef973aa23ac16bf9d5cdd60393aa3ff5a490351dac76d6ae180102",
+    "verify": "https://origin.rootz.global/api/verify/77fee2b0f769b0e330d3d5b322b59c414df070e1e588f8953f3172c8ca9ef489",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.013Z",
+    "exported_at": "2026-07-31T06:15:07.995Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

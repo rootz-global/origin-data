@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "HDFC Bank Limited is an Indian private sector bank offering a wide range of banking and financial services including retail banking, wholesale banking, treasury operations, and insurance services. Following the merger with HDFC Limited in July 2023, the Bank also provides long-term life insurance solutions via subsidiary HDFC Life Insurance Company Ltd and other specialized financial services through former HDFC Limited subsidiaries.",
+  "tags": [
+    "retail-banking",
+    "wholesale-banking",
+    "treasury",
+    "life-insurance",
+    "specialized-financial-services",
+    "u.s.-gaap",
+    "asc-topic-805-business-combinations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HDB",
   "origin": {
-    "leaf": "2fc25d54f1bfc4d61edb50311c51573c6fd55c3e3c3d9e59e3381bcab205de7c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.303Z",
-    "source": null,
+    "leaf": "e7079776a062c5f736ef50c31db9908a947bc97fd86de7d785c9b73813b91567",
+    "parent": "1855f581f7e530f155397d504db86932f688b3bdc699d35ef31850a46e78b399",
+    "timestamp": "2026-07-31T06:15:02.729Z",
+    "source": "0001193125-25-158722",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2fc25d54f1bfc4d61edb50311c51573c6fd55c3e3c3d9e59e3381bcab205de7c",
+    "verify": "https://origin.rootz.global/api/verify/e7079776a062c5f736ef50c31db9908a947bc97fd86de7d785c9b73813b91567",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.303Z",
+    "exported_at": "2026-07-31T06:15:02.729Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

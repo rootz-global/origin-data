@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HAO",
+  "name": "Haoxi Health Technology Ltd",
+  "cik": "0001954594",
+  "summary": "Haoxi Health Technology Ltd is a Cayman Islands holding company operating through its PRC subsidiary, Haoxi Beijing, an online marketing solution provider in China. It offers one-stop online marketing solutions, including online short video marketing, to approximately 2,000 advertisers since 2018, predominantly healthcare companies. Services include planning, producing, placing, and optimizing ads on platforms such as Toutiao, Douyin, WeChat, and Sina Weibo. It launched livestreaming agency services in April 2025.",
+  "products": [
+    {
+      "name": "Online Short Video Marketing Solutions",
+      "type": "service",
+      "description": "End-to-end ad planning, production, placement, and optimization on major Chinese short video and social media platforms."
+    },
+    {
+      "name": "Bidding Compass",
+      "type": "software",
+      "description": "Proprietary data analysis software used to obtain and analyze ad placement data."
+    },
+    {
+      "name": "Livestreaming Agency Services",
+      "type": "service",
+      "description": "Newly launched in April 2025, targeting healthcare and medical aesthetics sectors; no revenue generated yet."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Toutiao",
+      "partnership_type": "strategic",
+      "description": "Mainstream online platform used for ad placement by Haoxi Beijing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Douyin",
+      "partnership_type": "strategic",
+      "description": "Mainstream short video platform used for ad placement by Haoxi Beijing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "WeChat",
+      "partnership_type": "strategic",
+      "description": "Social media platform used for ad placement by Haoxi Beijing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sina Weibo",
+      "partnership_type": "strategic",
+      "description": "Social media platform used for ad placement by Haoxi Beijing.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HAO/profile",
+  "origin": {
+    "leaf": "5a16974d33bac601f9cb613ed154ce89f2d2e5087c9f24ab9ed60894595f2c6b",
+    "parent": "80ba7db3f18bf3657bf0fdedd8c8e96f72a158ae2ae78f8eb85bf6c854901625",
+    "timestamp": "2026-07-31T06:15:42.691Z",
+    "source": "profile:0001954594",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5a16974d33bac601f9cb613ed154ce89f2d2e5087c9f24ab9ed60894595f2c6b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.691Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

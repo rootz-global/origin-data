@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Western Copper and Gold Corp is a Canadian mineral exploration company focused on advancing the Casino Project, a copper and gold mineral property. The company has no revenue-generating operations and is in the exploration and development stage. It holds mineral property interests and conducts exploration programs, primarily evaluating mineral resources and reserves at its Casino Project.",
+  "tags": [
+    "mineral-exploration",
+    "copper-mining",
+    "gold-mining",
+    "international-financial-reporting-standards-(ifrs)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WRN",
   "origin": {
-    "leaf": "418f8baca711c68b1ea0dda97417b6f0a9b476259474e8c6ff60dee8b57af82f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.333Z",
-    "source": null,
+    "leaf": "7a14618e799ba0bc1c135a0a8fb445f01af82f06e5df9494e2ef4cc0afd1f014",
+    "parent": "242ab413144ab4349f5c0b05b4f3d08e17fe77384d22bef2590676c94ea1c6ee",
+    "timestamp": "2026-07-31T06:15:10.317Z",
+    "source": "0001062993-16-008492",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/418f8baca711c68b1ea0dda97417b6f0a9b476259474e8c6ff60dee8b57af82f",
+    "verify": "https://origin.rootz.global/api/verify/7a14618e799ba0bc1c135a0a8fb445f01af82f06e5df9494e2ef4cc0afd1f014",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.333Z",
+    "exported_at": "2026-07-31T06:15:10.317Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

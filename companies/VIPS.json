@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Vipshop Holdings Ltd operates Vipshop Online Platform (vip.com and vipshop.com), a Chinese e-commerce platform specializing in online discount retail. The company sells products from brand partners to consumers, processing orders and payments through its proprietary platform and systems. It also maintains intellectual property including patents, trademarks, copyrights covering software products, and registered domain names critical to its operations.",
+  "tags": [
+    "online-discount-retail",
+    "e-commerce",
+    "encryption-technology-for-confidential-information-transmission",
+    "hierarchical-cybersecurity-network-security-system"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VIPS",
   "origin": {
-    "leaf": "c1de45f1d1704db546b59c58bc34f7f00debe675a92d2ca1394a0d00ba6939cd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.546Z",
-    "source": null,
+    "leaf": "0c55e72896f3f3cc46002e0aa9a07484e03273e668602fad565949e3f78b9161",
+    "parent": "d8de568432714564754091a371fa0bbea8a6eb44e205eab3d22bafd721a1b62f",
+    "timestamp": "2026-07-31T06:15:05.356Z",
+    "source": "0001193125-25-083419",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c1de45f1d1704db546b59c58bc34f7f00debe675a92d2ca1394a0d00ba6939cd",
+    "verify": "https://origin.rootz.global/api/verify/0c55e72896f3f3cc46002e0aa9a07484e03273e668602fad565949e3f78b9161",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.546Z",
+    "exported_at": "2026-07-31T06:15:05.356Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

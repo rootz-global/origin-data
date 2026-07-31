@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EVAX",
+  "name": "Evaxion A/S",
+  "cik": "0001828253",
+  "summary": "Evaxion A/S is a Danish TechBio company that develops AI-driven immunology platforms (AI-Immunology) to design vaccine candidates and immunotherapies for oncology and infectious diseases. Its lead asset EVX-B3 was licensed to MSD (Merck & Co.) in 2025 for $7.5 million upfront, with potential milestones and royalties. The company focuses on partnering with large biopharmaceutical companies rather than pursuing late-stage clinical development independently.",
+  "products": [
+    {
+      "name": "AI-Immunology Platform",
+      "type": "platform",
+      "description": "AI-based platform for target discovery, vaccine candidate design, and immunotherapy development across oncology and infectious diseases."
+    },
+    {
+      "name": "EVX-B3",
+      "type": "service",
+      "description": "Vaccine candidate licensed to MSD in 2025 for $7.5 million, eligible for future milestones and royalties."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "MSD (Merck & Co., Inc.)",
+      "partnership_type": "licensing",
+      "description": "Licensed EVX-B3 vaccine candidate to MSD in 2025 for $7.5 million upfront plus potential milestones and royalties.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EVAX/profile",
+  "origin": {
+    "leaf": "146ac2d537d664ac70829a9a142512d31365f73c7a975a5d57c1ff5dc0d2ed19",
+    "parent": "fdbc2ee60baed97ebcb8981d8c62366751610d7e8b54f4d51982a14df6a9eb36",
+    "timestamp": "2026-07-31T06:15:44.598Z",
+    "source": "profile:0001828253",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/146ac2d537d664ac70829a9a142512d31365f73c7a975a5d57c1ff5dc0d2ed19",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:44.598Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

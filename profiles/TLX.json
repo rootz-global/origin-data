@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TLX",
+  "name": "Telix Pharmaceuticals Ltd",
+  "cik": "0002007191",
+  "summary": "Telix Pharmaceuticals Ltd is a biopharmaceutical company focused on the development and commercialization of radiopharmaceuticals. Its commercial products include Illuccix, approved by the FDA, TGA, Health Canada, ANVISA, MHRA, and 19 European EEA member states, and Gozellix, approved by the FDA in March 2025. The company also has multiple product candidates in clinical development, including TLX250-Px and TLX101-Px, targeting various oncology indications.",
+  "products": [
+    {
+      "name": "Illuccix",
+      "type": "service",
+      "description": "FDA-approved radiopharmaceutical commercially launched in April 2022, also approved in Australia, Canada, Brazil, UK, and 19 European EEA member states."
+    },
+    {
+      "name": "Gozellix",
+      "type": "service",
+      "description": "FDA-approved radiopharmaceutical commercially launched in June 2025."
+    },
+    {
+      "name": "TLX250-Px",
+      "type": "service",
+      "description": "Radiopharmaceutical product candidate in development seeking regulatory approval."
+    },
+    {
+      "name": "TLX101-Px",
+      "type": "service",
+      "description": "Radiopharmaceutical product candidate in development seeking regulatory approval."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TLX/profile",
+  "origin": {
+    "leaf": "34762b18c9a35d333eada66c38bc57aff1a65337aedb245412c4bf7feb4b2512",
+    "parent": "e0f62d08504123a76727333491407203a9f510d984a99b0f7dfd3867a9c10123",
+    "timestamp": "2026-07-31T06:15:32.286Z",
+    "source": "profile:0002007191",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/34762b18c9a35d333eada66c38bc57aff1a65337aedb245412c4bf7feb4b2512",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.286Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

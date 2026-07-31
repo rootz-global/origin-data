@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Maase Inc. operates primarily as an insurance agency and distribution business in China through its subsidiary AIFU and its subsidiaries. The company distributes insurance products, including life insurance and participating products, through licensed insurance agency and brokerage channels. It previously operated a wealth management business distributing publicly and privately raised fund products, which was fully disposed of in September 2025. The company earns commission and fee income from insurance company partners under annual contracts.",
+  "tags": [
+    "insurance-distribution-in-china",
+    "wealth-management-product-distribution-in-china-(historical)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MAAS",
   "origin": {
-    "leaf": "2ae2ff5b9d679ac3ca4c850c91a3aa68dc63c682105341f252f2e11c96309508",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.913Z",
-    "source": null,
+    "leaf": "d9d5c98d09dc604bfb35a59d486f8b5d8ff2d598d8f31b0153bf424a3e4d2307",
+    "parent": "6b6603c904bc286d602134062b4c35945c1695aff23e6811b03cfb0bdaa5cbfa",
+    "timestamp": "2026-07-31T06:15:07.273Z",
+    "source": "0001213900-25-103497",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2ae2ff5b9d679ac3ca4c850c91a3aa68dc63c682105341f252f2e11c96309508",
+    "verify": "https://origin.rootz.global/api/verify/d9d5c98d09dc604bfb35a59d486f8b5d8ff2d598d8f31b0153bf424a3e4d2307",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.913Z",
+    "exported_at": "2026-07-31T06:15:07.273Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

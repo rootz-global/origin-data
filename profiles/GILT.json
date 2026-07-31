@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GILT",
+  "name": "GILAT SATELLITE NETWORKS LTD",
+  "cik": "0000897322",
+  "summary": "Gilat Satellite Networks Ltd provides satellite-based broadband communications products and services, including VSAT network equipment, managed network services, and in-flight connectivity (IFC) terminals via its SBS subsidiary. The company serves governments, satellite operators, and enterprises globally, with major projects including Peru's PRONATEL Regional Broadband Infrastructure and contracts with large U.S. and European satellite telecommunications customers.",
+  "products": [
+    {
+      "name": "VSAT terminals and networks",
+      "type": "hardware",
+      "description": "Satellite-based broadband network equipment deployed in large-scale infrastructure projects for governments and enterprises."
+    },
+    {
+      "name": "Sidewinder IFC terminal",
+      "type": "hardware",
+      "description": "High-volume in-flight connectivity terminal produced by SBS subsidiary for satellite telecommunications customers."
+    },
+    {
+      "name": "Managed network services",
+      "type": "service",
+      "description": "Operation and management of satellite and fiber-optic broadband networks, including for government customers in Latin America."
+    },
+    {
+      "name": "Fiber-optic transport and access networks",
+      "type": "hardware",
+      "description": "Large-scale fiber-optic network infrastructure deployed as part of government broadband projects."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "PRONATEL",
+      "partnership_type": "strategic",
+      "description": "Peruvian government agency awarding Gilat multiple Regional Broadband Infrastructure projects since 2015.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Major U.S. satellite telecommunication company",
+      "partnership_type": "strategic",
+      "description": "Large customer for Sidewinder IFC terminals and network services; acquired by a major European satellite telecommunications customer in 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Large U.S. system integrator",
+      "partnership_type": "strategic",
+      "description": "Customer with large-scale project contracts for satellite network solutions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Government-owned Telco",
+      "partnership_type": "strategic",
+      "description": "Customer with large-scale contracts for satellite telecommunications services.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GILT/profile",
+  "origin": {
+    "leaf": "c6fb51ce45507432b923f556731b18745e206cb5d63f92b161a4f7c0d2f75016",
+    "parent": "4f368764a08cfb34912be23a1923a31f26175efd7ea58b49e8545815e6476559",
+    "timestamp": "2026-07-31T06:15:34.607Z",
+    "source": "profile:0000897322",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c6fb51ce45507432b923f556731b18745e206cb5d63f92b161a4f7c0d2f75016",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.607Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

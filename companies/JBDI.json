@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0531",
-  "summary": null,
-  "tags": [],
+  "summary": "JBDI Holdings Ltd is a Singapore-based company primarily engaged in the sale of reconditioned and new industrial containers, including plastic drums, metal drums, intermediate bulk containers (IBCs), plastic carboys, and open-top drums. The company serves customers in the solvent, chemical, petroleum, and edible oil industries. Over 80% of revenue is derived from Singapore customers, with container sales comprising over 70% of total revenue.",
+  "tags": [
+    "solvent-industry",
+    "chemical-industry",
+    "petroleum-industry",
+    "edible-oil-industry",
+    "singapore-industrial-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JBDI",
   "origin": {
-    "leaf": "bd5df416626a9a17a5753e71e273b11c7a7df1a179c9991ba92130aa9846c303",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.069Z",
-    "source": null,
+    "leaf": "74f45646526b600b6fc70c29d2706356fbfa982f1b0ad332c46f71d4e7c723f5",
+    "parent": "f9484a46b39bee6ffa4ceeef86a54b8514c8c15a4ed77d430136c079c89a6441",
+    "timestamp": "2026-07-31T06:15:19.782Z",
+    "source": "0001493152-25-018061",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bd5df416626a9a17a5753e71e273b11c7a7df1a179c9991ba92130aa9846c303",
+    "verify": "https://origin.rootz.global/api/verify/74f45646526b600b6fc70c29d2706356fbfa982f1b0ad332c46f71d4e7c723f5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.069Z",
+    "exported_at": "2026-07-31T06:15:19.782Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LOMA",
+  "name": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+  "cik": "0001711375",
+  "summary": "Loma Negra Compania Industrial Argentina Sociedad Anonima is an Argentine industrial company primarily operating in Argentina. The company is subject to Argentine macroeconomic, regulatory, and political conditions. Based on the filing context, it operates in the cement and construction materials sector, serving customers across Argentina. Its assets, liabilities, and revenues are significantly exposed to Argentine peso and U.S. dollar exchange rate fluctuations.",
+  "products": [
+    {
+      "name": "Cement and construction materials",
+      "type": "hardware",
+      "description": "Industrial construction materials produced and sold primarily within Argentina."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LOMA/profile",
+  "origin": {
+    "leaf": "098928d7b446fcfd9ce1cf3d69d4ce908c5d6333b95d05a2c424c955f663a8d2",
+    "parent": "c81358f5857fcab3a00a8efaf8dc7e7358f170e8aff18f81e0326f44d9276f63",
+    "timestamp": "2026-07-31T06:15:34.317Z",
+    "source": "profile:0001711375",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/098928d7b446fcfd9ce1cf3d69d4ce908c5d6333b95d05a2c424c955f663a8d2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.317Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

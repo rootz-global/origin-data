@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Frontline plc is an international tanker company that owns and operates a fleet of oil tankers. As of December 31, 2025, the company owned 80 vessels, with 77 employed in the spot market or on short-term/variable rate time charters. The company transports crude oil and oil products globally, operating under voyage charters and time charters, and has 46 vessels fitted with exhaust gas scrubbers.",
+  "tags": [
+    "crude-oil-tanker-transportation",
+    "oil-products-tanker-transportation",
+    "spot-market-tanker-chartering",
+    "time-charter-tanker-market",
+    "marpol-annex-vi-(0.5%-global-sulfur-cap-in-marine-fuels)",
+    "imo-environmental-regulations",
+    "ballast-water-management-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FRO",
   "origin": {
-    "leaf": "8a49b8e6fe8ae67da01497f1fde9db905c6577e6f168872b2cfac66c212a70da",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.546Z",
-    "source": null,
+    "leaf": "9b4945663fed102c15915fd2141dca41c46cbcbda3999f4ea658b98262ab2fb9",
+    "parent": "2648726a0d1ea9ab1089bf74a2fbdbb17b20d1c17474f6b1e679ce6f8aaf7b32",
+    "timestamp": "2026-07-31T06:15:05.353Z",
+    "source": "0001628280-26-021774",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8a49b8e6fe8ae67da01497f1fde9db905c6577e6f168872b2cfac66c212a70da",
+    "verify": "https://origin.rootz.global/api/verify/9b4945663fed102c15915fd2141dca41c46cbcbda3999f4ea658b98262ab2fb9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.546Z",
+    "exported_at": "2026-07-31T06:15:05.353Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

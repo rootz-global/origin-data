@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PRFX",
+  "name": "PRF Technologies Ltd.",
+  "cik": "0001801834",
+  "summary": "PRF Technologies Ltd. (PRFX) is an early-stage company operating in two segments: biopharmaceutical drug development and AI-driven solar analytics. Its lead drug candidate, OcuRing-K, targets pain and inflammation control following cataract surgery, developed through majority-owned subsidiary LayerBio, Inc. It also acquired DeepSolar, an AI software solution for solar analytics, in March 2025. The company has not yet commercialized any products and carries a going concern qualification.",
+  "products": [
+    {
+      "name": "OcuRing-K",
+      "type": "platform",
+      "description": "Investigational sustained-release drug delivery product for pain and inflammation control following cataract surgery, developed by LayerBio, Inc."
+    },
+    {
+      "name": "PRF-110",
+      "type": "platform",
+      "description": "Early-stage drug candidate in development; specific indication not fully described in this section."
+    },
+    {
+      "name": "DeepSolar",
+      "type": "software",
+      "description": "AI-driven solar analytics software solution acquired in March 2025, in early-stage commercialization."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "LayerBio, Inc.",
+      "partnership_type": "acquisition",
+      "description": "Majority equity interest acquired in August 2025; LayerBio is advancing OcuRing-K through clinical trials in ophthalmology.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PRFX/profile",
+  "origin": {
+    "leaf": "ffec373e23b418e91d5b666033036e9296511c04925e25a8efb0466dd0e09315",
+    "parent": "e6f177fc80aa8d298e11defc037356a6e874561650d3f743c5ebd7e86b67be5d",
+    "timestamp": "2026-07-31T06:15:49.671Z",
+    "source": "profile:0001801834",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ffec373e23b418e91d5b666033036e9296511c04925e25a8efb0466dd0e09315",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.672Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

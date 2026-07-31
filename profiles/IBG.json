@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IBG",
+  "name": "Innovation Beverage Group Ltd",
+  "cik": "0001924482",
+  "summary": "Innovation Beverage Group Ltd (IBG) is a beverage company that develops, markets, and sells alcoholic and non-alcoholic beverage brands. The company distributes its products through distributors, retailers, and brokers across various geographic markets, and pursues direct-to-consumer (DTC) arrangements with national accounts. IBG also pursues acquisitions of businesses, assets, or securities that provide strategic fit, and continuously works to expand its product portfolio and brand extensions.",
+  "products": [
+    {
+      "name": "Beverage Brands (Alcoholic)",
+      "type": "service",
+      "description": "Alcoholic beverage brands marketed and distributed through distributors, retailers, and brokers across geographic markets."
+    },
+    {
+      "name": "Beverage Brands (Non-Alcoholic)",
+      "type": "service",
+      "description": "Non-alcoholic beverage products including low-calorie and reduced-sugar offerings as part of a diversified portfolio."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IBG/profile",
+  "origin": {
+    "leaf": "9c1b1d20292edc60216bbf4395e5f54bf42b342f97d082d26a4310f19950a0be",
+    "parent": "d24ca5f4c9445cd4e6f0d4b37f9b7a319f6f2d741aa1f49228ce028c72af32bd",
+    "timestamp": "2026-07-31T06:15:49.523Z",
+    "source": "profile:0001924482",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9c1b1d20292edc60216bbf4395e5f54bf42b342f97d082d26a4310f19950a0be",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.523Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

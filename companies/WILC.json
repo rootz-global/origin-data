@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "G. Willi-Food International Ltd. is an Israeli company engaged in the importation, marketing, and distribution of kosher food products. The company serves approximately 1,500 customers and 3,000 selling points in Israel and abroad. It imports products primarily purchased in U.S. Dollars and Euros, sells predominantly in NIS, and holds a portfolio of marketable securities traded on the Tel Aviv Stock Exchange and other exchanges.",
+  "tags": [
+    "israeli-food-distribution-market",
+    "international-food-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WILC",
   "origin": {
-    "leaf": "29cc6cd90a5829521f1be11396efc237b99623a921d50881ff3519a70ff3d8b0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.559Z",
-    "source": null,
+    "leaf": "d5cf0ca1bae74348bff8d3be1b874f49c9daf0055858cbc184a83e471cd1f63b",
+    "parent": "fe5a6176188b358359dedc1863878ad77f3b289ae0463792df7644c8c83f53a2",
+    "timestamp": "2026-07-31T06:15:11.569Z",
+    "source": "0001178913-26-001606",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/29cc6cd90a5829521f1be11396efc237b99623a921d50881ff3519a70ff3d8b0",
+    "verify": "https://origin.rootz.global/api/verify/d5cf0ca1bae74348bff8d3be1b874f49c9daf0055858cbc184a83e471cd1f63b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.559Z",
+    "exported_at": "2026-07-31T06:15:11.569Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

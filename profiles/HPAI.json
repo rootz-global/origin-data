@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HPAI",
+  "name": "Helport AI Ltd",
+  "cik": "0002001699",
+  "summary": "Helport AI Ltd is a British Virgin Islands-incorporated company that develops and sells AI-powered software solutions for contact center operations. Its primary product, AI Assist, is deployed through its Singapore operating subsidiary and serves customers predominantly located in the PRC. The company has expanded operations to the Philippines and Indonesia, and began generating revenue from customers outside China in fiscal year 2024.",
+  "products": [
+    {
+      "name": "AI Assist",
+      "type": "software",
+      "description": "AI-powered software for contact center operations that collects and processes data from customer contact center activities."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HPAI/profile",
+  "origin": {
+    "leaf": "dfbcba1e621023dc9e9fd6c944721395054df92db41e1319e2969edd5c0cb944",
+    "parent": "356ab43327dda05dc319a9264f9c8bd91d1edb36eb7939e0519b0e4b68ed4526",
+    "timestamp": "2026-07-31T06:15:43.029Z",
+    "source": "profile:0002001699",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/dfbcba1e621023dc9e9fd6c944721395054df92db41e1319e2969edd5c0cb944",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.029Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

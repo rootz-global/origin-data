@@ -1,0 +1,70 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BAP",
+  "name": "CREDICORP LTD",
+  "cik": "0001001290",
+  "summary": "Credicorp Ltd. is Peru's largest financial services holding company with over 135 years of operations, organized into four lines of business: Universal Banking, Insurance and Pensions, Microfinance, and Investment Management and Advisory, plus its Corporate Venture Capital arm Krealo. Key subsidiaries include BCP, Mibanco, Pacifico Seguros, Credicorp Capital, and digital wallet Yape. The company operates in Peru, Bolivia, Colombia, Chile, Panama, and the USA with over 38,000 employees.",
+  "products": [
+    {
+      "name": "Yape",
+      "type": "platform",
+      "description": "Digital wallet with 14 million users in Peru and over 1.2 million active users in Bolivia, focused on financial inclusion."
+    },
+    {
+      "name": "Tenpo SPA",
+      "type": "platform",
+      "description": "Digital wallet in Chile being scaled into the country's first fully digital bank pending regulatory approval."
+    },
+    {
+      "name": "Tyba",
+      "type": "platform",
+      "description": "Digital investment platform with presence in Colombia, Chile, and Peru, managed by Krealo."
+    },
+    {
+      "name": "Culqi",
+      "type": "platform",
+      "description": "Online payment technology platform for digital businesses, primarily managed by Krealo."
+    },
+    {
+      "name": "Wally POS S.A.C.",
+      "type": "software",
+      "description": "Facilitates client business management via electronic tools including invoicing, inventory control, and reports."
+    },
+    {
+      "name": "Sami Shop S.A.C.",
+      "type": "platform",
+      "description": "E-commerce platform for small, medium, and large companies."
+    },
+    {
+      "name": "Monokera S.A.S.",
+      "type": "platform",
+      "description": "E-commerce platform for selling insurance products through a commission-based business model."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Empresas Banmedica (Empremedica SA)",
+      "partnership_type": "strategic",
+      "description": "Joint venture for private health insurance in Peru through Pacifico EPS, terminated in March 2025 after Credicorp acquired remaining 50% stake.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BAP/profile",
+  "origin": {
+    "leaf": "8ac8348dd7003cd7c321518e8a34946cd0028ae6a5bdbe96033b0a5fcd36710c",
+    "parent": "a17cde88a7e0ca314f86a02e127e82a4473234d5b17538dded60799db764e7f2",
+    "timestamp": "2026-07-31T06:15:28.754Z",
+    "source": "profile:0001001290",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8ac8348dd7003cd7c321518e8a34946cd0028ae6a5bdbe96033b0a5fcd36710c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.754Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

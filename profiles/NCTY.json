@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NCTY",
+  "name": "The9 LTD",
+  "cik": "0001296774",
+  "summary": "The9 Limited (NCTY) is a China-based company operating in online games and cryptocurrency mining. The company licenses online games from third-party licensors and operates them in China, while also conducting cryptocurrency mining activities. Its system infrastructure is maintained across several Chinese cities with back-end operations based in Shanghai.",
+  "products": [
+    {
+      "name": "Licensed Online Games",
+      "type": "platform",
+      "description": "Online games licensed from third-party licensors and operated for end users in China."
+    },
+    {
+      "name": "Cryptocurrency Mining",
+      "type": "hardware",
+      "description": "Cryptocurrency mining operations requiring computing power and system infrastructure."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party game licensors",
+      "partnership_type": "licensing",
+      "description": "The company licenses games and software from third-party licensors to operate in China.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NCTY/profile",
+  "origin": {
+    "leaf": "dab12ad5888ac3f7fa878dd67da712d45304cf422d27a54be730a3c56d0c629d",
+    "parent": "c21c7897813cfe8400ab1a6180d3ce3ae93ceb2689cf4d392369eac55fbbabfe",
+    "timestamp": "2026-07-31T06:15:41.621Z",
+    "source": "profile:0001296774",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/dab12ad5888ac3f7fa878dd67da712d45304cf422d27a54be730a3c56d0c629d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.621Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

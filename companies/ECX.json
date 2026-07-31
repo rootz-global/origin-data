@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "ECARX Holdings Inc. is a Cayman Islands holding company that conducts automotive intelligence technology operations through its PRC subsidiaries. The company provides smart cockpit systems, automotive computing platforms, and related software and hardware products for the automotive industry. It previously operated through a VIE structure in China for surveying/mapping and ICP businesses, which was terminated in 2022 following restructuring.",
+  "tags": [
+    "automotive-intelligence-technology",
+    "smart-cockpit-systems",
+    "china-automotive-market",
+    "overseas-automotive-markets",
+    "cybersecurity-review-requirements-under-cac",
+    "compulsory-product-certifications",
+    "network-connection-licenses"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ECX",
   "origin": {
-    "leaf": "b7cf8510c0fbd2d2828556ad29cdcf1222cc25038e485a61cfe486e45b747a27",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.563Z",
-    "source": null,
+    "leaf": "09be19bc8f9d05fe7c72a3e84ca433cb77f34838c32e395d58507c55b6f4f481",
+    "parent": "8745d9ff092efb9ef50f05597b59317ddbfebea69299587e593b466b0b20fde3",
+    "timestamp": "2026-07-31T06:15:11.580Z",
+    "source": "0001628280-26-021865",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b7cf8510c0fbd2d2828556ad29cdcf1222cc25038e485a61cfe486e45b747a27",
+    "verify": "https://origin.rootz.global/api/verify/09be19bc8f9d05fe7c72a3e84ca433cb77f34838c32e395d58507c55b6f4f481",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.563Z",
+    "exported_at": "2026-07-31T06:15:11.580Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

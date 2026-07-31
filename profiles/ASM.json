@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ASM",
+  "name": "AVINO SILVER & GOLD MINES LTD",
+  "cik": "0000316888",
+  "summary": "Avino Silver & Gold Mines Ltd is a Canadian mining company focused on the acquisition, exploration, development, and operation of silver and gold mineral properties. It operates the Avino Mine in Durango, Mexico, producing silver and gold concentrates sold to metals traders and smelters. The company also holds the San Gonzalo Mine (ceased operations 2019) and is acquiring the La Preciosa Property adjacent to its existing Avino operations.",
+  "products": [
+    {
+      "name": "Silver Concentrate",
+      "type": "hardware",
+      "description": "Mined and processed silver-containing concentrate sold to metals traders and smelters."
+    },
+    {
+      "name": "Gold Concentrate",
+      "type": "hardware",
+      "description": "Mined and processed gold-containing concentrate sold to metals traders and smelters."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ASM/profile",
+  "origin": {
+    "leaf": "fee327ad0f65aa0c859677f0e2a14d32755d372ff5ddc907c586e24fe5c36caa",
+    "parent": "440011a457b0b92e4b55c60d684c39838dfb92c4bf0baff6f82c2ad820aacf4b",
+    "timestamp": "2026-07-31T06:15:34.738Z",
+    "source": "profile:0000316888",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fee327ad0f65aa0c859677f0e2a14d32755d372ff5ddc907c586e24fe5c36caa",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.738Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

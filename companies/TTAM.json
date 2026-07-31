@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Titan America SA is a U.S.-focused construction materials company that produces and sells cement, aggregates, ready-mix concrete, precast concrete products (including concrete block), and mortars. The company operates primarily in the Mid-Atlantic region, serving residential and non-residential construction markets. Its products are distributed via truck, rail, and barge from facilities located adjacent to owned limestone reserves.",
+  "tags": [
+    "u.s.-residential-construction",
+    "u.s.-non-residential-construction",
+    "public-infrastructure",
+    "mid-atlantic-region-construction"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TTAM",
   "origin": {
-    "leaf": "6f5bab4f77245fae528f561179770d0016dcdaaed577843d21e94fba6c6523e6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.804Z",
-    "source": null,
+    "leaf": "138409dac90b949d746282e75a7286eb1aea3d29c46d0f51bc378eb80f2ba0d7",
+    "parent": "dbaf393087b001222301ec2dd8e988d7d7fa05867b6dd87215a35a0f59e20454",
+    "timestamp": "2026-07-31T06:15:06.558Z",
+    "source": "0002035304-26-000047",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6f5bab4f77245fae528f561179770d0016dcdaaed577843d21e94fba6c6523e6",
+    "verify": "https://origin.rootz.global/api/verify/138409dac90b949d746282e75a7286eb1aea3d29c46d0f51bc378eb80f2ba0d7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.804Z",
+    "exported_at": "2026-07-31T06:15:06.558Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

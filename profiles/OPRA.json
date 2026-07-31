@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "OPRA",
+  "name": "Opera Ltd",
+  "cik": "0001737450",
+  "summary": "Opera Ltd develops and operates web browsers and related services, including Opera browser for smartphones and PCs, Opera GX (a gaming browser), Opera News app, and an advertising platform (Opera Ads). The company generates revenue primarily through advertising and search query partnerships, serving over 284 million monthly active users globally, with a focus on higher-monetization markets in Europe and North America.",
+  "products": [
+    {
+      "name": "Opera Browser (Smartphone)",
+      "type": "software",
+      "description": "Mobile web browser with approximately 141 million smartphone browser users as of Q4 2025."
+    },
+    {
+      "name": "Opera GX",
+      "type": "software",
+      "description": "Gaming-focused browser for PC and mobile, reaching 34 million MAUs in Q4 2025."
+    },
+    {
+      "name": "Opera News App",
+      "type": "software",
+      "description": "News aggregation app with approximately 25 million users as of Q4 2025."
+    },
+    {
+      "name": "Opera Browser (PC)",
+      "type": "software",
+      "description": "Desktop web browser with approximately 86 million average MAUs in Q4 2025."
+    },
+    {
+      "name": "Opera Ads",
+      "type": "platform",
+      "description": "Advertising technology platform enabling targeted advertising across Opera's own and third-party inventory."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Long-standing monetization partner for search query revenue sharing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "OPay",
+      "partnership_type": "strategic",
+      "description": "Unconsolidated investment; Opera recognized a $36.3 million unrealized gain on OPay investment in 2025.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/OPRA/profile",
+  "origin": {
+    "leaf": "379e06ec6e85cb340371752a3cf1a31606b1f0af93b76b1bc3b411ebb26e948f",
+    "parent": "121a44e3a1175a6f9f8b6efe00a26e4eb3064660f13c249798dbfc3574739661",
+    "timestamp": "2026-07-31T06:15:34.429Z",
+    "source": "profile:0001737450",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/379e06ec6e85cb340371752a3cf1a31606b1f0af93b76b1bc3b411ebb26e948f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.429Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

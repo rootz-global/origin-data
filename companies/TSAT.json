@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Telesat Corporation is a Canadian satellite operator providing broadband connectivity and broadcast services globally. It operates geostationary (GEO) satellites serving government, enterprise, and direct-to-home (DTH) television customers. Telesat is also developing the Telesat Lightspeed constellation, a low Earth orbit (LEO) satellite network designed to deliver high-capacity broadband services. The company competes in a highly regulated, capital-intensive industry facing competition from Starlink, Amazon LEO, and Eutelsat OneWeb.",
+  "tags": [
+    "satellite-broadband-connectivity",
+    "direct-to-home-television",
+    "government-communications",
+    "enterprise-connectivity",
+    "low-earth-orbit-broadband",
+    "ngso-spectrum-regulations",
+    "itu-coordination-requirements"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TSAT",
   "origin": {
-    "leaf": "88e05525b5645e9273348da34d20391f2a1f803021d300b73d4eee8c9def8bd0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.909Z",
-    "source": null,
+    "leaf": "8ed4993643a699a63d83d95e02f01b1465921c2269228bce1821fc2b0b862442",
+    "parent": "e509b7c1fe41c7c4ad7ee6e760787f760ef139f9d94332cb107d1b322935e34a",
+    "timestamp": "2026-07-31T06:15:07.255Z",
+    "source": "0001213900-26-028638",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/88e05525b5645e9273348da34d20391f2a1f803021d300b73d4eee8c9def8bd0",
+    "verify": "https://origin.rootz.global/api/verify/8ed4993643a699a63d83d95e02f01b1465921c2269228bce1821fc2b0b862442",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.909Z",
+    "exported_at": "2026-07-31T06:15:07.255Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

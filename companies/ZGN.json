@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ermenegildo Zegna N.V. is a luxury fashion group that designs, manufactures, promotes, and sells luxury goods under the ZEGNA and Thom Browne brands. The company also operates the TOM FORD FASHION (TFF) business pursuant to a long-term license agreement with The Estée Lauder Companies. Products are sold through directly operated stores (DOSs), wholesale channels, and franchisees across multiple international markets.",
+  "tags": [
+    "luxury-goods",
+    "direct-to-consumer-retail",
+    "wholesale-fashion",
+    "international-luxury-fashion-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZGN",
   "origin": {
-    "leaf": "47012c1f55daed817bf9f2f6c5301c14ee8c29499dcb0b535aa8595d5304e187",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.800Z",
-    "source": null,
+    "leaf": "c515c2ba0c4e5f2a00471efe1d9290136ea8fea0dcf4e04092515edb7b2ef8f3",
+    "parent": "13c041556005b73736ae308fb391a6378f0ca2f892a412d0ea8a5293185860ac",
+    "timestamp": "2026-07-31T06:15:06.534Z",
+    "source": "0001877787-26-000015",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47012c1f55daed817bf9f2f6c5301c14ee8c29499dcb0b535aa8595d5304e187",
+    "verify": "https://origin.rootz.global/api/verify/c515c2ba0c4e5f2a00471efe1d9290136ea8fea0dcf4e04092515edb7b2ef8f3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.800Z",
+    "exported_at": "2026-07-31T06:15:06.534Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

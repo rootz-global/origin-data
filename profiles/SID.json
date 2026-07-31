@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SID",
+  "name": "NATIONAL STEEL CO",
+  "cik": "0001049659",
+  "summary": "National Steel Co (Companhia Siderúrgica Nacional) is a Brazilian integrated producer of steel, iron ore, and cement products. The company operates mining, steel, cement, logistics, and energy businesses primarily in Brazil. It exports products internationally and is affected by global steel and iron ore markets, particularly China as the largest world steel producer and main iron ore consumer.",
+  "products": [
+    {
+      "name": "Steel products",
+      "type": "hardware",
+      "description": "Flat and long steel products produced at integrated steel mills in Brazil"
+    },
+    {
+      "name": "Iron ore",
+      "type": "hardware",
+      "description": "Iron ore mined and sold domestically and internationally"
+    },
+    {
+      "name": "Cement",
+      "type": "hardware",
+      "description": "Cement products produced and sold in Brazil"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SID/profile",
+  "origin": {
+    "leaf": "97aad14d3962305ea22fdd28232d67b6eda8a60d878152ce19fc0838a2d61655",
+    "parent": "fcacb3fc0deb1e33f3a361770e7dabcbefabdd2cdafa835f7def42a19edac6a0",
+    "timestamp": "2026-07-31T06:15:33.621Z",
+    "source": "profile:0001049659",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/97aad14d3962305ea22fdd28232d67b6eda8a60d878152ce19fc0838a2d61655",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.621Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

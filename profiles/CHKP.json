@@ -1,0 +1,88 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CHKP",
+  "name": "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
+  "cik": "0001015922",
+  "summary": "Check Point Software Technologies Ltd is a global cybersecurity company headquartered in Israel that provides network and information security solutions. Its product portfolio includes firewalls, network security gateways, endpoint security, cloud security, mobile security, and threat intelligence services under the Infinity platform. Check Point serves enterprises and governments worldwide through distributors and direct sales, offering both hardware appliances and software-based security products.",
+  "products": [
+    {
+      "name": "Check Point Infinity Platform",
+      "type": "platform",
+      "description": "Consolidated cybersecurity platform integrating network, cloud, endpoint, and mobile security solutions."
+    },
+    {
+      "name": "Network Security Gateways",
+      "type": "hardware",
+      "description": "Hardware appliances providing firewall and network security for enterprises."
+    },
+    {
+      "name": "Endpoint Security",
+      "type": "software",
+      "description": "Security solutions protecting endpoint devices from threats and breaches."
+    },
+    {
+      "name": "Cloud Security",
+      "type": "service",
+      "description": "Security solutions for cloud infrastructure and workloads, including support for AWS environments."
+    },
+    {
+      "name": "Mobile Security",
+      "type": "software",
+      "description": "Security solutions for mobile devices accessing Apple, Google, and Microsoft platforms."
+    },
+    {
+      "name": "Threat Intelligence Services",
+      "type": "service",
+      "description": "Services providing threat data and intelligence to support cybersecurity operations."
+    },
+    {
+      "name": "Data Loss Prevention",
+      "type": "software",
+      "description": "Technology to prevent unauthorized data exfiltration and enforce data security policies."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amazon Web Services (AWS)",
+      "partnership_type": "strategic",
+      "description": "Check Point relies on AWS as a cloud service provider for portions of its infrastructure.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Apple",
+      "partnership_type": "strategic",
+      "description": "Access to mobile APIs, apps, and application stores for mobile security products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Access to mobile APIs, apps, and application stores for mobile security products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Access to mobile APIs, apps, and application stores for mobile security products.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CHKP/profile",
+  "origin": {
+    "leaf": "b47e4ef2ea192ce9bc241b0bdcb6f5dd93fc67e4b2424cc639e3fbb37d9083c6",
+    "parent": "dd8dd514f71094c3add7ad37948553b2da7584d41001adc557eb6c78f9a53587",
+    "timestamp": "2026-07-31T06:15:29.296Z",
+    "source": "profile:0001015922",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b47e4ef2ea192ce9bc241b0bdcb6f5dd93fc67e4b2424cc639e3fbb37d9083c6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.296Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LKNCY",
+  "name": "Luckin Coffee Inc.",
+  "cik": "0001767582",
+  "summary": "Luckin Coffee Inc. is a China-based coffee company operating a network of retail stores. The company sells coffee and other beverages through its store locations across China. It has faced significant regulatory scrutiny and legal proceedings following the disclosure of fabricated transactions in 2020, which inflated net revenues by approximately RMB2.12 billion in 2019.",
+  "products": [
+    {
+      "name": "Coffee and Beverages",
+      "type": "service",
+      "description": "Coffee and other beverages sold through Luckin Coffee retail store locations across China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LKNCY/profile",
+  "origin": {
+    "leaf": "94eff6d2c00c4c0d6fba2fb6216fa046b34dd20b10bb5cf41b16b005e528d834",
+    "parent": "3369d93385f40136cd0bf677c021489105d6cad7c6cdad0d15282307d18d4c6d",
+    "timestamp": "2026-07-31T06:15:29.705Z",
+    "source": "profile:0001767582",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/94eff6d2c00c4c0d6fba2fb6216fa046b34dd20b10bb5cf41b16b005e528d834",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.705Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

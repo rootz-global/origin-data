@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZYBT",
+  "name": "Zhengye Biotechnology Holding Ltd",
+  "cik": "0001975641",
+  "summary": "Zhengye Biotechnology Holding Limited is a Cayman Islands exempted holding company that conducts operations through its principal subsidiary incorporated in China. The company itself has no material operations of its own. The filing does not provide specific details about the biotechnology products or services offered by its PRC subsidiaries within this section.",
+  "live_api": "https://origin.rootz.global/api/company/ZYBT/profile",
+  "origin": {
+    "leaf": "ba832883e4b90f596170c50de0d36844143ac71c6a281f2a1644ffdf386edc56",
+    "parent": "cdf75dcb5fe54ed70242bbe1a7aefe32bddf3a75fdde2124a5698dc244fb819c",
+    "timestamp": "2026-07-31T06:15:43.788Z",
+    "source": "profile:0001975641",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ba832883e4b90f596170c50de0d36844143ac71c6a281f2a1644ffdf386edc56",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.788Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

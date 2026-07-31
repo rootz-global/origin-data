@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "GDS Holdings Ltd is a data center operator in China providing colocation services, managed services, and IT equipment sales. The company constructs, develops, and operates large-scale data centers, offering direct private connections to major cloud platforms and hybrid cloud management services. In 2024, net revenue reached RMB10,322.1 million (US$1,414.1 million), with colocation services representing 88.8% of total net revenue.",
+  "tags": [
+    "data-center-colocation",
+    "managed-cloud-services",
+    "enterprise-it-infrastructure",
+    "hybrid-cloud-management",
+    "artificial-intelligence-infrastructure"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GDS",
   "origin": {
-    "leaf": "77b0c16d6be3e2320497178f8ac5d6341ce9edf8ad6b7bfc49f9439ac2a63578",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.536Z",
-    "source": null,
+    "leaf": "1da62c1490b93fddd451ccb8d654bc8133c1a635536049bc0e0acb9cc9a9ac94",
+    "parent": "10cd0b03532c8eae06f0673533895467dc3a7a1aed9156bc86c7d523bf99d9ef",
+    "timestamp": "2026-07-31T06:15:05.276Z",
+    "source": "0001410578-25-000935",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/77b0c16d6be3e2320497178f8ac5d6341ce9edf8ad6b7bfc49f9439ac2a63578",
+    "verify": "https://origin.rootz.global/api/verify/1da62c1490b93fddd451ccb8d654bc8133c1a635536049bc0e0acb9cc9a9ac94",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.536Z",
+    "exported_at": "2026-07-31T06:15:05.276Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

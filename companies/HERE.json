@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "QuantaSing Group Limited (ticker: HERE) is a pop toy company that creates collectible pop toys, including plush toys and figures, under its HERE brand. The company operates an expanding IP portfolio featuring proprietary IPs such as WAKUKU and ZIYULI, along with certain licensed IPs. Previously, it operated individual online learning services under the brands Qiuniu, Jiangzhen, and Qianchi, offering financial literacy and skills upgrading courses, before terminating its VIE contractual arrangements in 2025.",
+  "tags": [
+    "collectible-pop-toys",
+    "individual-online-learning-services-(historical)",
+    "cybersecurity-review-measures-(cac,-effective-february-15,-2022)",
+    "csrc-filing-rules-for-overseas-securities-offerings-(effective-march-31,-2023)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HERE",
   "origin": {
-    "leaf": "42f4b66f595379bce4e3b2f5dc6538d4b0a493bda80000959dc3857ae669edea",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.918Z",
-    "source": null,
+    "leaf": "328718ed04e8760bd7b57fc7ea39e92acd3c258954b8574278c82123b0b08307",
+    "parent": "ad58a77c6b54009f2999614149b49ed66e3d7cc3e121ef4bdb77a05f4df21beb",
+    "timestamp": "2026-07-31T06:15:13.274Z",
+    "source": "0001213900-25-104390",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/42f4b66f595379bce4e3b2f5dc6538d4b0a493bda80000959dc3857ae669edea",
+    "verify": "https://origin.rootz.global/api/verify/328718ed04e8760bd7b57fc7ea39e92acd3c258954b8574278c82123b0b08307",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.918Z",
+    "exported_at": "2026-07-31T06:15:13.274Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BNT",
+  "name": "Brookfield Wealth Solutions Ltd.",
+  "cik": "0001837429",
+  "summary": "Brookfield Wealth Solutions Ltd. (BNT) is a company structured to provide economic returns equivalent to Brookfield Corporation Class A Shares through exchangeable shares. It operates in asset management and insurance/reinsurance, including pension risk transfer (PRT) and annuity products such as single premium deferred annuities (SPDAs). The company monitors performance using non-GAAP measures including Distributable Operating Earnings (DOE) and maintains regulated insurance subsidiaries subject to capital requirements under frameworks including Solvency UK and Risk Based Capital.",
+  "products": [
+    {
+      "name": "Exchangeable Shares",
+      "type": "service",
+      "description": "Class A and Class A-1 shares exchangeable for Brookfield Corporation Class A Shares or cash equivalent, receiving equivalent distributions."
+    },
+    {
+      "name": "Single Premium Deferred Annuity (SPDA)",
+      "type": "service",
+      "description": "Insurance product offering deferred annuity benefits to policyholders."
+    },
+    {
+      "name": "Pension Risk Transfer (PRT)",
+      "type": "service",
+      "description": "Insurance service transferring pension obligations and risks from plan sponsors to the company."
+    },
+    {
+      "name": "Junior Preferred Shares",
+      "type": "service",
+      "description": "Preferred share class in the capital of the company."
+    },
+    {
+      "name": "Senior Preferred Shares",
+      "type": "service",
+      "description": "Class A and class B senior preferred shares in the capital of the company."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brookfield Corporation",
+      "partnership_type": "strategic",
+      "description": "Support Agreement dated June 28, 2021, amended March 21, 2023 and October 29, 2024; Brookfield holds recirculation rights over exchangeable shares.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Partners Value Investments Inc. (PVII)",
+      "partnership_type": "strategic",
+      "description": "Referenced as an associated entity within the company's corporate structure.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BNT/profile",
+  "origin": {
+    "leaf": "3e8bba7bac249a207fd8dd95ebd68f6d9b63f21cd932243bfd0863d20cb0d390",
+    "parent": "ab1c7474aaf1693c1111eef05311bff43711ad86fa2f9384270b076181d31c4f",
+    "timestamp": "2026-07-31T06:15:29.512Z",
+    "source": "profile:0001837429",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3e8bba7bac249a207fd8dd95ebd68f6d9b63f21cd932243bfd0863d20cb0d390",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.512Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

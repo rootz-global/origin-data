@@ -8,16 +8,20 @@
   "sic_description": "Biological Products, (No Diagnostic Substances)",
   "state_of_incorporation": "G7",
   "headquarters": null,
-  "founded": null,
+  "founded": "2008",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Evaxion A/S is a Danish TechBio company that develops AI-driven immunology platforms (AI-Immunology) to design vaccine candidates and immunotherapies for oncology and infectious diseases. Its lead asset EVX-B3 was licensed to MSD (Merck & Co.) in 2025 for $7.5 million upfront, with potential milestones and royalties. The company focuses on partnering with large biopharmaceutical companies rather than pursuing late-stage clinical development independently.",
+  "tags": [
+    "immuno-oncology",
+    "infectious-disease-vaccines",
+    "biopharmaceutical-partnerships-and-licensing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 45,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EVAX",
   "origin": {
-    "leaf": "da76481143067ed4015888dbc3ccdc50877a6ab47976ecf5eb43572f6f848cef",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.709Z",
-    "source": null,
+    "leaf": "b866c26f1f0cc64fcb4f4c6b4b8f858c039a0dbc3aac28df4df8c72505ef367f",
+    "parent": "9d268603a4d4305952ffeef78907e4659d7614333ac77438a07a013d7d4f4c64",
+    "timestamp": "2026-07-31T06:15:18.312Z",
+    "source": "0001171843-26-001346",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/da76481143067ed4015888dbc3ccdc50877a6ab47976ecf5eb43572f6f848cef",
+    "verify": "https://origin.rootz.global/api/verify/b866c26f1f0cc64fcb4f4c6b4b8f858c039a0dbc3aac28df4df8c72505ef367f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.709Z",
+    "exported_at": "2026-07-31T06:15:18.312Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

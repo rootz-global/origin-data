@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "eToro Group Ltd. is a global, multi-asset investment platform offering trading and investment services across securities, cryptoassets, currencies, and commodities. The platform features social trading capabilities, copy trading, and 24/7 access to selected financial assets. It serves retail investors through technology-driven tools including real-time leverage calculation, portfolio management, and a social network layer enabling users to share and replicate trading activity.",
+  "tags": [
+    "retail-online-brokerage",
+    "cryptoasset-trading",
+    "social-and-copy-trading",
+    "multi-asset-investment-platforms",
+    "fintech-/-digital-financial-services",
+    "payment-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ETOR",
   "origin": {
-    "leaf": "65cabb6a8003abc8012baf003489d8a398b06909147d52a326619df5dcf8c33e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.830Z",
-    "source": null,
+    "leaf": "6ad4200837859f9d1ffb69c7bb8149dc514fd0136e65c53ed9b60d4c520d0773",
+    "parent": "4dd2cebfa8a8399c052f95c31da58ce77f22b5b58aaf4b784d5cfd01ffd48887",
+    "timestamp": "2026-07-31T06:15:06.758Z",
+    "source": "0001213900-26-022034",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/65cabb6a8003abc8012baf003489d8a398b06909147d52a326619df5dcf8c33e",
+    "verify": "https://origin.rootz.global/api/verify/6ad4200837859f9d1ffb69c7bb8149dc514fd0136e65c53ed9b60d4c520d0773",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.830Z",
+    "exported_at": "2026-07-31T06:15:06.758Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

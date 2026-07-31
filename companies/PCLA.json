@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "PicoCELA Inc. (PCLA) develops and sells enterprise wireless mesh Wi-Fi network products under the PCWL series and licenses its Pico Backhaul Engine (PBE) software to large telecommunication device manufacturers. The company also offers PicoManager, a cloud-based Wi-Fi monitoring portal service. Products are sold primarily through B2B distributors and IT consulting firms in Japan, targeting large enterprises.",
+  "tags": [
+    "enterprise-wireless-networking-(japan)",
+    "b2b-telecommunications-distribution",
+    "it-consulting-firms",
+    "telecommunication-device-manufacturers-(software-licensing)",
+    "wi-fi",
+    "wireless-mesh-networking"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PCLA",
   "origin": {
-    "leaf": "a4422093cef66111fdb11da8ba661a76251a49d24cedc507ac12d3b37f172eba",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.110Z",
-    "source": null,
+    "leaf": "ec1f88e76a9f50d1751be06a51fd86e42fabfe64209f8a750dc39d7fec0747d5",
+    "parent": "fad1013d8fb6b67d066b22bb4ce1a7f3d0622699cde2bf909d416f59876e4711",
+    "timestamp": "2026-07-31T06:15:19.912Z",
+    "source": "0001493152-26-006698",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a4422093cef66111fdb11da8ba661a76251a49d24cedc507ac12d3b37f172eba",
+    "verify": "https://origin.rootz.global/api/verify/ec1f88e76a9f50d1751be06a51fd86e42fabfe64209f8a750dc39d7fec0747d5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.110Z",
+    "exported_at": "2026-07-31T06:15:19.912Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

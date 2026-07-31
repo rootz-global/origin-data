@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FLNG",
+  "name": "Flex LNG Ltd.",
+  "cik": "0001772253",
+  "summary": "Flex LNG Ltd. is a Bermuda-incorporated company engaged in the transportation of liquefied natural gas (LNG) via a fleet of LNG carriers. The company derives substantially all revenues from the LNG carrier segment through time charter contracts. Its vessels operate worldwide, and the company is listed on stock exchanges with ordinary shares traded publicly.",
+  "products": [
+    {
+      "name": "LNG Carrier Fleet",
+      "type": "service",
+      "description": "Ownership and operation of LNG carriers providing seaborne transportation of liquefied natural gas under time charter contracts."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FLNG/profile",
+  "origin": {
+    "leaf": "7182b4f595f18248f7354af25201dc531891a2264dcaadb00d5cff727c56e37c",
+    "parent": "240300e4a94d03dbe3b5f9f00a796d3dfb214e7dc2d9868b88d807026de8952b",
+    "timestamp": "2026-07-31T06:15:33.730Z",
+    "source": "profile:0001772253",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7182b4f595f18248f7354af25201dc531891a2264dcaadb00d5cff727c56e37c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.730Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

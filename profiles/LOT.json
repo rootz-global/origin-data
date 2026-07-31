@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LOT",
+  "name": "Lotus Technology Inc.",
+  "cik": "0001962746",
+  "summary": "Lotus Technology Inc. is a luxury electric vehicle company that develops, manufactures, and sells battery electric vehicles (BEVs) under the Lotus brand. Its current vehicle lineup includes the Eletre (electric SUV), Emeya (electric sedan), and Emira (sports car). The company has received type approvals in the EU and U.K. and China Compulsory Certification (CCC) for its vehicles, targeting the luxury EV market globally.",
+  "products": [
+    {
+      "name": "Eletre",
+      "type": "hardware",
+      "description": "Luxury battery electric SUV with EU, U.K. type approval and China CCC certification."
+    },
+    {
+      "name": "Emeya",
+      "type": "hardware",
+      "description": "Luxury battery electric sedan with EU, U.K. type approval and China CCC certification."
+    },
+    {
+      "name": "Emira",
+      "type": "hardware",
+      "description": "Lotus sports car with China CCC certification."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LOT/profile",
+  "origin": {
+    "leaf": "5e84a2ab7c63f270afd6061050943a47794283d6ad006667ec754f8566950cf5",
+    "parent": "0814caad0ad0c4abc563eda9c1bdeaa1d936185b7b693f4d5587d1aa9008af7b",
+    "timestamp": "2026-07-31T06:15:35.119Z",
+    "source": "profile:0001962746",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5e84a2ab7c63f270afd6061050943a47794283d6ad006667ec754f8566950cf5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.119Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

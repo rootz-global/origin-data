@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Alpha Technology Group Ltd is a Hong Kong-based IT solutions and services company. It provides IT solutions including AI-powered Optical Character Recognition (AI-OCR) services, NFT-related services, and software development. The company serves customers in Hong Kong, offering technology solutions with a focus on automation and precision through AI technologies integrated into its OCR and broader IT service offerings.",
+  "tags": [
+    "it-solutions-market-in-hong-kong",
+    "ocr-service-market-in-hong-kong",
+    "nft-and-digital-asset-services",
+    "ai-technologies-for-ocr-automation",
+    "nft-and-digital-asset-frameworks"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ATGL",
   "origin": {
-    "leaf": "aa82fd4552e7c5e150c9d7f52df23abf10165652c7ca01df9903338f68d9eb4c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.835Z",
-    "source": null,
+    "leaf": "ca70d7f414663b6f0e085100bfa996935b9a10dd06ed7863d6382e8d7ed11260",
+    "parent": "1a868237f644d20dff0a3ebf520273a0f13608a2539353ddff71f9b198899e9c",
+    "timestamp": "2026-07-31T06:15:12.819Z",
+    "source": "0001213900-26-010168",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/aa82fd4552e7c5e150c9d7f52df23abf10165652c7ca01df9903338f68d9eb4c",
+    "verify": "https://origin.rootz.global/api/verify/ca70d7f414663b6f0e085100bfa996935b9a10dd06ed7863d6382e8d7ed11260",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.835Z",
+    "exported_at": "2026-07-31T06:15:12.819Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

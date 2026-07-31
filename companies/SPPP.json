@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Sprott Physical Platinum & Palladium Trust (SPPP) is a closed-end fund that holds physical platinum and palladium bullion. The Trust purchases and stores Good Delivery platinum and palladium plates and ingots, with platinum held at the Royal Canadian Mint and palladium held at Via Mat in London or Zurich. Units trade on NYSE Arca and the TSX, and unitholders may redeem for cash or physical bullion.",
+  "tags": [
+    "physical-precious-metals-investment",
+    "exchange-traded-commodity-funds",
+    "good-delivery-standards-(platinum-and-palladium-bullion)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SPPP",
   "origin": {
-    "leaf": "17717bf0a468ed061315cb6f781ee6406aad4759c5dd85c4028a9e1de56a6803",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.280Z",
-    "source": null,
+    "leaf": "55e251fad3fc4019f8c4dcef9d27404d1d070456f4c07cf8d54864ec26e27d4c",
+    "parent": "fa4024ee2ac3d486423c2d406783c4b798db7ccff9f1725d115ca9c152efa057",
+    "timestamp": "2026-07-31T06:15:10.123Z",
+    "source": "0001047469-13-005080",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/17717bf0a468ed061315cb6f781ee6406aad4759c5dd85c4028a9e1de56a6803",
+    "verify": "https://origin.rootz.global/api/verify/55e251fad3fc4019f8c4dcef9d27404d1d070456f4c07cf8d54864ec26e27d4c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.280Z",
+    "exported_at": "2026-07-31T06:15:10.123Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

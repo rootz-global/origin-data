@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "TORM plc is a pure-play product tanker company that operates a fleet of product tankers transporting refined oil products globally. The company generates substantially all revenues from the product tanker segment, chartering vessels on spot and time charter basis. TORM is incorporated in England and Wales, listed on Nasdaq New York and Nasdaq Copenhagen, and reports financials in USD under IFRS. In 2025, the company realized TCE rates of $28,783/day.",
+  "tags": [
+    "product-tanker-shipping",
+    "refined-oil-products-transportation",
+    "seaborne-energy-transportation",
+    "ifrs-(international-financial-reporting-standards)",
+    "eu-emission-trading-scheme-(eu-ets)",
+    "ballast-water-management-regulations",
+    "low-sulfur-fuel-consumption-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TRMD",
   "origin": {
-    "leaf": "e295051e56dfaec9fdd25999a6c443a1f593e6d47db29f391dcdca4862e2b17e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.792Z",
-    "source": null,
+    "leaf": "37c63ae78d3ce02d03a85f1b25d65d51976ae104e9b0eb52bac7b4dadfed1996",
+    "parent": "9b785ca6df33f900372da0ad7651204a4802fb680884833c2534f133f3c7abe1",
+    "timestamp": "2026-07-31T06:15:06.497Z",
+    "source": "0001628280-26-011954",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e295051e56dfaec9fdd25999a6c443a1f593e6d47db29f391dcdca4862e2b17e",
+    "verify": "https://origin.rootz.global/api/verify/37c63ae78d3ce02d03a85f1b25d65d51976ae104e9b0eb52bac7b4dadfed1996",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.792Z",
+    "exported_at": "2026-07-31T06:15:06.497Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

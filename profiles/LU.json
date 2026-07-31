@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LU",
+  "name": "Lufax Holding Ltd",
+  "cik": "0001816007",
+  "summary": "Lufax Holding Ltd is a China-based financial services platform focused on retail credit enablement and consumer finance. It connects borrowers with funding partners, primarily serving small business owners and consumers. Key services include loan facilitation, financing guarantee, consumer finance loans, and microloan products. Its licensed subsidiaries hold financing guarantee, consumer finance, and microloan licenses in the PRC, plus a virtual bank license (PAObank) in Hong Kong.",
+  "products": [
+    {
+      "name": "Retail Credit Enablement",
+      "type": "platform",
+      "description": "Loan facilitation platform connecting borrowers with institutional funding partners, with credit enhancement via financing guarantee subsidiary."
+    },
+    {
+      "name": "Consumer Finance Loans",
+      "type": "service",
+      "description": "Consumer finance loan products offered through licensed consumer finance subsidiary."
+    },
+    {
+      "name": "Microloan Products",
+      "type": "service",
+      "description": "Microloan business operated under PRC microloan company license."
+    },
+    {
+      "name": "PAObank",
+      "type": "platform",
+      "description": "Virtual bank operating in Hong Kong under a virtual bank license."
+    },
+    {
+      "name": "Financing Guarantee",
+      "type": "service",
+      "description": "Licensed financing guarantee subsidiary provides guarantees for most new loan transactions to funding partners."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Institutional funding partners (commercial banks, trusts, consumer finance companies)",
+      "partnership_type": "strategic",
+      "description": "Funding partners provide lending capital for loans enabled by Lufax's platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LU/profile",
+  "origin": {
+    "leaf": "e7f4861cc6d381ebb01232befdb5fe885caf30a5706cd1eaa4d47bf77ae2d2ec",
+    "parent": "b77b3d56f7ccabfe97f7a6294d8831c1eab2a9cb8430d2f756b721398e59d06a",
+    "timestamp": "2026-07-31T06:15:33.382Z",
+    "source": "profile:0001816007",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e7f4861cc6d381ebb01232befdb5fe885caf30a5706cd1eaa4d47bf77ae2d2ec",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.382Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

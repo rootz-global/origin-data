@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DUO",
+  "name": "Fangdd Network Group Ltd.",
+  "cik": "0001750593",
+  "summary": "Fangdd Network Group Ltd. (DUO) operates an online real estate marketplace in China, connecting real estate agents, property sellers, and buyers. The platform provides real estate listings, agent collaboration tools, and internet-based property transaction services. The company also operates an online small loan lending business through a subsidiary and historically provided real estate-related financial services.",
+  "products": [
+    {
+      "name": "Online Real Estate Marketplace",
+      "type": "platform",
+      "description": "Internet platform connecting real estate agents, sellers, and buyers with property listings and transaction services."
+    },
+    {
+      "name": "Online Small Loan Lending",
+      "type": "service",
+      "description": "Small loan company subsidiary operating an online small loan lending business subject to PRC regulatory oversight."
+    },
+    {
+      "name": "Internet Content Services",
+      "type": "service",
+      "description": "Value-added telecommunication and internet content services licensed by Guangdong Communications Administration in January 2024."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DUO/profile",
+  "origin": {
+    "leaf": "9ea82447b4fe8ab3fd2aa9f057fbc191dc056c1a93651bc5300241076dc98d57",
+    "parent": "079c850e08d1600d2a05d088506370782833e15be2ec8482add26b56cb909ab2",
+    "timestamp": "2026-07-31T06:15:43.920Z",
+    "source": "profile:0001750593",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9ea82447b4fe8ab3fd2aa9f057fbc191dc056c1a93651bc5300241076dc98d57",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.920Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

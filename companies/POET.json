@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "POET Technologies Inc. is a semiconductor company developing photonic integrated circuits using its proprietary Optical Interposer platform. The company designs and manufactures optical engines and light source products targeting the data center market for optical data communications. POET operates subsidiaries in the U.S., Singapore, China, and Malaysia, and focuses on integrating photonic and electronic components using semiconductor processing techniques.",
+  "tags": [
+    "data-center-optical-communications",
+    "optical-components-and-modules",
+    "optical-data-communications"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/POET",
   "origin": {
-    "leaf": "54bb98b9cf65f0562ee80ffdca30cdbedcf8729449b2c0032564b4c9d740c725",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.146Z",
-    "source": null,
+    "leaf": "095eb1cbaef0ce4865dfac13b64a20d1149a37fa6108a2fe16d46f4d8a2fa5f0",
+    "parent": "ea5243c7022c03c2396a812bbbeb138c62e008be4e98b5b39229bbe744614ba3",
+    "timestamp": "2026-07-31T06:15:09.405Z",
+    "source": "0001493152-26-014253",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/54bb98b9cf65f0562ee80ffdca30cdbedcf8729449b2c0032564b4c9d740c725",
+    "verify": "https://origin.rootz.global/api/verify/095eb1cbaef0ce4865dfac13b64a20d1149a37fa6108a2fe16d46f4d8a2fa5f0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.146Z",
+    "exported_at": "2026-07-31T06:15:09.405Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

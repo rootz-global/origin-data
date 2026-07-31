@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Betterware de Mexico (BWMX) is a Mexican direct-to-consumer company operating two segments: BWM, a home organization and solutions products business distributed through independent distributors, and JAFRA, a beauty and personal care products company sold through independent consultants and leaders. As of December 31, 2024, BWM had approximately 674,654 active associates and 42,608 distributors, while JAFRA had approximately 505,804 active consultants and 20,731 leaders. Products are primarily manufactured by third-party contractors in China (93%+ of BWM revenues) and at a facility in Queretaro, Mexico.",
+  "tags": [
+    "home-organization-and-solutions",
+    "beauty-and-personal-care",
+    "direct-selling-/-network-marketing",
+    "mexico"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BWMX",
   "origin": {
-    "leaf": "f61190f91ffebd895c2343fdf066a65b966affca3273e7edb0b5e4dbf5e615d5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.278Z",
-    "source": null,
+    "leaf": "ace13412254d1c6b4a3368ebe1186a37e253b3785124483868595b5196a64565",
+    "parent": "dc40f91cc980fef5feb4422f672f1fa2e2c396a668bfbc5c56169fceb7ccf359",
+    "timestamp": "2026-07-31T06:15:10.114Z",
+    "source": "0001213900-25-036710",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f61190f91ffebd895c2343fdf066a65b966affca3273e7edb0b5e4dbf5e615d5",
+    "verify": "https://origin.rootz.global/api/verify/ace13412254d1c6b4a3368ebe1186a37e253b3785124483868595b5196a64565",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.278Z",
+    "exported_at": "2026-07-31T06:15:10.114Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

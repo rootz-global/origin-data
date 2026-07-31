@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "MediWound Ltd. is a biopharmaceutical company focused on developing and commercializing products based on its patented enzymatic technology platform. Its lead commercial product is NexoBrid, approved in the U.S., EU, and other international markets for burn wound debridement. Its pipeline includes EscharEx, under development for additional wound care indications. The company partners with Vericel Corporation for U.S. commercialization of NexoBrid.",
+  "tags": [
+    "burn-wound-care",
+    "wound-debridement",
+    "biopharmaceuticals",
+    "current-good-manufacturing-practices-(cgmp)",
+    "good-manufacturing-practices-(gmp)",
+    "good-clinical-practices-(gcp)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MDWD",
   "origin": {
-    "leaf": "837c74a4bc8cf7e385b3fbdf8efb898c3959cf0fca3602125cb4d51bc7c58616",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.887Z",
-    "source": null,
+    "leaf": "816a7b2196a0fa5ec2afffbb65820d7c5d508378ca09c1a9676820f4b9c179c0",
+    "parent": "4a6aaa9474c1c5459836121c3e7b326f3e7c1253c8ac8fa27b435cc2cea45294",
+    "timestamp": "2026-07-31T06:15:13.117Z",
+    "source": "0001178913-26-000749",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/837c74a4bc8cf7e385b3fbdf8efb898c3959cf0fca3602125cb4d51bc7c58616",
+    "verify": "https://origin.rootz.global/api/verify/816a7b2196a0fa5ec2afffbb65820d7c5d508378ca09c1a9676820f4b9c179c0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.887Z",
+    "exported_at": "2026-07-31T06:15:13.117Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

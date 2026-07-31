@@ -8,12 +8,16 @@
   "sic_description": "Services-Business Services, NEC",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2014",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ryde Group Ltd is a Singapore-based mobility and quick commerce platform founded in 2014. The company operates a super mobility app offering ride-hailing and quick commerce services, connecting consumers with driver partners. Ryde earns revenue through commissions and fees charged on its platform, while also providing incentives to driver partners and consumers to drive adoption and growth.",
+  "tags": [
+    "ride-hailing-/-mobility",
+    "quick-commerce",
+    "singapore"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RYDE",
   "origin": {
-    "leaf": "a26c6b035e67524b7e81d829469aa38dced4572b5e8d6bef4111fe92b5683800",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.409Z",
-    "source": null,
+    "leaf": "2a77a4421ea1132c53df6976d853516d2ab8c24f917e44f5729c5bee4c860504",
+    "parent": "589917697afd5ef4ebd01bf08ffaeb4739e4af67ce7615c2e6768a83acbfe2eb",
+    "timestamp": "2026-07-31T06:15:16.754Z",
+    "source": "0001641172-25-006342",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a26c6b035e67524b7e81d829469aa38dced4572b5e8d6bef4111fe92b5683800",
+    "verify": "https://origin.rootz.global/api/verify/2a77a4421ea1132c53df6976d853516d2ab8c24f917e44f5729c5bee4c860504",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.409Z",
+    "exported_at": "2026-07-31T06:15:16.754Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TX",
+  "name": "Ternium S.A.",
+  "cik": "0001342874",
+  "summary": "Ternium S.A. is a steel and mining company that produces flat and long steel products for various industries. Its mining segment includes iron ore exploration and exploitation operations through subsidiaries Las Encinas and Consorcio Peña Colorada in Mexico, and Mineração Usiminas in Brazil. The company supplies steel products across multiple markets and faces risks related to environmental regulations, community relations, and mining concessions.",
+  "products": [
+    {
+      "name": "Flat steel products",
+      "type": "hardware",
+      "description": "Steel flat products produced and sold across multiple markets."
+    },
+    {
+      "name": "Long steel products",
+      "type": "hardware",
+      "description": "Steel long products produced and sold across multiple markets."
+    },
+    {
+      "name": "Iron ore",
+      "type": "hardware",
+      "description": "Iron ore mined and processed through Las Encinas, Consorcio Peña Colorada, and Mineração Usiminas."
+    },
+    {
+      "name": "Iron ore pellets",
+      "type": "hardware",
+      "description": "Pellets produced as part of the mining segment operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Mineração Usiminas",
+      "partnership_type": "strategic",
+      "description": "Brazilian iron ore mining subsidiary involved in exploration, exploitation, and processing of iron ore.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Consorcio Peña Colorada",
+      "partnership_type": "strategic",
+      "description": "Mexican mining consortium involved in iron ore mining and required to develop dry stacking facility.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Las Encinas",
+      "partnership_type": "strategic",
+      "description": "Mexican mining subsidiary conducting iron ore mining operations in the municipality of Aquila.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TX/profile",
+  "origin": {
+    "leaf": "9c835f581a3f36e2a721f8e028232a1d91a2a03bfdfc96f26b3888bff6b7f7df",
+    "parent": "e6a9182546231380b2af19c30eed90fcdac82347feb112651e8c85a6085d4a0c",
+    "timestamp": "2026-07-31T06:15:29.849Z",
+    "source": "profile:0001342874",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9c835f581a3f36e2a721f8e028232a1d91a2a03bfdfc96f26b3888bff6b7f7df",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.849Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

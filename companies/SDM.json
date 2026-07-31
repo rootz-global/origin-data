@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Smart Digital Group Ltd provides three core services through its operating entities: event planning and execution services (organizing and coordinating events involving logistics, permits, and third-party suppliers), internet media services (designing and producing marketing content distributed via internet platforms and social media networks), and software customization and marketing services (developing software platforms and solutions for customers). The company operates as a holding entity relying on its operating subsidiaries to generate revenue.",
+  "tags": [
+    "event-planning-and-execution",
+    "internet-media-and-digital-marketing",
+    "software-customization"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SDM",
   "origin": {
-    "leaf": "c6bb70b176351f7f2f27f3dd400c0f4645967e8cdbcca67a32b0621bf690df06",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.461Z",
-    "source": null,
+    "leaf": "00a08df30fafdebaf19ae14fadfc71ebec5e354a033a6cf4adb4280a8e23ec99",
+    "parent": "eb150c0123235882f566789c882d8f756a7fe4d5a67fc4ce2e216c5406eaaeb3",
+    "timestamp": "2026-07-31T06:15:17.154Z",
+    "source": "0001213900-26-015670",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c6bb70b176351f7f2f27f3dd400c0f4645967e8cdbcca67a32b0621bf690df06",
+    "verify": "https://origin.rootz.global/api/verify/00a08df30fafdebaf19ae14fadfc71ebec5e354a033a6cf4adb4280a8e23ec99",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.461Z",
+    "exported_at": "2026-07-31T06:15:17.154Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

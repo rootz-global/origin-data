@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ATHM",
+  "name": "Autohome Inc.",
+  "cik": "0001527636",
+  "summary": "Autohome Inc. is a leading online destination for automobile consumers in China. The company operates an automotive-focused digital platform offering new and used car listings, auto-related content, data products, and online marketing services. Autohome serves automakers, dealers, and consumers through its websites and apps, providing content, transaction facilitation, and data-driven services to support vehicle purchases and the broader automotive ecosystem.",
+  "products": [
+    {
+      "name": "Autohome Platform",
+      "type": "platform",
+      "description": "Online destination for automobile consumers offering new/used car listings, content, and marketing services."
+    },
+    {
+      "name": "Algorithm Recommendation Service",
+      "type": "software",
+      "description": "Algorithm-driven content and product recommendations for users on the Autohome platform."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ATHM/profile",
+  "origin": {
+    "leaf": "4523ee7b48e21ef674b133967db3a7f20b4507eb08950ed29d3338ec36921b5c",
+    "parent": "998e1f868c61ef77c8482a75838c0b54dedf7f0a1acfe911223bbd4fc6f527f1",
+    "timestamp": "2026-07-31T06:15:33.197Z",
+    "source": "profile:0001527636",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4523ee7b48e21ef674b133967db3a7f20b4507eb08950ed29d3338ec36921b5c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.197Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

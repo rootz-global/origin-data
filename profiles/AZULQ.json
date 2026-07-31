@@ -1,0 +1,78 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AZULQ",
+  "name": "AZUL SA",
+  "cik": "0001432364",
+  "summary": "Azul S.A. is Brazil's largest airline by cities served, operating approximately 970 daily departures to 160 destinations with over 390 non-stop routes as of December 31, 2025. The company offers domestic and international passenger air service, cargo logistics (Azul Cargo), tourism (Azul Viagens), and operates a loyalty program (Azul Fidelidade) with over 20 million members. It generated net revenue of R$21.6 billion in 2025.",
+  "products": [
+    {
+      "name": "Azul Passenger Air Service",
+      "type": "service",
+      "description": "Domestic and international scheduled airline service to 160 destinations across Brazil and international markets."
+    },
+    {
+      "name": "Azul Fidelidade",
+      "type": "platform",
+      "description": "Wholly-owned loyalty program with over 20 million members, including co-branded Azul Itaucard Infinite credit card."
+    },
+    {
+      "name": "Azul Cargo",
+      "type": "service",
+      "description": "Logistics and cargo solutions business, including dedicated freighter aircraft operations."
+    },
+    {
+      "name": "Azul Viagens",
+      "type": "service",
+      "description": "Tourism and travel business offering packaged travel services."
+    },
+    {
+      "name": "Wi-Fi Service",
+      "type": "service",
+      "description": "In-flight Wi-Fi available on select A320neo and E2 fleet aircraft, with ongoing installation in additional aircraft."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Itaucard",
+      "partnership_type": "strategic",
+      "description": "Co-branded credit card partnership; Azul Itaucard Infinite is positioned as best airline credit card in Itaucard portfolio.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Embraer",
+      "partnership_type": "OEM",
+      "description": "Azul is one of Embraer's largest customers, operating E-Jets and next-generation E2 aircraft with firm orders.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ATR",
+      "partnership_type": "OEM",
+      "description": "Azul is one of ATR's largest customers, operating ATR turboprop aircraft for regional routes.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Airbus",
+      "partnership_type": "OEM",
+      "description": "Operates A320neo, A330, and A321 freighter aircraft with orders for A330neo for international fleet renewal.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AZULQ/profile",
+  "origin": {
+    "leaf": "9b42a62defdbae10e0d7c772baec3d6a49102651eb3971d9d8da7ad3586740f4",
+    "parent": "d62d4f8fe1111548b832f1cbb65bbab8a7bd68c8392c88352cac7aef175176cd",
+    "timestamp": "2026-07-31T06:15:34.349Z",
+    "source": "profile:0001432364",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9b42a62defdbae10e0d7c772baec3d6a49102651eb3971d9d8da7ad3586740f4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.349Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

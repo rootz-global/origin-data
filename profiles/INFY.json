@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "INFY",
+  "name": "Infosys Ltd",
+  "cik": "0001067491",
+  "summary": "Infosys Ltd is a global technology services company providing IT services, consulting, and business process outsourcing. The company offers services including application development and maintenance, infrastructure management, testing, digital transformation, cloud migration, AI-driven solutions, and business process management. Clients span financial services, retail, manufacturing, energy, and other industries primarily in North America, Europe, and rest of world.",
+  "products": [
+    {
+      "name": "IT Services",
+      "type": "service",
+      "description": "Application development, maintenance, and managed services for enterprise clients globally."
+    },
+    {
+      "name": "Business Process Management",
+      "type": "service",
+      "description": "Outsourced business process services for clients across multiple industries."
+    },
+    {
+      "name": "Digital Transformation Services",
+      "type": "service",
+      "description": "Cloud migration, AI-driven solutions, and digital consulting for enterprise clients."
+    },
+    {
+      "name": "Infrastructure Management Services",
+      "type": "service",
+      "description": "IT infrastructure management and support services for global clients."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/INFY/profile",
+  "origin": {
+    "leaf": "49e42aa871845e9e2f589417cebe8dd1ee70f8aa66a478e6ac031e4c04f91843",
+    "parent": "a302a77a84b4736670e848e8b44a380541d8ee9f3f561c228ef909c7d916a3e4",
+    "timestamp": "2026-07-31T06:15:28.299Z",
+    "source": "profile:0001067491",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/49e42aa871845e9e2f589417cebe8dd1ee70f8aa66a478e6ac031e4c04f91843",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.299Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HUBC",
+  "name": "Hub Cyber Security Ltd.",
+  "cik": "0001905660",
+  "summary": "Hub Cyber Security Ltd. is a cybersecurity company focused on secured data fabric and confidential computing solutions. The company targets large corporations and government entities, offering network security products and services. It has pursued growth through acquisitions, including its most recent acquisition of BST. The company operates in a rapidly evolving network security market and is incorporated in Israel with securities listed on Nasdaq.",
+  "products": [
+    {
+      "name": "Secured Data Fabric",
+      "type": "platform",
+      "description": "A cybersecurity solution focused on securing data across environments."
+    },
+    {
+      "name": "Confidential Computing",
+      "type": "software",
+      "description": "A cybersecurity offering providing confidential computing capabilities for customers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HUBC/profile",
+  "origin": {
+    "leaf": "408eaedb916a67e3a9d5974ffb7c7d069ebfab9ac20c2265f1690b675fbe189c",
+    "parent": "6a91c7dcd3e6e22b50732aa9bc5dd2b524944fae82932f0482efa07161019613",
+    "timestamp": "2026-07-31T06:15:50.124Z",
+    "source": "profile:0001905660",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/408eaedb916a67e3a9d5974ffb7c7d069ebfab9ac20c2265f1690b675fbe189c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.124Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

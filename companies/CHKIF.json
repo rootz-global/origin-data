@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "China Southern Airlines Co Ltd is a major Chinese commercial airline operating domestic and international passenger and cargo air transportation services. The company operates extensive route networks emphasizing short- to medium-haul domestic routes, as well as international routes. It is subject to CAAC regulation covering route allocation, airport operations, air traffic control, and pricing mechanisms including fuel surcharges.",
+  "tags": [
+    "chinese-domestic-commercial-aviation",
+    "international-commercial-aviation",
+    "air-cargo-and-mail-transport",
+    "short--to-medium-haul-passenger-transport",
+    "european-emissions-trading-scheme-(eu-ets)",
+    "caac-fuel-surcharge-pricing-mechanism"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CHKIF",
   "origin": {
-    "leaf": "034b9d7881bab19f6fe48c6850134bd85e9147e426b77d076b24cc55ebd5b409",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.237Z",
-    "source": null,
+    "leaf": "6b6fa44c7f550f3f064719f2a8e32b8693c89535c491c33126da184062ce22b0",
+    "parent": "c7f0287d59819505aacaa6a4a8ad0530d3f97871488935624556487645dd49d9",
+    "timestamp": "2026-07-31T06:15:25.651Z",
+    "source": "0001193125-23-119723",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/034b9d7881bab19f6fe48c6850134bd85e9147e426b77d076b24cc55ebd5b409",
+    "verify": "https://origin.rootz.global/api/verify/6b6fa44c7f550f3f064719f2a8e32b8693c89535c491c33126da184062ce22b0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.237Z",
+    "exported_at": "2026-07-31T06:15:25.653Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

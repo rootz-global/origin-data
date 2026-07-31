@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FINV",
+  "name": "FinVolution Group",
+  "cik": "0001691445",
+  "summary": "FinVolution Group is a China-based online consumer finance platform that facilitates loans between borrowers and institutional funding partners including commercial banks, internet banks, consumer finance companies, micro-loan companies, and trust management companies. It operates in China, the Philippines, and Indonesia, offering credit assessment, loan origination, and servicing. In 2024, loan origination volume reached RMB206.2 billion, with overseas revenues of RMB2,532.5 million representing 19.4% of total net revenues.",
+  "products": [
+    {
+      "name": "Online Consumer Lending Platform (China)",
+      "type": "platform",
+      "description": "Facilitates loans between borrowers and institutional funding partners in China via mobile app and Weixin official account."
+    },
+    {
+      "name": "Overseas Lending Platform (Philippines)",
+      "type": "platform",
+      "description": "Licensed lending and financing company operations in the Philippines facilitating consumer loans."
+    },
+    {
+      "name": "Overseas Lending Platform (Indonesia)",
+      "type": "platform",
+      "description": "Technology and information-based financial lending institution in Indonesia, including a multi-finance subsidiary acquired in 2024."
+    },
+    {
+      "name": "Credit Assessment and Fraud Detection Services",
+      "type": "service",
+      "description": "Preliminary credit scoring and fraud detection services provided to institutional funding partners using borrower credit data."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Licensed credit reference agency (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Collaboration to ensure personal information transmission complies with Chinese credit reference regulations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Regional financial organizations (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Partnerships to comply with regulations regarding disconnecting direct connections with institutional funding partners.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Credit Information Corporation (Philippines)",
+      "partnership_type": "strategic",
+      "description": "Filipino subsidiary accredited as a Special Accessing Entity to the Credit Information System in February 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Institutional funding partners (110 in China, 13 overseas)",
+      "partnership_type": "strategic",
+      "description": "Commercial banks, internet banks, private banks, consumer finance companies, micro-loan companies, and trust management companies funding loans on the platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FINV/profile",
+  "origin": {
+    "leaf": "772b2607c41ee4496d8db9d2bc6fbbe0908e651c28c938e33cdc1d0f047aef9d",
+    "parent": "6a1b740569ffbe888106172d03a238d1a019c899d6e981aca1961eb4c305460c",
+    "timestamp": "2026-07-31T06:15:34.477Z",
+    "source": "profile:0001691445",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/772b2607c41ee4496d8db9d2bc6fbbe0908e651c28c938e33cdc1d0f047aef9d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.477Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

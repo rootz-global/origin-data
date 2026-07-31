@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0228",
-  "summary": null,
-  "tags": [],
+  "summary": "First Phosphate Corp. is a mineral exploration company focused on the acquisition and exploration of phosphate mineral properties. The company operates in early-stage exploration with no operating revenues. Following issuance of partial revocation orders to the BCCTO and ACTO on December 16, 2020, the company resumed operations under new management. It has no known body of commercially exploitable resources and seeks to discover and develop mineral deposits.",
+  "tags": [
+    "mineral-exploration",
+    "phosphate-mining",
+    "canadian-institute-of-mining,-metallurgy-and-petroleum-definition-standards-on-mineral-reserves-and-mineral-resources"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FPHOY",
   "origin": {
-    "leaf": "7a7519c9d2bc49ef0a197c2cece9a93fd7a882886fe43a3482ce017837dbf86f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.582Z",
-    "source": null,
+    "leaf": "aa6382a41c71debb493e0029fb5a16f236f67078bb5770e03b5fffa101e9bcba",
+    "parent": "cf4240288c3e329df4c3d2ecde1465fea227eaca5ba5405ea8396a7b4620095f",
+    "timestamp": "2026-07-31T06:15:27.275Z",
+    "source": "0001753926-24-001223",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7a7519c9d2bc49ef0a197c2cece9a93fd7a882886fe43a3482ce017837dbf86f",
+    "verify": "https://origin.rootz.global/api/verify/aa6382a41c71debb493e0029fb5a16f236f67078bb5770e03b5fffa101e9bcba",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.582Z",
+    "exported_at": "2026-07-31T06:15:27.275Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

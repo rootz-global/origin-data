@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BLSH",
+  "name": "Bullish",
+  "cik": "0001872195",
+  "summary": "Bullish (BLSH) operates a cryptocurrency exchange platform called the Bullish Exchange, providing digital asset spot trading and perpetual futures trading. The company also operates CoinDesk, offering media, indices, data services, sponsorship, and event services. Bullish provides liquidity services, margin lending, and participates in DeFi protocols. It serves institutional and retail customers across multiple jurisdictions through its Market Infrastructure and Information Services businesses.",
+  "products": [
+    {
+      "name": "Bullish Exchange",
+      "type": "platform",
+      "description": "Cryptocurrency spot trading and perpetual futures exchange providing liquidity through automated market-making."
+    },
+    {
+      "name": "CoinDesk",
+      "type": "service",
+      "description": "Media and data platform offering indices, data services, sponsorship, event admission, and advertising for digital assets."
+    },
+    {
+      "name": "Liquidity Services",
+      "type": "service",
+      "description": "Collaborative arrangements with digital asset issuers for marketing campaigns and liquidity provision on the Exchange."
+    },
+    {
+      "name": "Margin Lending",
+      "type": "service",
+      "description": "Credit line facilities and margin lending arrangements with third parties earning interest income."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "block.one",
+      "partnership_type": "strategic",
+      "description": "Related party providing services to Bullish, with service fees paid under an ongoing arrangement.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BLSH/profile",
+  "origin": {
+    "leaf": "92099386a8000d23274804f24e2a0e98378a0a764e8d6ecbc146304b0ee1d97f",
+    "parent": "15a43b148bfeb266e7dc1d1dc8096cdfb37f86649a7acda1f0d6ace1d85f058f",
+    "timestamp": "2026-07-31T06:15:30.531Z",
+    "source": "profile:0001872195",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/92099386a8000d23274804f24e2a0e98378a0a764e8d6ecbc146304b0ee1d97f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.531Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

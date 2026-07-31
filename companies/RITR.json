@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Reitar Logtech Holdings Ltd is a Hong Kong-based logistics technology company providing supply chain and cold storage logistics services. The company operates by entering into service agreements with cold storage facility providers, obtaining rights to use their facilities to serve customers with frozen and chilled meat, poultry, and other perishable food products, leveraging a technology platform to deliver logistics solutions.",
+  "tags": [
+    "cold-storage-and-logistics",
+    "supply-chain-services",
+    "hong-kong-logistics-market",
+    "global-logistics-and-supply-chain",
+    "u.s.-gaap",
+    "section-404-(sarbanes-oxley-internal-control-reporting)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RITR",
   "origin": {
-    "leaf": "7c6aa280a1bccb59147ea2c04815b8f9f48926dabb2da42af2a8821b1773d3d8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.701Z",
-    "source": null,
+    "leaf": "2f30886f94882c3d57a1a84b6a9d08826380de4c72321ca90baedd6c2ac42202",
+    "parent": "f34afd1f10462957a220acfa5ca11fe51268f1a9b8388e50a20d10238eea7bee",
+    "timestamp": "2026-07-31T06:15:18.273Z",
+    "source": "0001213900-25-077592",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7c6aa280a1bccb59147ea2c04815b8f9f48926dabb2da42af2a8821b1773d3d8",
+    "verify": "https://origin.rootz.global/api/verify/2f30886f94882c3d57a1a84b6a9d08826380de4c72321ca90baedd6c2ac42202",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.701Z",
+    "exported_at": "2026-07-31T06:15:18.273Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

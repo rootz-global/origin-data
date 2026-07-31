@@ -1,0 +1,78 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TIGR",
+  "name": "UP Fintech Holding Ltd",
+  "cik": "0001756699",
+  "summary": "UP Fintech Holding Ltd (Tiger Brokers) operates an online brokerage platform offering trading in U.S. and Hong Kong cash equities, margin financing, ESOP services, asset management, and wealth management. It serves individual and institutional customers through its Tiger Trade app and TradeUP Securities subsidiary. The company self-clears a majority of U.S. and Hong Kong trades and generates revenue from commissions, margin financing interest, and financing service fees.",
+  "products": [
+    {
+      "name": "Tiger Trade",
+      "type": "platform",
+      "description": "Online brokerage trading platform for U.S. and Hong Kong equities with margin financing and real-time market data."
+    },
+    {
+      "name": "TradeUP Securities",
+      "type": "service",
+      "description": "Self-clearing broker-dealer subsidiary handling U.S. stocks and other financial instruments clearing and settlement."
+    },
+    {
+      "name": "ESOP Services",
+      "type": "service",
+      "description": "Employee stock ownership plan administration services offered to institutional and corporate customers."
+    },
+    {
+      "name": "Asset and Wealth Management",
+      "type": "service",
+      "description": "Asset management and wealth management services to diversify revenue and attract institutional customers."
+    },
+    {
+      "name": "Institutional API",
+      "type": "platform",
+      "description": "Customized application programming interface for institutional customers requiring advanced trading capabilities."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Interactive Brokers",
+      "partnership_type": "strategic",
+      "description": "Primary clearing and execution agent; executed and cleared 10.6% of total net revenues in 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nasdaq",
+      "partnership_type": "strategic",
+      "description": "Contracted provider of real-time market information data for customers on the trading platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "New York Stock Exchange",
+      "partnership_type": "strategic",
+      "description": "Contracted provider of real-time market information data for customers on the trading platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party platforms",
+      "partnership_type": "strategic",
+      "description": "Revenue-sharing arrangements allowing interface with partner platform customers; agreements typically one to three year terms.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TIGR/profile",
+  "origin": {
+    "leaf": "61d8762f82e9fc3f15f2ce7e9d18d19ff7178f8d6aa1600c24e30e0c050a12c0",
+    "parent": "bb7eae5aa4f5c2bd454743b4c1ff50ef524ca060416637ff3f6a5bd068512f80",
+    "timestamp": "2026-07-31T06:15:34.629Z",
+    "source": "profile:0001756699",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/61d8762f82e9fc3f15f2ce7e9d18d19ff7178f8d6aa1600c24e30e0c050a12c0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.629Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

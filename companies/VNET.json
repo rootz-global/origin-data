@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "VNET Group, Inc. is a China-based internet infrastructure services provider operating data centers across China. The company offers data center services, interconnectivity services, network transmission services, and cloud services. VNET operates self-built data centers, leasing and constructing facilities equipped with power generators, air conditioning, cables, and cabinets, serving customers with colocation and related value-added internet infrastructure services.",
+  "tags": [
+    "internet-infrastructure-services",
+    "data-center-colocation",
+    "cloud-services",
+    "network-transmission-and-interconnectivity",
+    "china-internet-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VNET",
   "origin": {
-    "leaf": "89a45698f52b702f59c5841ab9b6b82527f89ea08cf8a4bd6b27168ffa217275",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.854Z",
-    "source": null,
+    "leaf": "6a4bcf66abf41e3adbf8c612c148a002bdccdc7df66adc1a09c40f9ac446c9df",
+    "parent": "e2637cb5b198c4fe0606ef06b753ca56b1aec8d1a07baa0df2ed65690fed6534",
+    "timestamp": "2026-07-31T06:15:06.933Z",
+    "source": "0001410578-25-000905",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/89a45698f52b702f59c5841ab9b6b82527f89ea08cf8a4bd6b27168ffa217275",
+    "verify": "https://origin.rootz.global/api/verify/6a4bcf66abf41e3adbf8c612c148a002bdccdc7df66adc1a09c40f9ac446c9df",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.854Z",
+    "exported_at": "2026-07-31T06:15:06.933Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

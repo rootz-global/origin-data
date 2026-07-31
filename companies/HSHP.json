@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Himalaya Shipping Ltd. is a Bermuda-incorporated dry bulk shipping company that owns and operates a fleet of dry bulk vessels engaged in international maritime trade. The company maintains hull and machinery insurance, war risks insurance, and protection and indemnity insurance for its fleet. It operates under international maritime regulations including MARPOL and SOLAS conventions.",
+  "tags": [
+    "dry-bulk-shipping",
+    "international-maritime-trade",
+    "marpol-73/78",
+    "solas-convention",
+    "international-convention-on-load-lines-1966",
+    "imo-2020-sulfur-emissions-standards",
+    "hong-kong-international-convention-for-safe-and-environmentally-sound-recycling-of-ships-2009",
+    "annex-vi-air-emissions-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HSHP",
   "origin": {
-    "leaf": "c21ff1dd0f9fc225839eada87e01b739815fd1cf55d70af1539a536ca4965741",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.275Z",
-    "source": null,
+    "leaf": "3398a20c3fa362496261844a01e7ef02290349e34f7bfd7a1514be6a19d7d32a",
+    "parent": "ba30d1f4d0ee2aac81f0e789d2369d8651460fb6c62a585e95f7efd16f6228d3",
+    "timestamp": "2026-07-31T06:15:10.101Z",
+    "source": "0001959455-26-000024",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c21ff1dd0f9fc225839eada87e01b739815fd1cf55d70af1539a536ca4965741",
+    "verify": "https://origin.rootz.global/api/verify/3398a20c3fa362496261844a01e7ef02290349e34f7bfd7a1514be6a19d7d32a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.275Z",
+    "exported_at": "2026-07-31T06:15:10.101Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Concorde International Group Ltd. is a Singapore-based security services company providing smart security solutions under the I-Guarding Services brand. Key offerings include a patented Intelligent Facility System (IFS), a mobile vehicular platform delivering security and facility maintenance services, along with 24/7 property and asset monitoring, surveillance, and building systems management for industrial and commercial customers.",
+  "tags": [
+    "industrial-security",
+    "commercial-security",
+    "facility-maintenance"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CIGL",
   "origin": {
-    "leaf": "2ef9396e2a06f0e9e0465798c011bf6ebdea1384bb64a7b6102bae6f8ec86617",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.559Z",
-    "source": null,
+    "leaf": "568f5f862278e8fd5ae57798dd0f6a0957353a451a81ea6455ffdc3f1679dcc8",
+    "parent": "7dd62b671484e8c8d73fa6a214e91aa2298348a02f63a6e08bd20e0d1a398d0e",
+    "timestamp": "2026-07-31T06:15:17.784Z",
+    "source": "0001213900-25-044376",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2ef9396e2a06f0e9e0465798c011bf6ebdea1384bb64a7b6102bae6f8ec86617",
+    "verify": "https://origin.rootz.global/api/verify/568f5f862278e8fd5ae57798dd0f6a0957353a451a81ea6455ffdc3f1679dcc8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.559Z",
+    "exported_at": "2026-07-31T06:15:17.784Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

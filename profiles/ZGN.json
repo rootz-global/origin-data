@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZGN",
+  "name": "Ermenegildo Zegna N.V.",
+  "cik": "0001877787",
+  "summary": "Ermenegildo Zegna N.V. is a luxury fashion group that designs, manufactures, promotes, and sells luxury goods under the ZEGNA and Thom Browne brands. The company also operates the TOM FORD FASHION (TFF) business pursuant to a long-term license agreement with The Estée Lauder Companies. Products are sold through directly operated stores (DOSs), wholesale channels, and franchisees across multiple international markets.",
+  "products": [
+    {
+      "name": "ZEGNA",
+      "type": "service",
+      "description": "Luxury fashion brand offering apparel and accessories designed, manufactured and sold under the ZEGNA label."
+    },
+    {
+      "name": "Thom Browne",
+      "type": "service",
+      "description": "Luxury fashion brand operating under the Thom Browne name, part of the Zegna Group's portfolio."
+    },
+    {
+      "name": "TOM FORD FASHION (TFF)",
+      "type": "service",
+      "description": "Luxury fashion business operated by Zegna under a long-term license agreement with The Estée Lauder Companies."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Estée Lauder Companies",
+      "partnership_type": "licensing",
+      "description": "Long-term license agreement granting Zegna rights to operate the TOM FORD FASHION business.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZGN/profile",
+  "origin": {
+    "leaf": "9d6c715f9e94c14cff945607e1b9f504764a77e5f3e1ff66d213a0bc27472781",
+    "parent": "21ec76d4fa8da0947bdc403c21a9f2add758ffa25b8e675b2c2cba9f86497246",
+    "timestamp": "2026-07-31T06:15:32.832Z",
+    "source": "profile:0001877787",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9d6c715f9e94c14cff945607e1b9f504764a77e5f3e1ff66d213a0bc27472781",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.832Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

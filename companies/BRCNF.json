@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Burcon NutraScience Corp is a technology company focused on the development of plant-based proteins. The company develops proprietary processes for extracting and purifying proteins from plant sources, including canola, hemp, pea, and sunflower seeds. Burcon's technology produces high-purity protein ingredients intended for use in food and beverage applications.",
+  "tags": [
+    "plant-based-protein-ingredients",
+    "food-and-beverage"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BRCNF",
   "origin": {
-    "leaf": "e8259eeecb931002257f251d734f3e1047e781a84a3648752db6f998dd613c01",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.356Z",
-    "source": null,
+    "leaf": "eb6f7b1e6e367a72e414c75d64cd046138fc128ffb2bfb37096a820d115abec2",
+    "parent": "7aefb276a87cb0d2a85e3d6cb44aa08c0ce5a5e4691fa23d045cc2d6319948a8",
+    "timestamp": "2026-07-31T06:15:26.333Z",
+    "source": "0001062993-22-016961",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e8259eeecb931002257f251d734f3e1047e781a84a3648752db6f998dd613c01",
+    "verify": "https://origin.rootz.global/api/verify/eb6f7b1e6e367a72e414c75d64cd046138fc128ffb2bfb37096a820d115abec2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.356Z",
+    "exported_at": "2026-07-31T06:15:26.333Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

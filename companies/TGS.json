@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Gas Transporter of the South Inc. (TGS) is an Argentine company engaged in natural gas transportation via pipelines under a government-issued License, as well as liquids production and commercialization (LPG, natural gasoline, ethane) at the Cerri Complex, and midstream services including gas gathering and treatment. Natural gas transportation represented 36% of total revenues in 2024.",
+  "tags": [
+    "natural-gas-transportation-(argentina)",
+    "liquids-production-and-commercialization-(lpg,-natural-gasoline,-ethane)",
+    "midstream-gas-gathering-and-treatment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TGS",
   "origin": {
-    "leaf": "647fbc91ea856b961849f899821cc63e9fa344e17a1082d2a301e29bc0cb3c75",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.617Z",
-    "source": null,
+    "leaf": "5e0cbb07d3d15f09b8288dd5ffca2b6eb5bf06de68e5203af046791b4b534af0",
+    "parent": "88776c0e9d35b607ebbda37366fd59db04e7155edfeffdb7d2199b7870678cc2",
+    "timestamp": "2026-07-31T06:15:05.801Z",
+    "source": "0001140361-25-015473",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/647fbc91ea856b961849f899821cc63e9fa344e17a1082d2a301e29bc0cb3c75",
+    "verify": "https://origin.rootz.global/api/verify/5e0cbb07d3d15f09b8288dd5ffca2b6eb5bf06de68e5203af046791b4b534af0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.617Z",
+    "exported_at": "2026-07-31T06:15:05.801Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

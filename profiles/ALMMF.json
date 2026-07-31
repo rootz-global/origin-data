@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ALMMF",
+  "name": "ALUMINUM CORP OF CHINA LTD",
+  "cik": "0001161611",
+  "summary": "Aluminum Corporation of China Limited (Chalco) is a China-based industrial producer of alumina, primary aluminum, and other non-ferrous metals. The company operates primarily in China and is subject to oversight by PRC governmental agencies including the NDRC, MIIT, and CSRC. Its H shares are listed in Hong Kong, and its ADSs were previously listed on the NYSE before voluntary delisting in September 2022.",
+  "products": [
+    {
+      "name": "Alumina",
+      "type": "hardware",
+      "description": "Industrial alumina produced as a core product of Chalco's non-ferrous metals operations."
+    },
+    {
+      "name": "Primary Aluminum",
+      "type": "hardware",
+      "description": "Primary aluminum produced and sold as a key industrial metal product."
+    },
+    {
+      "name": "Other Non-Ferrous Metals",
+      "type": "hardware",
+      "description": "Additional non-ferrous metal products produced alongside alumina and primary aluminum."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Bank of New York Mellon",
+      "partnership_type": "strategic",
+      "description": "Acts as depositary for Chalco's ADS program, converting HK dollar dividends to US dollars for ADS holders.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ALMMF/profile",
+  "origin": {
+    "leaf": "30108414b21c654ee62d3830d99ec12fd6836aef421d1f065aba7fca361326e2",
+    "parent": "502a0b8774944737c058f4f626344e1b0b603ebc5fea6c44209a0a098d32ef94",
+    "timestamp": "2026-07-31T06:15:52.105Z",
+    "source": "profile:0001161611",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/30108414b21c654ee62d3830d99ec12fd6836aef421d1f065aba7fca361326e2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.105Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

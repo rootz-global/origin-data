@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MOGU",
+  "name": "MOGU Inc.",
+  "cik": "0001743971",
+  "summary": "MOGU Inc. is a China-based mobile e-commerce platform focused on fashion and lifestyle products. The company operates an online marketplace connecting merchants and consumers, primarily through its mobile platform. MOGU generates revenue through services to merchants including online advertising and marketing. The platform relies on mobile internet infrastructure and telecommunications networks in China to facilitate product sales and user engagement.",
+  "products": [
+    {
+      "name": "MOGU Mobile Platform",
+      "type": "platform",
+      "description": "Mobile e-commerce platform enabling fashion and lifestyle product sales, connecting merchants and consumers in China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MOGU/profile",
+  "origin": {
+    "leaf": "ee3fcd7445d2e3751a142e19389f40f170b447999599ce98ad9504388a71969b",
+    "parent": "2c760089ca58b496d9c69954a866137da04141e15601dc46e893463dd38dbbe6",
+    "timestamp": "2026-07-31T06:15:45.836Z",
+    "source": "profile:0001743971",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ee3fcd7445d2e3751a142e19389f40f170b447999599ce98ad9504388a71969b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:45.836Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

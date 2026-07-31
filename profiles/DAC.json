@@ -1,0 +1,92 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DAC",
+  "name": "Danaos Corp",
+  "cik": "0001369241",
+  "summary": "Danaos Corporation is an international owner of containerships and drybulk vessels. The company charters its 75 containerships (477,491 TEUs) under multi-year, fixed-rate period charters to major global liner companies including CMA CGM, MSC, Hapag Lloyd, and Maersk. It also operates 11 Capesize bulk carriers (1,943,286 DWT) on short-term time charters and voyage charters. The company has 27 containerships and 4 Newcastlemax bulk carriers under construction, with total contracted cash operating revenues of $4.3 billion.",
+  "products": [
+    {
+      "name": "Containership Time Charters",
+      "type": "service",
+      "description": "Multi-year fixed-rate period charters of containerships ranging 1,800-13,100 TEU to global liner companies."
+    },
+    {
+      "name": "Drybulk Vessel Charters",
+      "type": "service",
+      "description": "Short-term time charters and voyage charters of Capesize and Newcastlemax bulk carriers in the spot market."
+    },
+    {
+      "name": "Bareboat Charters",
+      "type": "service",
+      "description": "Two containerships deployed under bareboat charter agreements as of February 25, 2026."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CMA CGM",
+      "partnership_type": "strategic",
+      "description": "Multiple containerships chartered to CMA CGM under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MSC",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to MSC under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hapag Lloyd",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to Hapag Lloyd under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "COSCO",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to COSCO under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Maersk",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to Maersk under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "PIL",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to PIL under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Yang Ming",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to Yang Ming under multi-year time charter agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ZIM",
+      "partnership_type": "strategic",
+      "description": "Containerships chartered to ZIM under multi-year time charter agreements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DAC/profile",
+  "origin": {
+    "leaf": "0f19d05503382fd75de23fa998c253a70bca3fb12d51d665afbf99aeb28f1734",
+    "parent": "3cf1c9d6dd02786d40281da493354be4267d659f558343c61170fb955840a860",
+    "timestamp": "2026-07-31T06:15:33.222Z",
+    "source": "profile:0001369241",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0f19d05503382fd75de23fa998c253a70bca3fb12d51d665afbf99aeb28f1734",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.222Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

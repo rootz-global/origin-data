@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JKS",
+  "name": "JinkoSolar Holding Co., Ltd.",
+  "cik": "0001481513",
+  "summary": "ITEM 4.INFORMATION ON THE COMPANY A. History and Development of the Company Our legal and commercial name is JinkoSolar Holding Co., Ltd. Our principal executive office is located at 1 Yingbin Road, Shangrao Economic Development Zone, Jiangxi Province, 334100, Peoples Republic of China. Our telephone number at this address is (86-793) 858-8188 and our fax number is (86-793) 846-1152. Our registered office in the Cayman Islands is Cricket Square, Hutchins Drive, P.O. Box 2681, Grand Cayman, KY1-1...",
+  "live_api": "https://origin.rootz.global/api/company/JKS/profile",
+  "origin": {
+    "leaf": "b134f2e75b849166b4ebd80a5a26ef47d763776649bb32a113f47a015a231f4b",
+    "parent": "4ed1e7485bef7d9383e6bc75b51626a28516fe5e4f472dfc5dbec2c1cca5aacd",
+    "timestamp": "2026-07-31T06:15:34.365Z",
+    "source": "profile:0001481513",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b134f2e75b849166b4ebd80a5a26ef47d763776649bb32a113f47a015a231f4b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.365Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

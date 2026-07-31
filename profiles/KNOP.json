@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KNOP",
+  "name": "KNOT Offshore Partners LP",
+  "cik": "0001564180",
+  "summary": "KNOT Offshore Partners LP is a Marshall Islands limited partnership that owns and operates a fleet of eighteen shuttle tankers. The vessels transport crude oil under fixed time charter and bareboat charter contracts to major charterers. The Partnership was formed in connection with its April 2013 IPO and acquired vessels from Knutsen NYK Offshore Tankers AS (KNOT). Charter contracts expire between 2025 and 2027.",
+  "products": [
+    {
+      "name": "Shuttle Tanker Time Charter",
+      "type": "service",
+      "description": "Fixed-rate time charter contracts for shuttle tankers transporting crude oil, with the Partnership providing vessel and crew operations."
+    },
+    {
+      "name": "Shuttle Tanker Bareboat Charter",
+      "type": "service",
+      "description": "Bareboat charter contracts providing a specified vessel for a fixed period at a specified day rate, with charterer responsible for operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Knutsen NYK Offshore Tankers AS (KNOT)",
+      "partnership_type": "strategic",
+      "description": "Parent/sponsor entity; sold vessels to the Partnership, provides management services, and employs crews for the vessels.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KNOP/profile",
+  "origin": {
+    "leaf": "c5f0e8e1871f1e95896cb7a023c11e0683875664a0314c4cd5fb3b4015a607e6",
+    "parent": "5d09557d2ca45739f8762d7325edf23f98baecef8f7229f353db2b5ce151a4aa",
+    "timestamp": "2026-07-31T06:15:37.549Z",
+    "source": "profile:0001564180",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c5f0e8e1871f1e95896cb7a023c11e0683875664a0314c4cd5fb3b4015a607e6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.549Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

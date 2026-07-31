@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Immatics N.V. is a clinical-stage biopharmaceutical company focused on the development and discovery of T cell redirecting immunotherapies for cancer treatment. The company develops two main platform technologies: TCR-T cell therapies (patient-specific cellular therapies) and TCR bispecific molecules. Immatics has no approved products and generates no product revenue, operating through research, development, and collaboration agreements.",
+  "tags": [
+    "oncology",
+    "cancer-immunotherapy",
+    "cell-therapy",
+    "bispecific-biologics",
+    "current-good-manufacturing-practices-(cgmps)",
+    "current-good-tissue-practices-(cgtps)",
+    "good-clinical-practices-(gcp)",
+    "hla-a*02-genetic-marker-targeting"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IMTX",
   "origin": {
-    "leaf": "f233a2d38dc679592ef393d148bc85d65925eb31909949be993ee07463cf5e4a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.017Z",
-    "source": null,
+    "leaf": "02975475ca7e70c2b36f8d6451d969e67b4e7d6ae85d7db54f15c2a87652bd2a",
+    "parent": "d90f0ae8961b41e6d84473dc7a2831cede7929f963d61de6840e18beaeb6d5eb",
+    "timestamp": "2026-07-31T06:15:08.035Z",
+    "source": "0001193125-26-092529",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f233a2d38dc679592ef393d148bc85d65925eb31909949be993ee07463cf5e4a",
+    "verify": "https://origin.rootz.global/api/verify/02975475ca7e70c2b36f8d6451d969e67b4e7d6ae85d7db54f15c2a87652bd2a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.017Z",
+    "exported_at": "2026-07-31T06:15:08.035Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

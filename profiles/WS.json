@@ -3,20 +3,74 @@
   "ticker": "WS",
   "name": "Worthington Steel, Inc.",
   "cik": "0001968487",
-  "summary": "PART I PART II Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations, and Note F - Contingent Liabilities and Commitments constitute forward-looking statements, as that term is used in the Private Securities Litigation Reform Act of 1995 (the PSLRA). Forward-looking statements reflect the Companys current expectations, estimates or projections concerning future results or events. These statements are often identified by the use of forward-looking words or p...",
+  "summary": "Worthington Steel, Inc. is one of North America's largest independent intermediate processors of carbon flat-rolled steel. The company buys steel coils from primary producers and processes them via pickling, galvanizing, blanking, slitting, and cutting-to-length. It also manufactures electrical steel laminations for automotive and industrial markets and produces tailor welded blanks using laser and friction stir welding technologies. It operates 34 manufacturing facilities across the U.S., Canada, China, India, Germany, Mexico, Italy, France, Slovakia, and Switzerland.",
+  "products": [
+    {
+      "name": "Carbon Flat-Rolled Steel Processing",
+      "type": "service",
+      "description": "Pickling, specialty re-rolling, hot dip galvanizing, blanking, slitting, and cutting-to-length of carbon flat-rolled steel coils to customer specifications."
+    },
+    {
+      "name": "Electrical Steel Laminations",
+      "type": "hardware",
+      "description": "Precision magnetic steel laminations for automotive, industrial motor, generator, and transformer industries including EV applications."
+    },
+    {
+      "name": "Tailor Welded Blanks",
+      "type": "hardware",
+      "description": "Steel and aluminum tailor welded blanks for automotive customers using laser welding and friction stir welding to reduce weight and consolidate parts."
+    },
+    {
+      "name": "Toll Processing Services",
+      "type": "service",
+      "description": "Fee-based steel processing where customers retain title to steel; serves steel mills, large end-users, and service centers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Spartan Steel Coating, L.L.C.",
+      "partnership_type": "strategic",
+      "description": "Consolidated joint venture in which Worthington Steel holds a 52% controlling interest.",
+      "start_date": null
+    },
+    {
+      "partner_name": "TWB Company, L.L.C.",
+      "partnership_type": "strategic",
+      "description": "Consolidated joint venture focused on tailor welded products; Worthington Steel holds a 55% controlling interest.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Worthington Samuel Coil Processing, L.L.C.",
+      "partnership_type": "strategic",
+      "description": "Consolidated joint venture in steel coil processing; Worthington Steel holds a 63% controlling interest.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Serviacero Planos, S. de R.L. de C.V.",
+      "partnership_type": "strategic",
+      "description": "Unconsolidated joint venture operating three manufacturing facilities in Mexico; Worthington Steel holds a 50% noncontrolling interest.",
+      "start_date": null
+    },
+    {
+      "partner_name": "S.I.T.E.M. S.p.A. (Sitem Group)",
+      "partnership_type": "strategic",
+      "description": "Consolidated joint venture acquired June 3, 2025; Worthington Steel holds 52% of issued and outstanding capital stock.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/WS/profile",
   "origin": {
-    "leaf": "b7d4c0631ace0f7940e602c352801d1aeb4b60ae412abd5b8992b1e00202730c",
+    "leaf": "a5d05bb4079be9a2346e98fb83ee52b390928bb3b775e1631f0e8c80fc877734",
     "parent": "ba52b6464800babe39d14e6452f6e037f20653cc1ae51ad5bcd3dcd283bd9225",
-    "timestamp": "2026-04-12T03:12:55.802Z",
+    "timestamp": "2026-07-31T06:15:33.912Z",
     "source": "profile:0001968487",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b7d4c0631ace0f7940e602c352801d1aeb4b60ae412abd5b8992b1e00202730c",
+    "verify": "https://origin.rootz.global/api/verify/a5d05bb4079be9a2346e98fb83ee52b390928bb3b775e1631f0e8c80fc877734",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.802Z",
+    "exported_at": "2026-07-31T06:15:33.912Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

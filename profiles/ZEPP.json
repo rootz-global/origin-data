@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZEPP",
+  "name": "Zepp Health Corp",
+  "cik": "0001720446",
+  "summary": "Zepp Health Corporation is a global smart wearable and health technology company operating under three consumer brands: Amazfit (smartwatches and wearables), Zepp Clarity (AI-powered hearing aids), and Zepp Aura (AI-generated soundscapes for sleep and relaxation). Powered by its proprietary Zepp OS, AI chips, biometric sensors, and health data algorithms, the company has shipped over 200 million units across 90+ countries and also applies AI to industrial medical imaging technologies.",
+  "products": [
+    {
+      "name": "Amazfit",
+      "type": "hardware",
+      "description": "Smartwatches and wearables designed for various fitness levels and lifestyles."
+    },
+    {
+      "name": "Zepp Clarity",
+      "type": "hardware",
+      "description": "Discreet, AI-powered hearing aids to combat hearing loss."
+    },
+    {
+      "name": "Zepp Aura",
+      "type": "service",
+      "description": "Personalized, AI-generated soundscapes to improve sleep and relaxation."
+    },
+    {
+      "name": "Zepp OS",
+      "type": "software",
+      "description": "Proprietary operating system powering the company's smart wearable devices."
+    },
+    {
+      "name": "Zepp Health Platform",
+      "type": "platform",
+      "description": "Cloud-based digital health management platform delivering 24/7 actionable health insights and guidance."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZEPP/profile",
+  "origin": {
+    "leaf": "0e6b58c99c310a3624ea7a8b70cad167887b5372a9fe18ee317da020425f429c",
+    "parent": "8772dbadae101760992f7aea2a14cf361b5f0816aede5f9501450749c244ec26",
+    "timestamp": "2026-07-31T06:15:39.500Z",
+    "source": "profile:0001720446",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0e6b58c99c310a3624ea7a8b70cad167887b5372a9fe18ee317da020425f429c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.500Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

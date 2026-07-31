@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Gerdau S.A. is a Brazilian steel producer operating mini mills and integrated steel facilities. The company produces long and flat steel products using steel scrap and iron ore as primary inputs. It operates iron ore mines in Minas Gerais, Brazil, and has significant operations in North America. Key facilities include the Ouro Branco and Divinópolis mills in Brazil.",
+  "tags": [
+    "construction",
+    "automotive",
+    "north-america",
+    "brazil",
+    "global-steel-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GGB",
   "origin": {
-    "leaf": "409be58c011cd24232b7a5ab5ff73e6b0800d439b530ce28e496c9eddc35f3a2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.557Z",
-    "source": null,
+    "leaf": "bc9869e10db894445bc816df198ad9873daaf73349bd0a08e71bd05b0525d76f",
+    "parent": "d58004f3572fcea9e429a0a8ad08d53359eb0ed527deef42531112751ab9ed4b",
+    "timestamp": "2026-07-31T06:15:05.441Z",
+    "source": "0001104659-26-027678",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/409be58c011cd24232b7a5ab5ff73e6b0800d439b530ce28e496c9eddc35f3a2",
+    "verify": "https://origin.rootz.global/api/verify/bc9869e10db894445bc816df198ad9873daaf73349bd0a08e71bd05b0525d76f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.557Z",
+    "exported_at": "2026-07-31T06:15:05.441Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

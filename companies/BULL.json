@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Webull Corp operates the Webull Platform, an online brokerage and financial services platform offering stock trading, securities, and margin financing services. The company provides mobile and desktop trading applications primarily in the United States, relying on Apex Clearing Corporation for trade clearing and settlement. Webull historically offered digital assets trading via its app through Webull Pay LLC, which was spun off in July 2023.",
+  "tags": [
+    "retail-online-brokerage",
+    "margin-financing",
+    "digital-assets-trading-(historical)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BULL",
   "origin": {
-    "leaf": "7c16df69b230bac511c67326ef187e8026899a5410b12d13dfdc96c0ee2d152d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.829Z",
-    "source": null,
+    "leaf": "0cb672038f43eb87e2641574ef0208148c30669ea3c7a7e4fa610820172fbcb5",
+    "parent": "47fbb8d975811e3d4009f0c6663321bbf4d21da97a6eebe3ee8ab9a9e74c1355",
+    "timestamp": "2026-07-31T06:15:06.748Z",
+    "source": "0001213900-25-035656",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7c16df69b230bac511c67326ef187e8026899a5410b12d13dfdc96c0ee2d152d",
+    "verify": "https://origin.rootz.global/api/verify/0cb672038f43eb87e2641574ef0208148c30669ea3c7a7e4fa610820172fbcb5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.829Z",
+    "exported_at": "2026-07-31T06:15:06.748Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

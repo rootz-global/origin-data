@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Grupo Supervielle S.A. is an Argentine financial services holding company operating primarily through Banco Supervielle, offering banking, credit card services, asset management, and related financial products. The company focuses on middle and lower-middle-income individuals and SMEs, and has a significant business serving senior citizens through an agreement with ANSES, Argentina's social security administration.",
+  "tags": [
+    "middle-and-lower-middle-income-individuals",
+    "small-and-medium-sized-enterprises-(smes)",
+    "senior-citizens",
+    "argentine-retail-banking",
+    "argentine-financial-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SUPV",
   "origin": {
-    "leaf": "6ab1cbb2ab0bc1ab9ceaff44e62ccbc9dbb72f897474bc4cc313faab7a47d589",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.162Z",
-    "source": null,
+    "leaf": "1f1a9ee1876102fe1cafed2a0f3899e18dc029d20bf479313b01e32d2858895a",
+    "parent": "8069694c24ebb1000ba6598bac88e690ec5a70c95d5e664f6eef01517c9144e6",
+    "timestamp": "2026-07-31T06:15:09.498Z",
+    "source": "0001517399-25-000017",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6ab1cbb2ab0bc1ab9ceaff44e62ccbc9dbb72f897474bc4cc313faab7a47d589",
+    "verify": "https://origin.rootz.global/api/verify/1f1a9ee1876102fe1cafed2a0f3899e18dc029d20bf479313b01e32d2858895a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.162Z",
+    "exported_at": "2026-07-31T06:15:09.498Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

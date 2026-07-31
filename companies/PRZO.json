@@ -8,12 +8,16 @@
   "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC",
   "state_of_incorporation": "L3",
   "headquarters": null,
-  "founded": null,
+  "founded": "2013",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ParaZero Technologies Ltd. is an early commercialization stage company incorporated in Israel in 2013, focused on developing and commercializing drone safety systems and parachute recovery solutions. The company has not yet generated significant revenue from its current products and finances operations primarily through equity securities, convertible securities, and loans. It is working to commercialize products targeting drone safety markets.",
+  "tags": [
+    "unmanned-aerial-vehicles-(drones)",
+    "drone-safety-systems",
+    "defense-and-defense-exports"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PRZO",
   "origin": {
-    "leaf": "c2d061077c13e5992bcf8538821e0ce0846f2d4af8e8d8f578962b19c5ca2226",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.949Z",
-    "source": null,
+    "leaf": "9cb314b84756cfb57d02274e70a90cb4521c0b052643520f1bbb10864d4106e2",
+    "parent": "0bde0c6b967803b7c741bf9caa4c60a2aec62465c4ace067da795716d52ef1b9",
+    "timestamp": "2026-07-31T06:15:19.298Z",
+    "source": "0001213900-26-034376",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c2d061077c13e5992bcf8538821e0ce0846f2d4af8e8d8f578962b19c5ca2226",
+    "verify": "https://origin.rootz.global/api/verify/9cb314b84756cfb57d02274e70a90cb4521c0b052643520f1bbb10864d4106e2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.949Z",
+    "exported_at": "2026-07-31T06:15:19.298Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

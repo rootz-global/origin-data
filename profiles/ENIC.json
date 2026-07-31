@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ENIC",
+  "name": "Enel Chile S.A.",
+  "cik": "0001659939",
+  "summary": "Enel Chile S.A. is a Chilean electric utility company operating hydroelectric, thermal, and non-conventional renewable energy (NCRE) generation facilities, as well as electricity distribution through Enel Distribución Chile in the Santiago Metropolitan Region. The company serves approximately 2.2 million distribution customers, generates electricity via hydroelectric, solar, wind, and thermal plants, and sells energy in both regulated and spot markets across Chile.",
+  "products": [
+    {
+      "name": "Hydroelectric Generation",
+      "type": "service",
+      "description": "Electricity generation from hydroelectric plants, primarily located in southern Chile, producing 13,688 GWh in 2024."
+    },
+    {
+      "name": "Thermal Generation",
+      "type": "service",
+      "description": "Electricity generation using LNG and diesel fuels, costs dependent on international commodity prices."
+    },
+    {
+      "name": "NCRE Generation",
+      "type": "service",
+      "description": "Non-conventional renewable energy generation via solar and wind technologies dispatched at low marginal costs."
+    },
+    {
+      "name": "Electricity Distribution",
+      "type": "service",
+      "description": "Regulated electricity distribution to approximately 2.2 million customers in the Santiago Metropolitan Region; 14,810 GWh sold in 2024."
+    },
+    {
+      "name": "Energy Efficiency Solutions",
+      "type": "service",
+      "description": "Services including air conditioning equipment, LED lights, and related energy efficiency products for customers inside and outside concession area."
+    },
+    {
+      "name": "Public Lighting and Infrastructure",
+      "type": "service",
+      "description": "Public lighting and infrastructure projects mainly associated with real estate development."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ENIC/profile",
+  "origin": {
+    "leaf": "655625cf363e3773d6692b764a25989b63b1e6188e33638465b34a776b604d7f",
+    "parent": "845f662527ed3c42603ba9ee700e6798621d44125795458e49f4d8204b8e3ecb",
+    "timestamp": "2026-07-31T06:15:30.487Z",
+    "source": "profile:0001659939",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/655625cf363e3773d6692b764a25989b63b1e6188e33638465b34a776b604d7f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.487Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

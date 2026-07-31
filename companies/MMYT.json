@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "MakeMyTrip Ltd (MMYT) is an Indian online travel company operating platforms for booking air tickets, hotels, holiday packages, bus tickets, rail tickets, and car hire services. It serves customers primarily in India and internationally, generating revenue through commissions and fees from travel suppliers including airlines, hotels, GDS providers, and destination management companies.",
+  "tags": [
+    "india-domestic-travel",
+    "international-travel",
+    "corporate-travel",
+    "leisure-travel",
+    "online-travel-agency-(ota)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MMYT",
   "origin": {
-    "leaf": "1210df17047712a7818d71bad1f592c3688b1c6233532ad750704a02b13d5b40",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.725Z",
-    "source": null,
+    "leaf": "de7f794af2cda83c5b2a6a40fca44e488e9d64598f53fb82b2c26f96f6194dd4",
+    "parent": "c0f0c9d1455b4256a026f83a3769653fc82bbf8f0e0a62463ed5741a16769799",
+    "timestamp": "2026-07-31T06:15:06.211Z",
+    "source": "0000950170-25-086539",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1210df17047712a7818d71bad1f592c3688b1c6233532ad750704a02b13d5b40",
+    "verify": "https://origin.rootz.global/api/verify/de7f794af2cda83c5b2a6a40fca44e488e9d64598f53fb82b2c26f96f6194dd4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.725Z",
+    "exported_at": "2026-07-31T06:15:06.211Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,127 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NIO",
+  "name": "NIO Inc.",
+  "cik": "0001736541",
+  "summary": "NIO Inc. is a Chinese electric vehicle manufacturer offering premium smart EVs under the NIO brand and mass-market EVs under the ONVO brand. The company provides full-stack in-house developed assisted and intelligent driving features (NAD, OSD), and comprehensive power solutions including home charging (Power Home), battery swapping (Power Swap), supercharging (Power Charger), destination charging, mobile charging (Power Mobile), and Battery as a Service (BaaS).",
+  "products": [
+    {
+      "name": "NIO Electric Vehicles",
+      "type": "hardware",
+      "description": "Premium smart electric vehicles with standard, long, and ultra-long range battery options."
+    },
+    {
+      "name": "ONVO Electric Vehicles",
+      "type": "hardware",
+      "description": "Mass-market smart electric vehicles under the ONVO brand."
+    },
+    {
+      "name": "NIO Assisted and Intelligent Driving (NAD)",
+      "type": "software",
+      "description": "Full-stack in-house developed assisted and intelligent driving system for NIO vehicles."
+    },
+    {
+      "name": "ONVO Smart Driving (OSD)",
+      "type": "software",
+      "description": "Assisted and intelligent driving features for ONVO brand vehicles."
+    },
+    {
+      "name": "Power Home",
+      "type": "hardware",
+      "description": "Home charging solution for NIO vehicle users."
+    },
+    {
+      "name": "Power Swap",
+      "type": "service",
+      "description": "Battery swapping stations enabling quick battery exchange for users."
+    },
+    {
+      "name": "Power Charger",
+      "type": "hardware",
+      "description": "Supercharging piles for fast public charging of NIO vehicles."
+    },
+    {
+      "name": "Destination Charger",
+      "type": "hardware",
+      "description": "Destination charging piles installed at select locations for user convenience."
+    },
+    {
+      "name": "Power Mobile",
+      "type": "service",
+      "description": "Mobile charging service that brings charging directly to users' vehicles."
+    },
+    {
+      "name": "One Click for Power",
+      "type": "service",
+      "description": "Valet service where NIO picks up, charges, and returns the user's vehicle."
+    },
+    {
+      "name": "Battery as a Service (BaaS)",
+      "type": "service",
+      "description": "Allows users to purchase vehicles and subscribe separately for battery usage, introduced August 20, 2020."
+    },
+    {
+      "name": "Vehicle Subscription",
+      "type": "service",
+      "description": "Subscription-based vehicle access offering for users."
+    },
+    {
+      "name": "Battery Upgrade",
+      "type": "service",
+      "description": "Service allowing users to upgrade their vehicle battery."
+    },
+    {
+      "name": "Insurance Brokerage",
+      "type": "service",
+      "description": "Insurance brokerage services offered to NIO vehicle users."
+    },
+    {
+      "name": "Auto Financing",
+      "type": "service",
+      "description": "Auto financing arrangements facilitated for NIO users."
+    },
+    {
+      "name": "Used Car Transactions",
+      "type": "service",
+      "description": "Facilitation of used car transactions for NIO users."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Battery Asset Company",
+      "partnership_type": "strategic",
+      "description": "Provides Battery as a Service (BaaS) to NIO users, enabling separate battery subscription from vehicle purchase.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party certified service partners",
+      "partnership_type": "OEM",
+      "description": "Certified partners carry out aftersales servicing of NIO vehicles on behalf of the company.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Charging network business partners",
+      "partnership_type": "strategic",
+      "description": "Partners involved in cooperative development and construction of charging piles and battery swapping stations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NIO/profile",
+  "origin": {
+    "leaf": "b4124933d2f677982a86ef06309fb0b09a74acb7de0adbe400a398eb24308cf8",
+    "parent": "4816baddb268be9b01a8e2389e71a7ce0e52f2ac14c56c9cd0118f7bc836aad5",
+    "timestamp": "2026-07-31T06:15:29.300Z",
+    "source": "profile:0001736541",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b4124933d2f677982a86ef06309fb0b09a74acb7de0adbe400a398eb24308cf8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.300Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

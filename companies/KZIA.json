@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Kazia Therapeutics Ltd is an Australian biotechnology company focused on oncology drug development. Its lead product candidate is Paxalisib (formerly GDC-0084), a small molecule inhibitor of the PI3K/Akt/mTOR pathway for cancer treatment. Its second candidate is EVT801, a small molecule selective inhibitor of VEGFR3. The company has not yet commercialized any products and finances operations primarily through equity issuances, Australian government R&D grants, and licensing arrangements.",
+  "tags": [
+    "oncology",
+    "biotechnology/drug-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KZIA",
   "origin": {
-    "leaf": "f3968f28bb3e34870e4133dc491d67886a1f960611a9702baad5c9c1ce1131ba",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.277Z",
-    "source": null,
+    "leaf": "c234198d28f924f64bc5053144f1a01340a2fe8f6399a8e22c8ff7f6b3fe56c1",
+    "parent": "2ef83b53e9c56a4d14ef4e11e136426d719c1faac4b68be1cd23548c6e9e5e14",
+    "timestamp": "2026-07-31T06:15:15.937Z",
+    "source": "0001193125-25-272284",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f3968f28bb3e34870e4133dc491d67886a1f960611a9702baad5c9c1ce1131ba",
+    "verify": "https://origin.rootz.global/api/verify/c234198d28f924f64bc5053144f1a01340a2fe8f6399a8e22c8ff7f6b3fe56c1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.277Z",
+    "exported_at": "2026-07-31T06:15:15.938Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

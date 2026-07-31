@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SPPP",
+  "name": "SPROTT PHYSICAL PLATINUM & PALLADIUM TRUST",
+  "cik": "0001539190",
+  "summary": "Sprott Physical Platinum & Palladium Trust (SPPP) is a closed-end fund that holds physical platinum and palladium bullion. The Trust purchases and stores Good Delivery platinum and palladium plates and ingots, with platinum held at the Royal Canadian Mint and palladium held at Via Mat in London or Zurich. Units trade on NYSE Arca and the TSX, and unitholders may redeem for cash or physical bullion.",
+  "products": [
+    {
+      "name": "Sprott Physical Platinum & Palladium Trust Units",
+      "type": "service",
+      "description": "Exchange-traded trust units backed by physical platinum and palladium bullion, redeemable for cash or physical metal."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Royal Canadian Mint",
+      "partnership_type": "strategic",
+      "description": "Stores the Trust's physical platinum bullion on behalf of the Trust.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Via Mat",
+      "partnership_type": "strategic",
+      "description": "Stores the Trust's physical palladium bullion in London or Zurich.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SPPP/profile",
+  "origin": {
+    "leaf": "949f9ee5c10073e77918cc1596ed6ea4479ce674e6b037b83624a31b132a8e30",
+    "parent": "d3267067f5f90712ddd2d7186d8f95c1155195e06f576f4fa07891d839d475ad",
+    "timestamp": "2026-07-31T06:15:35.736Z",
+    "source": "profile:0001539190",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/949f9ee5c10073e77918cc1596ed6ea4479ce674e6b037b83624a31b132a8e30",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.736Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

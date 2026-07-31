@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MRX",
+  "name": "Marex Group plc",
+  "cik": "0001997464",
+  "summary": "Marex Group plc is a diversified global financial services platform providing brokerage, clearing, hedging, and market-making services primarily in commodities (energy, metals, agricultural), as well as equities, fixed income, foreign exchange, and cryptocurrency derivatives. The company facilitates and executes client orders, earning commissions and spreads, and operates across multiple regulated markets internationally.",
+  "products": [
+    {
+      "name": "Commodities Brokerage",
+      "type": "service",
+      "description": "Facilitating and executing client orders in energy, metals, and agricultural commodity markets via voice and electronic trading."
+    },
+    {
+      "name": "OTC Derivatives",
+      "type": "service",
+      "description": "Over-the-counter derivatives transactions including hedging solutions for clients across multiple asset classes."
+    },
+    {
+      "name": "Market Making",
+      "type": "service",
+      "description": "Providing liquidity and price discovery across commodities, equities, fixed income, foreign exchange, and cryptocurrency markets."
+    },
+    {
+      "name": "Clearing Services",
+      "type": "service",
+      "description": "Clearing services for client trades across regulated exchanges and OTC markets."
+    },
+    {
+      "name": "Cryptocurrency Derivatives",
+      "type": "service",
+      "description": "Financial products and derivatives linked to cryptocurrencies offered to clients."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MRX/profile",
+  "origin": {
+    "leaf": "63b3ffcdf2158ef8c12d0c9a882affd088077afe11bd105e3a16d552fda22db1",
+    "parent": "42d09efc4e64c73eae1eef8837fe8cff0317f8a0e203891672fd902b91c70602",
+    "timestamp": "2026-07-31T06:15:32.339Z",
+    "source": "profile:0001997464",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/63b3ffcdf2158ef8c12d0c9a882affd088077afe11bd105e3a16d552fda22db1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.339Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SNY",
+  "name": "Sanofi",
+  "cik": "0001121404",
+  "summary": "Sanofi is a global pharmaceutical company. The provided filing excerpt focuses on corporate governance, board composition, and director information rather than business operations or specific products. Based on the filing section available, specific products, services, and operational details are not described in the extracted text.",
+  "live_api": "https://origin.rootz.global/api/company/SNY/profile",
+  "origin": {
+    "leaf": "e8c63e349984883f3493eabe6e2806994c4ec1dd9d5a58d10279a7a729ac0f82",
+    "parent": "953109904ed0d4922c6e4f6befbe491b51d2ce41508cbc08d57f86521c825706",
+    "timestamp": "2026-07-31T06:15:28.067Z",
+    "source": "profile:0001121404",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e8c63e349984883f3493eabe6e2806994c4ec1dd9d5a58d10279a7a729ac0f82",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.067Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

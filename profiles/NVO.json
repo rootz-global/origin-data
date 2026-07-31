@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NVO",
+  "name": "NOVO NORDISK A S",
+  "cik": "0000353278",
+  "summary": "Novo Nordisk A/S is a global healthcare company and world leader in Obesity and Diabetes care. Headquartered in Denmark, it discovers, develops, manufactures, and markets pharmaceutical products including GLP-1 receptor agonists (Ozempic, Wegovy, Saxenda), modern and human insulins, and a Rare disease portfolio covering growth hormone and haemophilia products. It employs over 69,500 people and markets products in approximately 170 countries.",
+  "products": [
+    {
+      "name": "Ozempic",
+      "type": "service",
+      "description": "GLP-1 receptor agonist for treatment of type 2 diabetes; leading product by sales."
+    },
+    {
+      "name": "Wegovy",
+      "type": "service",
+      "description": "Injectable GLP-1 receptor agonist for treatment of obesity; revenue grew 36% to DKK 79 billion."
+    },
+    {
+      "name": "Wegovy Pill",
+      "type": "service",
+      "description": "Oral formulation of Wegovy for obesity treatment; launched in first quarter of 2026."
+    },
+    {
+      "name": "Saxenda",
+      "type": "service",
+      "description": "Injectable GLP-1 receptor agonist marketed for the treatment of obesity."
+    },
+    {
+      "name": "Modern and human insulins",
+      "type": "service",
+      "description": "Insulin products for the treatment of diabetes."
+    },
+    {
+      "name": "Growth hormone products",
+      "type": "service",
+      "description": "Rare disease portfolio product for growth hormone deficiency treatment."
+    },
+    {
+      "name": "Haemophilia products",
+      "type": "service",
+      "description": "Rare disease portfolio products for treatment of haemophilia."
+    },
+    {
+      "name": "Efruxifermin (EFX)",
+      "type": "service",
+      "description": "Akero Therapeutics lead candidate in Phase 3 for metabolic dysfunction-associated steatohepatitis (MASH)."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NVO/profile",
+  "origin": {
+    "leaf": "9a03dcb5f2eaf43c835e7b3d786495dc95cae7b37c62ac8cef811de3472f70dd",
+    "parent": "22dc380b56bccc2615b023df10e5598e61e01a56b7005be8994a7c27a1f3de2b",
+    "timestamp": "2026-07-31T06:15:27.942Z",
+    "source": "profile:0000353278",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9a03dcb5f2eaf43c835e7b3d786495dc95cae7b37c62ac8cef811de3472f70dd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.942Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

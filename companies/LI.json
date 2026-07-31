@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Li Auto Inc. is a Chinese new energy vehicle (NEV) manufacturer that designs, develops, manufactures, and sells premium smart electric vehicles in China. The company offers extended-range electric vehicles (EREVs) and battery electric vehicles (BEVs) under the Li Auto brand, targeting family-oriented consumers with smart cabin and autonomous driving technologies integrated into its product lineup.",
+  "tags": [
+    "china-nev-market",
+    "premium-smart-electric-vehicle-segment",
+    "family-oriented-vehicle-segment",
+    "autonomous-driving-applications",
+    "artificial-intelligence-systems",
+    "connected-vehicle-technologies",
+    "semiconductor-and-advanced-computing-technologies"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LI",
   "origin": {
-    "leaf": "c999fc1cc94ca23cea01066cc5ba4f2a659daba35dda15a1c4f7b1b0a5e0ae13",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.424Z",
-    "source": null,
+    "leaf": "cb30370e646a0982881b134671708f43d5cbb507ac48fe160bae227a3ee3cca5",
+    "parent": "5a67cd30d4ebbe936ffb0d97541b4953cffe3914205c4fea7bc5b1e7c3f617cb",
+    "timestamp": "2026-07-31T06:15:04.240Z",
+    "source": "0001410578-25-000678",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c999fc1cc94ca23cea01066cc5ba4f2a659daba35dda15a1c4f7b1b0a5e0ae13",
+    "verify": "https://origin.rootz.global/api/verify/cb30370e646a0982881b134671708f43d5cbb507ac48fe160bae227a3ee3cca5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.424Z",
+    "exported_at": "2026-07-31T06:15:04.240Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,77 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MTLS",
+  "name": "MATERIALISE NV",
+  "cik": "0001091223",
+  "summary": "Materialise NV is a leading provider of additive manufacturing and medical software tools and 3D printing services. Key products include the Magics 3D Print Suite, CO-AM platform, and Mimics Innovation Suite. The company serves healthcare, automotive, aerospace, art and design, and consumer products industries, offering both horizontal software platforms and vertical applications such as personalized CMF implants, surgical knee guides, 3D printed eyewear, and customized insoles (Phits).",
+  "products": [
+    {
+      "name": "Magics 3D Print Suite",
+      "type": "software",
+      "description": "Market-leading print preparation software platform for additive manufacturing, available via cloud."
+    },
+    {
+      "name": "CO-AM Platform",
+      "type": "platform",
+      "description": "Cloud-based manufacturing execution and workflow automation platform for additive manufacturing launched in 2022."
+    },
+    {
+      "name": "Mimics Innovation Suite",
+      "type": "software",
+      "description": "Medical imaging and simulation software suite for healthcare and surgical planning applications."
+    },
+    {
+      "name": "Materialise Controller",
+      "type": "hardware",
+      "description": "Hardware controller product sold as part of the Materialise Software segment offerings."
+    },
+    {
+      "name": "Phits",
+      "type": "service",
+      "description": "Customized 3D printed insoles for the footwear market using pressure plate technology."
+    },
+    {
+      "name": "Personalized CMF Guides and Implants",
+      "type": "service",
+      "description": "Patient-specific cranio maxillo facial surgical guides and implants manufactured via 3D printing."
+    },
+    {
+      "name": "Surgical Knee Guides",
+      "type": "service",
+      "description": "Personalized surgical guides for knee procedures produced within the Materialise Medical segment."
+    },
+    {
+      "name": "3D Printed Eyewear",
+      "type": "service",
+      "description": "Customized 3D printed eyewear frames with virtual try-on and fitting solutions for the eyewear market."
+    },
+    {
+      "name": "FEops AI Simulation Platform",
+      "type": "software",
+      "description": "AI-driven simulation technology for structural heart interventions, acquired from FEops NV in 2024."
+    },
+    {
+      "name": "Measurement Fixtures",
+      "type": "service",
+      "description": "Additive manufacturing-produced measurement fixtures for industrial customers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MTLS/profile",
+  "origin": {
+    "leaf": "8eae5aaf060a12fc13393dd00ae687cdf743b6bf66fe482035469ac74030bc48",
+    "parent": "44c1365a4736307571b67443a198406c38405804cb70c92782680d6a22ccda48",
+    "timestamp": "2026-07-31T06:15:38.094Z",
+    "source": "profile:0001091223",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8eae5aaf060a12fc13393dd00ae687cdf743b6bf66fe482035469ac74030bc48",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.094Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

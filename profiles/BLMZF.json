@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BLMZF",
+  "name": "Harrison Global Holdings Inc.",
+  "cik": "0001984014",
+  "summary": "BloomZ Inc. (operating through BloomZ Japan, established 2017) is a Japanese audio production and voice actor management company. It provides comprehensive audio production services for animations and video games, manages the VTuber group Hoshimeguri Gakuen (15 affiliated VTubers streaming on YouTube, Niconico, and Twitch), and offers professional voice acting educational workshops in Tokyo, Japan.",
+  "products": [
+    {
+      "name": "Audio Production Services",
+      "type": "service",
+      "description": "Comprehensive audio production for animations and video games including dubbing, BGM producing, and mixing."
+    },
+    {
+      "name": "Hoshimeguri Gakuen VTuber Management",
+      "type": "platform",
+      "description": "Management of 15 affiliated VTubers performing live streams, selling merchandise on FANBOX and BOOTH, and participating in events."
+    },
+    {
+      "name": "Voice Actor Workshops",
+      "type": "service",
+      "description": "Professional voice acting educational workshops held four times monthly in Tokyo, charging JPY22 thousand per month per member."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CyberStep (TSE: 3810)",
+      "partnership_type": "strategic",
+      "description": "CyberStep previously owned 100% of BloomZ Japan; permits use of Tokyo studios for workshops at no charge.",
+      "start_date": null
+    },
+    {
+      "partner_name": "HeartCore Enterprises, Inc.",
+      "partnership_type": "strategic",
+      "description": "Received 497,400 Ordinary Shares as compensation for services provided in connection with BloomZ's IPO.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Spirit Advisors, LLC",
+      "partnership_type": "strategic",
+      "description": "Received 497,400 Ordinary Shares as compensation for services provided in connection with BloomZ's IPO.",
+      "start_date": null
+    },
+    {
+      "partner_name": "White Lion",
+      "partnership_type": "strategic",
+      "description": "Equity purchase agreement allowing Company to sell up to $30,000,000 in Ordinary Shares to White Lion over one year.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BLMZF/profile",
+  "origin": {
+    "leaf": "49d0c9bcb47f317316f10c01e7fc827310e4acf994c27811b73faca8e28142c6",
+    "parent": "69a4f73ca322e32ac6f5a21e6699ea2e9c57b8486a844f2a602446b0aba76e98",
+    "timestamp": "2026-07-31T06:15:50.211Z",
+    "source": "profile:0001984014",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/49d0c9bcb47f317316f10c01e7fc827310e4acf994c27811b73faca8e28142c6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.211Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

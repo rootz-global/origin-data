@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Radiopharm Theranostics Ltd is a clinical-stage radiotherapeutics company focused on developing radiopharmaceutical products for diagnostic and therapeutic uses in areas of high unmet medical need. The company has no approved products or product revenue. It is developing multiple drug candidates through clinical trials, financed primarily through equity financings, and is listed on both the Nasdaq Capital Market and the ASX.",
+  "tags": [
+    "radiopharmaceuticals",
+    "oncology-diagnostics-and-therapeutics",
+    "clinical-stage-drug-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RADX",
   "origin": {
-    "leaf": "3b954a9535b9d9195c83636b9f7b31b0de960e4bc0bd48e2c88124f087316c20",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.682Z",
-    "source": null,
+    "leaf": "a76853866149c5ecf2b5b0eaad20151c6a7330bfc1a83bb7bc2ee6ff753473b6",
+    "parent": "c73f2fb8febfab887a94a3e4329377b0f2f13d029831e76c408fcc9fd6c9ba46",
+    "timestamp": "2026-07-31T06:15:18.209Z",
+    "source": "0001213900-25-088699",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3b954a9535b9d9195c83636b9f7b31b0de960e4bc0bd48e2c88124f087316c20",
+    "verify": "https://origin.rootz.global/api/verify/a76853866149c5ecf2b5b0eaad20151c6a7330bfc1a83bb7bc2ee6ff753473b6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.682Z",
+    "exported_at": "2026-07-31T06:15:18.209Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

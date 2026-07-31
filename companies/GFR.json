@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Greenfire Resources Ltd. is a Canadian oil sands company that produces bitumen using Steam-Assisted Gravity Drainage (SAGD) technology. The company operates two assets: the Demo Asset and the Expansion Asset, producing diluted and non-diluted bitumen. It markets all bitumen production through a Petroleum Marketer and is focused on debottlenecking production to grow output.",
+  "tags": [
+    "canadian-oil-sands-/-heavy-oil-production",
+    "north-american-crude-oil-and-bitumen-markets",
+    "steam-assisted-gravity-drainage-(sagd)",
+    "ifrs-(international-financial-reporting-standards)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GFR",
   "origin": {
-    "leaf": "0f1ba988f3150f4cc217471bd275efd01269f579b433a2dc5f32452f1e3cc3c0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.185Z",
-    "source": null,
+    "leaf": "b4bb7d0d07599c71dc742c448d95059b4099cf474fb04f89961769f23ecec985",
+    "parent": "a10df4e334d32c3ca9ac5ff967d3a8cd5975345f686def63edbdfbb522fc4234",
+    "timestamp": "2026-07-31T06:15:09.608Z",
+    "source": "0001213900-24-026118",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0f1ba988f3150f4cc217471bd275efd01269f579b433a2dc5f32452f1e3cc3c0",
+    "verify": "https://origin.rootz.global/api/verify/b4bb7d0d07599c71dc742c448d95059b4099cf474fb04f89961769f23ecec985",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.185Z",
+    "exported_at": "2026-07-31T06:15:09.608Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

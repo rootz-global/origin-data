@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CLBT",
+  "name": "Cellebrite DI Ltd.",
+  "cik": "0001854587",
+  "summary": "Cellebrite DI Ltd. provides AI-powered digital investigative and intelligence solutions, primarily serving law enforcement, defense, and intelligence agencies, which account for over 90% of revenue. Its software suite enables customers to access, collect, review, analyze, and manage digital investigative data from mobile phones and other digital devices. The company also serves enterprise customers and offers solutions for legal and compliance workflows.",
+  "products": [
+    {
+      "name": "Digital Investigative Suite",
+      "type": "software",
+      "description": "AI-powered solutions enabling access, collection, review, analysis, and management of digital investigative data from mobile phones and other digital devices."
+    },
+    {
+      "name": "UFED (Universal Forensic Extraction Device)",
+      "type": "hardware",
+      "description": "Hardware-based device extraction and collection tool used by law enforcement for mobile device forensics."
+    },
+    {
+      "name": "Cellebrite Inseyets",
+      "type": "software",
+      "description": "Digital intelligence platform for reviewing and analyzing extracted device data during investigations."
+    },
+    {
+      "name": "Cellebrite Pathfinder",
+      "type": "platform",
+      "description": "AI-powered investigative analytics platform for identifying patterns and insights across large datasets."
+    },
+    {
+      "name": "Cellebrite Case Lifecycle Management",
+      "type": "software",
+      "description": "End-to-end case management solution supporting digital investigation workflows from collection to prosecution."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party technology licensors",
+      "partnership_type": "licensing",
+      "description": "Cellebrite licenses intellectual property and software capabilities from third parties to facilitate access to certain devices.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CLBT/profile",
+  "origin": {
+    "leaf": "8254d6c559cffbd6dd11440bc5cd44d4e24f284df3e0bb52a32447a536fbb4c5",
+    "parent": "5d263fcb0fea9c1c5de3cc55ebcb42fd90d851b1cc6b32072e117371c44ac0d9",
+    "timestamp": "2026-07-31T06:15:31.808Z",
+    "source": "profile:0001854587",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8254d6c559cffbd6dd11440bc5cd44d4e24f284df3e0bb52a32447a536fbb4c5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.808Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

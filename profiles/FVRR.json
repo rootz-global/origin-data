@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FVRR",
+  "name": "Fiverr International Ltd.",
+  "cik": "0001762301",
+  "summary": "Fiverr International Ltd. operates an online marketplace connecting buyers with freelancers offering a wide range of digital services. The platform enables freelancers to list and sell services ('Gigs') across categories including creative, technical, and professional work. Fiverr also offers AI-driven capabilities, product enhancements, and marketplace efficiency tools. The company generates revenue through marketplace take rates and fees for additional services, serving a global user base with a focus on expanding into complex, high-skilled service offerings.",
+  "products": [
+    {
+      "name": "Fiverr Marketplace",
+      "type": "platform",
+      "description": "Online marketplace connecting buyers and freelancers across diverse service categories including creative, technical, and professional work."
+    },
+    {
+      "name": "AI-driven capabilities",
+      "type": "software",
+      "description": "AI-integrated product features designed to enhance marketplace efficiency and user experience."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FVRR/profile",
+  "origin": {
+    "leaf": "a513784ad7787826fc9382105ff6fc7b02499cb98b6d6889ed73dfa2c55af47d",
+    "parent": "4ce927812909b47ed9b5c31075fd453aa32b4dcb7411b364553119a2b86c1421",
+    "timestamp": "2026-07-31T06:15:37.371Z",
+    "source": "profile:0001762301",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a513784ad7787826fc9382105ff6fc7b02499cb98b6d6889ed73dfa2c55af47d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.371Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

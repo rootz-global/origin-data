@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Opthea Ltd is a clinical-stage biopharmaceutical company that developed sozinibercept (OPT-302), a VEGF-C/VEGF-D inhibitor previously administered via intravitreal injection for wet age-related macular degeneration (AMD). After Phase 3 trials (COAST and ShORe) failed to meet primary endpoints in March 2025, the company discontinued sozinibercept development and is now conducting a strategic review focused on reformulating VEGF-C/VEGF-D targeting drug candidates for delivery to other organs.",
+  "tags": [
+    "wet-age-related-macular-degeneration-(amd)",
+    "vegf-c-and-vegf-d-mediated-disorders-in-other-organs"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CKDXF",
   "origin": {
-    "leaf": "1b6ce4b90f83c371f916a733dfd33ab119bbd53b67bf9ddd1666038b388da668",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.282Z",
-    "source": null,
+    "leaf": "c93c849eb9f78629190358489d49a97df939837ebd33b4286e80dd1cf27a1a0f",
+    "parent": "dbe4f443528bb3c3c7d5fe311cb5a9c3466cb897207415091808645df8491f5b",
+    "timestamp": "2026-07-31T06:15:25.939Z",
+    "source": "0001193125-25-202743",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1b6ce4b90f83c371f916a733dfd33ab119bbd53b67bf9ddd1666038b388da668",
+    "verify": "https://origin.rootz.global/api/verify/c93c849eb9f78629190358489d49a97df939837ebd33b4286e80dd1cf27a1a0f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.282Z",
+    "exported_at": "2026-07-31T06:15:25.939Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

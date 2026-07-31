@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RADX",
+  "name": "Radiopharm Theranostics Ltd",
+  "cik": "0001949257",
+  "summary": "Radiopharm Theranostics Ltd is a clinical-stage radiotherapeutics company focused on developing radiopharmaceutical products for diagnostic and therapeutic uses in areas of high unmet medical need. The company has no approved products or product revenue. It is developing multiple drug candidates through clinical trials, financed primarily through equity financings, and is listed on both the Nasdaq Capital Market and the ASX.",
+  "products": [
+    {
+      "name": "Radiopharmaceutical drug candidates",
+      "type": "platform",
+      "description": "Radiopharmaceutical compounds under clinical development for diagnostic and therapeutic uses in high unmet medical need disease areas."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed third-party manufacturers and supply partners",
+      "partnership_type": "development",
+      "description": "Company relies on third-party manufacturing and supply partners for research, preclinical, and clinical development materials.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RADX/profile",
+  "origin": {
+    "leaf": "e1d3989128531585a8ea553ddaadd3f01be98e9fe1e35a2c73836667d7474a02",
+    "parent": "7e3da0a93c81a84816b67fe280451d6731fe7c569d7c4959b205cc9427e1404a",
+    "timestamp": "2026-07-31T06:15:44.456Z",
+    "source": "profile:0001949257",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e1d3989128531585a8ea553ddaadd3f01be98e9fe1e35a2c73836667d7474a02",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:44.456Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "BitVentures Ltd (operating as Santech Holdings Limited) is a Cayman Islands holding company focused on developing early-stage technology businesses. Through subsidiaries in Hong Kong and the United States, it provides client referral services and pursues technology development. The company is building businesses in e-commerce, digital assets, and consumer healthcare, seeking to identify, build, operate, and scale high-potential early-stage technology ventures.",
+  "tags": [
+    "e-commerce",
+    "digital-assets-and-cryptocurrencies",
+    "consumer-healthcare",
+    "client-referral-services",
+    "enterprise-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BVC",
   "origin": {
-    "leaf": "7d62ae009c9afdea2f4dad87c23160a545ade8101ce91e238782bc299a8bbac0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.919Z",
-    "source": null,
+    "leaf": "700f746d239740416915c5885f67d0c94d840107c0b2ba5bf03f4822b9d54552",
+    "parent": "485535b874f5d33c5690875242b721c8081c2d0daba74d97c31578dc1b6b7a98",
+    "timestamp": "2026-07-31T06:15:07.296Z",
+    "source": "0001437749-25-031287",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7d62ae009c9afdea2f4dad87c23160a545ade8101ce91e238782bc299a8bbac0",
+    "verify": "https://origin.rootz.global/api/verify/700f746d239740416915c5885f67d0c94d840107c0b2ba5bf03f4822b9d54552",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.919Z",
+    "exported_at": "2026-07-31T06:15:07.297Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

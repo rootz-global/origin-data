@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Masterbeef Group is a Cayman Islands holding company with all operations conducted through Hong Kong Operating Subsidiaries located in Hong Kong. The filing does not provide specific details about the products or services offered by the operating subsidiaries. The company is listed on Nasdaq and its auditor is Onestop Assurance PAC, a Singapore-based registered public accounting firm subject to PCAOB inspection.",
+  "tags": [
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MB",
   "origin": {
-    "leaf": "b5a5b2fcfd4375483a7f530a8b8daa791eaf36017f9f347c4cc1c83d1d91f613",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.186Z",
-    "source": null,
+    "leaf": "f53a2a5e9053664adafd3763a091c53e66afa4c0a70c38b26e94e533de8c7329",
+    "parent": "026632360b84231fc3dc8dd08bb52c615b0acacf6d0184a4cb380b9bf947c387",
+    "timestamp": "2026-07-31T06:15:15.452Z",
+    "source": "0001641172-25-010685",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b5a5b2fcfd4375483a7f530a8b8daa791eaf36017f9f347c4cc1c83d1d91f613",
+    "verify": "https://origin.rootz.global/api/verify/f53a2a5e9053664adafd3763a091c53e66afa4c0a70c38b26e94e533de8c7329",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.186Z",
+    "exported_at": "2026-07-31T06:15:15.452Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

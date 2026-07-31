@@ -1,0 +1,92 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DEO",
+  "name": "DIAGEO PLC",
+  "cik": "0000835403",
+  "summary": "Diageo plc is a global leader in the beverage alcohol industry, selling products in nearly 180 countries. Its portfolio includes spirits and beer brands such as Johnnie Walker, Crown Royal, J&B, Buchanan's whiskies, Smirnoff, Cîroc, Ketel One vodkas, Captain Morgan, Baileys, Don Julio, Casamigos, Tanqueray, and Guinness. Incorporated in England and Wales, Diageo was formed in December 1997 through the merger of Grand Metropolitan Public Limited Company and Guinness plc.",
+  "products": [
+    {
+      "name": "Johnnie Walker",
+      "type": "service",
+      "description": "Scotch whisky brand sold globally"
+    },
+    {
+      "name": "Crown Royal",
+      "type": "service",
+      "description": "Canadian whisky brand"
+    },
+    {
+      "name": "J&B",
+      "type": "service",
+      "description": "Scotch whisky brand"
+    },
+    {
+      "name": "Buchanan's",
+      "type": "service",
+      "description": "Scotch whisky brand"
+    },
+    {
+      "name": "Smirnoff",
+      "type": "service",
+      "description": "Vodka brand sold globally"
+    },
+    {
+      "name": "Cîroc",
+      "type": "service",
+      "description": "Vodka brand"
+    },
+    {
+      "name": "Ketel One",
+      "type": "service",
+      "description": "Vodka brand"
+    },
+    {
+      "name": "Captain Morgan",
+      "type": "service",
+      "description": "Rum brand"
+    },
+    {
+      "name": "Baileys",
+      "type": "service",
+      "description": "Irish cream liqueur brand"
+    },
+    {
+      "name": "Don Julio",
+      "type": "service",
+      "description": "Tequila brand"
+    },
+    {
+      "name": "Casamigos",
+      "type": "service",
+      "description": "Tequila brand"
+    },
+    {
+      "name": "Tanqueray",
+      "type": "service",
+      "description": "Gin brand"
+    },
+    {
+      "name": "Guinness",
+      "type": "service",
+      "description": "Irish stout beer brand sold globally"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DEO/profile",
+  "origin": {
+    "leaf": "3eb4a0c4825e249bfa92a406349061a88870b8dce0de1afd1c943e5231121893",
+    "parent": "29c8a73b9fbd4b5b4924e36bdb9426d2f486a7133fc0b08b3a356bfc4e269d52",
+    "timestamp": "2026-07-31T06:15:28.396Z",
+    "source": "profile:0000835403",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3eb4a0c4825e249bfa92a406349061a88870b8dce0de1afd1c943e5231121893",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.396Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

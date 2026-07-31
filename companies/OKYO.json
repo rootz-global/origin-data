@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "OKYO Pharma Ltd is a clinical-stage biopharmaceutical company developing treatments for ophthalmic conditions. Its lead product candidate, urcosimod (formerly OK-101), targets neuropathic corneal pain (NCP) and Dry Eye Disease (DED). The company also has a second candidate, OK-201, in early development. OKYO currently generates no revenue and relies on equity and debt financings to fund operations.",
+  "tags": [
+    "ophthalmology",
+    "neuropathic-corneal-pain",
+    "dry-eye-disease",
+    "ifrs-(international-financial-reporting-standards)",
+    "pcaob-(public-company-accounting-oversight-board)-auditing-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/OKYO",
   "origin": {
-    "leaf": "3204210a917c541e637877e57d9ebc3be9e485e610cbf31576bbc3e10e98d155",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.280Z",
-    "source": null,
+    "leaf": "b0a40dfefb862d14b1f0c9dfa58c32502a99b4e43d2da0e6c5cf5d93f35cb729",
+    "parent": "ee0dd69f43484f89e4b3ae7b64aa35b228cb91807781f3e5304c02537eb45dec",
+    "timestamp": "2026-07-31T06:15:15.950Z",
+    "source": "0001641172-25-020240",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3204210a917c541e637877e57d9ebc3be9e485e610cbf31576bbc3e10e98d155",
+    "verify": "https://origin.rootz.global/api/verify/b0a40dfefb862d14b1f0c9dfa58c32502a99b4e43d2da0e6c5cf5d93f35cb729",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.280Z",
+    "exported_at": "2026-07-31T06:15:15.950Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

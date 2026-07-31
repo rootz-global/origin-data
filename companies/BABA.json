@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Alibaba Group Holding Ltd is a Chinese multinational technology company operating e-commerce, cloud computing, digital media, and entertainment businesses. Its core platforms include Taobao and Tmall for domestic retail, Alibaba International Digital Commerce Group (AIDC) for cross-border e-commerce, and Alibaba Cloud for cloud computing and AI infrastructure. The company also operates Amap, Hujing Digital Media and Entertainment Group, and develops AI foundation models under the Qwen brand.",
+  "tags": [
+    "china-e-commerce",
+    "international-and-cross-border-e-commerce",
+    "cloud-computing",
+    "ai-infrastructure-and-foundation-models",
+    "digital-media-and-entertainment",
+    "mapping-and-navigation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BABA",
   "origin": {
-    "leaf": "f412496f8820be30ec4c802b1dfbb347d7e0ec2b35b0acda54be1879553d387d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.285Z",
-    "source": null,
+    "leaf": "f5bf05290912d4f7d0c77c230c1d30d4463317aff08851020e8c1c6c84c73a5b",
+    "parent": "bf1c448a4ad6d96c67c4547173c8d09cc4dbab67f51af42d66a200c8b012d5aa",
+    "timestamp": "2026-07-31T06:15:02.435Z",
+    "source": "0000950170-25-090161",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f412496f8820be30ec4c802b1dfbb347d7e0ec2b35b0acda54be1879553d387d",
+    "verify": "https://origin.rootz.global/api/verify/f5bf05290912d4f7d0c77c230c1d30d4463317aff08851020e8c1c6c84c73a5b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.285Z",
+    "exported_at": "2026-07-31T06:15:02.435Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

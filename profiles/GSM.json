@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GSM",
+  "name": "Ferroglobe PLC",
+  "cik": "0001639877",
+  "summary": "Ferroglobe PLC is a global producer of silicon metal, silicon-based alloys, manganese-based alloys, and other specialty alloys. The company sells these products primarily to manufacturers in the steel, aluminum, polysilicon, silicone, and photovoltaic/solar industries. Ferroglobe operates mining and metallurgical manufacturing facilities across the United States, Spain, France, Canada, China, South Africa, Norway, Venezuela, and Argentina, and also operates hydropower plants to support its energy-intensive production processes.",
+  "products": [
+    {
+      "name": "Silicon Metal",
+      "type": "hardware",
+      "description": "Primary product sold to polysilicon, silicone, and aluminum manufacturers."
+    },
+    {
+      "name": "Silicon-Based Alloys",
+      "type": "hardware",
+      "description": "Alloys produced for steel and aluminum industry customers."
+    },
+    {
+      "name": "Manganese-Based Alloys",
+      "type": "hardware",
+      "description": "Specialty alloys sold to steel manufacturers."
+    },
+    {
+      "name": "Other Specialty Alloys",
+      "type": "hardware",
+      "description": "Additional alloy products for various industrial end markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Grupo VM",
+      "partnership_type": "strategic",
+      "description": "Principal shareholder and related party with whom Ferroglobe engages in related party transactions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tyrus Capital",
+      "partnership_type": "strategic",
+      "description": "Grupo VM has pledged most of its Ferroglobe shares to Tyrus Capital to secure a loan.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GSM/profile",
+  "origin": {
+    "leaf": "1ddb31312258e4d297ce36d23d373325e2549daea170bd428a21ecc2db18bc64",
+    "parent": "c9649d03b79ec92a5ffe0b9c3fdf206624e763be4c84faf7a9abae3e07773de9",
+    "timestamp": "2026-07-31T06:15:35.138Z",
+    "source": "profile:0001639877",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1ddb31312258e4d297ce36d23d373325e2549daea170bd428a21ecc2db18bc64",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.138Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

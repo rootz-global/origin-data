@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "ZTO Express (Cayman) Inc. is a Chinese express delivery company operating through a network partner model. It provides parcel pickup, sorting, transportation, and delivery services primarily serving the e-commerce industry in China. The company operates its own sorting hubs and line-haul transportation while relying on franchised network partners for last-mile pickup and delivery under the ZTO brand.",
+  "tags": [
+    "e-commerce-logistics",
+    "express-delivery",
+    "freight-transportation",
+    "courier-service-operation-permits",
+    "road-transportation-operation-permits",
+    "prc-e-commerce-law-compliance",
+    "interim-regulations-on-express-delivery"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZTO",
   "origin": {
-    "leaf": "93e1c07f273db855153d168d2ef528383bde0cb38486c829fc2db6e27eb246a6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.419Z",
-    "source": null,
+    "leaf": "120e82ae7b1d9de7e39926ebea295dc13e2cde31744e902e76a2f2d7d361c7b8",
+    "parent": "5ff0c997f77ac84d48cee8732ac6710c2d10bb8a8bf5362cadfb939afc5dd680",
+    "timestamp": "2026-07-31T06:15:04.216Z",
+    "source": "0001410578-25-000774",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/93e1c07f273db855153d168d2ef528383bde0cb38486c829fc2db6e27eb246a6",
+    "verify": "https://origin.rootz.global/api/verify/120e82ae7b1d9de7e39926ebea295dc13e2cde31744e902e76a2f2d7d361c7b8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.419Z",
+    "exported_at": "2026-07-31T06:15:04.216Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

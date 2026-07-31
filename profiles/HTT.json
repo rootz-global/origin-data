@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HTT",
+  "name": "High Templar Tech Ltd",
+  "cik": "0001692705",
+  "summary": "High Templar Tech Ltd (HTT) operates through a VIE structure in China, conducting business via its subsidiaries and Group VIEs. The company generates revenues through intercompany and third-party transactions, with operations subject to PRC regulatory oversight including cybersecurity and securities regulations. The filing discloses cash flows, intercompany loans, and financial schedules across its Cayman Islands holding company, PRC subsidiaries, and Group VIEs, but does not specify particular products or services in the extracted section.",
+  "live_api": "https://origin.rootz.global/api/company/HTT/profile",
+  "origin": {
+    "leaf": "cd10edb2047c835896ba77854fcd03d6a520838eae0e37df11fb8680d9f16a1d",
+    "parent": "723cfc42841bf533fa9f1120a2d4e6c16c8e5eecf3ee81a3811b55d6ebea33a8",
+    "timestamp": "2026-07-31T06:15:37.249Z",
+    "source": "profile:0001692705",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cd10edb2047c835896ba77854fcd03d6a520838eae0e37df11fb8680d9f16a1d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.249Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

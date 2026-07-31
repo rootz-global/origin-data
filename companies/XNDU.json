@@ -7,13 +7,15 @@
   "sic": "3571",
   "sic_description": "Electronic Computers",
   "state_of_incorporation": "A6",
-  "headquarters": null,
-  "founded": null,
+  "headquarters": "Toronto, Ontario",
+  "founded": "2025",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Xanadu Quantum Technologies Limited is a Canadian quantum technology company incorporated under the Business Corporations Act (Ontario) on October 2, 2025, formed through a Business Combination between Old Xanadu and Crane Harbor (a SPAC). Headquartered in Toronto, Ontario, the company operates in the quantum computing sector. Detailed business operations are referenced via the Proxy Statement/Prospectus under 'Information About Old Xanadu.'",
+  "tags": [
+    "quantum-computing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/XNDU",
   "origin": {
-    "leaf": "1d7e6de1a44056b5958b513f3dac662273397ba8edde50997d3fe937b360bfaf",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.913Z",
-    "source": null,
+    "leaf": "d9504c7a1854e0e4e67c426ff9d52d481f1de713804cf1b11be1eea73be1ca95",
+    "parent": "be509f51cfeb030cb68f0478726df8b09d469c49ef144acb02096ce02bf91180",
+    "timestamp": "2026-07-31T06:15:23.829Z",
+    "source": "0001213900-26-038614",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1d7e6de1a44056b5958b513f3dac662273397ba8edde50997d3fe937b360bfaf",
+    "verify": "https://origin.rootz.global/api/verify/d9504c7a1854e0e4e67c426ff9d52d481f1de713804cf1b11be1eea73be1ca95",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.913Z",
+    "exported_at": "2026-07-31T06:15:23.829Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

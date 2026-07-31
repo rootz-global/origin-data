@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HYFT",
+  "name": "MindWalk Holdings Corp.",
+  "cik": "0001715925",
+  "summary": "MindWalk Holdings Corp. (HYFT) is an AI-driven biopharmaceutical discovery and development company focused on creating safer and more efficacious novel therapeutic antibodies. The company, operating through subsidiary IPA, aims to out-license early-stage drug candidates prior to clinical trials rather than seeking regulatory approval. It is also developing an AI-driven software platform called LENS ai, intended to generate subscription, partnership, licensing, and royalty revenues.",
+  "products": [
+    {
+      "name": "LENS ai",
+      "type": "software",
+      "description": "AI-driven software development platform intended to generate subscription-based payments and partnership revenues."
+    },
+    {
+      "name": "Novel therapeutic antibodies",
+      "type": "platform",
+      "description": "Early-stage biopharmaceutical antibody candidates developed for out-licensing prior to clinical trials."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HYFT/profile",
+  "origin": {
+    "leaf": "cd4298429824655aa881379b2779f86e2a81691f4470ac55cc2f9e6e21578ed2",
+    "parent": "d682e806da1b8fd41ee9dbbba6371329e56fe9daa9ffb083cd93531cacf64776",
+    "timestamp": "2026-07-31T06:15:43.204Z",
+    "source": "profile:0001715925",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cd4298429824655aa881379b2779f86e2a81691f4470ac55cc2f9e6e21578ed2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.204Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

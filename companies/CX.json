@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "CEMEX S.A.B. de C.V. is a global building materials company that produces, distributes, and sells cement, ready-mix concrete, aggregates, and urbanization solutions. Operating across the United States, Mexico, Europe, and other markets, CEMEX serves infrastructure, residential, and commercial construction sectors. The company also offers digital solutions via its Cemex Go platform and provides sustainable urban development products through its Urbanization Solutions business.",
+  "tags": [
+    "united-states-construction-market",
+    "mexico-construction-market",
+    "european-construction-market",
+    "infrastructure-development",
+    "residential-construction",
+    "commercial-construction",
+    "sustainability-linked-financing-framework-(slff)",
+    "euribor-based-floating-interest-rate"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CX",
   "origin": {
-    "leaf": "14076fe9bb6699ec922e00213560d78d543bccd82640600de37a1c471fa46fdd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.437Z",
-    "source": null,
+    "leaf": "89895178c4ae74b0931b70b4c5096c62d17ef327b0ca7156687f6d98bb284886",
+    "parent": "b2c159c20a00c6922da4bb839821fe5c0c48edcf6a1c78819b2a543f05d5676a",
+    "timestamp": "2026-07-31T06:15:04.331Z",
+    "source": "0001193125-25-097693",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/14076fe9bb6699ec922e00213560d78d543bccd82640600de37a1c471fa46fdd",
+    "verify": "https://origin.rootz.global/api/verify/89895178c4ae74b0931b70b4c5096c62d17ef327b0ca7156687f6d98bb284886",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.437Z",
+    "exported_at": "2026-07-31T06:15:04.331Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

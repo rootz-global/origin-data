@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ABEV",
+  "name": "AMBEV S.A.",
+  "cik": "0001565025",
+  "summary": "Ambev S.A. is a Brazilian beverage company operating across Latin America. It produces, distributes, and sells beer, draft beer, carbonated soft drinks, other non-alcoholic beverages, malt, and food products. Ambev operates in multiple markets including Brazil, Latin America South, Latin America North, and Canada. It is majority-controlled by Anheuser-Busch InBev (ABI) and markets brands across beer and beyond beer categories.",
+  "products": [
+    {
+      "name": "Beer",
+      "type": "service",
+      "description": "Produced and distributed across Latin America and Canada under various brand names."
+    },
+    {
+      "name": "Draft Beer",
+      "type": "service",
+      "description": "Draught beer products sold in Ambev's operating markets."
+    },
+    {
+      "name": "Carbonated Soft Drinks",
+      "type": "service",
+      "description": "Non-alcoholic carbonated beverages distributed across Ambev's markets."
+    },
+    {
+      "name": "Beyond Beer",
+      "type": "service",
+      "description": "Non-beer alcoholic and adjacent beverage category managed by a dedicated Vice President Officer."
+    },
+    {
+      "name": "Malt",
+      "type": "service",
+      "description": "Malt production as part of Ambev's beverage and food segment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Anheuser-Busch InBev (ABI)",
+      "partnership_type": "strategic",
+      "description": "ABI is Ambev's controlling shareholder and appoints majority of board directors including the Chairman.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fundação Antonio e Helena Zerrenner (FAHZ)",
+      "partnership_type": "strategic",
+      "description": "FAHZ, former controlling shareholder of Antarctica, appoints two members to Ambev's Board of Directors.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ABEV/profile",
+  "origin": {
+    "leaf": "08fd2e403058432163f2547f1e8e470379c943225e08ae7514e731b4fe8c44f4",
+    "parent": "5e36d09885f636af66f2af3f2d231d2107aa2418e22843b1de69feb3a775faa3",
+    "timestamp": "2026-07-31T06:15:28.353Z",
+    "source": "profile:0001565025",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/08fd2e403058432163f2547f1e8e470379c943225e08ae7514e731b4fe8c44f4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.353Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

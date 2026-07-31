@@ -1,0 +1,71 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "INNI",
+  "name": "Innovaro, Inc.",
+  "cik": "0001098482",
+  "summary": "Innovaro, Inc. is an innovation solutions company offering software and consulting services. Its flagship LaunchPad platform includes LaunchPad Imagine, Design, and Listen modules supporting innovation management. The company also provides Intelligence and Insights Services including Trends and Foresight Global Lifestyles and Technology Foresight subscription services, delivering consumer trend research and predictive intelligence to clients across retail, government, telecommunications, chemicals, media, financial services, energy, and utilities sectors.",
+  "products": [
+    {
+      "name": "LaunchPad Imagine",
+      "type": "software",
+      "description": "Innovation management software introduced in 2011, expanded in 2012 with new data sources."
+    },
+    {
+      "name": "LaunchPad Design",
+      "type": "software",
+      "description": "Supports developing and validating business models as part of the innovation journey."
+    },
+    {
+      "name": "LaunchPad Listen",
+      "type": "software",
+      "description": "Allows clients to monitor social media and analyze sentiment as input to innovation processes."
+    },
+    {
+      "name": "LaunchPad Accelerate",
+      "type": "software",
+      "description": "Planned next component extending outputs from current LaunchPad products further into product delivery."
+    },
+    {
+      "name": "Trends and Foresight Global Lifestyles",
+      "type": "service",
+      "description": "Online resource tracking consumer trends and underlying drivers for strategy and innovation professionals."
+    },
+    {
+      "name": "Technology Foresight",
+      "type": "service",
+      "description": "Online resource tracking scientific and technological fields to deliver strategic insights about future business environment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "IP Technology Exchange, Inc.",
+      "partnership_type": "strategic",
+      "description": "Sold Pharmalicensing, Global Licensing, Pharma Transfer and Knowledge Express divisions for $2,000,000 effective August 31, 2012.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Strategos, Inc.",
+      "partnership_type": "licensing",
+      "description": "Licensed technology and intellectual property rights including the Strategos name for 12.5% royalty on professional fees.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/INNI/profile",
+  "origin": {
+    "leaf": "9566b4ac442fa3616c3dfaea41df5ed6f5a5b469b6bd10fbaacc2b8c0b31196b",
+    "parent": "ec72ad7adffe92fd9b713bec93d9fe37e85688c148faf545da5fc7eba6239386",
+    "timestamp": "2026-07-31T06:15:53.436Z",
+    "source": "profile:0001098482",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9566b4ac442fa3616c3dfaea41df5ed6f5a5b469b6bd10fbaacc2b8c0b31196b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.436Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

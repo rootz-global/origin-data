@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Banco BBVA Argentina S.A. (BBVA Argentina) is an Argentine private commercial bank operating within Argentina's regulated financial system. It offers banking and financial services including loans, deposits, and securities-related activities. The bank is supervised by the Central Bank of Argentina and the CNV, and is among the largest private banks by total assets in Argentina.",
+  "tags": [
+    "argentine-private-banking",
+    "argentine-financial-services",
+    "corporate-banking",
+    "retail-banking"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BBAR",
   "origin": {
-    "leaf": "bae2cebe0bd2ecb1512176211d66d1bcc084ee17b5d140295966bda5fc546683",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.734Z",
-    "source": null,
+    "leaf": "0096661b32bdca8c6f70fd9939dc056ff711cf9e51994f642d57974137dec927",
+    "parent": "18fc6c4b78bd0e3c1e256cd444709bcc931c538a8f125383f03aefddc7448159",
+    "timestamp": "2026-07-31T06:15:06.251Z",
+    "source": "0001628280-25-016788",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bae2cebe0bd2ecb1512176211d66d1bcc084ee17b5d140295966bda5fc546683",
+    "verify": "https://origin.rootz.global/api/verify/0096661b32bdca8c6f70fd9939dc056ff711cf9e51994f642d57974137dec927",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.734Z",
+    "exported_at": "2026-07-31T06:15:06.251Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

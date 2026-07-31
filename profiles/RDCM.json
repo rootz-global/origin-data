@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RDCM",
+  "name": "RADCOM LTD",
+  "cik": "0001016838",
+  "summary": "RADCOM Ltd (RDCM) provides cloud-native, software-based, automated service assurance and Customer Experience Management (CEM) solutions for communications service providers (CSPs). Its solutions support 5G mobile, 4G/LTE, VoLTE, IoT, Private Networks, and Roaming environments. The company targets Tier 1 and Greenfield Operators, offering network monitoring and analytics on private and public clouds. Three largest customers accounted for approximately 86% of revenue in fiscal year 2025.",
+  "products": [
+    {
+      "name": "Cloud-Native Service Assurance Solution",
+      "type": "software",
+      "description": "Automated, software-based service assurance platform supporting 5G, 4G, VoLTE, IoT, Private Networks, and Roaming on public and private clouds."
+    },
+    {
+      "name": "Customer Experience Management (CEM) Solution",
+      "type": "platform",
+      "description": "Solution for monitoring and managing customer experience across CSP networks including cloud-native and virtualized environments."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RDCM/profile",
+  "origin": {
+    "leaf": "8c8e513f8d679865b2393c2929b0a911be765055f2df54942e4ce383ee4296c4",
+    "parent": "96abedbcb6fcbd000fd5eb0132aca888525473583098f0308808df8feb9727c5",
+    "timestamp": "2026-07-31T06:15:39.307Z",
+    "source": "profile:0001016838",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8c8e513f8d679865b2393c2929b0a911be765055f2df54942e4ce383ee4296c4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.307Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

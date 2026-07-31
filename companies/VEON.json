@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "VEON Ltd. is a multinational telecommunications company operating in frontier markets, providing mobile and digital services including voice, data, and internet connectivity. It operates through subsidiaries such as Kyivstar in Ukraine and Jazz in Pakistan. VEON offers 4G network services, digital platforms, and connectivity solutions to customers across multiple countries including Ukraine, Pakistan, Bangladesh, Uzbekistan, and Kazakhstan.",
+  "tags": [
+    "mobile-telecommunications",
+    "digital-services",
+    "frontier-markets-connectivity",
+    "mobile-internet",
+    "enterprise-telecommunications",
+    "4g",
+    "ai"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VEON",
   "origin": {
-    "leaf": "099f468786d96428f0b8bc4b1493052a4fb72364c51a13dbcfd58ad85442f9cd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.758Z",
-    "source": null,
+    "leaf": "ace4cf6b2ae49ebb93cd3dc40e467054cd9ab0d91d974087b50dfe90db1c2d07",
+    "parent": "1e94462521067b0548eb3f2dfd7b5761662a55a370070199acd3489d7c2e20b9",
+    "timestamp": "2026-07-31T06:15:06.364Z",
+    "source": "0001468091-26-000010",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/099f468786d96428f0b8bc4b1493052a4fb72364c51a13dbcfd58ad85442f9cd",
+    "verify": "https://origin.rootz.global/api/verify/ace4cf6b2ae49ebb93cd3dc40e467054cd9ab0d91d974087b50dfe90db1c2d07",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.758Z",
+    "exported_at": "2026-07-31T06:15:06.364Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

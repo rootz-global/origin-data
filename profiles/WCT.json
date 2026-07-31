@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WCT",
+  "name": "Wellchange Holdings Co Ltd",
+  "cik": "0001990251",
+  "summary": "Wellchange Holdings Co Ltd (WCT) is a Cayman Islands holding company that conducts all operations in Hong Kong through its sole operating subsidiary, Wching HK. The company provides SaaS ERP software solution services and a platform, primarily targeting SME customers. It generates customers through search engines and social networking sites and focuses on cloud-based enterprise resource planning software services for small and medium-sized enterprises in Hong Kong.",
+  "products": [
+    {
+      "name": "SaaS ERP Software Solution",
+      "type": "platform",
+      "description": "Cloud-based ERP software solution service and platform targeted at SME customers in Hong Kong."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WCT/profile",
+  "origin": {
+    "leaf": "72074352aa13a759fc5b674259fb9638ff9b78440504f837a1ca4516e5f3c237",
+    "parent": "e23bac9fa3a7b593cbd5ab6dd060243944f8f6765344dec9f8da7287c58582bc",
+    "timestamp": "2026-07-31T06:15:47.847Z",
+    "source": "profile:0001990251",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/72074352aa13a759fc5b674259fb9638ff9b78440504f837a1ca4516e5f3c237",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.847Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

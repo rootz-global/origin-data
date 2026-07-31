@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RERE",
+  "name": "ATRenew Inc.",
+  "cik": "0001838957",
+  "summary": "ATRenew Inc. operates a pre-owned consumer electronics transactions and services platform in China under the AHS Recycle brand. The company collects, inspects, grades, and prices pre-owned consumer electronics, reselling them through its online marketplaces. It also provides recycling services for luxury goods, gold, and vintage liquor. ATRenew operates physical AHS stores, automated operations centers, and a merchant marketplace, generating revenue from price differences on direct transactions and fees from third-party marketplace transactions.",
+  "products": [
+    {
+      "name": "AHS Recycle",
+      "type": "platform",
+      "description": "Consumer-facing recycling and trade-in platform for pre-owned consumer electronics and other high-value goods."
+    },
+    {
+      "name": "Merchant Marketplace",
+      "type": "platform",
+      "description": "Online marketplace where third-party merchants trade pre-owned consumer electronics, with ATRenew charging commission fees."
+    },
+    {
+      "name": "Consumer Marketplace",
+      "type": "platform",
+      "description": "Online marketplace for consumers with value-added services and transaction service fees."
+    },
+    {
+      "name": "Inspection, Grading and Pricing Services",
+      "type": "service",
+      "description": "Proprietary inspection procedures, grading system, and pricing mechanism for pre-owned consumer electronics and other goods."
+    },
+    {
+      "name": "Operations Centers",
+      "type": "service",
+      "description": "Physical facilities with automation technologies for processing, inspecting, and grading pre-owned devices."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "JD Group",
+      "partnership_type": "strategic",
+      "description": "Five-year framework cooperation covering user traffic, technology support, and logistics; renewed through December 31, 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Branded consumer electronics manufacturers and distributors",
+      "partnership_type": "strategic",
+      "description": "Business collaboration arrangements to expand supply sources for pre-owned consumer electronics.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party service providers",
+      "partnership_type": "strategic",
+      "description": "Cooperation for inspection, grading, and pricing of new product categories including luxury goods, gold, and vintage liquor.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RERE/profile",
+  "origin": {
+    "leaf": "271a3bf20c35ee56b2eded8037b2240bf89367c885081481d16e68dc1bf77903",
+    "parent": "cfff88d0753d308ccd04963da03ee1cf3734a51df4cc5ccb21ef684e3475c179",
+    "timestamp": "2026-07-31T06:15:34.722Z",
+    "source": "profile:0001838957",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/271a3bf20c35ee56b2eded8037b2240bf89367c885081481d16e68dc1bf77903",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.722Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

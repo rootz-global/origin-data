@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "argenx SE is a biopharmaceutical company focused on developing and commercializing antibody-based therapies for autoimmune diseases. Its commercial products include VYVGART (efgartigimod alfa) and VYVGART SC (subcutaneous formulation), approved for generalized myasthenia gravis (gMG), chronic inflammatory demyelinating polyneuropathy (CIDP), and immune thrombocytopenia (ITP, Japan only). The company leverages its antibody technology platforms and conducts clinical trials across multiple autoimmune indications globally.",
+  "tags": [
+    "autoimmune-diseases",
+    "neuromuscular-diseases",
+    "hematology",
+    "biopharmaceuticals",
+    "biologics-price-competition-and-innovation-act-(bpcia)-12-year-exclusivity",
+    "eu-pharmaceutical-legislation-biosimilar-guidelines"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ARGX",
   "origin": {
-    "leaf": "9e5e8bbab5a4bbc49bb7707462be5e0ff022e9bfd04d06f168edbab1a6cce05e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.351Z",
-    "source": null,
+    "leaf": "6a46f0826640649994388641d5f13cc0a51556796c31691112a4b086ef83caf1",
+    "parent": "c557855f4b5d03aa847ab1b5fac98989ae68b1f252933a5fffbb0eb4a2bb12cc",
+    "timestamp": "2026-07-31T06:15:03.463Z",
+    "source": "0001697862-26-000032",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9e5e8bbab5a4bbc49bb7707462be5e0ff022e9bfd04d06f168edbab1a6cce05e",
+    "verify": "https://origin.rootz.global/api/verify/6a46f0826640649994388641d5f13cc0a51556796c31691112a4b086ef83caf1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.351Z",
+    "exported_at": "2026-07-31T06:15:03.463Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IHS",
+  "name": "IHS Holding Ltd",
+  "cik": "0001876183",
+  "summary": "IHS Holding Ltd is an independent tower company operating in emerging markets, primarily across Africa and Latin America. The company owns and manages telecommunications tower infrastructure, leasing space on its towers to mobile network operators (MNOs). IHS provides tower co-location services, enabling MNOs to deploy and expand their wireless networks. Revenue is predominantly derived from long-term master lease agreements (MLAs) with major MNOs, typically lasting 5 to 10 years with renewal provisions.",
+  "products": [
+    {
+      "name": "Tower Co-location Services",
+      "type": "service",
+      "description": "Leasing space on telecommunications tower sites to MNOs under long-term master lease agreements."
+    },
+    {
+      "name": "Telecommunications Tower Infrastructure",
+      "type": "hardware",
+      "description": "Ownership and management of tower sites enabling MNO wireless network deployment in emerging markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "MTN Nigeria",
+      "partnership_type": "strategic",
+      "description": "Renewed 1,430 tenancies including new colocations under terms agreed in August 2024 after dispute over site replacements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "T2",
+      "partnership_type": "strategic",
+      "description": "Signed updated agreement in Q3 2025 where T2 agreed to vacate sites in exchange for settling historic overdue balances through July 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Oi Brazil",
+      "partnership_type": "strategic",
+      "description": "Customer contract terms amended in April 2024 restructuring plan agreed by creditors, including haircuts and amended payment terms.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IHS/profile",
+  "origin": {
+    "leaf": "3846568cca56126a17c79667f8dc32b75bc46bff30efb69d2f4383f634c250ba",
+    "parent": "470bc74d5b82842a805209c5d88eafe4cc1b393f623630fb5ba321aebc319e88",
+    "timestamp": "2026-07-31T06:15:32.857Z",
+    "source": "profile:0001876183",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3846568cca56126a17c79667f8dc32b75bc46bff30efb69d2f4383f634c250ba",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.857Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YIBO",
+  "name": "Planet Image International Ltd",
+  "cik": "0001868395",
+  "summary": "Planet Image International Limited is a company that manufactures and sells printer consumables including laser toner cartridges, inkjet cartridges, toner, and related accessories. It operates through subsidiaries in Mainland China, Hong Kong, the United States, the Netherlands, Italy, Germany, France, and the United Kingdom. The company also conducts electronic product research and development, technology development, and printer and consumable software design.",
+  "products": [
+    {
+      "name": "Laser Toner Cartridges",
+      "type": "hardware",
+      "description": "Replacement laser toner cartridges for printers, manufactured and sold globally."
+    },
+    {
+      "name": "Inkjet Cartridges",
+      "type": "hardware",
+      "description": "Inkjet printer cartridges and inks sold as printer consumables."
+    },
+    {
+      "name": "Laser Printers",
+      "type": "hardware",
+      "description": "Laser printers produced and sold alongside consumables."
+    },
+    {
+      "name": "Printer Consumable Software",
+      "type": "software",
+      "description": "Software designed for printers and consumable products."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YIBO/profile",
+  "origin": {
+    "leaf": "bdb0b59d474e9edfb18bc770dee057fb232c465eacdc7fb8ea0820d45829f4c3",
+    "parent": "c4741c1fb7302764ed56a67ff10adc0ea4bb0b36ccf07a20614514c34f879682",
+    "timestamp": "2026-07-31T06:15:43.249Z",
+    "source": "profile:0001868395",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bdb0b59d474e9edfb18bc770dee057fb232c465eacdc7fb8ea0820d45829f4c3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.249Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

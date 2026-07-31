@@ -1,0 +1,80 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZJK",
+  "name": "ZJK Industrial Co., Ltd.",
+  "cik": "0001941506",
+  "summary": "ZJK Industrial Co., Ltd. is a Cayman Islands-incorporated high-tech enterprise operating through PRC subsidiaries, specializing in manufacturing and selling precision fasteners, structural parts, and precision metal parts. Products include standard screws, nuts, bolts, turning parts, stamping parts, and CNC machining parts for new energy vehicles, mobile phones, smart watches, drones, and 5G communication base stations. Founded operationally in 2011, the company produced approximately 5.7 billion precision metal parts in fiscal year 2024.",
+  "products": [
+    {
+      "name": "Standard Screws",
+      "type": "hardware",
+      "description": "General-purpose screws used across various industries including electronics and automotive."
+    },
+    {
+      "name": "Precision Screws and Nuts",
+      "type": "hardware",
+      "description": "High-precision fasteners for phones, cameras, consumer digital products, and precise instruments."
+    },
+    {
+      "name": "High-Strength Bolts and Nuts",
+      "type": "hardware",
+      "description": "Non-standard and high-strength cold heading bolts for vehicle and industrial applications."
+    },
+    {
+      "name": "Turning Parts and CNC Machining Parts",
+      "type": "hardware",
+      "description": "Axle products and structural components including liquid cooling system parts."
+    },
+    {
+      "name": "Stamping Parts",
+      "type": "hardware",
+      "description": "Precision stamped metal components for electronics and automotive applications."
+    },
+    {
+      "name": "SMT Products",
+      "type": "hardware",
+      "description": "Surface mounting technology miniature parts packaging for electronic circuit boards."
+    },
+    {
+      "name": "PVD Products",
+      "type": "hardware",
+      "description": "Physical vapor deposition products used in watch manufacturing."
+    },
+    {
+      "name": "Pure Titanium Screws",
+      "type": "hardware",
+      "description": "Corrosion-resistant titanium screws for electroplating applications with extended service life."
+    },
+    {
+      "name": "Rubber-Coated Screws",
+      "type": "hardware",
+      "description": "Anti-loosening rubber-coated screws suitable for high-clean environments with reusable design."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "7 North America Sales Representative Teams",
+      "partnership_type": "strategic",
+      "description": "Sales representative contracts to sell and promote products in the North American market.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZJK/profile",
+  "origin": {
+    "leaf": "229074c0f20014412b1f3accde2e99a7f9084af53b8f0286d994352777953860",
+    "parent": "2faa568433774aa82496c8fb8e9846ae20b5c63075f3e19ba0dba3518b117b31",
+    "timestamp": "2026-07-31T06:15:40.609Z",
+    "source": "profile:0001941506",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/229074c0f20014412b1f3accde2e99a7f9084af53b8f0286d994352777953860",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.609Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

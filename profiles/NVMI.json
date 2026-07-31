@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NVMI",
+  "name": "NOVA LTD.",
+  "cik": "0001109345",
+  "summary": "Nova Ltd. (NVMI) is an Israeli semiconductor process control company that develops and sells metrology and inspection systems used in semiconductor manufacturing. Its products measure and analyze thin films, critical dimensions, and material properties on wafers. Nova serves leading chipmakers and integrates its systems with process equipment manufacturers (PEMs) to enable in-line and standalone process control across various semiconductor fabrication steps.",
+  "products": [
+    {
+      "name": "Metrology Systems",
+      "type": "hardware",
+      "description": "Systems measuring thin films, critical dimensions, and material properties on semiconductor wafers for process control."
+    },
+    {
+      "name": "Process Control Software",
+      "type": "software",
+      "description": "Software integrated with metrology hardware to analyze and manage semiconductor fabrication process data."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Process Equipment Manufacturers (PEMs)",
+      "partnership_type": "OEM",
+      "description": "Nova depends on continuous cooperation with PEMs to enable sales of systems integrated with process equipment.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NVMI/profile",
+  "origin": {
+    "leaf": "f68bf95528461b6169e89336bb995fb32d661d0fdcf100933b366b4bbebac8ab",
+    "parent": "7c937413630585b4ecf3ebd38a04ec170b4830d8bc8e7524465884eac324681e",
+    "timestamp": "2026-07-31T06:15:29.357Z",
+    "source": "profile:0001109345",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f68bf95528461b6169e89336bb995fb32d661d0fdcf100933b366b4bbebac8ab",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.357Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NAT",
+  "name": "NORDIC AMERICAN TANKERS Ltd",
+  "cik": "0001000177",
+  "summary": "Nordic American Tankers Limited (NAT) is a Bermuda-incorporated company specializing in the operation of Suezmax tankers. The company operates its fleet globally, primarily on spot charters, transporting crude oil and oil products. NAT focuses exclusively on the Suezmax tanker segment and pursues a strategy differentiated from other publicly listed tanker companies.",
+  "products": [
+    {
+      "name": "Suezmax Tanker Operations",
+      "type": "service",
+      "description": "Operation of Suezmax tankers for seaborne transportation of crude oil and oil products, primarily on spot charters worldwide."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NAT/profile",
+  "origin": {
+    "leaf": "08c210581ad2f8e07250a9a1d03b9487331e6ff48e461cfaa6a15db7a1ed6697",
+    "parent": "2d3b5864f554d4919c34b719c59a217002fcfe0cc1bcc0c94b6fa0ece7e65058",
+    "timestamp": "2026-07-31T06:15:34.493Z",
+    "source": "profile:0001000177",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/08c210581ad2f8e07250a9a1d03b9487331e6ff48e461cfaa6a15db7a1ed6697",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.493Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

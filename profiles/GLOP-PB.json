@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLOP-PB",
+  "name": "GasLog Partners LP",
+  "cik": "0001598655",
+  "summary": "GasLog Partners LP is a Marshall Islands-based master limited partnership that owns and operates LNG carriers. As of March 12, 2026, the company operates a fleet of 11 LNG carriers, including Steam and TFDE vessels. Five vessels operate under long-term time charters and six trade in the short-term spot market. The partnership is externally managed by GasLog Ltd., which provides commercial and technical management services.",
+  "products": [
+    {
+      "name": "LNG Carrier Time Charters (Long-Term)",
+      "type": "service",
+      "description": "Multi-year time charter contracts for LNG carrier vessels with initial duration exceeding three years."
+    },
+    {
+      "name": "LNG Carrier Spot/Short-Term Charters",
+      "type": "service",
+      "description": "Short-term or spot market charter contracts for LNG carriers with initial duration less than three years."
+    },
+    {
+      "name": "Steam LNG Carriers",
+      "type": "hardware",
+      "description": "Older steam-propulsion LNG vessels, less fuel-efficient with higher CO2 emissions than modern carriers."
+    },
+    {
+      "name": "TFDE LNG Carriers",
+      "type": "hardware",
+      "description": "Tri-fuel diesel electric LNG carriers, more technologically advanced than Steam vessels."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "GasLog Ltd.",
+      "partnership_type": "strategic",
+      "description": "Parent company providing commercial management, technical management, and customer relationship services to the Partnership.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Poten & Partners Group, Inc.",
+      "partnership_type": "strategic",
+      "description": "Industry data provider cited for global LNG carrier fleet and orderbook statistics.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLOP-PB/profile",
+  "origin": {
+    "leaf": "bc29d8173a0a1d894740317e76d9c81e4794db01bbc8edbc311afb0f86ba9819",
+    "parent": "b29ee386ae27cdd858c6a656afa29c85e264bad77f12250b496970df0c96c721",
+    "timestamp": "2026-07-31T06:15:52.293Z",
+    "source": "profile:0001598655",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bc29d8173a0a1d894740317e76d9c81e4794db01bbc8edbc311afb0f86ba9819",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.293Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

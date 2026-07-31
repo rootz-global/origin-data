@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "QMMM Holdings Ltd is a Hong Kong-based technology company offering digital advertising services and solutions, as well as patented Quantum Fit (real-time virtual auto-fit for fashion/apparel) and Quantum Human (high-fidelity avatar creation for events and entertainment) solutions. The company also provides interactive design technology for attractions, fashion shows, STEAM/STEM projects, and venue-based digital experiences. It incurred a net loss of $1,580,198 for the year ended September 30, 2024.",
+  "tags": [
+    "fashion-and-apparel",
+    "digital-advertising-and-marketing",
+    "entertainment-and-events",
+    "theme-parks-and-attractions",
+    "steam/stem-education"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/QMMM",
   "origin": {
-    "leaf": "91c5666912ac3f51172996dcd930a9f2068a5b0dc4360609b65e73d2681f7442",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.564Z",
-    "source": null,
+    "leaf": "9fe0e27eee7116dd2d54fdec325130f3ba824e4ca0434d775a6f3eb37be0189c",
+    "parent": "1b9299039d0eb1195e0f7b4dc6150089e0efc6c1c1107decf06615bb7c2ec8af",
+    "timestamp": "2026-07-31T06:15:05.494Z",
+    "source": "0001493152-25-003751",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/91c5666912ac3f51172996dcd930a9f2068a5b0dc4360609b65e73d2681f7442",
+    "verify": "https://origin.rootz.global/api/verify/9fe0e27eee7116dd2d54fdec325130f3ba824e4ca0434d775a6f3eb37be0189c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.564Z",
+    "exported_at": "2026-07-31T06:15:05.494Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

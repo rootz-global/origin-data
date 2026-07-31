@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
-  "tags": [],
+  "summary": "AMTD Digital Inc. (HKD) operates across multiple business segments including digital financial services, media and entertainment (through TGE, which licenses L'Officiel and The Art Newspaper trademarks), hotel operation, hospitality and VIP services. The company conducts business on a global scale and licenses key intellectual property including domain names and trademarks from AMTD Group Inc. under a 20-year license agreement.",
+  "tags": [
+    "digital-financial-services",
+    "media-and-entertainment",
+    "hotel-operation-and-hospitality",
+    "publishing-and-content-distribution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HKD",
   "origin": {
-    "leaf": "af1db36e2b14baacb3d319abda49173f64a00f97718a1c760b7ed234946985e2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.397Z",
-    "source": null,
+    "leaf": "ad9182b39134f27de3b7250911648278318a95eab518e2d0bc26af0d0400b716",
+    "parent": "250490d5aad102d0b720551a811a6f525c5712b90b28e5ca1a916ba784d5b269",
+    "timestamp": "2026-07-31T06:15:10.793Z",
+    "source": "0001213900-26-021555",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/af1db36e2b14baacb3d319abda49173f64a00f97718a1c760b7ed234946985e2",
+    "verify": "https://origin.rootz.global/api/verify/ad9182b39134f27de3b7250911648278318a95eab518e2d0bc26af0d0400b716",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.397Z",
+    "exported_at": "2026-07-31T06:15:10.793Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

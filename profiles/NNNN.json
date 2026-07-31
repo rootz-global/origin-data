@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NNNN",
+  "name": "Anbio Biotechnology",
+  "cik": "0001982708",
+  "summary": "Anbio Biotechnology is a Cayman Islands-incorporated company that designs and sells in vitro diagnostic (IVD) products through its operating subsidiaries. Its product portfolio includes chemiluminescence immunoassay (ChLIA), fluorescence immunoassay (FIA), lateral flow immunoassay (LFIA), and molecular diagnostic tests. The company works with third-party laboratories for R&D and third-party manufacturers for production, and sells globally with CE-marked products while pursuing regulatory clearances in regional markets including the United States.",
+  "products": [
+    {
+      "name": "ChLIA Tests",
+      "type": "hardware",
+      "description": "Chemiluminescence immunoassay diagnostic tests sold globally, CE marked."
+    },
+    {
+      "name": "FIA Tests",
+      "type": "hardware",
+      "description": "Fluorescence immunoassay diagnostic tests for point-of-care and laboratory use."
+    },
+    {
+      "name": "LFIA Tests",
+      "type": "hardware",
+      "description": "Lateral flow immunoassay diagnostic tests including self-test retail products."
+    },
+    {
+      "name": "Molecular Diagnostic Tests",
+      "type": "hardware",
+      "description": "Molecular diagnostic tests offered through lab-developed test channels in the US."
+    },
+    {
+      "name": "IVD Instruments",
+      "type": "hardware",
+      "description": "Diagnostic instruments designed for use with various IVD assay platforms."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party laboratories",
+      "partnership_type": "development",
+      "description": "Engaged to research and develop IVD products on behalf of Anbio.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party manufacturers",
+      "partnership_type": "OEM",
+      "description": "Contracted to produce IVD products for Anbio.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party distributors",
+      "partnership_type": "strategic",
+      "description": "Used to distribute IVD products to customers in various markets.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NNNN/profile",
+  "origin": {
+    "leaf": "d7f912826e48364b8cf63f3d9b3736211facdba7eb63a5aa0cafd9d2bf22a8bb",
+    "parent": "0abb0a2943a0e5edcc78832bb50ec497597accbbce8366fb9566e65dc5069760",
+    "timestamp": "2026-07-31T06:15:34.618Z",
+    "source": "profile:0001982708",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d7f912826e48364b8cf63f3d9b3736211facdba7eb63a5aa0cafd9d2bf22a8bb",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.618Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

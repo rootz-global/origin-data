@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WLGSF",
+  "name": "WANG & LEE GROUP, Inc.",
+  "cik": "0001899658",
+  "summary": "Wang & Lee Group, Inc. is a British Virgin Islands holding company operating through its Hong Kong subsidiary, WANG & LEE CONTRACTING LIMITED. The company provides Electrical & Mechanical (E&M) engineering services including low voltage electrical systems, mechanical ventilation and air-conditioning (MVAC), fire services, plumbing and drainage, and fitting out services for commercial buildings. It serves both public and private sector clients in Hong Kong SAR and is expanding into renewable energy solutions including solar panel installations.",
+  "products": [
+    {
+      "name": "Low Voltage Electrical Systems",
+      "type": "service",
+      "description": "Supply, installation and maintenance of 220v/380v electrical systems for buildings including lighting, MVAC and elevators."
+    },
+    {
+      "name": "Mechanical Ventilation and Air-Conditioning (MVAC) Systems",
+      "type": "service",
+      "description": "Installation and maintenance of mechanical ventilation and air-conditioning systems for buildings."
+    },
+    {
+      "name": "Fire Services Systems",
+      "type": "service",
+      "description": "Supply, installation and maintenance of fire prevention, detection, suppression and extinguishing systems."
+    },
+    {
+      "name": "Plumbing and Drainage Systems",
+      "type": "service",
+      "description": "Installation of water supply, sewage disposal and drainage systems for buildings."
+    },
+    {
+      "name": "Fitting Out Services",
+      "type": "service",
+      "description": "Commercial building and office fitting out services associated with E&M design, fixtures and furniture installation."
+    },
+    {
+      "name": "Solar Panel Installations",
+      "type": "service",
+      "description": "Renewable energy solutions including solar panel installations and kinetic energy harvesting technology."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "American air-conditioning equipment manufacturer (unnamed)",
+      "partnership_type": "OEM",
+      "description": "Wang & Lee Contracting Limited is the authorized dealer of an American air-conditioning equipment manufacturer.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WLGSF/profile",
+  "origin": {
+    "leaf": "3ceee5d0607f7c4f9b6d1d6929680e8d323a20472113db75eaa64376c90bf931",
+    "parent": "97c8f1651fb404b0b26b5c04db46be8d77c9b780734875248fa111bc5be045f1",
+    "timestamp": "2026-07-31T06:15:50.220Z",
+    "source": "profile:0001899658",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3ceee5d0607f7c4f9b6d1d6929680e8d323a20472113db75eaa64376c90bf931",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.220Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

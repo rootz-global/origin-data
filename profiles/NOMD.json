@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NOMD",
+  "name": "Nomad Foods Ltd",
+  "cik": "0001651717",
+  "summary": "Nomad Foods Ltd is a leading European frozen food company that manufactures and sells branded frozen food products. Operating primarily in the UK, Italy, Germany, France, Serbia, and Croatia, the company competes in the frozen food market with branded products across categories including ready meals, fish, vegetables, and other frozen goods, facing competition from private label products and other branded producers.",
+  "products": [
+    {
+      "name": "Branded Frozen Foods",
+      "type": "service",
+      "description": "Frozen food products including ready meals, fish, vegetables, and other frozen goods sold under branded labels in European markets."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NOMD/profile",
+  "origin": {
+    "leaf": "01b8178602a39bdb0fa34c34ca7ed2da37cfc459b5e83331a766ffa9e2e53c88",
+    "parent": "2ae3173a1010f272181de7240bc19b10d87e0e77ba049765815e5dfaff9d831d",
+    "timestamp": "2026-07-31T06:15:34.217Z",
+    "source": "profile:0001651717",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/01b8178602a39bdb0fa34c34ca7ed2da37cfc459b5e83331a766ffa9e2e53c88",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.217Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

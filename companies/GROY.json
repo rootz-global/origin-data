@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Gold Royalty Corp. (GROY) is a royalty and streaming company focused on gold and other precious metals. It acquires royalty, streaming, and similar interests on mineral properties, generating revenue primarily from gold royalty interests on producing properties. Key revenue-generating assets include interests in the Canadian Malartic Mine, Borborema Mine, Cot Gold Mine, Cozamin Mine, and Vare Mine. The company does not operate mines directly but holds passive financial interests in properties operated by third parties.",
+  "tags": [
+    "gold-royalties-and-streaming",
+    "precious-metals-mining-finance",
+    "mineral-exploration-and-development-finance",
+    "sk-1300-(sec-mineral-resource/reserve-disclosure-standard)",
+    "canadian-mineral-disclosure-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GROY",
   "origin": {
-    "leaf": "f6b64b6a12c031ac20663ef3e8d224a7840dcc6c09cbbd39c5a3cbcf4179a129",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.172Z",
-    "source": null,
+    "leaf": "23bf9faf8abcaa40cf7c29fb841abe2ec9f141e3baafa776c2376881ab5a43ea",
+    "parent": "f67b597f2519434595119fb7ad90efdb8fd4f0d1419e288b633399fda883b1a9",
+    "timestamp": "2026-07-31T06:15:09.541Z",
+    "source": "0001193125-26-114767",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f6b64b6a12c031ac20663ef3e8d224a7840dcc6c09cbbd39c5a3cbcf4179a129",
+    "verify": "https://origin.rootz.global/api/verify/23bf9faf8abcaa40cf7c29fb841abe2ec9f141e3baafa776c2376881ab5a43ea",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.172Z",
+    "exported_at": "2026-07-31T06:15:09.541Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

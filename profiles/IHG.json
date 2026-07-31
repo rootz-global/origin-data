@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IHG",
+  "name": "INTERCONTINENTAL HOTELS GROUP PLC /NEW/",
+  "cik": "0000858446",
+  "summary": "InterContinental Hotels Group PLC (IHG) is a global hospitality company operating 20 hotel brands across over 6,900 hotels in more than 100 countries, with nearly 2,300 hotels in its development pipeline. IHG operates an asset-light, fee-based, predominantly franchised business model and runs one of the industry's largest loyalty programmes. Brands include InterContinental, Holiday Inn, Vignette Collection, and the recently acquired Ruby.",
+  "products": [
+    {
+      "name": "InterContinental Hotels & Resorts",
+      "type": "service",
+      "description": "Luxury hotel brand operating globally, including properties such as InterContinental Bora Bora Le Moana Resort."
+    },
+    {
+      "name": "Holiday Inn Brand Family",
+      "type": "service",
+      "description": "Mid-scale hotel brand family undergoing quality and operational elevation."
+    },
+    {
+      "name": "Vignette Collection",
+      "type": "service",
+      "description": "Collection brand featuring distinctive independent hotels, such as Ciel Dubai Marina."
+    },
+    {
+      "name": "Ruby",
+      "type": "service",
+      "description": "Hotel brand acquired by IHG during 2025 to expand portfolio."
+    },
+    {
+      "name": "Noted Collection",
+      "type": "service",
+      "description": "New premium collection brand recently launched by IHG."
+    },
+    {
+      "name": "IHG Loyalty Programme",
+      "type": "platform",
+      "description": "One of the industry's largest hotel loyalty programmes supporting guest retention globally."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "IHG Owners Association",
+      "partnership_type": "strategic",
+      "description": "Ongoing collaboration and dialogue with hotel owners to support brand performance and growth.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IHG/profile",
+  "origin": {
+    "leaf": "5e530ab3dadbaa0bbd8a1020dde03a9a255baf9d17ed62b64590113729559365",
+    "parent": "04b36a987f51c0cc25f5d5bd4d5328a16041ac73b62d860b1932c25bfc31a9a2",
+    "timestamp": "2026-07-31T06:15:29.023Z",
+    "source": "profile:0000858446",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5e530ab3dadbaa0bbd8a1020dde03a9a255baf9d17ed62b64590113729559365",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.023Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TM",
+  "name": "TOYOTA MOTOR CORP/",
+  "cik": "0001094517",
+  "summary": "Toyota Motor Corporation is a Japanese automotive manufacturer that primarily conducts business in the automotive industry, also operating in finance and other industries. Toyota sold 9,362 thousand vehicles in fiscal 2025, generating sales revenues of 48,036.7 billion yen and net income of 4,765.0 billion yen. As of March 31, 2025, Toyota operated through 585 consolidated subsidiaries and 165 associates and joint ventures.",
+  "products": [
+    {
+      "name": "Automobiles",
+      "type": "hardware",
+      "description": "Vehicles produced, distributed, and sold globally on a consolidated basis of 9,362 thousand units in fiscal 2025"
+    },
+    {
+      "name": "Finance Services",
+      "type": "service",
+      "description": "Financial services offered as part of Toyota's non-automotive business operations"
+    },
+    {
+      "name": "Materials Handling Equipment",
+      "type": "hardware",
+      "description": "Lift trucks, logistics equipment and systems produced by Toyota Industries within the Toyota Group"
+    },
+    {
+      "name": "Logistics Solutions",
+      "type": "service",
+      "description": "Logistics solutions offered by Toyota Industries as part of the movement of goods domain"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Toyota Industries Corporation",
+      "partnership_type": "strategic",
+      "description": "Equity method associate and origin company of the Toyota Group; subject to going-private transactions announced June 3, 2025",
+      "start_date": null
+    },
+    {
+      "partner_name": "Toyota Fudosan",
+      "partnership_type": "strategic",
+      "description": "Toyota Group company involved in the contemplated going-private transactions for Toyota Industries",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hino",
+      "partnership_type": "strategic",
+      "description": "Consolidated subsidiary of TMC undergoing business integration with MFTBC, expected to cease being a TMC subsidiary after April 1, 2026",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mitsubishi Fuso Truck and Bus Corporation (MFTBC)",
+      "partnership_type": "strategic",
+      "description": "Business integration with Hino under agreement executed June 10, 2025, with Daimler Truck as MFTBC's parent",
+      "start_date": null
+    },
+    {
+      "partner_name": "Daimler Truck AG",
+      "partnership_type": "strategic",
+      "description": "Parent company of MFTBC, party to the Hino-MFTBC business integration agreement executed June 10, 2025",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TM/profile",
+  "origin": {
+    "leaf": "a3703ccde156dd84d65b35e3eee32076d2275d31059a8a76c3361c5eb9992a2a",
+    "parent": "eb7a46c1f21b6d0b6cb6581a8c619e4a84f6bc8d33149129dc4a8997cda4c81d",
+    "timestamp": "2026-07-31T06:15:27.846Z",
+    "source": "profile:0001094517",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a3703ccde156dd84d65b35e3eee32076d2275d31059a8a76c3361c5eb9992a2a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.846Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

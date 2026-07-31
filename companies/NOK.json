@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nokia Corp is a multinational telecommunications and technology company. Based on its 10-K filing structure, Nokia operates through multiple business segments providing network infrastructure, technology licensing, and related services. The company serves customers and partners globally, with operations spanning multiple subsidiaries. Nokia's business includes hardware, software, and services for telecommunications networks, along with intellectual property licensing activities.",
+  "tags": [
+    "telecommunications",
+    "network-infrastructure"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NOK",
   "origin": {
-    "leaf": "d62f3057e972ffff07495dc1c80c9114eb6b715f917bd1034eea4323fac5f596",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.351Z",
-    "source": null,
+    "leaf": "3d4bdfa278d0ee8378dc25012b26f97ac165efbe76a2f1060e5f6a4bf412d533",
+    "parent": "21f0ad79657a8ba9d0b795ce12eea69dfd7a10c199fc86ac2c5c1d5f60dc0797",
+    "timestamp": "2026-07-31T06:15:03.465Z",
+    "source": "0001628280-26-015034",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d62f3057e972ffff07495dc1c80c9114eb6b715f917bd1034eea4323fac5f596",
+    "verify": "https://origin.rootz.global/api/verify/3d4bdfa278d0ee8378dc25012b26f97ac165efbe76a2f1060e5f6a4bf412d533",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.351Z",
+    "exported_at": "2026-07-31T06:15:03.465Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

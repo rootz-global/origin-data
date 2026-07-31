@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RACE",
+  "name": "Ferrari N.V.",
+  "cik": "0001648416",
+  "summary": "Ferrari N.V. is a luxury sports car manufacturer headquartered in Maranello, Italy. The company designs, engineers, produces, and sells high-performance Ferrari-branded automobiles and related products. Ferrari also operates in Formula 1 racing and offers branded merchandise, licensing, and theme park experiences. The company is listed on public exchanges under the ticker RACE.",
+  "products": [
+    {
+      "name": "Ferrari Sports Cars",
+      "type": "hardware",
+      "description": "High-performance luxury sports cars designed, engineered, and manufactured under the Ferrari brand."
+    },
+    {
+      "name": "Ferrari Branded Merchandise and Licensing",
+      "type": "service",
+      "description": "Branded merchandise and licensing of the Ferrari name and logo across various product categories."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RACE/profile",
+  "origin": {
+    "leaf": "5fd009881681f78eb6262dc3963889bcbe4f60b797fae9aa3422eb6208ec2e4c",
+    "parent": "2e3d06bab72bc0e0cdf7186f42957168400d66e7a253c093a6bcd13b0e7a4191",
+    "timestamp": "2026-07-31T06:15:28.275Z",
+    "source": "profile:0001648416",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5fd009881681f78eb6262dc3963889bcbe4f60b797fae9aa3422eb6208ec2e4c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.275Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

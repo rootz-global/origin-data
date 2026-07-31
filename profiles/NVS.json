@@ -1,0 +1,102 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NVS",
+  "name": "NOVARTIS AG",
+  "cik": "0001114448",
+  "summary": "Novartis AG is a global pharmaceutical company focused on four therapeutic areas: cardiovascular/renal/metabolic, immunology, neuroscience, and oncology. Key products include Entresto, Cosentyx, Kisqali, Kesimpta, Pluvicto, Scemblix, Zolgensma, Leqvio, and Ilaris. The company reported USD 54.5 billion in net sales for 2025, driven by volume growth. Novartis operates across priority markets including the US, China, Germany, and Japan, and invests in technology platforms including radioligand therapy, xRNA, and cell and gene therapy.",
+  "products": [
+    {
+      "name": "Entresto",
+      "type": "service",
+      "description": "Treatment for chronic heart failure and hypertension; USD 7.7 billion in 2025 net sales."
+    },
+    {
+      "name": "Cosentyx",
+      "type": "service",
+      "description": "Treatment for psoriasis, ankylosing spondylitis, psoriatic arthritis, nr-axSPA, and hidradenitis suppurativa."
+    },
+    {
+      "name": "Kisqali",
+      "type": "service",
+      "description": "Treatment for HR+/HER2- metastatic and early breast cancer; USD 4.8 billion in 2025 net sales."
+    },
+    {
+      "name": "Kesimpta",
+      "type": "service",
+      "description": "Treatment for relapsing forms of multiple sclerosis; USD 4.4 billion in 2025 net sales."
+    },
+    {
+      "name": "Pluvicto",
+      "type": "service",
+      "description": "Radioligand therapy for PSMA-positive metastatic castration-resistant prostate cancer."
+    },
+    {
+      "name": "Scemblix",
+      "type": "service",
+      "description": "Treatment for Philadelphia chromosome-positive chronic myeloid leukemia; USD 1.3 billion in 2025 net sales."
+    },
+    {
+      "name": "Zolgensma",
+      "type": "service",
+      "description": "Gene therapy for spinal muscular atrophy; USD 1.2 billion in 2025 net sales."
+    },
+    {
+      "name": "Leqvio",
+      "type": "service",
+      "description": "Treatment for atherosclerotic cardiovascular disease; USD 1.2 billion in 2025 net sales."
+    },
+    {
+      "name": "Ilaris",
+      "type": "service",
+      "description": "Treatment for auto-inflammatory diseases including CAPS, gout, SJIA, and AOSD."
+    },
+    {
+      "name": "Tafinlar + Mekinist",
+      "type": "service",
+      "description": "Combination therapy for BRAF V600+ melanoma, NSCLC, and pediatric low-grade glioma."
+    },
+    {
+      "name": "Jakavi",
+      "type": "service",
+      "description": "Treatment for myelofibrosis, polycythemia vera, and graft-versus-host disease."
+    },
+    {
+      "name": "Lutathera",
+      "type": "service",
+      "description": "Treatment for gastroenteropancreatic neuroendocrine tumors."
+    },
+    {
+      "name": "Fabhalta",
+      "type": "service",
+      "description": "Treatment for paroxysmal nocturnal hemoglobinuria, IgA nephropathy, and adult C3 glomerulopathy."
+    },
+    {
+      "name": "Xolair",
+      "type": "service",
+      "description": "Treatment for severe allergic asthma, chronic spontaneous urticaria, nasal polyps, and food allergy."
+    },
+    {
+      "name": "Promacta/Revolade",
+      "type": "service",
+      "description": "Treatment for immune thrombocytopenia and severe aplastic anemia."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NVS/profile",
+  "origin": {
+    "leaf": "135d799b5503ae7bc54e285d98f67f1ceeeccbcfd0db0ded1461495ea03f5c66",
+    "parent": "c7951cac399157d1c6b5ce107d4d504476b5c385b04a770640653338171ce402",
+    "timestamp": "2026-07-31T06:15:27.832Z",
+    "source": "profile:0001114448",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/135d799b5503ae7bc54e285d98f67f1ceeeccbcfd0db0ded1461495ea03f5c66",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.832Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

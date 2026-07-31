@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "MMTEC, INC. is a financial technology company that operates electronic trading platforms and marketplaces, offering services in financial markets including securities trading. The company has pursued strategic acquisitions, including Alpha Mind, acquired in June 2023 and sold in December 2023. It has incurred substantial net losses, primarily attributable to allowances for credit losses on notes receivable and interest expense on convertible promissory notes.",
+  "tags": [
+    "financial-services",
+    "securities-trading",
+    "chinese-financial-markets",
+    "u.s.-financial-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MTC",
   "origin": {
-    "leaf": "057d917670dc395f0db5249c5557efac3e4fde906fa66fbaf201cf1836b56717",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.140Z",
-    "source": null,
+    "leaf": "0756f12c2d467f0aab937695664e2c44d5d40ec6eff43e1abc72761b8a026147",
+    "parent": "e58c8b2eb834b61dbae6e856ba0e030915925a1503cc2a786880512c3e95c456",
+    "timestamp": "2026-07-31T06:15:15.130Z",
+    "source": "0001213900-26-039499",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/057d917670dc395f0db5249c5557efac3e4fde906fa66fbaf201cf1836b56717",
+    "verify": "https://origin.rootz.global/api/verify/0756f12c2d467f0aab937695664e2c44d5d40ec6eff43e1abc72761b8a026147",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.140Z",
+    "exported_at": "2026-07-31T06:15:15.130Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

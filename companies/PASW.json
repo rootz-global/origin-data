@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Ping An Biomedical Co., Ltd. (PASW) is a holding company that conducts operations through its PRC subsidiary New Brand, which operates in the apparel supply chain management (SCM) industry in China. The company serves PRC-based clients and does not involve data collection, cybersecurity, or restricted industries. Its business is structured with a Hong Kong investment holding subsidiary (Multi Ridge) as the sole shareholder of New Brand.",
+  "tags": [
+    "apparel-supply-chain-management",
+    "china-(prc)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PASW",
   "origin": {
-    "leaf": "048d88e6dc8375c4018f1bf2c671aedbb1bd0274f1712b83b96f84f6471598d9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.946Z",
-    "source": null,
+    "leaf": "710a1c6cc27e5cc91358984ddeaa58630012551606af09a1d04229ca62df4b3e",
+    "parent": "c8092d38f206299b4982b4cc1d8a9fa8d91b98e6e24417072d57c896d084d35b",
+    "timestamp": "2026-07-31T06:15:19.287Z",
+    "source": "0001213900-26-010078",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/048d88e6dc8375c4018f1bf2c671aedbb1bd0274f1712b83b96f84f6471598d9",
+    "verify": "https://origin.rootz.global/api/verify/710a1c6cc27e5cc91358984ddeaa58630012551606af09a1d04229ca62df4b3e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.946Z",
+    "exported_at": "2026-07-31T06:15:19.287Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

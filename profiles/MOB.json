@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MOB",
+  "name": "Mobilicom Ltd",
+  "cik": "0001898643",
+  "summary": "Mobilicom Ltd is an Australian-incorporated technology company that develops cybersecurity and smart solutions for drones, robotics, and autonomous platforms. Its products include hardware and cloud-based software for secure communications, networking, and cybersecurity. The company markets solutions to government and commercial customers in the drone and robotics markets, primarily in the United States and Europe, and also offers software as a service and annual or monthly license models.",
+  "products": [
+    {
+      "name": "Cybersecurity Solutions",
+      "type": "software",
+      "description": "Cloud-based cybersecurity solutions for drones and autonomous platforms, marketed via SaaS or license models."
+    },
+    {
+      "name": "Smart Solutions",
+      "type": "hardware",
+      "description": "Hardware smart solutions for secure communications and networking on drones and robotics platforms."
+    },
+    {
+      "name": "Cloud-Based Software",
+      "type": "platform",
+      "description": "Cloud-based software solutions sold via annual or monthly license or software as a service models."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MOB/profile",
+  "origin": {
+    "leaf": "4e480be99557af4c9ddddf16df21ac9c82dd014ff3183dabc431567ce1a3eac2",
+    "parent": "69877cd8c6fb37b5c9592053108e7c7156ff7ea2d5a64d9f9f7ff00d1a40e06d",
+    "timestamp": "2026-07-31T06:15:42.567Z",
+    "source": "profile:0001898643",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4e480be99557af4c9ddddf16df21ac9c82dd014ff3183dabc431567ce1a3eac2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.567Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

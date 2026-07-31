@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Banco Santander, S.A. is a multinational banking group headquartered in Spain. The company provides a wide range of financial services including retail banking, commercial banking, corporate and investment banking, and wealth management. It operates across multiple geographies including Spain and international markets, serving individuals, businesses, and institutional clients through an extensive branch network.",
+  "tags": [
+    "retail-banking",
+    "commercial-banking",
+    "corporate-and-investment-banking",
+    "wealth-management",
+    "spain",
+    "international-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SAN",
   "origin": {
-    "leaf": "48761c58626be3a45886d7384140da5169ef36e2382a8c7329c18a1929af2f92",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.295Z",
-    "source": null,
+    "leaf": "55092a72687ff68ae08aab596d6835b19d6fac6f5337d628d3283a96a10c05a7",
+    "parent": "3fd7d897979e4846f49dd36ceb6e4ecb64bcf4aa56fc72d0a4e51fd8a0736f76",
+    "timestamp": "2026-07-31T06:15:02.534Z",
+    "source": "0000891478-26-000030",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/48761c58626be3a45886d7384140da5169ef36e2382a8c7329c18a1929af2f92",
+    "verify": "https://origin.rootz.global/api/verify/55092a72687ff68ae08aab596d6835b19d6fac6f5337d628d3283a96a10c05a7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.295Z",
+    "exported_at": "2026-07-31T06:15:02.534Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

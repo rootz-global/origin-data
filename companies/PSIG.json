@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "PS International Group Ltd. is a Cayman Islands holding company whose operating subsidiaries are located in Hong Kong. The company provides freight forwarding and logistics services, acting as a freight forwarder arranging transportation of goods for customers. Its services include air freight, sea freight, and related logistics solutions primarily serving customers including individuals and companies connected to Mainland China.",
+  "tags": [
+    "freight-forwarding-and-logistics",
+    "hong-kong-trade-and-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PSIG",
   "origin": {
-    "leaf": "d9317bf02f59db63f364604c4a3699d0f77dffdcda99642cc2acb479bbe71f9d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.507Z",
-    "source": null,
+    "leaf": "737329d8ba951b199dbd9515b6ad9c6bc4ae455671c51eef18bd070e0f40d1af",
+    "parent": "454ceb39f6cd3d13953758e1ec028fe6c572286208f3b0bc51de568a346016fa",
+    "timestamp": "2026-07-31T06:15:17.454Z",
+    "source": "0001213900-25-037427",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d9317bf02f59db63f364604c4a3699d0f77dffdcda99642cc2acb479bbe71f9d",
+    "verify": "https://origin.rootz.global/api/verify/737329d8ba951b199dbd9515b6ad9c6bc4ae455671c51eef18bd070e0f40d1af",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.507Z",
+    "exported_at": "2026-07-31T06:15:17.454Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

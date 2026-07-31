@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LEGN",
+  "name": "Legend Biotech Corp",
+  "cik": "0001801198",
+  "summary": "Legend Biotech Corp is a Cayman Islands holding company operating through subsidiaries in the United States, PRC, and EU. The company develops cell therapy products, with its primary commercial product being CARVYKTI (ciltacabtagene autoleucel, or cilta-cel), a CAR-T cell therapy. CARVYKTI is a registered trademark of Johnson & Johnson in the United States and is commercialized through a collaboration with Janssen Biotech, Inc., a Johnson & Johnson company.",
+  "products": [
+    {
+      "name": "CARVYKTI (ciltacabtagene autoleucel / cilta-cel)",
+      "type": "platform",
+      "description": "CAR-T cell therapy product commercially available in the United States, developed and commercialized in collaboration with Janssen Biotech, Inc."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Janssen Biotech, Inc. (Johnson & Johnson)",
+      "partnership_type": "development",
+      "description": "Collaboration agreement for the development, manufacture, and commercialization of cilta-cel (CARVYKTI), with milestone-based obligations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LEGN/profile",
+  "origin": {
+    "leaf": "7835836c66f73aa50398f72e51b4b77756f973249065ef95e5a2793f5ae3a9b6",
+    "parent": "2a275f01c3f9a58e84117784eb3162f48489df1df4256a78c337f010d173e2ee",
+    "timestamp": "2026-07-31T06:15:32.150Z",
+    "source": "profile:0001801198",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7835836c66f73aa50398f72e51b4b77756f973249065ef95e5a2793f5ae3a9b6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.150Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

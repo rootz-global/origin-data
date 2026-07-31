@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Gafisa S.A. is a Brazilian real estate development company that generates revenues primarily from the development and sale of residential real estate. The company recognizes revenues over construction periods based on financial completion measures. It also provides real estate services including construction, technical, and real estate management to third parties, structuring projects through subsidiaries and jointly-controlled special purpose vehicles.",
+  "tags": [
+    "brazilian-residential-real-estate-development",
+    "real-estate-construction-services",
+    "real-estate-management-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GFASY",
   "origin": {
-    "leaf": "9c319a75a67dd56e40ba3279abb8cf162b86fad849618aafa1b731af32f1da09",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.334Z",
-    "source": null,
+    "leaf": "73f99b89afa46c9ca2192a3f4595774b60a411df416de8a330386638a593c161",
+    "parent": "c854577062fe8811b307ea4c711e69f6851c687fd873598870580f6ada16c690",
+    "timestamp": "2026-07-31T06:15:26.262Z",
+    "source": "0000950103-22-013356",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9c319a75a67dd56e40ba3279abb8cf162b86fad849618aafa1b731af32f1da09",
+    "verify": "https://origin.rootz.global/api/verify/73f99b89afa46c9ca2192a3f4595774b60a411df416de8a330386638a593c161",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.334Z",
+    "exported_at": "2026-07-31T06:15:26.264Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

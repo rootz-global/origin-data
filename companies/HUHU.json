@@ -8,12 +8,15 @@
   "sic_description": "Nonferrous Foundries (Castings)",
   "state_of_incorporation": "F4",
   "headquarters": null,
-  "founded": null,
+  "founded": "2021",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "HUHUTECH International Group Inc. is a Cayman Islands holding company that conducts operations in China and Japan through subsidiaries. Its primary operating entities include HUHU China (incorporated August 2015) and HUHU Japan (incorporated April 2022). The filing does not detail specific products or services offered by the company beyond its holding structure and regulatory disclosures regarding PRC cash transfer and dividend policies.",
+  "tags": [
+    "china",
+    "japan"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HUHU",
   "origin": {
-    "leaf": "8c98b770c172dea778722016e2246ceda278afe985a48ee7876ffff09ccb1e5e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.884Z",
-    "source": null,
+    "leaf": "6b98a9b84adea6a84cf9154a7a900827ee5657ac536b3108770004e206a9415d",
+    "parent": "6f5e065b8c5965606ae1b163b120742a3f458b7733bcd19da4358a9eb6d23924",
+    "timestamp": "2026-07-31T06:15:13.105Z",
+    "source": "0001213900-25-036389",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8c98b770c172dea778722016e2246ceda278afe985a48ee7876ffff09ccb1e5e",
+    "verify": "https://origin.rootz.global/api/verify/6b98a9b84adea6a84cf9154a7a900827ee5657ac536b3108770004e206a9415d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.884Z",
+    "exported_at": "2026-07-31T06:15:13.105Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,7 +12,7 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0831",
-  "summary": null,
+  "summary": "Based on the available filing excerpt, Jet Gold Corporation (now Koryx Copper Inc.) filed an Annual Report on Form 20-F for the period ended August 31, 2007. The excerpt is a CEO certification under Sarbanes-Oxley Section 906 and does not contain sufficient business description details to characterize the company's specific products or services.",
   "tags": [],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -25,17 +25,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KRYXF",
   "origin": {
-    "leaf": "a3abb4c2f2c1fdb25ed1b9bb823ddf77db9bc5b7896f9f40063b95d45c7bc722",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.744Z",
-    "source": null,
+    "leaf": "2fe98b11d5a4c1b47812bd669673853f75907c7dfe1c7de605879444f439a49f",
+    "parent": "8fdf3639e4e9c6c67033442fe0ee08988c6d3f07d0ad8dd03cb3af4a4f948301",
+    "timestamp": "2026-07-31T06:15:12.263Z",
+    "source": "0001217160-08-000038",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a3abb4c2f2c1fdb25ed1b9bb823ddf77db9bc5b7896f9f40063b95d45c7bc722",
+    "verify": "https://origin.rootz.global/api/verify/2fe98b11d5a4c1b47812bd669673853f75907c7dfe1c7de605879444f439a49f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.744Z",
+    "exported_at": "2026-07-31T06:15:12.263Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

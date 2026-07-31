@@ -1,0 +1,75 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JHX",
+  "name": "James Hardie Industries plc",
+  "cik": "0001159152",
+  "summary": "James Hardie Industries plc is the world's leading producer and marketer of high-performance fiber cement building solutions, and a market leader in fiber gypsum and cement-bonded boards in Europe. Products include siding, cladding, trim, soffit, walls, floors, and ceilings marketed under the HardieTM brand in the US, Australia, Europe, and New Zealand. The company also markets fiber gypsum boards under the fermacell brand and fire-protection boards under the AESTUVER brand.",
+  "products": [
+    {
+      "name": "Hardie Plank",
+      "type": "hardware",
+      "description": "Fiber cement plank siding for external applications on residential buildings."
+    },
+    {
+      "name": "Hardie Panel",
+      "type": "hardware",
+      "description": "Fiber cement flat panel for external cladding applications."
+    },
+    {
+      "name": "Hardie Trim",
+      "type": "hardware",
+      "description": "Low-density fiber cement trim providing full wrap solution for homes."
+    },
+    {
+      "name": "Hardie Backer",
+      "type": "hardware",
+      "description": "Fiber cement ceramic tile underlayment board for internal applications."
+    },
+    {
+      "name": "Hardie Artisan Siding",
+      "type": "hardware",
+      "description": "Premium fiber cement siding product for external applications."
+    },
+    {
+      "name": "Hardie Architectural Collection",
+      "type": "hardware",
+      "description": "Range of fiber cement building products for architectural applications."
+    },
+    {
+      "name": "fermacell boards",
+      "type": "hardware",
+      "description": "Fiber gypsum and cement-bonded boards for interior dry lining, flooring, and timber frame construction."
+    },
+    {
+      "name": "AESTUVER boards",
+      "type": "hardware",
+      "description": "Cement-bonded fire-protection boards for industrial and exterior applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Asbestos Injuries Compensation Fund (AICF)",
+      "partnership_type": "strategic",
+      "description": "Long-term funding agreement to compensate Australian asbestos-related personal injury claimants via the Performing Subsidiary.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JHX/profile",
+  "origin": {
+    "leaf": "c396ac8108c33cee335be5a9ccdf15188aa3212dd3b3a5d8fc501d9e6a0fad8b",
+    "parent": "de29b145db44280725b6abc5ec5a388245798aebc9a264a9f4f45a177fb16aca",
+    "timestamp": "2026-07-31T06:15:29.539Z",
+    "source": "profile:0001159152",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c396ac8108c33cee335be5a9ccdf15188aa3212dd3b3a5d8fc501d9e6a0fad8b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.539Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

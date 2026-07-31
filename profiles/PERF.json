@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PERF",
+  "name": "Perfect Corp.",
+  "cik": "0001899830",
+  "summary": "Perfect Corp. is an AI and AR technology company that provides virtual try-on and beauty tech solutions. Its products include mobile apps (YouCam suite) offering AI-powered photo/video editing and virtual makeup try-on, and enterprise SaaS/SDK solutions for beauty brands and retailers enabling AI-driven product visualization, skin diagnostics, and consumer engagement tools.",
+  "products": [
+    {
+      "name": "YouCam mobile apps",
+      "type": "software",
+      "description": "Consumer-facing mobile apps with AI/AR virtual try-on, photo and video editing, and premium subscription features."
+    },
+    {
+      "name": "Enterprise SaaS platform",
+      "type": "platform",
+      "description": "B2B software-as-a-service platform offering AI/AR virtual try-on and beauty tech tools to brands and retailers."
+    },
+    {
+      "name": "SDK (Software Development Kit)",
+      "type": "software",
+      "description": "Developer toolkit enabling brands to integrate AI/AR virtual try-on and beauty tech into their own applications."
+    },
+    {
+      "name": "Generative AI tools",
+      "type": "software",
+      "description": "AI-powered content generation tools for photo and video use cases leveraging GenAI technology."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CyberLink Corp.",
+      "partnership_type": "strategic",
+      "description": "CyberLink is a related Taiwan-listed company; CyberLink International holds shares in Perfect Corp.",
+      "start_date": null
+    },
+    {
+      "partner_name": "WF Asian Reconnaissance Fund Limited (Ward Ferry)",
+      "partnership_type": "strategic",
+      "description": "FPA Investor that participated in Forward Purchase Agreement at Business Combination closing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "PT Nugraha Eka Kencana (Saratoga)",
+      "partnership_type": "strategic",
+      "description": "FPA Investor, controlled subsidiary of PT Saratoga Investama Sedaya Tbk, participated in Forward Purchase Agreement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Aventis Star Investments Limited",
+      "partnership_type": "strategic",
+      "description": "FPA Investor affiliated with Provident Sponsor; participated in Forward Purchase Agreement at Business Combination.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PERF/profile",
+  "origin": {
+    "leaf": "864e086847f71b4c7cd7a3e451502841e735a3ebbf5180af89e2a99a41b85f3c",
+    "parent": "d78e727ddd489f90dd2e9ca69b99ccdcda4eb1fa5d4f404367f239f867641b72",
+    "timestamp": "2026-07-31T06:15:39.536Z",
+    "source": "profile:0001899830",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/864e086847f71b4c7cd7a3e451502841e735a3ebbf5180af89e2a99a41b85f3c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.536Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

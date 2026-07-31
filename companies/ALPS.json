@@ -7,13 +7,15 @@
   "sic": "8000",
   "sic_description": "Services-Health Services",
   "state_of_incorporation": "E9",
-  "headquarters": null,
-  "founded": null,
+  "headquarters": "Kuala Lumpur, Malaysia",
+  "founded": "2024",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Alps Group Inc is a Cayman Islands-incorporated holding company formed on May 14, 2024, to complete a business combination with Globalink and Alps Global Holding Berhad. Following the combination, the company conducts all business through its subsidiaries, which were previously operated under Alps Life Sciences Inc and Alps Global Holding Berhad. The company is headquartered in Kuala Lumpur, Malaysia, and focuses on life sciences operations.",
+  "tags": [
+    "life-sciences"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ALPS",
   "origin": {
-    "leaf": "801e1b1015daf36aae037cdd281334c3ba116ff89737b215acb3da9c60a7e3de",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.983Z",
-    "source": null,
+    "leaf": "86fe14b10859b54db03bfc7b010b4e9bd8a3f07c780377cd74260fccb9c7bfef",
+    "parent": "59b51ba6decd20597d5fdc30f6de3864c7cdde124bd1cd642fedd151c0751ca9",
+    "timestamp": "2026-07-31T06:15:13.875Z",
+    "source": "0001493152-25-020332",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/801e1b1015daf36aae037cdd281334c3ba116ff89737b215acb3da9c60a7e3de",
+    "verify": "https://origin.rootz.global/api/verify/86fe14b10859b54db03bfc7b010b4e9bd8a3f07c780377cd74260fccb9c7bfef",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.983Z",
+    "exported_at": "2026-07-31T06:15:13.875Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

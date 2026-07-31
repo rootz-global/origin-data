@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Gogoro Inc. is a Cayman Islands-based company that develops and sells electric powered two-wheelers (ePTWs), battery packs, and battery swapping stations. The company operates a battery swapping network and partners with OEM manufacturers. Gogoro also provides ride-share vehicles and pursues B2B business models. It faces significant competition and operates primarily in Taiwan, with international expansion efforts, including India where government FAME and PLI subsidies affect demand.",
+  "tags": [
+    "electric-powered-two-wheeler-(eptw)-market",
+    "battery-swapping-services",
+    "taiwan-electric-scooter-market",
+    "india-electric-vehicle-market",
+    "business-to-business-(b2b)-electric-mobility"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GGR",
   "origin": {
-    "leaf": "c1df7ced8f002fa56cfd0bface5ac4364d800b282ab58660508203de0a1ba299",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.516Z",
-    "source": null,
+    "leaf": "4a4eb2eb36ac71ba659b2f1e0e4ed8dc8c88532afe8b958c0d00737e4f89e904",
+    "parent": "74d9ad1e94315eacba5af5752ed79d47a1de2ee4dadbbf5b80a9be75f99e3e89",
+    "timestamp": "2026-07-31T06:15:17.486Z",
+    "source": "0001886190-26-000013",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c1df7ced8f002fa56cfd0bface5ac4364d800b282ab58660508203de0a1ba299",
+    "verify": "https://origin.rootz.global/api/verify/4a4eb2eb36ac71ba659b2f1e0e4ed8dc8c88532afe8b958c0d00737e4f89e904",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.516Z",
+    "exported_at": "2026-07-31T06:15:17.486Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

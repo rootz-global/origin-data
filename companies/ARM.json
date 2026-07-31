@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "ARM Holdings PLC is a semiconductor IP company that licenses processor architectures and related technology to semiconductor and systems companies. Its products include CPU, GPU, and NPU designs, compute subsystems (CSS), and chiplets. ARM's technology is used in automotive, IoT, enterprise electronics, and mobile/consumer electronics markets. The company earns revenue through licensing fees and royalties on chips shipped by customers incorporating its IP.",
+  "tags": [
+    "mobile-and-consumer-electronics",
+    "automotive",
+    "embedded-and-iot",
+    "enterprise-electronics",
+    "artificial-intelligence-and-machine-learning",
+    "arm-isa-(instruction-set-architecture)",
+    "risc-v-architecture",
+    "x86-architecture"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ARM",
   "origin": {
-    "leaf": "6e3c01e21aeeff50da356df2f5f47e03c26ea63c9479451f00cdafdc7e8492ee",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.296Z",
-    "source": null,
+    "leaf": "4b32727ffe40940cbae21d41e4a6f4d4bfb93cc5f44ca876c4eda3e62ebbca23",
+    "parent": "9567ea4ccb19863fce16a8041c25b2b04c1a491f526aadb04802acb813525df9",
+    "timestamp": "2026-07-31T06:15:02.554Z",
+    "source": "0001973239-25-000016",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6e3c01e21aeeff50da356df2f5f47e03c26ea63c9479451f00cdafdc7e8492ee",
+    "verify": "https://origin.rootz.global/api/verify/4b32727ffe40940cbae21d41e4a6f4d4bfb93cc5f44ca876c4eda3e62ebbca23",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.296Z",
+    "exported_at": "2026-07-31T06:15:02.554Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

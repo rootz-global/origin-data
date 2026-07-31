@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KC",
+  "name": "Kingsoft Cloud Holdings Ltd",
+  "cik": "0001795589",
+  "summary": "Kingsoft Cloud Holdings Ltd is a leading cloud service provider in China, offering public cloud services, enterprise cloud services, and cloud infrastructure services. The company operates through PRC subsidiaries and variable interest entities (VIEs), providing cloud computing solutions to customers across various industries in China. It is structured as a Cayman Islands holding company conducting operations through PRC-based subsidiaries and VIEs.",
+  "products": [
+    {
+      "name": "Public Cloud Services",
+      "type": "platform",
+      "description": "Cloud computing and infrastructure services offered to general enterprise and individual customers in China."
+    },
+    {
+      "name": "Enterprise Cloud Services",
+      "type": "service",
+      "description": "Tailored cloud solutions and services provided to enterprise customers in China."
+    },
+    {
+      "name": "Cloud Infrastructure Services",
+      "type": "service",
+      "description": "Core cloud infrastructure offerings supporting both public and enterprise cloud deployments."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KC/profile",
+  "origin": {
+    "leaf": "f7c5ac3094c02c1694623da71c7c5f2bc76afaf1d1f491384af8a3e8b6b69bb8",
+    "parent": "3a30aec7f7081a73932aa644cb7634ea7b6db3c1a932f30f776e69b7a846acc0",
+    "timestamp": "2026-07-31T06:15:31.234Z",
+    "source": "profile:0001795589",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f7c5ac3094c02c1694623da71c7c5f2bc76afaf1d1f491384af8a3e8b6b69bb8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.234Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

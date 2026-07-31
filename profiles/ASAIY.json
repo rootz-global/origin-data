@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ASAIY",
+  "name": "Sendas Distributor S.A.",
+  "cik": "0001834048",
+  "summary": "Sendas Distribuidor S.A. (ASAI3/ASAIY) is a Brazilian publicly held corporation headquartered in Rio de Janeiro, Brazil. The company's main business purpose is to sell manufactured, semi-manufactured, and natural products of both Brazilian and foreign origin of any kind and description. Its common shares are listed on the Novo Mercado segment of B3, the highest corporate governance level, and its ADSs trade on OTC Markets under ticker ASAIY.",
+  "products": [
+    {
+      "name": "Manufactured and natural products",
+      "type": "service",
+      "description": "Sale of manufactured, semi-manufactured, and natural products of Brazilian and foreign origin of all kinds."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "B3 (Brasil Bolsa Balcão)",
+      "partnership_type": "strategic",
+      "description": "Novo Mercado Participation Agreement requiring compliance with B3 corporate governance listing requirements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ASAIY/profile",
+  "origin": {
+    "leaf": "601ee68642ea563a107822d6ebfcffb722d72cee97f8048db38b20ab7b5f2db3",
+    "parent": "0169ab31b67fc4a1d2ffd5cd9153c919d62d909751b7e019769de01627fd4ed0",
+    "timestamp": "2026-07-31T06:15:53.956Z",
+    "source": "profile:0001834048",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/601ee68642ea563a107822d6ebfcffb722d72cee97f8048db38b20ab7b5f2db3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.956Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Valneva SE is a specialty vaccine company focused on the development and commercialization of prophylactic vaccines for infectious diseases with significant unmet medical need. Its commercial products include IXIARO (Japanese encephalitis vaccine), DUKORAL (cholera/traveler's diarrhea vaccine), and IXCHIQ (chikungunya vaccine). Its lead pipeline candidate is VLA15, a Lyme disease vaccine developed in partnership with Pfizer, currently in Phase 3 clinical trials.",
+  "tags": [
+    "travel-vaccines",
+    "infectious-disease-vaccines",
+    "specialty-vaccines"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VALN",
   "origin": {
-    "leaf": "24de152e55aea457478a4727784e2f2a616c0b04c164906383ef044e26c397d2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.356Z",
-    "source": null,
+    "leaf": "b930062d62231a9e31b6fd625b214eefd5abffbc1591ffbd61addc58d1e00851",
+    "parent": "55233c04dcc5e3a375cc335754ca27798cbc14f664901a63d12253a2c4c00353",
+    "timestamp": "2026-07-31T06:15:10.419Z",
+    "source": "0001628280-26-018808",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/24de152e55aea457478a4727784e2f2a616c0b04c164906383ef044e26c397d2",
+    "verify": "https://origin.rootz.global/api/verify/b930062d62231a9e31b6fd625b214eefd5abffbc1591ffbd61addc58d1e00851",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.356Z",
+    "exported_at": "2026-07-31T06:15:10.419Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

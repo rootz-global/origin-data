@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Aluminum Corporation of China Limited (Chalco) is a China-based industrial producer of alumina, primary aluminum, and other non-ferrous metals. The company operates primarily in China and is subject to oversight by PRC governmental agencies including the NDRC, MIIT, and CSRC. Its H shares are listed in Hong Kong, and its ADSs were previously listed on the NYSE before voluntary delisting in September 2022.",
+  "tags": [
+    "aluminum-production",
+    "non-ferrous-metals",
+    "china-industrial-sector"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ALMMF",
   "origin": {
-    "leaf": "fd579f490842cee4a4b9aaba2c356feb2eb5b4f89e719f5d7956a800033f90aa",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.241Z",
-    "source": null,
+    "leaf": "592930f831500432143646cc9f0d7a80ddf92470711cbc5b53e502ac065f614a",
+    "parent": "136701b894599946c45fe75054305515c75bf2772edb62b37c473a3e1954aaba",
+    "timestamp": "2026-07-31T06:15:25.678Z",
+    "source": "0001104659-23-049473",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fd579f490842cee4a4b9aaba2c356feb2eb5b4f89e719f5d7956a800033f90aa",
+    "verify": "https://origin.rootz.global/api/verify/592930f831500432143646cc9f0d7a80ddf92470711cbc5b53e502ac065f614a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.241Z",
+    "exported_at": "2026-07-31T06:15:25.678Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,122 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GMAB",
+  "name": "GENMAB A/S",
+  "cik": "0001434265",
+  "summary": "Genmab A/S is a Danish biotechnology company specializing in innovative and differentiated antibody therapeutics for cancer and other serious diseases. Its commercialized medicines include EPKINLY (epcoritamab), Tivdak (tisotumab vedotin), and pipeline assets Rina-S (rinatabart sesutecan) and petosemtamab. The company also generates royalties from partnered medicines including DARZALEX (daratumumab) developed with J&J, Kesimpta (ofatumumab) with Novartis, and TEPEZZA (teprotumumab) with Amgen.",
+  "products": [
+    {
+      "name": "EPKINLY (epcoritamab-bysp)",
+      "type": "service",
+      "description": "Bispecific antibody co-developed with AbbVie for relapsed/refractory DLBCL and follicular lymphoma."
+    },
+    {
+      "name": "Tivdak (tisotumab vedotin-tftv)",
+      "type": "service",
+      "description": "Antibody-drug conjugate co-developed with Pfizer for recurrent or metastatic cervical cancer."
+    },
+    {
+      "name": "Rina-S (rinatabart sesutecan)",
+      "type": "service",
+      "description": "ADC in Phase 3 development for platinum-resistant ovarian, endometrial, and platinum-sensitive ovarian cancers."
+    },
+    {
+      "name": "Petosemtamab",
+      "type": "service",
+      "description": "Potential first-in-class bispecific antibody with two BTDs for head and neck cancer, acquired via Merus."
+    },
+    {
+      "name": "DARZALEX (daratumumab)",
+      "type": "service",
+      "description": "Anti-CD38 antibody developed and commercialized by J&J; Genmab receives royalties."
+    },
+    {
+      "name": "DARZALEX FASPRO (daratumumab and hyaluronidase fihj)",
+      "type": "service",
+      "description": "Subcutaneous formulation of daratumumab commercialized by J&J; approved in smoldering multiple myeloma."
+    },
+    {
+      "name": "Kesimpta (ofatumumab)",
+      "type": "service",
+      "description": "Anti-CD20 antibody developed and commercialized by Novartis for multiple sclerosis."
+    },
+    {
+      "name": "TEPEZZA (teprotumumab)",
+      "type": "service",
+      "description": "Antibody developed and commercialized by Amgen; Genmab receives royalties."
+    },
+    {
+      "name": "DuoBody Technology Platform",
+      "type": "platform",
+      "description": "Proprietary bispecific antibody platform licensed to multiple partners including J&J and Novo Nordisk."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Johnson & Johnson (Janssen Biotech, Inc.)",
+      "partnership_type": "licensing",
+      "description": "DuoBody research and license agreement; J&J develops and commercializes daratumumab, amivantamab, teclistamab, talquetamab.",
+      "start_date": null
+    },
+    {
+      "partner_name": "AbbVie Inc.",
+      "partnership_type": "development",
+      "description": "Co-development and commercialization of epcoritamab (EPKINLY/TEPKINLY) for B-cell lymphomas.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Pfizer Inc.",
+      "partnership_type": "development",
+      "description": "Co-development and commercialization of tisotumab vedotin (Tivdak) for cervical cancer.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Novartis AG",
+      "partnership_type": "licensing",
+      "description": "Novartis develops and commercializes ofatumumab (Kesimpta) for multiple sclerosis.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Amgen Inc.",
+      "partnership_type": "licensing",
+      "description": "Amgen develops and commercializes teprotumumab (TEPEZZA); Genmab receives royalties.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Novo Nordisk A/S",
+      "partnership_type": "licensing",
+      "description": "Novo Nordisk submitted BLA for denecimig (Mim8), a DuoBody-based hemophilia A treatment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "F. Hoffmann-La Roche AG (Roche)",
+      "partnership_type": "development",
+      "description": "First Genmab partnership announced in 2009 for ofatumumab program.",
+      "start_date": null
+    },
+    {
+      "partner_name": "GlaxoSmithKline (GSK)",
+      "partnership_type": "licensing",
+      "description": "GSK developed and commercialized Arzerra (ofatumumab) for oncology indications.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GMAB/profile",
+  "origin": {
+    "leaf": "fa44f4b4b198d0e17630c0ba6fec7ac9caad118e97af44345bc6287537a134d3",
+    "parent": "9ba5278291d7ef6bb4724a343816cadce468c30c516f6292034bf5ba84a8ab79",
+    "timestamp": "2026-07-31T06:15:29.235Z",
+    "source": "profile:0001434265",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fa44f4b4b198d0e17630c0ba6fec7ac9caad118e97af44345bc6287537a134d3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.235Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

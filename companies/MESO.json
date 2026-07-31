@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Mesoblast Limited is an Australian biotechnology company specializing in allogeneic cellular medicines for inflammatory diseases. Its first FDA-approved product, Ryoncil (remestemcel-L), treats steroid-refractory acute graft-versus-host disease (SR-aGVHD) in pediatric patients aged 2 months and older in the United States, launched in March 2025. Additional pipeline candidates include MPC-150-IM for chronic heart failure, MPC-06-ID for chronic low back pain, and MPC-300-IV for inflammatory conditions.",
+  "tags": [
+    "steroid-refractory-acute-graft-versus-host-disease-(sr-agvhd)",
+    "chronic-heart-failure",
+    "chronic-low-back-pain",
+    "inflammatory-conditions",
+    "allogeneic-cellular-medicines"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MESO",
   "origin": {
-    "leaf": "f625cb05cb05297c142a3517e30d69484bb1953426c2098f1ab5ed9f68831aa3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.889Z",
-    "source": null,
+    "leaf": "4ac2f4e1449811b73eb41b5ea260b7262df4929ea4c88dfa01986974aa084b85",
+    "parent": "90e3aa38beaaf40389b4997b17e0829dafbfcd889d3bcf18c4cf1da767c0700f",
+    "timestamp": "2026-07-31T06:15:07.166Z",
+    "source": "0001345099-25-000067",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f625cb05cb05297c142a3517e30d69484bb1953426c2098f1ab5ed9f68831aa3",
+    "verify": "https://origin.rootz.global/api/verify/4ac2f4e1449811b73eb41b5ea260b7262df4929ea4c88dfa01986974aa084b85",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.889Z",
+    "exported_at": "2026-07-31T06:15:07.166Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

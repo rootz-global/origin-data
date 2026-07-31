@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "EuroDry Ltd. is a Marshall Islands-based company that owns and operates a fleet of drybulk vessels. The company transports drybulk cargoes under voyage charters and time charters, deploying vessels in spot markets, short-term and long-term time charters, and shipping pools. EuroDry actively manages fleet deployment, evaluates vessel acquisitions and disposals, and uses Forward Freight Agreement (FFA) contracts to hedge revenue exposure in the drybulk shipping market.",
+  "tags": [
+    "drybulk-shipping",
+    "spot-market-voyage-charters",
+    "time-charter-market",
+    "shipping-pools",
+    "eedi-phase-3"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EDRY",
   "origin": {
-    "leaf": "41465390cc4cf6dd073fad7778b042d6a3dbb063ec330edc00b9905afef51e1a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.475Z",
-    "source": null,
+    "leaf": "73bf953ece31854635b9d581a0f208005a165bf79a02ca2c1d5e37b638502781",
+    "parent": "ec93ea66717847bb19d0c995a0a6f532c5541a8e3c125caf7601570ba73e7321",
+    "timestamp": "2026-07-31T06:15:17.330Z",
+    "source": "0001171843-25-003244",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/41465390cc4cf6dd073fad7778b042d6a3dbb063ec330edc00b9905afef51e1a",
+    "verify": "https://origin.rootz.global/api/verify/73bf953ece31854635b9d581a0f208005a165bf79a02ca2c1d5e37b638502781",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.475Z",
+    "exported_at": "2026-07-31T06:15:17.330Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

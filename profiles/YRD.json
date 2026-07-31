@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YRD",
+  "name": "Yiren Digital Ltd.",
+  "cik": "0001631761",
+  "summary": "Yiren Digital Ltd. is a Cayman Islands holding company operating in China through variable interest entities (VIEs). It provides online consumer finance and financial information services through platforms including Yiren Financial Information Service (Beijing) Co., Ltd. and CreditEase Puhui. The company operates as an affiliate of CreditEase, its controlling shareholder, offering credit and financial services to consumers via internet-based channels in China.",
+  "products": [
+    {
+      "name": "Yiren Financial Information Service Platform",
+      "type": "platform",
+      "description": "Online financial information and consumer finance services operated through Yiren Financial Information Service (Beijing) Co., Ltd."
+    },
+    {
+      "name": "CreditEase Puhui",
+      "type": "service",
+      "description": "Consumer finance services operated through CreditEase Puhui as a consolidated variable interest entity."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CreditEase",
+      "partnership_type": "strategic",
+      "description": "Controlling shareholder providing data sharing, intellectual property licensing, and operational support under carve-out agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Han Kun Law Offices",
+      "partnership_type": "strategic",
+      "description": "PRC legal counsel advising on VIE structure compliance with Chinese laws and regulations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YRD/profile",
+  "origin": {
+    "leaf": "6349d632479fcec9f3bc7cd698fd33d6b1af4f44c9a1472270ba8e05342783a1",
+    "parent": "1b71f851bfd83b7305a14c8f5ae6bcb16a48255b54a5c11c1532e0809306d5f0",
+    "timestamp": "2026-07-31T06:15:40.046Z",
+    "source": "profile:0001631761",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6349d632479fcec9f3bc7cd698fd33d6b1af4f44c9a1472270ba8e05342783a1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.046Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

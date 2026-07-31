@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DSWL",
+  "name": "DESWELL INDUSTRIES INC",
+  "cik": "0000946936",
+  "summary": "Deswell Industries Inc. is a manufacturer of injection-molded plastic parts and components, electronic products and subassemblies, and metallic molds and tooling. Operating through subsidiaries in Dongguan, Guangdong Province, China, with administration offices in Macao, the company supplies products to customers primarily in the United States, Europe, and Asia. It generates all revenues from manufacturing facilities located in the PRC.",
+  "products": [
+    {
+      "name": "Injection-molded plastic parts and components",
+      "type": "hardware",
+      "description": "Plastic parts and components manufactured at facilities in Dongguan, Guangdong Province, China."
+    },
+    {
+      "name": "Electronic products and subassemblies",
+      "type": "hardware",
+      "description": "Electronic products and subassemblies produced at PRC manufacturing facilities."
+    },
+    {
+      "name": "Metallic molds and tooling",
+      "type": "hardware",
+      "description": "Metallic molds and tooling manufactured in Dongguan, Guangdong Province, China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DSWL/profile",
+  "origin": {
+    "leaf": "2b0ce993f46c8398858cc5fbeac76513df7d383b6c27b11695f9b3aab7547a7b",
+    "parent": "6648944b2db15432f4146d62a0bb6b2b48134d0b92b1719324192c6d65e6073b",
+    "timestamp": "2026-07-31T06:15:43.514Z",
+    "source": "profile:0000946936",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2b0ce993f46c8398858cc5fbeac76513df7d383b6c27b11695f9b3aab7547a7b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.514Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

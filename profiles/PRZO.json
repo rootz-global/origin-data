@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PRZO",
+  "name": "ParaZero Technologies Ltd.",
+  "cik": "0001916241",
+  "summary": "ParaZero Technologies Ltd. is an early commercialization stage company incorporated in Israel in 2013, focused on developing and commercializing drone safety systems and parachute recovery solutions. The company has not yet generated significant revenue from its current products and finances operations primarily through equity securities, convertible securities, and loans. It is working to commercialize products targeting drone safety markets.",
+  "products": [
+    {
+      "name": "Drone Safety Systems",
+      "type": "hardware",
+      "description": "Parachute recovery and safety solutions designed for drones/unmanned aerial vehicles."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PRZO/profile",
+  "origin": {
+    "leaf": "f918015848ee1ef95fcde4efab3144f2f4066eecfb519bb2919586dc4926b233",
+    "parent": "30ba4b13be2fffdafa43b2b0e391cfb9e2973f21b63ed74ba2a3aaddcf9ec631",
+    "timestamp": "2026-07-31T06:15:46.254Z",
+    "source": "profile:0001916241",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f918015848ee1ef95fcde4efab3144f2f4066eecfb519bb2919586dc4926b233",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:46.254Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

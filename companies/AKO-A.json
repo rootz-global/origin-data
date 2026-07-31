@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Andina Bottling Co Inc is a Coca-Cola bottler that produces, markets, and distributes Coca-Cola trademark beverages in Chile, Brazil, Argentina, and Paraguay under bottler agreements with The Coca-Cola Company. The largest part of its net sales are derived from soft drinks and other beverages bearing Coca-Cola trademarks. The Coca-Cola Company owns 14.65% of Andina's Series A shares.",
+  "tags": [
+    "chile",
+    "brazil",
+    "argentina",
+    "paraguay",
+    "soft-drinks-and-beverages"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AKO-A",
   "origin": {
-    "leaf": "d949b3fe1a064e9defcbc343ba03c42705f134f1aadcd225869b5ba130999fad",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.705Z",
-    "source": null,
+    "leaf": "926dd937605360bcd81fe4091c15f1151cc722d2c934c9d75b5da14ae9ea07aa",
+    "parent": "0a3ed30e6f30179821141e75593eb9443b6dbaf1e766a1c39c7b442109e157e5",
+    "timestamp": "2026-07-31T06:15:06.127Z",
+    "source": "0001104659-26-038506",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d949b3fe1a064e9defcbc343ba03c42705f134f1aadcd225869b5ba130999fad",
+    "verify": "https://origin.rootz.global/api/verify/926dd937605360bcd81fe4091c15f1151cc722d2c934c9d75b5da14ae9ea07aa",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.705Z",
+    "exported_at": "2026-07-31T06:15:06.127Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

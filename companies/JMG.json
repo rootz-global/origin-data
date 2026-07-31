@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "JM Group Ltd is a Hong Kong-based company engaged in supplying raw materials to manufacturers, operating as an intermediary in the manufacturing supply chain. The company makes upfront payments for raw materials on behalf of supplying manufacturers, sells products to brand owners and customers, and utilizes third-party sales agents. It operates exclusively in Hong Kong and is listed on NYSE American.",
+  "tags": [
+    "manufacturing-supply-chain",
+    "hong-kong",
+    "united-states-export-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JMG",
   "origin": {
-    "leaf": "a2fbddc20ff0fcdf3d53cf94d41a05c3d89e9383399bb92741abf5659b555e3a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.092Z",
-    "source": null,
+    "leaf": "2894169965f6a516c5d85c063c397e3424dc18989efd232c3c15f503ca1e9cae",
+    "parent": "234c6eae12d83bfaf6bd816a3bda10b7b1919229a3ec4d926eea4979bd291688",
+    "timestamp": "2026-07-31T06:15:14.731Z",
+    "source": "0001213900-26-014380",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a2fbddc20ff0fcdf3d53cf94d41a05c3d89e9383399bb92741abf5659b555e3a",
+    "verify": "https://origin.rootz.global/api/verify/2894169965f6a516c5d85c063c397e3424dc18989efd232c3c15f503ca1e9cae",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.092Z",
+    "exported_at": "2026-07-31T06:15:14.731Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

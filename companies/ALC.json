@@ -12,12 +12,21 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Alcon Inc. is a global eye care company that researches, develops, manufactures, distributes, and sells ophthalmic products across two segments: Surgical and Vision Care. Surgical products include implantables, consumables, and equipment for cataract, vitreoretinal, refractive laser, and glaucoma surgeries. Vision Care products include daily disposable, reusable, and color-enhancing contact lenses, cell therapies, and ocular health products for dry eye, allergies, glaucoma, and contact lens care. In 2025, net sales totaled $10.3 billion, with operations in 56 countries.",
+  "tags": [
+    "ophthalmic-surgical",
+    "contact-lenses",
+    "ocular-health",
+    "vision-care",
+    "ifrs-(international-financial-reporting-standards)",
+    "oecd-pillar-two-global-anti-base-erosion-(globe)-model-rules",
+    "qualified-domestic-minimum-top-up-tax-(qdmtt)",
+    "income-inclusion-rule-(iir)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 25000,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ALC",
   "origin": {
-    "leaf": "d22f9d11bb8cc9784e6685127c16562a74db96955b0afb1740eaa4070c05aeae",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.362Z",
-    "source": null,
+    "leaf": "a559013e76c9a9b106f4101ff1353f833aa6c19c24adf3305325bf7a85538deb",
+    "parent": "80204cd77e154a6645382f8a44627b9d820f81a1f78b2907ef5269ffdfec9e9d",
+    "timestamp": "2026-07-31T06:15:03.623Z",
+    "source": "0001167379-26-000014",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d22f9d11bb8cc9784e6685127c16562a74db96955b0afb1740eaa4070c05aeae",
+    "verify": "https://origin.rootz.global/api/verify/a559013e76c9a9b106f4101ff1353f833aa6c19c24adf3305325bf7a85538deb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.362Z",
+    "exported_at": "2026-07-31T06:15:03.623Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Suzano S.A. is a Brazilian company that produces and sells pulp and paper products. The company operates in both domestic Brazilian markets and international export markets. Its revenues are significantly influenced by exchange rate fluctuations between the Brazilian real and the U.S. dollar, and it relies on third-party financing for capital expenditures and working capital.",
+  "tags": [
+    "brazilian-domestic-market",
+    "international-export-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SUZ",
   "origin": {
-    "leaf": "bacb8dba2918c162364761a9bf4e6349c056178fd5b599a79dbfe106bc72d1e0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.474Z",
-    "source": null,
+    "leaf": "a3128a2db51d75a4aef9c01052da2312ed16f8a77d036c26713f151be0a8df23",
+    "parent": "087f642ecaf83df3bc17c66713eb1e148562b540ffc2fe4cb5c0636e6c5067ca",
+    "timestamp": "2026-07-31T06:15:04.650Z",
+    "source": "0000909327-26-000045",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bacb8dba2918c162364761a9bf4e6349c056178fd5b599a79dbfe106bc72d1e0",
+    "verify": "https://origin.rootz.global/api/verify/a3128a2db51d75a4aef9c01052da2312ed16f8a77d036c26713f151be0a8df23",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.474Z",
+    "exported_at": "2026-07-31T06:15:04.650Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

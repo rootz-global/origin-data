@@ -1,0 +1,109 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PAX",
+  "name": "Patria Investments Ltd",
+  "cik": "0001825570",
+  "summary": "Patria Investments Ltd is a leading alternative asset manager focused on Latin America, offering private equity, infrastructure, credit, real estate, public equities, and growth equity strategies. Founded in 1988 in Brazil, the firm manages assets across permanent capital vehicles, separately managed accounts, and traditional funds. As of December 31, 2024, the company serves global institutional investors and local investors seeking alternative investment solutions, with expanded capabilities in European middle market private equity following its 2024 acquisition of abrdn's European business.",
+  "products": [
+    {
+      "name": "Private Equity Funds",
+      "type": "service",
+      "description": "Alternative investment funds targeting private equity opportunities primarily in Latin America."
+    },
+    {
+      "name": "Infrastructure Funds",
+      "type": "service",
+      "description": "Investment funds focused on infrastructure assets in Latin America."
+    },
+    {
+      "name": "Credit Strategies",
+      "type": "service",
+      "description": "Credit investment platform managing approximately $6.5 billion FEAUM as of December 31, 2024."
+    },
+    {
+      "name": "Public Equities",
+      "type": "service",
+      "description": "Public equities investment platform with approximately $1.8 billion FEAUM as of December 31, 2024."
+    },
+    {
+      "name": "Real Estate Funds",
+      "type": "service",
+      "description": "Real estate alternative investment strategies offered to institutional and individual investors."
+    },
+    {
+      "name": "Growth Equity Strategy",
+      "type": "service",
+      "description": "Growth equity strategy launched in 2021, anchored by partnership with Kamaroopin, focusing on tech-enabled consumer businesses."
+    },
+    {
+      "name": "Separately Managed Accounts (SMAs)",
+      "type": "service",
+      "description": "Custom investment accounts for large institutional investors, representing ~16% of FEAUM as of December 31, 2024."
+    },
+    {
+      "name": "Permanent Capital Vehicles",
+      "type": "service",
+      "description": "Permanent capital investment structures representing approximately 20% of FEAUM as of December 31, 2024."
+    },
+    {
+      "name": "European Middle Market Private Equity Solutions",
+      "type": "service",
+      "description": "Primary, secondary, and co-investment fund capabilities in European middle market, acquired from abrdn in 2024."
+    },
+    {
+      "name": "Patria Latin American Opportunity Acquisition Corp (SPAC)",
+      "type": "service",
+      "description": "Special purpose acquisition company focused on business combinations in Latin America, raised $230 million in IPO."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Salomon Brothers Inc.",
+      "partnership_type": "strategic",
+      "description": "Co-founded firm in 1988 as Brazilian M&A and financial advisory firm; Salomon held 50% interest until repurchased in 1998.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Blackstone",
+      "partnership_type": "strategic",
+      "description": "Acquired 40% non-controlling stake in October 2010; provided corporate governance guidance; fully exited position by December 31, 2022.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kamaroopin Gestora de Recursos Ltda.",
+      "partnership_type": "strategic",
+      "description": "Partnership announced December 2021 to anchor Growth Equity strategy; Patria acquired 40% in 2022 and remaining 60% in April 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "abrdn",
+      "partnership_type": "strategic",
+      "description": "Acquired abrdn's European middle market private equity solutions business in 2024, adding primary, secondary, and co-investment capabilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Moneda Asset Management",
+      "partnership_type": "strategic",
+      "description": "Combination completed December 1, 2021; created combined AUM of $23.8 billion; formed centerpiece of Patria's credit and public equities businesses.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PAX/profile",
+  "origin": {
+    "leaf": "4c87480ff67cb5fb8932dbe8ceb88bfdfb5b319fd4bc06a25ae5f56f7a81ee50",
+    "parent": "58df04d7a4b27d2d960ca35e311d3f80427e6587c747134444f8bfc14b9761d7",
+    "timestamp": "2026-07-31T06:15:33.245Z",
+    "source": "profile:0001825570",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4c87480ff67cb5fb8932dbe8ceb88bfdfb5b319fd4bc06a25ae5f56f7a81ee50",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.245Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

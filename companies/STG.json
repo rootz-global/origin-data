@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sunlands Technology Group is a Cayman Islands holding company operating an online education platform in China. Through its PRC subsidiaries and VIEs, it provides online courses and educational content to students. The company operates via contractual arrangements due to PRC restrictions on foreign investment in value-added telecommunication services. Its VIEs generated 83.9% of total net revenues in 2024.",
+  "tags": [
+    "online-education-in-china",
+    "value-added-telecommunication-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/STG",
   "origin": {
-    "leaf": "3ddc876d5256c7120801fdca22c0713353682a74ce9c4434b9ad4ebdd04cd2fc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.552Z",
-    "source": null,
+    "leaf": "74637173fbe7b37711ab58d4334a70a84c5b6a250e145eba6e1a9d5cec04fe32",
+    "parent": "6c5e01c3bfbc2a5d46833decb4a0412710236fdcd6688eea7bdeee0c5a90394c",
+    "timestamp": "2026-07-31T06:15:17.758Z",
+    "source": "0000950170-25-058319",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3ddc876d5256c7120801fdca22c0713353682a74ce9c4434b9ad4ebdd04cd2fc",
+    "verify": "https://origin.rootz.global/api/verify/74637173fbe7b37711ab58d4334a70a84c5b6a250e145eba6e1a9d5cec04fe32",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.552Z",
+    "exported_at": "2026-07-31T06:15:17.758Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

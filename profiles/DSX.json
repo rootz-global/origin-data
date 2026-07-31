@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DSX",
+  "name": "DIANA SHIPPING INC.",
+  "cik": "0001318885",
+  "summary": "Diana Shipping Inc. is a Marshall Islands-incorporated company engaged in the ownership and operation of dry bulk vessels. The company charters its vessels to customers under time charters, generating revenues from the dry bulk shipping segment. Its fleet includes Capesize, Panamax, and Supramax vessel types transporting commodities such as iron ore, bauxite, soybeans, and corn in international seaborne trade.",
+  "products": [
+    {
+      "name": "Capesize vessel charters",
+      "type": "service",
+      "description": "Time charter services for Capesize dry bulk vessels primarily carrying iron ore and bauxite on long-haul routes."
+    },
+    {
+      "name": "Panamax vessel charters",
+      "type": "service",
+      "description": "Time charter services for Panamax dry bulk vessels, active in grain and commodity trades including Brazilian soybean and corn exports."
+    },
+    {
+      "name": "Supramax vessel charters",
+      "type": "service",
+      "description": "Time charter services for Supramax dry bulk vessels operating in international dry bulk commodity markets."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DSX/profile",
+  "origin": {
+    "leaf": "f189a9bad96818685f54022fcb82fae5146639de4f1b10eb68cd6dad6c5c3c91",
+    "parent": "6f265fd681bdf9bb40ba3c9cd61c50b781c18683e1601a4040bc5783d0b6b308",
+    "timestamp": "2026-07-31T06:15:38.149Z",
+    "source": "profile:0001318885",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f189a9bad96818685f54022fcb82fae5146639de4f1b10eb68cd6dad6c5c3c91",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.149Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

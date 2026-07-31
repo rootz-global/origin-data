@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sohu.com Limited is a Chinese internet company that operates through variable interest entities (VIEs) due to Chinese mainland restrictions on foreign ownership of value-added telecommunications, internet publishing, online news, online audiovisual transmission, and online games. The company conducts significant business through contractual arrangements with VIEs, generating revenues from online games, advertising, and other internet services primarily in the Chinese mainland market.",
+  "tags": [
+    "online-gaming",
+    "internet-advertising",
+    "value-added-telecommunications",
+    "online-news-and-media",
+    "online-audiovisual-content",
+    "u.s.-gaap-(asc-810)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SOHU",
   "origin": {
-    "leaf": "f340b673d6c2bfdba5cfe9103829c9eb183d236b166905a8af1797ef60342412",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.429Z",
-    "source": null,
+    "leaf": "d18013aa8370975409c8235f4734f86db825fece6f6731ce0b52737949b61d5f",
+    "parent": "55584f0eaa7613125fc7a64ca0fca1ac2ef5fc7dbbab687d83bffee5e013ec96",
+    "timestamp": "2026-07-31T06:15:10.949Z",
+    "source": "0001193125-26-102990",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f340b673d6c2bfdba5cfe9103829c9eb183d236b166905a8af1797ef60342412",
+    "verify": "https://origin.rootz.global/api/verify/d18013aa8370975409c8235f4734f86db825fece6f6731ce0b52737949b61d5f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.429Z",
+    "exported_at": "2026-07-31T06:15:10.949Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

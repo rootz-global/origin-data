@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Marex Group plc is a diversified global financial services platform providing brokerage, clearing, hedging, and market-making services primarily in commodities (energy, metals, agricultural), as well as equities, fixed income, foreign exchange, and cryptocurrency derivatives. The company facilitates and executes client orders, earning commissions and spreads, and operates across multiple regulated markets internationally.",
+  "tags": [
+    "commodities-(energy,-metals,-agricultural)",
+    "equities",
+    "fixed-income",
+    "foreign-exchange",
+    "cryptocurrency-derivatives",
+    "otc-derivatives"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MRX",
   "origin": {
-    "leaf": "072ecfcc449b857223903d21fb5df84f2ebe612dc0932142918a42f82d101ded",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.755Z",
-    "source": null,
+    "leaf": "400f058ba764f7c5259da702ce91662e1ead369079100ad4288d203172fd7486",
+    "parent": "04e663418fcda375e069696eae3a130c0119088d1f679de55320cfec57023f70",
+    "timestamp": "2026-07-31T06:15:06.336Z",
+    "source": "0001997464-26-000018",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/072ecfcc449b857223903d21fb5df84f2ebe612dc0932142918a42f82d101ded",
+    "verify": "https://origin.rootz.global/api/verify/400f058ba764f7c5259da702ce91662e1ead369079100ad4288d203172fd7486",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.755Z",
+    "exported_at": "2026-07-31T06:15:06.336Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

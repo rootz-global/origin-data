@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GRUSF",
+  "name": "Grown Rogue International Inc.",
+  "cik": "0001463000",
+  "summary": "Grown Rogue International Inc. is a cannabis company operating through subsidiaries in the medical and adult-use marijuana industry. It is directly engaged in the cultivation, manufacture, possession, sale, and distribution of cannabis in Oregon's recreational market and Michigan's medical and recreational markets. The company also anticipates expanding into New Jersey and Illinois adult-use markets pending regulatory approval. It is regulated by Oregon's OLCC and Michigan's Cannabis Regulatory Agency.",
+  "products": [
+    {
+      "name": "Cannabis (recreational)",
+      "type": "service",
+      "description": "Cultivation, manufacture, and distribution of cannabis for adult recreational use in Oregon and Michigan."
+    },
+    {
+      "name": "Cannabis (medical)",
+      "type": "service",
+      "description": "Cultivation, manufacture, and distribution of cannabis for medical use in Michigan."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GRUSF/profile",
+  "origin": {
+    "leaf": "99aaba5cd93f3747c09c4cfc85f106976ce1dc5f7bec18994aa86eeb45ee7e12",
+    "parent": "640d864ccdd61e95a8af28099bd938236b20185eebb15ebcd1cb64ce6d2c0b27",
+    "timestamp": "2026-07-31T06:15:42.199Z",
+    "source": "profile:0001463000",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/99aaba5cd93f3747c09c4cfc85f106976ce1dc5f7bec18994aa86eeb45ee7e12",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.199Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

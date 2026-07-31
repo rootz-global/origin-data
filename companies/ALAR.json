@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Alarum Technologies Ltd. is an Israel-headquartered company providing data collection solutions and products, operating in a SaaS-based model. The company serves organizations requiring internet data collection capabilities, competing in rapidly evolving markets against SaaS data collection vendors. Its top 6 customers accounted for approximately 49% of revenue during the year ended December 31, 2025, indicating significant customer concentration in its business model.",
+  "tags": [
+    "data-collection",
+    "saas-software",
+    "internet-data-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ALAR",
   "origin": {
-    "leaf": "fb3de13e597b15809ada0de21224f289f6711ccea876373e96eb0415f729a209",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.593Z",
-    "source": null,
+    "leaf": "bfa479010ff6d8998c31039e6fdd74ee4c27ab9fd25a0e6c9365613d83015a53",
+    "parent": "27da209a01b2e77b151f689a7ba22ab258a17bee953fac3cc8a51e9dabfee374",
+    "timestamp": "2026-07-31T06:15:17.914Z",
+    "source": "0001213900-26-031556",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fb3de13e597b15809ada0de21224f289f6711ccea876373e96eb0415f729a209",
+    "verify": "https://origin.rootz.global/api/verify/bfa479010ff6d8998c31039e6fdd74ee4c27ab9fd25a0e6c9365613d83015a53",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.593Z",
+    "exported_at": "2026-07-31T06:15:17.914Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

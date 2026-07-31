@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IFNNY",
+  "name": "INFINEON TECHNOLOGIES AG",
+  "cik": "0001107457",
+  "summary": "Infineon Technologies AG is a semiconductor company organized into five operating segments: Automotive, Industrial Multimarket, Chip Card Security, Wireless Solutions, and Wireline Communications (sold in 2009). The company produces semiconductors for automotive applications, industrial and multimarket uses, chip card and security solutions, and wireless communications including 3G mobile phone platforms. In fiscal 2009, revenues were 3,027 million euros, down 22 percent from the prior year.",
+  "products": [
+    {
+      "name": "Automotive Semiconductors",
+      "type": "hardware",
+      "description": "Semiconductor components for automotive applications; segment revenues were 839 million euros in fiscal 2009."
+    },
+    {
+      "name": "Industrial Multimarket Semiconductors",
+      "type": "hardware",
+      "description": "Semiconductor products for industrial and multimarket applications; segment revenues were 905 million euros in fiscal 2009."
+    },
+    {
+      "name": "Chip Card Security Solutions",
+      "type": "hardware",
+      "description": "Semiconductors for chip card and security applications; segment revenues were 341 million euros in fiscal 2009."
+    },
+    {
+      "name": "3G Mobile Phone Platform",
+      "type": "platform",
+      "description": "Wireless semiconductor platform for 3G mobile phones; contributed to only 3 percent revenue decline in Wireless Solutions segment."
+    },
+    {
+      "name": "Tire Pressure Monitoring Systems Components",
+      "type": "hardware",
+      "description": "Components for tire pressure monitoring systems, previously supplied by SensoNor, transitioning production to Villach site."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Lantiq / Golden Gate Private Equity",
+      "partnership_type": "strategic",
+      "description": "Asset purchase agreement to sell Wireline Communications business for 223 million euros, closed November 6, 2009.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Apollo Global Management LLC",
+      "partnership_type": "strategic",
+      "description": "Admiral Participations, Apollo subsidiary, purchased 14 million unsubscribed shares in backstop arrangement during rights issue in August 2009.",
+      "start_date": null
+    },
+    {
+      "partner_name": "SensoNor Technologies AS",
+      "partnership_type": "licensing",
+      "description": "Infineon granted IP licenses and a supply agreement through December 2011 to newly formed SensoNor Technologies AS.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IFNNY/profile",
+  "origin": {
+    "leaf": "25ee2422374c3af69d86e3d37bcffe29335ede689fb4c87a9d38041c6c90269c",
+    "parent": "828e5707ff2c7ca77f73d2c3db86db5e503ab172e0ea3b1be4b6036fcf29a008",
+    "timestamp": "2026-07-31T06:15:28.280Z",
+    "source": "profile:0001107457",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/25ee2422374c3af69d86e3d37bcffe29335ede689fb4c87a9d38041c6c90269c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.280Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

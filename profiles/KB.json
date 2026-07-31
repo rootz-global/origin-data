@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KB",
+  "name": "KB Financial Group Inc.",
+  "cik": "0001445930",
+  "summary": "KB Financial Group Inc. is a South Korean financial holding company providing a broad range of financial services including retail banking, corporate banking, credit card services, and small- and medium-sized enterprise lending. Key subsidiaries include Kookmin Bank and KB Kookmin Card. The group offers mortgage loans, home equity loans, consumer loans, and credit card products primarily to Korean consumers and businesses.",
+  "products": [
+    {
+      "name": "Retail Loans (Mortgage & Home Equity)",
+      "type": "service",
+      "description": "Mortgage and home equity loans offered to individual consumers in Korea."
+    },
+    {
+      "name": "Consumer Loans",
+      "type": "service",
+      "description": "Unsecured and secured consumer loans provided through Kookmin Bank."
+    },
+    {
+      "name": "Credit Card Services",
+      "type": "service",
+      "description": "Credit card products and receivables managed through subsidiary KB Kookmin Card."
+    },
+    {
+      "name": "SME Loans",
+      "type": "service",
+      "description": "Loans and financial services for small- and medium-sized enterprises in Korea."
+    },
+    {
+      "name": "Corporate Banking",
+      "type": "service",
+      "description": "Banking and lending services for corporate clients."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Credit Counseling and Recovery Service",
+      "partnership_type": "strategic",
+      "description": "Participates in pre-workout program providing debt adjustment services to low-income Korean borrowers since April 2009.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Korea Federation of Banks",
+      "partnership_type": "strategic",
+      "description": "Industry association providing delinquency ratio data for Korean commercial bank loans.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KB/profile",
+  "origin": {
+    "leaf": "77bdd1efbb105810ca76fa3b6ec9f2a7c9c67df3ade9ed32edce7ba08c2f79b9",
+    "parent": "51c6bc8bf5e1154d78aed58a9ab81e377f0bc2ab3c6a0bba6d82487948002136",
+    "timestamp": "2026-07-31T06:15:28.526Z",
+    "source": "profile:0001445930",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/77bdd1efbb105810ca76fa3b6ec9f2a7c9c67df3ade9ed32edce7ba08c2f79b9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.526Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

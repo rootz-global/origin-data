@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TME",
+  "name": "Tencent Music Entertainment Group",
+  "cik": "0001744676",
+  "summary": "Tencent Music Entertainment Group (TME) operates online music and audio entertainment platforms in China, offering music streaming, long-form audio content, and user-generated content services. The company licenses music and audio content from major labels and content partners, distributes licensed content to third-party platforms, and provides subscription-based music and long-form audio services to paying users.",
+  "products": [
+    {
+      "name": "Online Music Platform",
+      "type": "platform",
+      "description": "Streaming platform offering licensed music content to users in China."
+    },
+    {
+      "name": "Long-form Audio Service",
+      "type": "platform",
+      "description": "Platform offering long-form audio content with subscription-based access for users."
+    },
+    {
+      "name": "User-Generated Content Platform",
+      "type": "platform",
+      "description": "Allows users and performers to upload and distribute music and audio content."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "MCSC",
+      "partnership_type": "licensing",
+      "description": "Agreement for licensing musical compositions and lyrics; MCSC undertakes to resolve certain copyright disputes arising from sublicensed content.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TME/profile",
+  "origin": {
+    "leaf": "010de9b1c786b785135ccc7b72a827bd334203bd10317696f6b37a3cedc70ed5",
+    "parent": "336bc032ecdc72dadd6d6e913e9623dd33088f345270c5cea631f5c378012666",
+    "timestamp": "2026-07-31T06:15:29.269Z",
+    "source": "profile:0001744676",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/010de9b1c786b785135ccc7b72a827bd334203bd10317696f6b37a3cedc70ed5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.269Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

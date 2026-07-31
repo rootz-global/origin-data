@@ -12,12 +12,19 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Infineon Technologies AG is a semiconductor company organized into five operating segments: Automotive, Industrial Multimarket, Chip Card Security, Wireless Solutions, and Wireline Communications (sold in 2009). The company produces semiconductors for automotive applications, industrial and multimarket uses, chip card and security solutions, and wireless communications including 3G mobile phone platforms. In fiscal 2009, revenues were 3,027 million euros, down 22 percent from the prior year.",
+  "tags": [
+    "automotive",
+    "industrial-multimarket",
+    "chip-card-and-security",
+    "wireless-communications",
+    "wireline-communications",
+    "3g-mobile-phone-platform"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 26464,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IFNNY",
   "origin": {
-    "leaf": "38a234b5d5254f7bcc53647112cd311afea5a9f65bb2839512e9b943e977d6c4",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.338Z",
-    "source": null,
+    "leaf": "946d68466e3e1814c7fb566879d8cf6a1730272cc1373494fe290ebaf8306239",
+    "parent": "558ea4d94ccea360642c3ec381baefbebf9c75a6afbb976fd6c2e994f8b64db0",
+    "timestamp": "2026-07-31T06:15:03.344Z",
+    "source": "0000950123-09-069073",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/38a234b5d5254f7bcc53647112cd311afea5a9f65bb2839512e9b943e977d6c4",
+    "verify": "https://origin.rootz.global/api/verify/946d68466e3e1814c7fb566879d8cf6a1730272cc1373494fe290ebaf8306239",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.338Z",
+    "exported_at": "2026-07-31T06:15:03.344Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

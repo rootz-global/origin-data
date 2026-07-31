@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Brookfield Infrastructure Partners L.P. owns and operates a diversified portfolio of long-life infrastructure assets across four segments: utilities, transport, midstream, and data. Its assets include regulated utilities, transportation networks, midstream pipelines, telecom towers, and semiconductor manufacturing foundries. The partnership generates stable, contracted cash flows, targets 12-15%+ after-tax equity returns on growth projects, and distributes 60-70% of Funds from Operations to unitholders.",
+  "tags": [
+    "utilities",
+    "transport",
+    "midstream-energy",
+    "data-and-telecommunications",
+    "infrastructure-investment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BIP",
   "origin": {
-    "leaf": "9f5ce3a6a9cfe52d556223b694970bb767e515ca90aeab60885d4c64fc14e57a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.436Z",
-    "source": null,
+    "leaf": "f68cbea4731092ec0c084c6fea36e923b433e5f81c547ecbd079a8f876e05a02",
+    "parent": "aec13d9d2bdaec75d9f6fb910752ee68cac1619303df307c3ceb97c8b6c28b11",
+    "timestamp": "2026-07-31T06:15:04.322Z",
+    "source": "0001406234-26-000002",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9f5ce3a6a9cfe52d556223b694970bb767e515ca90aeab60885d4c64fc14e57a",
+    "verify": "https://origin.rootz.global/api/verify/f68cbea4731092ec0c084c6fea36e923b433e5f81c547ecbd079a8f876e05a02",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.436Z",
+    "exported_at": "2026-07-31T06:15:04.322Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

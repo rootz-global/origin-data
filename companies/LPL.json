@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "LG Display Co., Ltd. is a South Korean manufacturer of display panels, primarily producing thin-film transistor liquid crystal display (TFT-LCD) and organic light-emitting diode (OLED) panels. The company supplies panels for IT products (notebook computers, desktop monitors, tablet computers), televisions, mobile and other products, and automotive products. OLED products accounted for 55% of revenues in 2024, reflecting the company's ongoing strategic shift away from TFT-LCD manufacturing.",
+  "tags": [
+    "it-products-(notebook-computers,-desktop-monitors,-tablet-computers)",
+    "televisions",
+    "mobile-and-other-products",
+    "automotive-products",
+    "tft-lcd-(thin-film-transistor-liquid-crystal-display)",
+    "oled-(organic-light-emitting-diode)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LPL",
   "origin": {
-    "leaf": "b63fd6e021320221359b732405d8344920860eee1b93951996be267c55d51752",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.700Z",
-    "source": null,
+    "leaf": "08f36f92606d744cde63d607c378881430e7c1891e648525c2ef86394116f61d",
+    "parent": "cf9a617b4b3d4b18f6b0fb1b3d6dee858cd1694a052b19a8ee2a80e6c4e7f9de",
+    "timestamp": "2026-07-31T06:15:06.103Z",
+    "source": "0000950170-25-058944",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b63fd6e021320221359b732405d8344920860eee1b93951996be267c55d51752",
+    "verify": "https://origin.rootz.global/api/verify/08f36f92606d744cde63d607c378881430e7c1891e648525c2ef86394116f61d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.700Z",
+    "exported_at": "2026-07-31T06:15:06.103Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

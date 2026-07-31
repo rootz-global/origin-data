@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMTCF",
+  "name": "Intrepid Metals Corp.",
+  "cik": "0001288268",
+  "summary": "Intrepid Metals Corp. (formerly Logan Resources Ltd.) is a Canadian exploration-stage mineral company incorporated in British Columbia. The company is engaged in the business of acquiring and exploring mineral properties. It has generated no revenue and relies on equity financing to fund operations. As of fiscal year ended March 31, 2007, the company held mineral properties valued at CDN$4,124,000 under Canadian GAAP.",
+  "products": [
+    {
+      "name": "Mineral Properties",
+      "type": "service",
+      "description": "Exploration-stage mineral properties acquired and explored by the company, with no commercial production reported."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMTCF/profile",
+  "origin": {
+    "leaf": "7be6706bbbbd7a16e371e401521f57333f6eebab5ed6daeb13b9da054c8c2aaf",
+    "parent": "e009f4b7ad7695594cbc5e02960f83b376c7096838a84f4a2be4879e7a7bedcf",
+    "timestamp": "2026-07-31T06:15:43.893Z",
+    "source": "profile:0001288268",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7be6706bbbbd7a16e371e401521f57333f6eebab5ed6daeb13b9da054c8c2aaf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.893Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

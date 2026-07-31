@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NovaBridge Biosciences (NBP) is a biopharmaceutical company with operations in China engaged in research and development of drug candidates. The company has not yet commenced commercialization of its drug products. It conducts clinical trials within China and is subject to PRC regulations governing scientific data, cybersecurity, and outbound data transfer. Its ADSs are listed on Nasdaq and faced a minimum bid price deficiency notice in March 2025.",
+  "tags": [
+    "biopharmaceuticals",
+    "drug-development",
+    "china-healthcare-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NBP",
   "origin": {
-    "leaf": "b961e249f75f7f740a19f4a0a39d1a8e15acddf4b4823fd84b68b8e4501e3b6e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.736Z",
-    "source": null,
+    "leaf": "6aed24e8ff1179e319e5e9d8e6d3e4a89df18d037b7fe51632e2de7822d8a795",
+    "parent": "f3c28ecfd5d0fbf28a31c25ec99a3b7ed93ebcb73756aa515d4c298ecbb600fd",
+    "timestamp": "2026-07-31T06:15:12.236Z",
+    "source": "0000950170-25-050344",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b961e249f75f7f740a19f4a0a39d1a8e15acddf4b4823fd84b68b8e4501e3b6e",
+    "verify": "https://origin.rootz.global/api/verify/6aed24e8ff1179e319e5e9d8e6d3e4a89df18d037b7fe51632e2de7822d8a795",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.736Z",
+    "exported_at": "2026-07-31T06:15:12.236Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

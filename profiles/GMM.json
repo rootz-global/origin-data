@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GMM",
+  "name": "Global Mofy AI Ltd",
+  "cik": "0001913749",
+  "summary": "Global Mofy AI Ltd is a China-based technology company operating through subsidiaries engaged in technology development, technical services, software development, design and production of advertisements, and film screening. The company operates primarily through Global Mofy China, Global Mofy Zhejiang WFOE, Shanghai Mofy, and Kashi Mofy. It is structured as a Cayman Islands holding company conducting operations through PRC-based subsidiaries.",
+  "products": [
+    {
+      "name": "Technology Development Services",
+      "type": "service",
+      "description": "Technology development and technical services provided through PRC operating subsidiaries."
+    },
+    {
+      "name": "Software Development",
+      "type": "software",
+      "description": "Software development services offered through Global Mofy Zhejiang WFOE."
+    },
+    {
+      "name": "Advertisement Design and Production",
+      "type": "service",
+      "description": "Design and production of advertisements conducted through Global Mofy China."
+    },
+    {
+      "name": "Film Screening",
+      "type": "service",
+      "description": "Film screening services conducted through Global Mofy China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GMM/profile",
+  "origin": {
+    "leaf": "9e096585cc8ae6c31acff30e2e6e623f70a99524c9943dbfa0a1427cc18ee756",
+    "parent": "9ba227cfac8f0efe6b6815d1e0451061c77c0c03a774b046c409d4d9cf7c1e51",
+    "timestamp": "2026-07-31T06:15:41.976Z",
+    "source": "profile:0001913749",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9e096585cc8ae6c31acff30e2e6e623f70a99524c9943dbfa0a1427cc18ee756",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.976Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SAIH",
+  "name": "SAIHEAT Ltd",
+  "cik": "0001847075",
+  "summary": "SAIHEAT Ltd (formerly TradeUP) is a blank check SPAC incorporated in the Cayman Islands, formed to effect a business combination. It completed an IPO in May 2021 raising approximately $44.9 million in trust. In September 2021, it entered a Business Combination Agreement with SAITECH Limited, a Cayman Islands company, whereby Merger Sub would merge with SAITECH, making SAITECH a wholly owned subsidiary of TradeUP.",
+  "products": [
+    {
+      "name": "SPAC Units",
+      "type": "service",
+      "description": "IPO units each consisting of one Class A ordinary share and one-half of one redeemable public warrant, sold at $10.00 per unit."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "TradeUP Global Sponsor LLC",
+      "partnership_type": "strategic",
+      "description": "Sponsor that purchased Class B ordinary shares and private shares, funding a portion of the trust account.",
+      "start_date": null
+    },
+    {
+      "partner_name": "SAITECH Limited",
+      "partnership_type": "strategic",
+      "description": "Target company in Business Combination Agreement signed September 27, 2021, to merge with Merger Sub and become a wholly owned subsidiary.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SAIH/profile",
+  "origin": {
+    "leaf": "a995ba45f7338b9632efaace3ed08260b84e5e44860a281ac0f9fe794865b790",
+    "parent": "3df0869e7628495173e033b78b77d4120df9dd7f2465c25b8f60c483846a3849",
+    "timestamp": "2026-07-31T06:15:46.174Z",
+    "source": "profile:0001847075",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a995ba45f7338b9632efaace3ed08260b84e5e44860a281ac0f9fe794865b790",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:46.175Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

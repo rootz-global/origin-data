@@ -8,12 +8,15 @@
   "sic_description": "Gold and Silver Ores",
   "state_of_incorporation": "A1",
   "headquarters": null,
-  "founded": null,
+  "founded": "1985",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Freegold Ventures Limited is a Canadian junior mineral exploration company with no commercial production history. The company explores mineral properties, primarily focused on gold, including the Golden Summit Project in Alaska. It conducted a limited bulk sampling program producing approximately 400 ounces of gold. The company has no operating revenues and relies on equity financing to fund exploration activities.",
+  "tags": [
+    "junior-mineral-exploration",
+    "gold-mining-exploration"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FGOVF",
   "origin": {
-    "leaf": "94b1cd9df37c4da1502dc409dea1e95b135bc61fdd7ddf6fbdeb1ddfabf8e045",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.407Z",
-    "source": null,
+    "leaf": "8a384a50a3b662afeeae03621c9bc6d1505289b3e367ea24ff47436450d36753",
+    "parent": "f7475c4bf836b138e10f0af12ea74c2c2022b9fbb2205d865553b2f8086302c3",
+    "timestamp": "2026-07-31T06:15:10.857Z",
+    "source": "0001137171-09-000309",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/94b1cd9df37c4da1502dc409dea1e95b135bc61fdd7ddf6fbdeb1ddfabf8e045",
+    "verify": "https://origin.rootz.global/api/verify/8a384a50a3b662afeeae03621c9bc6d1505289b3e367ea24ff47436450d36753",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.407Z",
+    "exported_at": "2026-07-31T06:15:10.857Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

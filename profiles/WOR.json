@@ -3,20 +3,51 @@
   "ticker": "WOR",
   "name": "WORTHINGTON ENTERPRISES, INC.",
   "cik": "0000108516",
-  "summary": "Part I Item 1A. Risk Factors of this Form 10-K. v Table of Contents We note these risk factors for investors as contemplated by the PSLRA. Forward-looking statements should be construed in the light of such risks. It is impossible to predict or identify all potential risk factors. Consequently, readers should not consider the foregoing list to be a complete set of all potential risks and uncertainties. Readers are cautioned not to place undue reliance on any forward-looking statements, which spe...",
+  "summary": "Worthington Enterprises, Inc. is a manufacturer operating in building products and consumer products segments. The company produces pressure cylinders, refrigerant and LPG cylinders, and related products. Recent acquisitions include LSI, Elgen, Ragasco, and Halo. The company completed a Separation from its former steel processing business and divested its Sustainable Energy Solutions operating segment during fiscal 2024.",
+  "products": [
+    {
+      "name": "Pressure Cylinders",
+      "type": "hardware",
+      "description": "Cylinders for refrigerant and LPG applications, including products from Ragasco acquisition"
+    },
+    {
+      "name": "Building Products",
+      "type": "hardware",
+      "description": "Products associated with LSI and Elgen acquisitions in fiscal 2026"
+    },
+    {
+      "name": "Consumer Products",
+      "type": "hardware",
+      "description": "Consumer-facing products under Worthington Enterprises segment operations"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Hexagon Composites",
+      "partnership_type": "strategic",
+      "description": "Received common shares of Hexagon Composites after divesting 49% interest in composite assets of SES joint venture",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hexagon Purus",
+      "partnership_type": "strategic",
+      "description": "Received common shares of Hexagon Purus after divesting 49% interest in composite assets of SES joint venture",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/WOR/profile",
   "origin": {
-    "leaf": "3cfba4f36454c9bb4a20114f11eb020b2648eba3029de634f084ddccb79ddacb",
+    "leaf": "cda0c26143332855b462f7e090db84ef98854c6398b16430e44d11446cbf7e1b",
     "parent": "3e658addc8420dd327886fec7c4e5b0a5c50f4ffa1a809be61e45d7da7b60ae7",
-    "timestamp": "2026-04-12T03:12:55.543Z",
+    "timestamp": "2026-07-31T06:15:32.920Z",
     "source": "profile:0000108516",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3cfba4f36454c9bb4a20114f11eb020b2648eba3029de634f084ddccb79ddacb",
+    "verify": "https://origin.rootz.global/api/verify/cda0c26143332855b462f7e090db84ef98854c6398b16430e44d11446cbf7e1b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.543Z",
+    "exported_at": "2026-07-31T06:15:32.920Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

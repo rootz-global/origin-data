@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TEN",
+  "name": "TSAKOS ENERGY NAVIGATION LTD",
+  "cik": "0001166663",
+  "summary": "Tsakos Energy Navigation Limited is a Bermuda-incorporated provider of international seaborne crude oil and petroleum product transportation services. Since 2007, it also transports liquefied natural gas. Since incorporation, the company has owned and operated 119 vessels and sold 61 vessels. It is headquartered in Athens, Greece, and its shares trade on the New York Stock Exchange under the ticker symbol TEN.",
+  "products": [
+    {
+      "name": "Crude Oil Transportation",
+      "type": "service",
+      "description": "International seaborne transportation of crude oil using owned and operated tanker vessels."
+    },
+    {
+      "name": "Petroleum Product Transportation",
+      "type": "service",
+      "description": "International seaborne transportation of refined petroleum products."
+    },
+    {
+      "name": "Liquefied Natural Gas Transportation",
+      "type": "service",
+      "description": "Seaborne transportation of liquefied natural gas, commenced in 2007."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TEN/profile",
+  "origin": {
+    "leaf": "fd9e56816119a96ae28ea3b8e082a46e291d1465d2a0ffc198e3c20ddb716195",
+    "parent": "7a0484f52ef997f0028a1d29d095f38731184925f1ed2f2cf12ccd701757c718",
+    "timestamp": "2026-07-31T06:15:34.544Z",
+    "source": "profile:0001166663",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fd9e56816119a96ae28ea3b8e082a46e291d1465d2a0ffc198e3c20ddb716195",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.544Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

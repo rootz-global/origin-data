@@ -1,0 +1,107 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "INMD",
+  "name": "InMode Ltd.",
+  "cik": "0001742692",
+  "summary": "InMode Ltd. designs, develops, manufactures, and commercializes minimally invasive and non-invasive surgical/medical products for plastic surgery, dermatology, gynecology, and ophthalmology. Founded in 2008, the company offers fourteen product platforms including BodyTite, Morpheus8, Votiva, EvolveX, Evoke, EmpowerRF, Optimas, Contoura, Triton, EmbraceRF, Define, Envision, IgniteRF, and OptimasMAX. In 2025, InMode introduced two new products, Luxora and ApexRF, targeting aesthetic and surgical procedure markets globally.",
+  "products": [
+    {
+      "name": "BodyTite",
+      "type": "hardware",
+      "description": "Minimally invasive platform for body contouring procedures"
+    },
+    {
+      "name": "Optimas",
+      "type": "hardware",
+      "description": "Aesthetic platform for skin treatment procedures"
+    },
+    {
+      "name": "Votiva",
+      "type": "hardware",
+      "description": "Minimally invasive platform targeting gynecology applications"
+    },
+    {
+      "name": "Contoura",
+      "type": "hardware",
+      "description": "Aesthetic surgical product platform"
+    },
+    {
+      "name": "Triton",
+      "type": "hardware",
+      "description": "Energy-based aesthetic procedure platform"
+    },
+    {
+      "name": "EmbraceRF",
+      "type": "hardware",
+      "description": "Minimally invasive radiofrequency aesthetic platform"
+    },
+    {
+      "name": "EvolveX",
+      "type": "hardware",
+      "description": "Non-invasive platform for body remodeling procedures"
+    },
+    {
+      "name": "Evoke",
+      "type": "hardware",
+      "description": "Non-invasive facial remodeling platform"
+    },
+    {
+      "name": "Morpheus8",
+      "type": "hardware",
+      "description": "Minimally invasive fractional radiofrequency skin treatment platform"
+    },
+    {
+      "name": "EmpowerRF",
+      "type": "hardware",
+      "description": "Platform targeting women's health and gynecology applications"
+    },
+    {
+      "name": "Define",
+      "type": "hardware",
+      "description": "Aesthetic surgical product platform"
+    },
+    {
+      "name": "Envision",
+      "type": "hardware",
+      "description": "Ophthalmology-focused aesthetic product platform"
+    },
+    {
+      "name": "IgniteRF",
+      "type": "hardware",
+      "description": "Radiofrequency-based minimally invasive aesthetic platform"
+    },
+    {
+      "name": "OptimasMAX",
+      "type": "hardware",
+      "description": "Advanced aesthetic treatment platform"
+    },
+    {
+      "name": "Luxora",
+      "type": "hardware",
+      "description": "New product introduced in 2025"
+    },
+    {
+      "name": "ApexRF",
+      "type": "hardware",
+      "description": "New radiofrequency product introduced in 2025"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/INMD/profile",
+  "origin": {
+    "leaf": "78a4596ea9f644631ea4bfa16c98bf2439d0971b78d83a8217b1bceb3b1fcfaf",
+    "parent": "0f8978b18c3a8483f9083a2d5fd1d360bd97bb37d182ccf88a8ce39112003072",
+    "timestamp": "2026-07-31T06:15:34.995Z",
+    "source": "profile:0001742692",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/78a4596ea9f644631ea4bfa16c98bf2439d0971b78d83a8217b1bceb3b1fcfaf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.995Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

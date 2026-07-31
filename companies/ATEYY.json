@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Advantest Corporation designs, manufactures, and sells semiconductor test systems and measuring instruments. Its products include test systems for memory semiconductors (DRAM, LPDDR), non-memory semiconductors (application processors, CMOS image sensors, communications semiconductors, LCD drivers), and other electronic components. The company serves semiconductor manufacturers, fabless companies, foundries, and test houses globally, with significant operations in Japan, the U.S., and Europe.",
+  "tags": [
+    "memory-semiconductors",
+    "non-memory-semiconductors",
+    "communications-semiconductors",
+    "mobile-devices",
+    "personal-computers",
+    "data-servers",
+    "consumer-electronics",
+    "automotive-semiconductors"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ATEYY",
   "origin": {
-    "leaf": "2fe054ccd1df78780131dbf4d4fa22b394c6bb8edfeb2b4a4e0d57aefeac4e3f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.315Z",
-    "source": null,
+    "leaf": "a1470d30e9d3ed9642bf903988945095c4f75da12108b9c60e8160e34c2a5532",
+    "parent": "9647caf64ee6168be38ed6fff21f19a620945ecbc354024f7930bfba19ad540e",
+    "timestamp": "2026-07-31T06:15:02.973Z",
+    "source": "0001193125-15-234186",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2fe054ccd1df78780131dbf4d4fa22b394c6bb8edfeb2b4a4e0d57aefeac4e3f",
+    "verify": "https://origin.rootz.global/api/verify/a1470d30e9d3ed9642bf903988945095c4f75da12108b9c60e8160e34c2a5532",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.315Z",
+    "exported_at": "2026-07-31T06:15:02.973Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

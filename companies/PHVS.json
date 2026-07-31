@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Pharvaris N.V. is a late-stage clinical biopharmaceutical company focused on developing oral treatments for hereditary angioedema (HAE). Its lead product candidates are deucrictibant IR capsule (on-demand treatment) and deucrictibant XR tablet (prophylactic treatment). The company has completed multiple Phase 2/3 trials (RAPIDe-1, RAPIDe-2, RAPIDe-3, CHAPTER-1) and has ongoing pivotal Phase 3 study CHAPTER-3 and open-label extension studies. It has generated no revenues since inception.",
+  "tags": [
+    "hereditary-angioedema-(hae)-treatment",
+    "rare/orphan-diseases",
+    "clinical-stage-biopharmaceuticals"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PHVS",
   "origin": {
-    "leaf": "3d19e0edd7314be40d14adbedf22422b594f04c105f1a7f5726b264b1034dcf4",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.910Z",
-    "source": null,
+    "leaf": "7e0980cf39251641444fad75a334b7bf3b755975aab1abfdb0e66a55cc6442a2",
+    "parent": "42c98ace19d520f61468c8b629db3bb999b5d9d9349f95b9500660dbfac7e364",
+    "timestamp": "2026-07-31T06:15:07.263Z",
+    "source": "0001830487-26-000013",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3d19e0edd7314be40d14adbedf22422b594f04c105f1a7f5726b264b1034dcf4",
+    "verify": "https://origin.rootz.global/api/verify/7e0980cf39251641444fad75a334b7bf3b755975aab1abfdb0e66a55cc6442a2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.910Z",
+    "exported_at": "2026-07-31T06:15:07.263Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

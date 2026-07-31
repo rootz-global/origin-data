@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PAGS",
+  "name": "PagSeguro Digital Ltd.",
+  "cik": "0001712807",
+  "summary": "PagSeguro Digital Ltd. is a Brazilian financial technology company providing digital payment solutions primarily in Brazil. The company offers payment processing services, point-of-sale (POS) devices, digital accounts, credit products, and investment brokerage services through subsidiaries including BancoSeguro S.A., PagSeguro Brazil, MOIP (formerly Wirecard Brazil), and PagInvest. It serves merchants and consumers through e-commerce and mobile payment platforms, operating under the PagSeguro brand.",
+  "products": [
+    {
+      "name": "POS Devices",
+      "type": "hardware",
+      "description": "Point-of-sale hardware devices enabling merchants to accept payment cards via mobile networks."
+    },
+    {
+      "name": "Digital Payment Platform",
+      "type": "platform",
+      "description": "Platform enabling merchants and consumers to process digital payments including credit and debit cards."
+    },
+    {
+      "name": "BancoSeguro Credit Products",
+      "type": "service",
+      "description": "Credit portfolio and banking services offered through subsidiary BancoSeguro S.A."
+    },
+    {
+      "name": "PagInvest Brokerage",
+      "type": "service",
+      "description": "Investment brokerage services offered through PagInvest Corretora de Títulos e Valores Mobiliários Ltda."
+    },
+    {
+      "name": "MOIP Payment Services",
+      "type": "platform",
+      "description": "Payment processing services through Wirecard Brazil Instituição de Pagamento S.A. (MOIP)."
+    },
+    {
+      "name": "Developer Platform",
+      "type": "platform",
+      "description": "Open platform accessible to merchants and third-party developers for payment integrations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "UOL",
+      "partnership_type": "strategic",
+      "description": "Largest shareholder and key operational partner; PagSeguro relies on UOL and its subsidiaries in many key aspects of its business.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PAGS/profile",
+  "origin": {
+    "leaf": "87459b4cda11fcec43fc04c562f8f6aed1fd6d14bbda619498fd710f38834c5c",
+    "parent": "772411f4c12f382570abac2573ad826e9a0a877260f91166451f611769df2809",
+    "timestamp": "2026-07-31T06:15:32.812Z",
+    "source": "profile:0001712807",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/87459b4cda11fcec43fc04c562f8f6aed1fd6d14bbda619498fd710f38834c5c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.812Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

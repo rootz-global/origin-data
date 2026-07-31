@@ -1,0 +1,85 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "STNE",
+  "name": "StoneCo Ltd.",
+  "cik": "0001745431",
+  "summary": "StoneCo Ltd. (STNE) is a Brazilian financial technology company providing a comprehensive merchant platform to micro, small, and medium-sized businesses (MSMBs). Its offerings include payment acquiring (credit, debit, prepaid, Pix QR), point-of-sale hardware, banking services, working capital credit, and software solutions. The company operates through local Stone Hubs, Green Angels field logistics teams, and digital channels, supported by proprietary technology including AI-powered chatbots and a Large Language Model (LLM) platform.",
+  "products": [
+    {
+      "name": "Stone Platform",
+      "type": "platform",
+      "description": "Comprehensive four-layer merchant platform covering payments, banking, credit, and software for MSMBs."
+    },
+    {
+      "name": "Marco Polo",
+      "type": "software",
+      "description": "Sales and distribution management platform for hubs, managing territories, pipelines, and client lifecycles."
+    },
+    {
+      "name": "Green App",
+      "type": "software",
+      "description": "Technology tool empowering Green Angel field teams for on-demand client logistics support."
+    },
+    {
+      "name": "One Platform",
+      "type": "platform",
+      "description": "Integrated platform supporting client relationship, retention, and Green Angel teams for customer service."
+    },
+    {
+      "name": "Stone Self-Service Tools",
+      "type": "software",
+      "description": "Apps, online portals, and self-service tools enabling merchants to manage operations and resolve issues independently."
+    },
+    {
+      "name": "Chatbot / Bot Service",
+      "type": "service",
+      "description": "AI-powered chatbot using NLU, NLP, and a proprietary LLM platform available via WhatsApp and chat 24/7."
+    },
+    {
+      "name": "POS Terminals",
+      "type": "hardware",
+      "description": "Point-of-sale devices deployed to merchants supporting card and Pix QR code transactions."
+    },
+    {
+      "name": "Ton",
+      "type": "platform",
+      "description": "Customer segment product with its own chatbot-driven customer support operation for scaled, low-cost service."
+    },
+    {
+      "name": "Pix QR Code Payments",
+      "type": "service",
+      "description": "Instant payment acceptance via dynamic and static Pix QR codes processed through POS systems."
+    },
+    {
+      "name": "Working Capital Credit",
+      "type": "service",
+      "description": "Credit product for MSMBs using Pix transaction volume in daily amortization schedules."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "SoluCX",
+      "partnership_type": "strategic",
+      "description": "Granted StoneCo best NPS in the acquiring segment award in 2023 and 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/STNE/profile",
+  "origin": {
+    "leaf": "02a4f12186e306e8c5db6d81c0220ae9e32bd3e15e6e8624a978859f60887758",
+    "parent": "0dad04121cc3124e0498a69977c64ea8004ffd15854865cfb0b3cac3110d7ed4",
+    "timestamp": "2026-07-31T06:15:31.620Z",
+    "source": "profile:0001745431",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/02a4f12186e306e8c5db6d81c0220ae9e32bd3e15e6e8624a978859f60887758",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.620Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

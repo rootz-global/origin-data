@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Super Hi International Holding Ltd. operates Haidilao-branded hotpot restaurants internationally. The company manages restaurant operations outside mainland China, offering hotpot dining services. It is a subsidiary related to Haidilao International Holding Ltd. (HKEx: 6862). The company focuses on restaurant management, product development, and overseas market expansion across multiple countries including Japan, Korea, Thailand, Taiwan, and Singapore.",
+  "tags": [
+    "international-restaurant-dining",
+    "hotpot-food-service",
+    "overseas-catering-industry",
+    "ifrs-accounting-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HDL",
   "origin": {
-    "leaf": "1f5253ec29d02cc639ef49e2e4ae1506d1f17a78adca0b603bb05d6e444a0808",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.156Z",
-    "source": null,
+    "leaf": "df9c04e2544a08871fa9626522db3f97a9dfc1d3e3136fe5ec5d0380420609b1",
+    "parent": "46268e06e3cf543748cd7eb5b64d90c9432d2d8fed7030567adecf097ed9f016",
+    "timestamp": "2026-07-31T06:15:09.466Z",
+    "source": "0001410578-25-000859",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1f5253ec29d02cc639ef49e2e4ae1506d1f17a78adca0b603bb05d6e444a0808",
+    "verify": "https://origin.rootz.global/api/verify/df9c04e2544a08871fa9626522db3f97a9dfc1d3e3136fe5ec5d0380420609b1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.156Z",
+    "exported_at": "2026-07-31T06:15:09.466Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

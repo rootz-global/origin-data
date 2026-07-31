@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Aurelion Inc. (AURE) operates through subsidiaries in two primary segments: wealth management services and AI solutions. The wealth management business targets high net worth and ultra-high net worth individuals primarily in Asia, generating referral fees from savings plans and insurance products. Its subsidiary InnoSphere Tech provides AI Solutions via its WealthAI 360 System to wealth management enterprise clients, involving data processing and large model training.",
+  "tags": [
+    "wealth-management-for-high-net-worth-and-ultra-high-net-worth-individuals-in-asia",
+    "ai-solutions-for-wealth-management-enterprise-clients"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AURE",
   "origin": {
-    "leaf": "3dacf8728f48607e916f259d5b0d9e1f5638e2ddeac8025de18cdd7a89216e95",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.335Z",
-    "source": null,
+    "leaf": "fd2480a6619521d8e0f5a9c285c03046435a914bdd4c1200eaff0fe1d88b0a8f",
+    "parent": "b9430c11cd23bac5fa3c32a2d5ed589ed608f70284e2d27e42a9bf2da8498c54",
+    "timestamp": "2026-07-31T06:15:16.305Z",
+    "source": "0001213900-26-001478",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3dacf8728f48607e916f259d5b0d9e1f5638e2ddeac8025de18cdd7a89216e95",
+    "verify": "https://origin.rootz.global/api/verify/fd2480a6619521d8e0f5a9c285c03046435a914bdd4c1200eaff0fe1d88b0a8f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.335Z",
+    "exported_at": "2026-07-31T06:15:16.305Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

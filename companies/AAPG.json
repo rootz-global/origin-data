@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ascentage Pharma Group International is a clinical-stage biopharmaceutical company focused on developing novel therapies for cancers and other life-threatening diseases. The company has commercialized olverembatinib in China, a BCR-ABL inhibitor approved by China's NMPA for certain leukemia indications. It conducts operations primarily in China and the United States, with multiple drug candidates in clinical and preclinical development stages.",
+  "tags": [
+    "oncology",
+    "hematology",
+    "pharmaceutical-drug-development",
+    "china-biopharmaceutical-market",
+    "united-states-biopharmaceutical-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AAPG",
   "origin": {
-    "leaf": "44e32e7191bc33ca3c60edc6e4b199eb8d8787698c7f5cd3a76c0c7c83ae27fa",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.852Z",
-    "source": null,
+    "leaf": "ac415d78c8b9cf4d1f1901400948de7b7214ba465343927d32c40ae815cd4a1f",
+    "parent": "7e3193426eb6e412296098ca43a3685b2daf999a299dbff0a5f66dad7fea6b54",
+    "timestamp": "2026-07-31T06:15:06.916Z",
+    "source": "0001213900-25-032599",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/44e32e7191bc33ca3c60edc6e4b199eb8d8787698c7f5cd3a76c0c7c83ae27fa",
+    "verify": "https://origin.rootz.global/api/verify/ac415d78c8b9cf4d1f1901400948de7b7214ba465343927d32c40ae815cd4a1f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.852Z",
+    "exported_at": "2026-07-31T06:15:06.916Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "China Life Insurance Co. Ltd. is a major PRC-based life insurance company offering long-term and short-term life, accident, and health insurance policies. It was restructured from CLIC, receiving transferred policies issued on or after June 10, 1999. It also provides policy administration services to CLIC and investment management services through its asset management subsidiary.",
+  "tags": [
+    "life-insurance",
+    "accident-and-health-insurance",
+    "asset-management",
+    "property-and-casualty-insurance"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CILJF",
   "origin": {
-    "leaf": "679d9e4463bbeee8d2c7a4b369ae36a4f0fc02df2dbc7c3bdd9ed6a48e229048",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.209Z",
-    "source": null,
+    "leaf": "76eacaf09edcb4309dbfd2c7289742996ae744570918e43f5fa761df7252963e",
+    "parent": "b55efcf543607e2b3326177baaa2ed91a602cfe665088a229633ad9287a99995",
+    "timestamp": "2026-07-31T06:15:25.472Z",
+    "source": "0001193125-23-109212",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/679d9e4463bbeee8d2c7a4b369ae36a4f0fc02df2dbc7c3bdd9ed6a48e229048",
+    "verify": "https://origin.rootz.global/api/verify/76eacaf09edcb4309dbfd2c7289742996ae744570918e43f5fa761df7252963e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.209Z",
+    "exported_at": "2026-07-31T06:15:25.472Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

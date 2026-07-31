@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CAN",
+  "name": "Canaan Inc.",
+  "cik": "0001780652",
+  "summary": "Canaan Inc. is a Cayman Islands-based fabless IC design company specializing in ASIC chips for Bitcoin mining machines under the AvalonMiner brand. Founded in 2013, the company designs proprietary ASIC chips, assembles Bitcoin mining machines, and operates Bitcoin mining businesses through strategic collaborations with cryptocurrency mining farms. It also develops RISC-V architecture-based edge computing chips for smart digital devices. Revenues from Bitcoin mining were US$44.0 million in 2024.",
+  "products": [
+    {
+      "name": "AvalonMiner",
+      "type": "hardware",
+      "description": "Bitcoin mining machines incorporating proprietary ASIC chips designed for high performance and power efficiency."
+    },
+    {
+      "name": "ASIC Chips for Bitcoin Mining",
+      "type": "hardware",
+      "description": "Proprietary application-specific integrated circuits designed in-house for blockchain computing applications."
+    },
+    {
+      "name": "RISC-V Edge Computing Chips",
+      "type": "hardware",
+      "description": "RISC-V architecture-based edge computing chips applicable to smart digital devices."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Cryptocurrency mining farms",
+      "partnership_type": "strategic",
+      "description": "Strategic collaboration with mining farms to develop Bitcoin mining business as a second revenue engine.",
+      "start_date": null
+    },
+    {
+      "partner_name": "H.C. Wainwright & Co., LLC",
+      "partnership_type": "strategic",
+      "description": "Served as sole sales agent for ATM offering program until termination on November 10, 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "B. Riley Securities, Inc.",
+      "partnership_type": "strategic",
+      "description": "Sales agent for at-market issuance sales agreement starting November 10, 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Macquarie Capital Limited",
+      "partnership_type": "strategic",
+      "description": "One of the sales agents under the ATM Agreement entered December 23, 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CAN/profile",
+  "origin": {
+    "leaf": "a426574444daa804ddff7502331c1c85590c9222b65348059d6ad924629cccbf",
+    "parent": "44cdea50f1a35ec3fab28eff45f10f3b0f761ed7f53bcb90c2a703e4d9d491b3",
+    "timestamp": "2026-07-31T06:15:38.257Z",
+    "source": "profile:0001780652",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a426574444daa804ddff7502331c1c85590c9222b65348059d6ad924629cccbf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.257Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

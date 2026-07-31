@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "SuperCom Ltd is an Israeli technology company providing IoT and connectivity, e-Government (e-Gov), and Cyber Security solutions to governments, public agencies, municipalities, and enterprises worldwide. Its products include electronic monitoring devices, smart ID systems, and cybersecurity software. The company has grown through acquisitions including OTI's SmartID division, Safend, Alvarion, and Prevision, serving large public and private sector customers globally.",
+  "tags": [
+    "iot-and-connectivity",
+    "e-government",
+    "cyber-security",
+    "public-sector-/-government",
+    "enterprise"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SPCB",
   "origin": {
-    "leaf": "379fd7bac8c608a4b4b8e950a34a68950b2be4022bb2644b83df88ab574d525e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.650Z",
-    "source": null,
+    "leaf": "acc66dc5747968a905a84fe98cd858c5b289bad1183431326c79290ccfd9bbaa",
+    "parent": "811882491592645b5ca36362ecdd9e5b993319cbc3adc1b91e6b22327b94c9b8",
+    "timestamp": "2026-07-31T06:15:18.108Z",
+    "source": "0001178913-25-001468",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/379fd7bac8c608a4b4b8e950a34a68950b2be4022bb2644b83df88ab574d525e",
+    "verify": "https://origin.rootz.global/api/verify/acc66dc5747968a905a84fe98cd858c5b289bad1183431326c79290ccfd9bbaa",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.650Z",
+    "exported_at": "2026-07-31T06:15:18.108Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

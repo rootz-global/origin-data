@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Klarna Group plc is a global payments network and shopping platform connecting consumers and merchants. It offers buy now pay later (BNPL) solutions, the Klarna card (a Visa card), payment processing via API integrations, and advertising solutions. Klarna partners with merchants across verticals, channels, and geographies, enabling checkout financing, consumer acquisition, and direct merchant-consumer relationships. It holds banking and electronic money licenses and operates across numerous jurisdictions.",
+  "tags": [
+    "digital-payments",
+    "buy-now-pay-later-(bnpl)",
+    "e-commerce-checkout-solutions",
+    "consumer-lending-and-credit",
+    "retail-advertising",
+    "pci-dss-(payment-card-industry-data-security-standard)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KLAR",
   "origin": {
-    "leaf": "d7d07629a5647913ce5969d1336dbdfd4e089c9f592077e64ba2673783022c50",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.641Z",
-    "source": null,
+    "leaf": "7ea525a82a220e62264a6449ef4cb767e24ddb326d1b39b3ff3b30c398f1c5ec",
+    "parent": "bbdd3787e4b478674d5c9a2a52fb5f0d69f3d8bab2396c491f54e63ebb43d29b",
+    "timestamp": "2026-07-31T06:15:05.890Z",
+    "source": "0002003292-26-000007",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d7d07629a5647913ce5969d1336dbdfd4e089c9f592077e64ba2673783022c50",
+    "verify": "https://origin.rootz.global/api/verify/7ea525a82a220e62264a6449ef4cb767e24ddb326d1b39b3ff3b30c398f1c5ec",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.641Z",
+    "exported_at": "2026-07-31T06:15:05.890Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

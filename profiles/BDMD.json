@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BDMD",
+  "name": "Baird Medical Investment Holdings Ltd",
+  "cik": "0001982444",
+  "summary": "Baird Medical Investment Holdings Ltd is a Cayman Islands holding company that conducts operations through its wholly-owned PRC subsidiaries in China. The company develops and manufactures microwave ablation medical devices, including microwave ablation therapeutic apparatus (models MTI-5AT, MTI-5B, MTI-5C, MTI-5DT, MTI-5ET) and various disposable microwave ablation needles, as well as disposable sterile biopsy needles. Products are classified as Class II and Class III medical devices under Chinese regulations and are sold through a distributor network.",
+  "products": [
+    {
+      "name": "Microwave Ablation Therapeutic Apparatus",
+      "type": "hardware",
+      "description": "Class III medical devices including models MTI-5AT, MTI-5B, MTI-5C, MTI-5DT, and MTI-5ET for microwave ablation therapy."
+    },
+    {
+      "name": "Disposable Water-Cooled Microwave Thermal Coagulation Ablation Needles",
+      "type": "hardware",
+      "description": "Class III disposable ablation needles including long and fine variants with multiple models (XR-A series)."
+    },
+    {
+      "name": "Disposable Microwave Ablation Needles (J-series)",
+      "type": "hardware",
+      "description": "Class III disposable ablation needles with models J-20, J-18, J-16, J-14 series and XT variants."
+    },
+    {
+      "name": "Disposable Microwave Ablation Needles (G-series)",
+      "type": "hardware",
+      "description": "Class III disposable ablation needles with models G-20, G-18, G-16 series registered December 2023."
+    },
+    {
+      "name": "Disposable Sterile Biopsy Needle",
+      "type": "hardware",
+      "description": "Class II disposable sterile biopsy needle, Model BN-MAR-1, registered August 2023."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BDMD/profile",
+  "origin": {
+    "leaf": "123d05a87b95b328fbe68b84cf77eef620d24bb7a56907f00e787f943b749d38",
+    "parent": "95112ac435097cae0740c0427fd58a421a60d6e0a7e2c199960a69d4d43631f2",
+    "timestamp": "2026-07-31T06:15:42.213Z",
+    "source": "profile:0001982444",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/123d05a87b95b328fbe68b84cf77eef620d24bb7a56907f00e787f943b749d38",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.213Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

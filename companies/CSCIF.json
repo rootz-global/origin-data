@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "COSCIENS Biopharma Inc. is a Canadian biopharmaceutical company focused on oat-based pipeline products including oat-beta glucan, avenanthramides, and beta glucan from yeast, marketed primarily for cosmeceutical applications. The company sells predominantly through an exclusive long-term supply and distribution agreement with Symrise AG, which accounts for over 84% of revenues. It is also developing PGX Technology for potential commercialization.",
+  "tags": [
+    "cosmeceuticals",
+    "food-and-nutrition",
+    "biopharmaceuticals",
+    "current-good-manufacturing-practice-(cgmp)-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CSCIF",
   "origin": {
-    "leaf": "42e2126a863821b6b1dfb65a839e498c429f1f7cf131e0db351242045f07c0b6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.617Z",
-    "source": null,
+    "leaf": "b892c903f9b626720ec703a72b9929fc0850cbe23c5ebb516be1d00c0098c3ea",
+    "parent": "756f3f9f1e04cf911ec0f1ed6ad6f4b67c9c4063c09e79769c4203ad608d6819",
+    "timestamp": "2026-07-31T06:15:27.478Z",
+    "source": "0001493152-26-012703",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/42e2126a863821b6b1dfb65a839e498c429f1f7cf131e0db351242045f07c0b6",
+    "verify": "https://origin.rootz.global/api/verify/b892c903f9b626720ec703a72b9929fc0850cbe23c5ebb516be1d00c0098c3ea",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.617Z",
+    "exported_at": "2026-07-31T06:15:27.478Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

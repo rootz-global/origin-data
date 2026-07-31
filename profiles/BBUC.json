@@ -1,0 +1,121 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BBUC",
+  "name": "Brookfield Business Corp",
+  "cik": "0001654795",
+  "summary": "Brookfield Business Corporation (BBUC) is a publicly traded company affiliated with Brookfield Asset Management that acquires and operates businesses across three segments: Business Services (including residential mortgage lending, mortgage insurance, specialty consumables manufacturing, construction, dealer software, entertainment, payment processing, and Australian asset management), Infrastructure Services (lottery services, offshore oil services, modular building leasing), and Industrials (advanced energy storage, water/wastewater in Brazil, oil and gas, engineered components, and electric heat tracing systems manufacturing).",
+  "products": [
+    {
+      "name": "Residential Mortgage Lending",
+      "type": "service",
+      "description": "Canadian residential and multi-family mortgage lending services."
+    },
+    {
+      "name": "Residential Mortgage Insurance",
+      "type": "service",
+      "description": "Insurance products for the residential mortgage market in Canada."
+    },
+    {
+      "name": "Specialty Consumables and Equipment",
+      "type": "hardware",
+      "description": "Manufacturing of specialty consumables and equipment for various industries."
+    },
+    {
+      "name": "Construction Services",
+      "type": "service",
+      "description": "Construction operations including work access services and various contract types."
+    },
+    {
+      "name": "Dealer Software and Technology Services",
+      "type": "software",
+      "description": "Software and technology solutions for dealer operations."
+    },
+    {
+      "name": "Entertainment Services",
+      "type": "service",
+      "description": "Entertainment operations subject to various regulations and laws."
+    },
+    {
+      "name": "Payment Processing Services",
+      "type": "platform",
+      "description": "Payment processing operations and related financial services."
+    },
+    {
+      "name": "Australian Asset Management and Lending",
+      "type": "service",
+      "description": "Asset management and lending services in Australia."
+    },
+    {
+      "name": "Lottery Services",
+      "type": "service",
+      "description": "Lottery services operations under infrastructure services segment."
+    },
+    {
+      "name": "Offshore Oil Services",
+      "type": "service",
+      "description": "Offshore oil services including marine transportation and oil production equipment."
+    },
+    {
+      "name": "Modular Building Leasing",
+      "type": "service",
+      "description": "Leasing of modular buildings as part of infrastructure services."
+    },
+    {
+      "name": "Advanced Energy Storage",
+      "type": "hardware",
+      "description": "Manufacturing and supply of advanced energy storage products."
+    },
+    {
+      "name": "Water and Wastewater Operations",
+      "type": "service",
+      "description": "Water and wastewater services in Brazil."
+    },
+    {
+      "name": "Oil and Gas Exploration and Production",
+      "type": "service",
+      "description": "Oil and gas exploration, development, and production operations."
+    },
+    {
+      "name": "Engineered Components Manufacturing",
+      "type": "hardware",
+      "description": "Manufacturing of engineered components for industrial applications."
+    },
+    {
+      "name": "Electric Heat Tracing Systems",
+      "type": "hardware",
+      "description": "Manufacturing of electric heat tracing systems for industrial use."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brookfield Asset Management",
+      "partnership_type": "strategic",
+      "description": "BBUC depends on Brookfield and its Service Providers for management, acquisitions, and capital raising.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nielsen",
+      "partnership_type": "strategic",
+      "description": "BBUC holds a convertible preferred security investment in Nielsen.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BBUC/profile",
+  "origin": {
+    "leaf": "aa4686eea6b0c667f22e3ef2a23683aa20a8b7039cbf8e0bb79d0ab7f7068752",
+    "parent": "0faace8a425bfe79b96ca82b20ec94ce4d46a8dd549984797361c1a37de28e4d",
+    "timestamp": "2026-07-31T06:15:33.095Z",
+    "source": "profile:0001654795",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/aa4686eea6b0c667f22e3ef2a23683aa20a8b7039cbf8e0bb79d0ab7f7068752",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.095Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

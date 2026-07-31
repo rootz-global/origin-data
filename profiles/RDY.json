@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RDY",
+  "name": "DR REDDYS LABORATORIES LTD",
+  "cik": "0001135951",
+  "summary": "Dr. Reddy's Laboratories Ltd is an Indian pharmaceutical company that develops, manufactures, and markets generic drugs, active pharmaceutical ingredients (APIs), and biosimilars globally. Its portfolio includes small-molecule generics, biologic drugs, and proprietary products sold across the United States, Europe, India, and emerging markets through its Global Generics and Pharmaceutical Services and Active Ingredients (PSAI) segments.",
+  "products": [
+    {
+      "name": "Generic Pharmaceuticals",
+      "type": "service",
+      "description": "Small-molecule generic drugs sold globally across multiple therapeutic categories."
+    },
+    {
+      "name": "Active Pharmaceutical Ingredients (APIs)",
+      "type": "hardware",
+      "description": "APIs manufactured and supplied to third-party pharmaceutical companies worldwide."
+    },
+    {
+      "name": "Biosimilar Rituximab",
+      "type": "service",
+      "description": "Biosimilar version of branded biological drug rituximab; BLA resubmitted to U.S. FDA in April 2025."
+    },
+    {
+      "name": "Biologic Drugs",
+      "type": "service",
+      "description": "Biologic therapeutics produced from living cells, sold in various markets including the U.S. and emerging markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Contract Research Organizations",
+      "partnership_type": "development",
+      "description": "Collaborations for complex drug formulation, clinical trials, and R&D activities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party manufacturers",
+      "partnership_type": "OEM",
+      "description": "Third-party manufacturing arrangements overseen by Dr. Reddy's quality management systems.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RDY/profile",
+  "origin": {
+    "leaf": "fe3eb4b22768d18ad15493eb0d12584cf8f4e8f5304d2e500ba82770ec1723d3",
+    "parent": "5db47f1eb47f4f3a768b1a16ffcbdac70d234f3ea2e487f0114e3f1351f9767a",
+    "timestamp": "2026-07-31T06:15:29.494Z",
+    "source": "profile:0001135951",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fe3eb4b22768d18ad15493eb0d12584cf8f4e8f5304d2e500ba82770ec1723d3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.494Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

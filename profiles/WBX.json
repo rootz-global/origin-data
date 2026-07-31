@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WBX",
+  "name": "Wallbox N.V.",
+  "cik": "0001866501",
+  "summary": "Wallbox N.V. is a Dutch public limited liability company that develops and manufactures electric vehicle (EV) charging solutions. The company went public in October 2021 via a Business Combination with Kensington Capital Acquisition Corp. II on the NYSE under ticker WBX. Wallbox reports under IFRS in Euros and operates across multiple markets, offering hardware and software products for EV charging.",
+  "products": [
+    {
+      "name": "EV Charging Hardware",
+      "type": "hardware",
+      "description": "Electric vehicle charging equipment sold to residential and commercial customers."
+    },
+    {
+      "name": "ESPP Plan",
+      "type": "platform",
+      "description": "Wallbox N.V. Amended and Restated 2021 Employee Share Purchase Plan launched January 2023."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WBX/profile",
+  "origin": {
+    "leaf": "91c8f47020e74a6f624c7a7e498309f2c5ef658c197b5e2ac44e823648693a95",
+    "parent": "3712bdde291bfefda7e622bb94595894edaccde032df408163697d81ac4877e1",
+    "timestamp": "2026-07-31T06:15:43.833Z",
+    "source": "profile:0001866501",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/91c8f47020e74a6f624c7a7e498309f2c5ef658c197b5e2ac44e823648693a95",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.833Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

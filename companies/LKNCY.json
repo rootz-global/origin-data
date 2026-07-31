@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Luckin Coffee Inc. is a China-based coffee company operating a network of retail stores. The company sells coffee and other beverages through its store locations across China. It has faced significant regulatory scrutiny and legal proceedings following the disclosure of fabricated transactions in 2020, which inflated net revenues by approximately RMB2.12 billion in 2019.",
+  "tags": [
+    "china-retail-coffee-market",
+    "china-food-and-beverage-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LKNCY",
   "origin": {
-    "leaf": "6d2c5d517943ca8a20c18a3094667d86c84d967ca481f6d00f46759625f686d8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.515Z",
-    "source": null,
+    "leaf": "046a49fc92b39556f22016b1b4a285bac5665c8bcbec47ed666b0e7387f3d9dc",
+    "parent": "250c784c46c35265f4df21f908a05e48db28e616fc2c0f8e5d4d250d13c6cb76",
+    "timestamp": "2026-07-31T06:15:05.055Z",
+    "source": "0001104659-26-035712",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6d2c5d517943ca8a20c18a3094667d86c84d967ca481f6d00f46759625f686d8",
+    "verify": "https://origin.rootz.global/api/verify/046a49fc92b39556f22016b1b4a285bac5665c8bcbec47ed666b0e7387f3d9dc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.515Z",
+    "exported_at": "2026-07-31T06:15:05.055Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

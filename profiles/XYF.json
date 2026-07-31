@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "XYF",
+  "name": "X Financial",
+  "cik": "0001725033",
+  "summary": "X Financial (XYF) is a Chinese online consumer finance company that primarily facilitates loans through its Xiaoying Card Loan product, launched in December 2016. The company connects borrowers with institutional funding partners, operates an online microcredit business through Xiaoying Microcredit (VIE) using own capital, and provides financing guarantee services through its subsidiary Tianjin Yuexin. It has operated its loan facilitation platform since July 2015.",
+  "products": [
+    {
+      "name": "Xiaoying Card Loan",
+      "type": "platform",
+      "description": "Online consumer loan product launched December 2016, representing 100% of total loan facilitation amount in 2023 and 2024."
+    },
+    {
+      "name": "Xiaoying Microcredit",
+      "type": "service",
+      "description": "Online microcredit business providing loans funded from own capital, licensed by Shenzhen Local Financial Regulatory Bureau in May 2021."
+    },
+    {
+      "name": "Financing Guarantee Business",
+      "type": "service",
+      "description": "Financing guarantee services operated through Tianjin Yuexin subsidiary, started in 2023."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Institutional funding partners",
+      "partnership_type": "strategic",
+      "description": "Primary funding source for loans facilitated on the platform; service fees collected directly from some institutional funding partners.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Guarantee companies",
+      "partnership_type": "strategic",
+      "description": "External guarantee companies from which service fees are collected indirectly for facilitated loans.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/XYF/profile",
+  "origin": {
+    "leaf": "1abfdf8c64c4ac3b9486b43819d9079b0a1417dc9b1acbe816bdb62afef5e7fd",
+    "parent": "22ca1026cf6cec9f4375eb7163291249ab802372b214959e95b85e9a612f72f2",
+    "timestamp": "2026-07-31T06:15:39.572Z",
+    "source": "profile:0001725033",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1abfdf8c64c4ac3b9486b43819d9079b0a1417dc9b1acbe816bdb62afef5e7fd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.572Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

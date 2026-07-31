@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ROMA",
+  "name": "Roma Green Finance Ltd",
+  "cik": "0001945240",
+  "summary": "Roma Green Finance Ltd is a professional services firm providing environmental, social, and governance (ESG) advisory services primarily to companies listed on the Hong Kong Stock Exchange (HKSE). Operating through subsidiaries RRA (incorporated in Hong Kong in 2018) and Roma (S) (incorporated in Singapore in 2022), the company offers ESG consulting, internal control advisory, and compliance services on a project-by-project basis to corporate clients in Hong Kong and Singapore.",
+  "products": [
+    {
+      "name": "ESG Advisory Services",
+      "type": "service",
+      "description": "Environmental, social, and governance consulting and professional reports for listed companies, primarily on the HKSE."
+    },
+    {
+      "name": "Internal Control Advisory",
+      "type": "service",
+      "description": "Internal control advisory services to help clients manage compliance and operational risk."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ROMA/profile",
+  "origin": {
+    "leaf": "2391a09c312f088579b7de263ed8bb2afcaaa6371b2e74294a817d2291419414",
+    "parent": "bd3189537d4e412567d3eacc7c625298d265f31020b495ca1fe2f4d43323248f",
+    "timestamp": "2026-07-31T06:15:38.848Z",
+    "source": "profile:0001945240",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2391a09c312f088579b7de263ed8bb2afcaaa6371b2e74294a817d2291419414",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.848Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

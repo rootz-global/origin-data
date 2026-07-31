@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BRCNF",
+  "name": "Burcon NutraScience Corp",
+  "cik": "0001158399",
+  "summary": "Burcon NutraScience Corp is a technology company focused on the development of plant-based proteins. The company develops proprietary processes for extracting and purifying proteins from plant sources, including canola, hemp, pea, and sunflower seeds. Burcon's technology produces high-purity protein ingredients intended for use in food and beverage applications.",
+  "products": [
+    {
+      "name": "Canola protein",
+      "type": "platform",
+      "description": "High-purity protein extracted from canola seeds for food and beverage use"
+    },
+    {
+      "name": "Hemp protein",
+      "type": "platform",
+      "description": "Protein extracted and purified from hemp seeds for nutritional applications"
+    },
+    {
+      "name": "Pea protein",
+      "type": "platform",
+      "description": "Purified pea protein ingredient for plant-based food applications"
+    },
+    {
+      "name": "Sunflower protein",
+      "type": "platform",
+      "description": "Protein extracted from sunflower seeds for food ingredient use"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BRCNF/profile",
+  "origin": {
+    "leaf": "886112e42d053ef92b325a8f9b1518d46ef5596b40113c29c334ceb9c8a9029e",
+    "parent": "b10fff25a199e788d71f9bb667ac4f619f84d7e7f48f066144015a3bc433b816",
+    "timestamp": "2026-07-31T06:15:52.855Z",
+    "source": "profile:0001158399",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/886112e42d053ef92b325a8f9b1518d46ef5596b40113c29c334ceb9c8a9029e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.855Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

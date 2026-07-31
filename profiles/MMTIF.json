@@ -1,0 +1,115 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MMTIF",
+  "name": "MICROMEM TECHNOLOGIES INC",
+  "cik": "0001085921",
+  "summary": "Micromem Technologies Inc. (MMTIF) is a Toronto-based technology company focused on developing sensor-based solutions through its wholly-owned subsidiary MAST (Micromem Applied Sensor Technologies, Inc.). The company develops nanowire field-effect transistor biochemical sensors for gas and liquid detection, targeting industrial, environmental, medical diagnostics, and defense applications. Key projects include collaboration with the University of Toronto and Canada's Department of National Defence, with clients including Chevron and Romgaz.",
+  "products": [
+    {
+      "name": "Nanowire-Based Gas Sensor Platform",
+      "type": "hardware",
+      "description": "Multi-nanowire sensing array for trace-level gas detection with tunable amplification up to 6x, targeting VOC monitoring, leak detection, and hazardous gas applications."
+    },
+    {
+      "name": "Liquid-Phase Nanowire Biochemical Sensor",
+      "type": "hardware",
+      "description": "Sensor detecting disease-associated biomarkers at picomolar concentrations; initial target analyte is TREM-1, associated with atherosclerosis, cancer, colitis, and fibrosis."
+    },
+    {
+      "name": "Hall Sensor Circuit Board",
+      "type": "hardware",
+      "description": "Unique circuit board incorporating the smallest Hall sensor in the world, delivered for high-speed air bearing motors."
+    },
+    {
+      "name": "ARTRA Units",
+      "type": "hardware",
+      "description": "Gas detection technology developed with Entanglement Technologies, originally intended for Romgaz; subsequently discontinued in favor of UofT technology."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "University of Toronto",
+      "partnership_type": "development",
+      "description": "Research Collaboration Agreement signed February 2025 for development of nanowire field-effect transistor biochemical sensors, funded by NSERC and Micromem.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Department of National Defence (Canada)",
+      "partnership_type": "development",
+      "description": "Co-party to the February 2025 Research Collaboration Agreement for dual civilian and military nanowire sensor development.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Chevron",
+      "partnership_type": "development",
+      "description": "Joint product development agreement; ongoing discussions on sensor-based solutions for oil and gas wells and water contamination monitoring.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Romgaz",
+      "partnership_type": "development",
+      "description": "European energy client in Romania; Micromem pursuing sensor technology deployment with support from University of Oil and Gas of Ploiesti advisors.",
+      "start_date": null
+    },
+    {
+      "partner_name": "BAE Systems",
+      "partnership_type": "development",
+      "description": "Early contract involving MRAM technology for radiation-hardened military applications, leading to discovery of Hall sensor product potential.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NineSigma",
+      "partnership_type": "strategic",
+      "description": "Open Innovation relationship providing MAST access to Global Fortune 1000 companies and sales proposal pipeline starting 2011.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Entanglement Technologies",
+      "partnership_type": "development",
+      "description": "Technical partner for ARTRA gas detection units originally intended for Romgaz deployment; subsequently discontinued.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Castrol",
+      "partnership_type": "development",
+      "description": "Joint product development agreement for oil condition sensor; project discontinued in 2018.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Flextronics",
+      "partnership_type": "development",
+      "description": "Joint product development agreement; project ultimately discontinued.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eversource Energy",
+      "partnership_type": "development",
+      "description": "Joint product development agreement; project ultimately discontinued.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Repsol SA",
+      "partnership_type": "development",
+      "description": "Discussions began in 2016-2017 for sensor-based project development.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MMTIF/profile",
+  "origin": {
+    "leaf": "e800d7d724918dcc17c7e59799beb3462d47479eace72d97a5e2836b38a93085",
+    "parent": "2eb7427ada1a816efc4133a11b40af8c3b21a15749aa824c3e4b03043e7ad421",
+    "timestamp": "2026-07-31T06:15:46.497Z",
+    "source": "profile:0001085921",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e800d7d724918dcc17c7e59799beb3462d47479eace72d97a5e2836b38a93085",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:46.497Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

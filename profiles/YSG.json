@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YSG",
+  "name": "Yatsen Holding Ltd",
+  "cik": "0001819580",
+  "summary": "Yatsen Holding Ltd is a China-based beauty company that sells beauty and skincare products through e-commerce platforms, offline experience stores, and distributors. The company operates multiple brands, uses ODM/OEM manufacturing partners, and markets products via brand ambassadors and KOLs. In 2024, 16.9% of net revenues came from distributor sales. It targets consumers seeking affordable, high-quality beauty products.",
+  "products": [
+    {
+      "name": "Beauty and skincare products",
+      "type": "hardware",
+      "description": "Affordable high-quality beauty and skincare products sold via e-commerce, offline stores, and distributors across China."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "ODM/OEM manufacturers",
+      "partnership_type": "OEM",
+      "description": "Third-party ODM/OEM partners manufacture Yatsen's beauty products; company does not generally have return rights for unsold products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party logistics and service providers",
+      "partnership_type": "strategic",
+      "description": "Third-party providers support customer service centers and order fulfillment operations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YSG/profile",
+  "origin": {
+    "leaf": "d43964fc9852e97ce3b8608febad1c690662cb11952665046d16e4fdf8fa5caa",
+    "parent": "0b91e7860d466dc645ca00d5f420f1178cec36a75f924db534e368cf4ecb0c2a",
+    "timestamp": "2026-07-31T06:15:38.269Z",
+    "source": "profile:0001819580",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d43964fc9852e97ce3b8608febad1c690662cb11952665046d16e4fdf8fa5caa",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.269Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

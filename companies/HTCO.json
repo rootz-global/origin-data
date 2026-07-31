@@ -8,12 +8,16 @@
   "sic_description": "Deep Sea Foreign Transportation of  Freight",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2022",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
-  "tags": [],
+  "summary": "High-Trend International Group (formerly Caravelle International Group) is an international shipping company headquartered in Singapore. It provides shipping services to customers primarily in Asia, including Singapore, Dubai, Korea, Japan, and India. The company also began offering onboard carbon capture (OCC) consulting services in 2025, providing advisory support for full-vessel carbon capture or energy-saving retrofitting projects, though it has decided not to aggressively pursue this opportunity.",
+  "tags": [
+    "international-shipping",
+    "carbon-capture-consulting-for-shipping-industry",
+    "asia-pacific-maritime-trade"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HTCO",
   "origin": {
-    "leaf": "1075debcdbb6e9c2d1a989e228b7401433c01f1046ffc0fac0520fa80ae42a3f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.432Z",
-    "source": null,
+    "leaf": "f8ab0dbbe473cb0b4e1f7e866885fc09303fac2044e77643b7dbce4d0b481e7a",
+    "parent": "1552fdd8fd588d25ce2fbdfc8e3483295f65ed0f47118c7c772e1b073a446a48",
+    "timestamp": "2026-07-31T06:15:16.882Z",
+    "source": "0001213900-26-007246",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1075debcdbb6e9c2d1a989e228b7401433c01f1046ffc0fac0520fa80ae42a3f",
+    "verify": "https://origin.rootz.global/api/verify/f8ab0dbbe473cb0b4e1f7e866885fc09303fac2044e77643b7dbce4d0b481e7a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.432Z",
+    "exported_at": "2026-07-31T06:15:16.882Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

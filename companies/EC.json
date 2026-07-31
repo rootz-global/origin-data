@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ecopetrol S.A. is a Colombian integrated oil and gas company engaged in exploration, production, transportation, and refining of crude oil and natural gas. The company operates across upstream, midstream, and downstream segments, producing hydrocarbons and refined petroleum products. It is one of the largest companies in Latin America and is majority-owned by the Colombian government.",
+  "tags": [
+    "oil-and-gas-exploration-and-production",
+    "petroleum-refining-and-downstream",
+    "midstream-pipeline-transportation",
+    "latin-american-energy-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EC",
   "origin": {
-    "leaf": "0fccc9a1ddebfd651227263bd7bf3aae1b3f5b72650554aa551cd01728424559",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.374Z",
-    "source": null,
+    "leaf": "0236f8ddc16c99b3d4681627bb0ecf4f3d0527228b132b57db23c1b96270a8d5",
+    "parent": "fca0e52de00ad35bd0ce6a570f4088e3662506b2d29f8d1cf8d5c382d1ac6d3e",
+    "timestamp": "2026-07-31T06:15:03.798Z",
+    "source": "0001410578-25-000839",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0fccc9a1ddebfd651227263bd7bf3aae1b3f5b72650554aa551cd01728424559",
+    "verify": "https://origin.rootz.global/api/verify/0236f8ddc16c99b3d4681627bb0ecf4f3d0527228b132b57db23c1b96270a8d5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.374Z",
+    "exported_at": "2026-07-31T06:15:03.798Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

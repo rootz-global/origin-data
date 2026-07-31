@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "LeddarTech Holdings Inc. is a Pure-Play automotive software company developing ADAS (Advanced Driver Assistance Systems) software solutions. The company transitioned from selling LiDAR hardware and sensor components to a software licensing model targeting Tier 1 and Tier 2 automotive suppliers and OEMs. Revenue streams include Non-Recurring Engineering (NRE) services, software licensing fees, royalties per unit vehicle sale, and maintenance fees.",
+  "tags": [
+    "automotive-adas",
+    "autonomous-driving",
+    "tier-1-and-tier-2-automotive-suppliers",
+    "oem-automotive-manufacturers"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LDTCF",
   "origin": {
-    "leaf": "cd39ca6893c60c699f53fe39379afa3038ad1f171c7ec2bedde0b072165c1217",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.758Z",
-    "source": null,
+    "leaf": "14e1daf28c3e5659c8edad81b3963d38e809d36d1de9da1793f749b31c69eb3f",
+    "parent": "c54c73f44c70725fc7ca879912338c7ee03cbd166cc805eee775f3b27deb27f0",
+    "timestamp": "2026-07-31T06:15:22.845Z",
+    "source": "0001213900-24-112300",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cd39ca6893c60c699f53fe39379afa3038ad1f171c7ec2bedde0b072165c1217",
+    "verify": "https://origin.rootz.global/api/verify/14e1daf28c3e5659c8edad81b3963d38e809d36d1de9da1793f749b31c69eb3f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.758Z",
+    "exported_at": "2026-07-31T06:15:22.845Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,89 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PRE",
+  "name": "Prenetics Global Ltd",
+  "cik": "0001876431",
+  "summary": "Prenetics Global Ltd is a consumer health company operating three core segments: IM8 Health (premium science-backed supplements launched November 2024, co-founded with David Beckham), Europa Sports Partners (one of the largest U.S. sports nutrition distributors, acquired August 2024), and CircleDNA (consumer genetic testing using next-generation sequencing). It also holds a 35% stake in Insighta, an early cancer detection company, and operates ACT Genomics, an Asia-based precision oncology subsidiary currently under strategic review for potential divestiture.",
+  "products": [
+    {
+      "name": "IM8 Daily Ultimate Essentials",
+      "type": "hardware",
+      "description": "Premium nutritional supplement providing vitamins, minerals, and essential nutrients to support immune function and energy levels."
+    },
+    {
+      "name": "IM8 Daily Ultimate Longevity",
+      "type": "hardware",
+      "description": "Supplement targeting healthy aging, cellular health, antioxidant activity, and metabolic balance."
+    },
+    {
+      "name": "CircleDNA",
+      "type": "service",
+      "description": "Consumer genetic testing using next-generation sequencing to provide health, wellness, and genetic predisposition insights."
+    },
+    {
+      "name": "ACT Genomics Comprehensive Genomic Profiling",
+      "type": "service",
+      "description": "FDA-cleared comprehensive genomic profiling test for solid tumors enabling personalized oncology therapy."
+    },
+    {
+      "name": "Europa Sports Distribution",
+      "type": "service",
+      "description": "Wholesale distribution of nutritional supplements, sports beverages, and fitness accessories to U.S. fitness centers, retail, and e-commerce platforms."
+    },
+    {
+      "name": "Insighta Multi-Cancer Early Detection",
+      "type": "platform",
+      "description": "Non-invasive liquid biopsy platform using fragmentomics to detect multiple cancers at early stages, currently in clinical trials."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "David Beckham",
+      "partnership_type": "strategic",
+      "description": "Co-founding partner of IM8 Health premium supplements brand.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tencent",
+      "partnership_type": "strategic",
+      "description": "Tencent acquired 15% of Insighta for $30 million and provides AI capabilities to accelerate cancer detection clinical trials.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Artisan Acquisition Corp.",
+      "partnership_type": "strategic",
+      "description": "SPAC merger completed May 2022, enabling Prenetics to list on Nasdaq under ticker PRE.",
+      "start_date": null
+    },
+    {
+      "partner_name": "English Premier League",
+      "partnership_type": "strategic",
+      "description": "Provided COVID-19 PCR testing services to restart football during the pandemic.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hong Kong Government",
+      "partnership_type": "strategic",
+      "description": "Selected as key provider of COVID-19 testing support to the Hong Kong government.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PRE/profile",
+  "origin": {
+    "leaf": "158c56df44661a9a66efa3512c0c8570674ebed9be89ed7b18414602e03be56b",
+    "parent": "5cb595e669ea3c7d8e71398cae6f99df55dca24473283cd3ed5aaf6e98791c53",
+    "timestamp": "2026-07-31T06:15:37.959Z",
+    "source": "profile:0001876431",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/158c56df44661a9a66efa3512c0c8570674ebed9be89ed7b18414602e03be56b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.959Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

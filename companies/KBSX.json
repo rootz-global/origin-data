@@ -12,7 +12,7 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
+  "summary": "The provided 10-K excerpt for FST Corp. (ticker: KBSX) contains only U.S. federal income tax discussion, exchange controls, and PFIC-related disclosures related to a Business Combination involving a company called Tristar. No specific business operations, products, or services are described in the provided text. Insufficient information is available to summarize what the company does.",
   "tags": [],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -25,17 +25,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KBSX",
   "origin": {
-    "leaf": "94d9d2857d2101174cb7d67d545755f343be2b0b07cba7b53b8643b55578fb1d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.452Z",
-    "source": null,
+    "leaf": "fd4b33f003789442d3c05b15126cbcde5cac309adcc41065d04bcdb7ef90b5fe",
+    "parent": "50fe4128c8613ce78774c488396143ad38eb6dfc1323f96d94d8f440c26d2593",
+    "timestamp": "2026-07-31T06:15:17.035Z",
+    "source": "0001213900-25-044386",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/94d9d2857d2101174cb7d67d545755f343be2b0b07cba7b53b8643b55578fb1d",
+    "verify": "https://origin.rootz.global/api/verify/fd4b33f003789442d3c05b15126cbcde5cac309adcc41065d04bcdb7ef90b5fe",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.452Z",
+    "exported_at": "2026-07-31T06:15:17.035Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

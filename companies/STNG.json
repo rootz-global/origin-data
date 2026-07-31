@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Scorpio Tankers Inc. is a Marshall Islands-incorporated company that owns and operates a fleet of product tankers engaged in the transportation of oil and petroleum products worldwide. The company operates primarily through spot market-oriented tanker pools including the Scorpio LR2 Pool, Mercury Pool, Scorpio LR1 Pool, Scorpio MR Pool, and Scorpio Handymax Tanker Pool, focusing solely on the oil and oil products transportation sector.",
+  "tags": [
+    "oil-and-petroleum-products-transportation",
+    "spot-market-tanker-charters",
+    "international-seaborne-shipping",
+    "ballast-water-management-regulations",
+    "low-sulfur-fuel-consumption-regulations",
+    "co2-emissions-reduction-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/STNG",
   "origin": {
-    "leaf": "ecd8603af6378c5954d764c1bcf63ba4bed1ab56fb671b24ccf005790c97bd73",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.704Z",
-    "source": null,
+    "leaf": "ef99375bb3c9b36b1c083e04c9963e1bc3cd67e5828d918ac0ecd7700d38be56",
+    "parent": "76348608f2bbd3324c27bd7692367c99dedcb6f1b59f0b0e3b42dd336aa141c9",
+    "timestamp": "2026-07-31T06:15:06.120Z",
+    "source": "0001483934-26-000021",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ecd8603af6378c5954d764c1bcf63ba4bed1ab56fb671b24ccf005790c97bd73",
+    "verify": "https://origin.rootz.global/api/verify/ef99375bb3c9b36b1c083e04c9963e1bc3cd67e5828d918ac0ecd7700d38be56",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.704Z",
+    "exported_at": "2026-07-31T06:15:06.120Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

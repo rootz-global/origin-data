@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Embraer S.A. is a Brazilian aerospace manufacturer producing commercial, executive, and military aircraft, as well as providing aviation services and support. The company develops products including commercial jets, business jets, and defense aircraft. Embraer also pursues sustainable aviation initiatives, including SAF adoption and carbon neutrality targets, and operates globally with a significant concentration of operations in Brazil.",
+  "tags": [
+    "commercial-aviation",
+    "executive-aviation",
+    "defense-and-security",
+    "aviation-services-and-support",
+    "sustainable-aviation-fuels-(saf)",
+    "scope-1-and-2-emissions-reduction-standards",
+    "carbon-neutrality-targets-by-2040"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EMBJ",
   "origin": {
-    "leaf": "f15d1b4dc56de92bd04fc2f1cc7851ce1bb10458733f64d76dab2c699b5e5851",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.496Z",
-    "source": null,
+    "leaf": "9083ed7d9384e77c044aab096594c5f749e9a91f15457f5a303c69fe3bb66558",
+    "parent": "42d805ac068c5135d0fd4c2faac221c96f7f732bf0c6aa4522844ac09b681410",
+    "timestamp": "2026-07-31T06:15:04.913Z",
+    "source": "0001628280-26-021824",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f15d1b4dc56de92bd04fc2f1cc7851ce1bb10458733f64d76dab2c699b5e5851",
+    "verify": "https://origin.rootz.global/api/verify/9083ed7d9384e77c044aab096594c5f749e9a91f15457f5a303c69fe3bb66558",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.496Z",
+    "exported_at": "2026-07-31T06:15:04.913Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

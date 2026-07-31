@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MOLN",
+  "name": "MOLECULAR PARTNERS AG",
+  "cik": "0001745114",
+  "summary": "Molecular Partners AG is a Swiss clinical-stage biopharmaceutical company developing DARPin (Designed Ankyrin Repeat Protein) therapeutics. Its pipeline includes MP0317 (oncology), MP0533 (CD3 T-cell engaging candidate for acute myeloid leukemia), MP0712 (DLL3-targeting Radio DARPin Therapy for small cell lung cancer), and MP0726 (MSLN-targeting RDT for ovarian cancer). The company has no approved products and generates revenue through collaborations, milestones, and sponsored research payments.",
+  "products": [
+    {
+      "name": "MP0317",
+      "type": "platform",
+      "description": "Oncology DARPin product candidate being developed in combination with other therapies"
+    },
+    {
+      "name": "MP0533",
+      "type": "platform",
+      "description": "CD3 T-cell engaging DARPin candidate in Phase 1 clinical trial for acute myeloid leukemia"
+    },
+    {
+      "name": "MP0712",
+      "type": "platform",
+      "description": "DLL3-targeting Radio DARPin Therapy in Phase 1 for small cell lung cancer, developed with Orano Med"
+    },
+    {
+      "name": "MP0726",
+      "type": "platform",
+      "description": "MSLN-targeting Radio DARPin Therapy for ovarian cancer in collaboration with Orano Med"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Orano Med (subsidiaries of Orano SA)",
+      "partnership_type": "development",
+      "description": "Collaboration on Radio DARPin Therapy programs MP0712 (DLL3, small cell lung cancer) and MP0726 (MSLN, ovarian cancer)",
+      "start_date": null
+    },
+    {
+      "partner_name": "Leerink Partners LLC",
+      "partnership_type": "strategic",
+      "description": "At-the-market sales agreement for up to $100 million in ordinary share sales, entered July 2022 and renewed June 2025",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MOLN/profile",
+  "origin": {
+    "leaf": "aeb74040cdaba39e7c2cecdc520de0a91e1a0ab9a499fe44cb9235072d3a06f6",
+    "parent": "e3e1c5adecf1f3e1aa80c3039196676565da523fbdda15f48e74a6cdbfdb0b40",
+    "timestamp": "2026-07-31T06:15:40.081Z",
+    "source": "profile:0001745114",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/aeb74040cdaba39e7c2cecdc520de0a91e1a0ab9a499fe44cb9235072d3a06f6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.081Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

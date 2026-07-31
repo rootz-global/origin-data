@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZKH",
+  "name": "ZKH Group Ltd",
+  "cik": "0001862044",
+  "summary": "ZKH Group Ltd is a China-based industrial maintenance, repair, and operations (MRO) products and services company. It operates an online platform connecting buyers and suppliers of MRO products, serving industrial customers across mainland China. The company facilitates procurement of a broad range of industrial supplies and has completed its IPO on the NYSE, listing American Depositary Shares (ADSs).",
+  "products": [
+    {
+      "name": "MRO Online Platform",
+      "type": "platform",
+      "description": "Online platform connecting industrial buyers and suppliers for procurement of maintenance, repair, and operations products in mainland China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZKH/profile",
+  "origin": {
+    "leaf": "a2ea2a07106bc17d800b558cfce708823ea044b9868bd31b65af138357754960",
+    "parent": "e38e6231cadea44eea1441e46adfd64c4f183969e510562b5974df5d466bcfcb",
+    "timestamp": "2026-07-31T06:15:36.244Z",
+    "source": "profile:0001862044",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a2ea2a07106bc17d800b558cfce708823ea044b9868bd31b65af138357754960",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.244Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

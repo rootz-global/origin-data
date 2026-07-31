@@ -1,0 +1,94 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "OMAB",
+  "name": "Central North Airport Group",
+  "cik": "0001378239",
+  "summary": "Central North Airport Group (OMAB) operates 13 airports in Mexico under government concessions. The company earns aeronautical revenues from airline leases, landing fees, and complementary service provider fees, and non-aeronautical revenues from parking, retail, food and beverage, advertising, car rentals, VIP lounges, cargo logistics (OMA Carga), hotel services, and industrial park real estate. Non-aeronautical revenues accounted for approximately 20.4% of total revenues in 2024.",
+  "products": [
+    {
+      "name": "Aeronautical Services",
+      "type": "service",
+      "description": "Landing fees, airline space leasing, and complementary service provider access fees at 13 Mexican airports."
+    },
+    {
+      "name": "OMA Carga",
+      "type": "service",
+      "description": "Bonded warehouse cargo logistics including storage, handling, loading, unloading, and x-ray screening at Monterrey and Chihuahua airports."
+    },
+    {
+      "name": "OMA Premium Lounges",
+      "type": "service",
+      "description": "Directly operated VIP airport lounges at multiple airports including Monterrey, Mazatlán, Culiacán, Chihuahua, and others."
+    },
+    {
+      "name": "Parking Facilities",
+      "type": "service",
+      "description": "Car parking operations at all 13 airports, not subject to maximum tariff regulation."
+    },
+    {
+      "name": "Terminal 2 NH Collection Hotel",
+      "type": "service",
+      "description": "287-room hotel with ~5,000 sq meters of commercial space inside Terminal 2 of Mexico City International Airport."
+    },
+    {
+      "name": "Advertising Services",
+      "type": "service",
+      "description": "Out-of-home airport advertising managed through lease agreement with 5M2 Airports, effective through March 2029."
+    },
+    {
+      "name": "Industrial Park and Real Estate",
+      "type": "service",
+      "description": "Development and leasing of non-aeronautical airport land for industrial, logistical, or commercial uses."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "ASA (Aeropuertos y Servicios Auxiliares)",
+      "partnership_type": "strategic",
+      "description": "Agreement granting ASA access to airport facilities to buy, sell, and supply fuel, entered November 1, 1998.",
+      "start_date": null
+    },
+    {
+      "partner_name": "5M2 Airports (Grupo Expansión)",
+      "partnership_type": "strategic",
+      "description": "Lease and advertising agreement effective April 1, 2022 through March 31, 2029 for out-of-home media at airports.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NH Hoteles SA",
+      "partnership_type": "strategic",
+      "description": "Mexican NH subsidiary holds 10% of Consorcio Grupo Hotelero Terminal 2 and co-operates the Terminal 2 NH Collection Hotel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "American Express",
+      "partnership_type": "strategic",
+      "description": "OMA leases space for the American Express Centurion VIP Lounge at the Monterrey airport.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CitiBanamex",
+      "partnership_type": "strategic",
+      "description": "OMA leases space for the CitiBanamex Beyond Lounge at the Monterrey airport.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/OMAB/profile",
+  "origin": {
+    "leaf": "dd67676dfd082e2f030854110b95c489ae004771fa815738075a62b418b153f6",
+    "parent": "6a3c0cc15e014e056e2087c6f38565a0a3c4a91ac6f64c07bd404d0f47a43d68",
+    "timestamp": "2026-07-31T06:15:30.427Z",
+    "source": "profile:0001378239",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/dd67676dfd082e2f030854110b95c489ae004771fa815738075a62b418b153f6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.427Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

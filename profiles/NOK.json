@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NOK",
+  "name": "NOKIA CORP",
+  "cik": "0000924613",
+  "summary": "Nokia Corp is a multinational telecommunications and technology company. Based on its 10-K filing structure, Nokia operates through multiple business segments providing network infrastructure, technology licensing, and related services. The company serves customers and partners globally, with operations spanning multiple subsidiaries. Nokia's business includes hardware, software, and services for telecommunications networks, along with intellectual property licensing activities.",
+  "products": [
+    {
+      "name": "Network Infrastructure",
+      "type": "hardware",
+      "description": "Telecommunications network equipment and infrastructure solutions offered through Nokia's business segments."
+    },
+    {
+      "name": "Technology Licensing",
+      "type": "service",
+      "description": "Intellectual property and technology licensing services as part of Nokia's business operations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NOK/profile",
+  "origin": {
+    "leaf": "a2acaa154a702d3d0f510d90dacc0ac5e9bf350728c248a65fa690e3afa7f27b",
+    "parent": "0f4bf5a2e2df35cdab53490229d37e30ea7c5f1e8163c3bb4b5b2d748e3b0f86",
+    "timestamp": "2026-07-31T06:15:28.356Z",
+    "source": "profile:0000924613",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a2acaa154a702d3d0f510d90dacc0ac5e9bf350728c248a65fa690e3afa7f27b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.356Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

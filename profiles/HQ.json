@@ -1,0 +1,33 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HQ",
+  "name": "Horizon Quantum Holdings Ltd.",
+  "cik": "0002088256",
+  "summary": "Horizon Quantum Holdings Ltd. is a Singapore-based quantum computing company formed through a business combination with DMY (a SPAC) completed March 19, 2026. The company, originally incorporated as Horizon Quantum Computing Pte. Ltd., operates in the quantum computing sector. It raised approximately $111.86 million through PIPE private placements and has a commercial relationship with IonQ, Inc. for quantum computing hardware procurement.",
+  "partnerships": [
+    {
+      "partner_name": "IonQ, Inc.",
+      "partnership_type": "strategic",
+      "description": "IonQ participated as a PIPE investor and entered into a commercial agreement relating to the purchase of quantum computing hardware by Horizon Quantum.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HQ/profile",
+  "origin": {
+    "leaf": "a677ae5f7eb23b242b8999a10c432689d7043e0be9976b0f52296698f61c1583",
+    "parent": "075c0b86188230d0339963a10bc963682e07331ae0e20d306c7dccc2b2134e52",
+    "timestamp": "2026-07-31T06:15:36.370Z",
+    "source": "profile:0002088256",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a677ae5f7eb23b242b8999a10c432689d7043e0be9976b0f52296698f61c1583",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.370Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

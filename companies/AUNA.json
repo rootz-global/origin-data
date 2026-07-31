@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "AUNA S.A. is a Latin American healthcare company operating hospitals, clinics, and prepaid healthcare plans across Mexico, Peru, and Colombia. Its principal brands include Auna, Oncosalud, Clínica Delgado, Clínica Las Américas, IMAT Oncomédica, OCA Hospital Auna, Doctors Hospital Auna, and Doctors Hospital East Auna. The company provides oncology services, general healthcare services, and prepaid health plans, serving patients through both direct pay and third-party insurance and institutional providers including government payers.",
+  "tags": [
+    "healthcare-services-in-mexico",
+    "healthcare-services-in-peru",
+    "healthcare-services-in-colombia",
+    "oncology-healthcare-plans",
+    "general-prepaid-healthcare-plans"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AUNA",
   "origin": {
-    "leaf": "2bd9dacdbd169442eed2eb01ae99bd58d5d1bad7ce55eec85eb1ea802abdba77",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.481Z",
-    "source": null,
+    "leaf": "a70523fbe401981883a92057168dde337bb0bc1e01a4380efbd068a14349f22c",
+    "parent": "0ed5536d81be8ed33b07bac2595c87d9918f71d1433b22f19545f5c646c729e8",
+    "timestamp": "2026-07-31T06:15:11.238Z",
+    "source": "0001193125-25-078014",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2bd9dacdbd169442eed2eb01ae99bd58d5d1bad7ce55eec85eb1ea802abdba77",
+    "verify": "https://origin.rootz.global/api/verify/a70523fbe401981883a92057168dde337bb0bc1e01a4380efbd068a14349f22c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.481Z",
+    "exported_at": "2026-07-31T06:15:11.238Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

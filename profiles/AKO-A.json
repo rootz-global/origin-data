@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AKO-A",
+  "name": "ANDINA BOTTLING CO INC",
+  "cik": "0000925261",
+  "summary": "Andina Bottling Co Inc is a Coca-Cola bottler that produces, markets, and distributes Coca-Cola trademark beverages in Chile, Brazil, Argentina, and Paraguay under bottler agreements with The Coca-Cola Company. The largest part of its net sales are derived from soft drinks and other beverages bearing Coca-Cola trademarks. The Coca-Cola Company owns 14.65% of Andina's Series A shares.",
+  "products": [
+    {
+      "name": "Coca-Cola trademark beverages",
+      "type": "service",
+      "description": "Soft drinks and other beverages produced and distributed under Coca-Cola trademarks in Chile, Brazil, Argentina, and Paraguay."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Coca-Cola Company",
+      "partnership_type": "licensing",
+      "description": "Bottler agreements granting rights to produce, market, and distribute Coca-Cola trademark beverages in Chile (expires Jan 2027), Brazil (Oct 2027), Argentina (Sep 2027), and Paraguay (Mar 2028).",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AKO-A/profile",
+  "origin": {
+    "leaf": "48c4f104385d0e1989b33e8b86f7eadf0ba362d7584f5037e32a2c8fe196a427",
+    "parent": "4ec5f061531b45b1f08b0a16dbcfa89e4aa204b3e430804393b55c417bc46860",
+    "timestamp": "2026-07-31T06:15:31.323Z",
+    "source": "profile:0000925261",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/48c4f104385d0e1989b33e8b86f7eadf0ba362d7584f5037e32a2c8fe196a427",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.323Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

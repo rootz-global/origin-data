@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SNNRF",
+  "name": "Sunrise Communications AG",
+  "cik": "0002021938",
+  "summary": "Sunrise Communications AG is a Swiss telecommunications provider offering fixed-line, mobile, broadband, and TV services to residential and business customers in Switzerland. Its product portfolio includes 5G mobile services, FTTH broadband connectivity, TV content distribution (including exclusive Swiss National League ice hockey broadcasting rights until 2035), and MVNO services under licensed brands such as Lebara.",
+  "products": [
+    {
+      "name": "5G Mobile Services",
+      "type": "service",
+      "description": "5G standalone active mobile infrastructure providing mobile connectivity to subscribers across Switzerland."
+    },
+    {
+      "name": "FTTH Broadband",
+      "type": "service",
+      "description": "Fiber-to-the-home broadband connectivity offering high download speeds to residential and business customers."
+    },
+    {
+      "name": "TV Content Distribution",
+      "type": "service",
+      "description": "TV services including exclusive Swiss National League ice hockey broadcasting rights secured until 2035."
+    },
+    {
+      "name": "Lebara MVNO",
+      "type": "service",
+      "description": "Mobile virtual network operator service marketed under the licensed Lebara brand."
+    },
+    {
+      "name": "Fixed-Line Services",
+      "type": "service",
+      "description": "Traditional and modern fixed-line telephony and connectivity services for residential and business customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Swisscom",
+      "partnership_type": "strategic",
+      "description": "Access to Swisscom copper network under legally regulated prices as part of supplemental network agreements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SNNRF/profile",
+  "origin": {
+    "leaf": "95b5080fcceae43beb955c0406a28f6bf4af465c6b5e4fc495b97392ef224a91",
+    "parent": "9963dd22a62633cd11404e35d6c7c66d287b67fe312c9de6355b96319ef4dba0",
+    "timestamp": "2026-07-31T06:15:53.898Z",
+    "source": "profile:0002021938",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/95b5080fcceae43beb955c0406a28f6bf4af465c6b5e4fc495b97392ef224a91",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.898Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

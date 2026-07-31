@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EM",
+  "name": "Smart Share Global Ltd",
+  "cik": "0001834253",
+  "summary": "Smart Share Global Ltd (ticker: EM) operates a mobile device charging service network in China and internationally. The company provides power banks and charging cabinets deployed at points of interest (POIs) such as restaurants, entertainment venues, shopping malls, transportation hubs, and hotels. It works with location partners and network partners to deploy its hardware, and users access the service via mini programs. The company also collaborates with brand partners for product design.",
+  "products": [
+    {
+      "name": "Power Banks",
+      "type": "hardware",
+      "description": "Portable mobile device charging units deployed at POIs for consumer rental use."
+    },
+    {
+      "name": "Charging Cabinets",
+      "type": "hardware",
+      "description": "Cabinet units housing power banks at partner locations for dispensing and return of power banks."
+    },
+    {
+      "name": "Mobile Device Charging Mini Programs",
+      "type": "platform",
+      "description": "Proprietary mini programs used by consumers to access and pay for mobile device charging services."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Location partners",
+      "partnership_type": "strategic",
+      "description": "Venues such as restaurants, malls, and hotels that host power bank cabinets at their premises.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Network partners",
+      "partnership_type": "strategic",
+      "description": "Partners responsible for deploying, monitoring, and maintaining power bank cabinets in the field.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Brand partners",
+      "partnership_type": "strategic",
+      "description": "Collaborators for producing trendy product designs for power banks and cabinets.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Suppliers and assembly partners",
+      "partnership_type": "OEM",
+      "description": "Suppliers provide components and raw materials; assembly partners manufacture power banks and cabinets.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EM/profile",
+  "origin": {
+    "leaf": "9e8ab4fcc6d281c6b15973b1499984067aa7c3e9f4e1a43142ecea4033aab813",
+    "parent": "ea9a55482e9fab188dfc53a0369d37337e599d8fcf52ff2e90299ae738347b64",
+    "timestamp": "2026-07-31T06:15:38.299Z",
+    "source": "profile:0001834253",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9e8ab4fcc6d281c6b15973b1499984067aa7c3e9f4e1a43142ecea4033aab813",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.299Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

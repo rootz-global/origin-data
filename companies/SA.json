@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Seabridge Gold Inc. is a Canadian exploration-stage company focused on the acquisition and exploration of gold mineral properties. The company holds non-producing mineral properties in Canada (British Columbia, Northwest Territories) and the United States (Nevada, Oregon). In 2008, Seabridge recorded a gain of approximately $19.9 million from the sale of its Noche Buena Project. The company has no known commercial ore reserves and generates no revenue from mining operations.",
+  "tags": [
+    "gold-mineral-exploration",
+    "resource/mining-industry",
+    "canadian-mineral-properties",
+    "us-mineral-properties"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SA",
   "origin": {
-    "leaf": "cf1e68b9a2f53c82dd4c9cdd35017605dd2d6f5a0e6cbe092dc97d0484f9f450",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.769Z",
-    "source": null,
+    "leaf": "f23ea48b4935ed45a335c1af17cbebc93b6755944dc6784984052b865ac21840",
+    "parent": "31819ae334c90e3acdc38e228c314bf91c27a0d05608bf074a52bdeb06a16b55",
+    "timestamp": "2026-07-31T06:15:06.417Z",
+    "source": "0001178913-09-000820",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cf1e68b9a2f53c82dd4c9cdd35017605dd2d6f5a0e6cbe092dc97d0484f9f450",
+    "verify": "https://origin.rootz.global/api/verify/f23ea48b4935ed45a335c1af17cbebc93b6755944dc6784984052b865ac21840",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.769Z",
+    "exported_at": "2026-07-31T06:15:06.417Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IRS",
+  "name": "IRSA INVESTMENTS & REPRESENTATIONS INC",
+  "cik": "0000933267",
+  "summary": "IRSA Inversiones y Representaciones Sociedad Anónima, founded in 1943, is one of Argentina's leading real estate companies. It acquires, develops, and manages shopping malls (16 malls, 371,242 sqm GLA), office buildings (58,074 sqm GLA), and hotels in Argentina. It also develops residential and mixed-use properties, holds a 29.1% stake in Banco Hipotecario, and has interests in e-commerce and software development.",
+  "products": [
+    {
+      "name": "Shopping Malls",
+      "type": "service",
+      "description": "Acquisition, development, and management of 16 shopping malls in Argentina totaling 371,242 sqm GLA."
+    },
+    {
+      "name": "Office Buildings",
+      "type": "service",
+      "description": "Ownership and management of five office buildings totaling 58,074 sqm GLA across Argentina."
+    },
+    {
+      "name": "Hotels",
+      "type": "service",
+      "description": "Ownership and operation of hotels including Llao Llao in Bariloche and Libertador in Buenos Aires."
+    },
+    {
+      "name": "Residential and Mixed-Use Developments",
+      "type": "service",
+      "description": "Development and sale of apartment towers, private residential communities, and mixed-use projects including Ramblas del Plata."
+    },
+    {
+      "name": "We are Appa S.A.",
+      "type": "software",
+      "description": "Design, programming, and development of software, mobile and web applications; IRSA holds 93.63% interest."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Sheraton Hotels",
+      "partnership_type": "strategic",
+      "description": "Sold 20% interest in Libertador Hotel to Sheraton affiliate; later re-acquired the 20% interest in fiscal year 2019.",
+      "start_date": null
+    },
+    {
+      "partner_name": "The Bank of New York Mellon",
+      "partnership_type": "strategic",
+      "description": "Acts as depositary agent for IRSA's GDSs listed on the NYSE.",
+      "start_date": null
+    },
+    {
+      "partner_name": "La Ribera Shopping (joint venture)",
+      "partnership_type": "strategic",
+      "description": "IRSA owns La Ribera Shopping through a joint venture arrangement.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IRS/profile",
+  "origin": {
+    "leaf": "5b6f3b4e540579d8402f797a8e55b7f8e65bb65b681457902dd3d75930706191",
+    "parent": "454da81578186ef04203d65787d8906f75f94fb6b770897bd3c7eab80807067b",
+    "timestamp": "2026-07-31T06:15:34.328Z",
+    "source": "profile:0000933267",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5b6f3b4e540579d8402f797a8e55b7f8e65bb65b681457902dd3d75930706191",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.328Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

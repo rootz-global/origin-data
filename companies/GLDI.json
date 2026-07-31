@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Credit Suisse AG is a financial institution that provides banking and financial services. The company processes payments related to Iranian diplomatic missions in Switzerland, including fees for ministerial government functions such as issuing passports and visas, as permitted under Swiss law. Additional business details are referenced in the attached Annual Report 2023, covering segments, risk management, regulatory matters, and organizational structure.",
+  "tags": [
+    "banking-and-financial-services",
+    "regulatory-and-compliance-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GLDI",
   "origin": {
-    "leaf": "d3215f54ff5e4917d1103acf422a291f891323f0729c6746d0e95b4292e67e78",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.617Z",
-    "source": null,
+    "leaf": "37eaffb6489a4dbc50ce23fc821abeec717ab08a769be6e1ffe350c112a8867b",
+    "parent": "d90e5189fdf4be789c1d3a58a36642768a8893b862289bbdd26cd3f7f938c558",
+    "timestamp": "2026-07-31T06:15:27.483Z",
+    "source": "0001370368-24-000013",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d3215f54ff5e4917d1103acf422a291f891323f0729c6746d0e95b4292e67e78",
+    "verify": "https://origin.rootz.global/api/verify/37eaffb6489a4dbc50ce23fc821abeec717ab08a769be6e1ffe350c112a8867b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.617Z",
+    "exported_at": "2026-07-31T06:15:27.483Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Vista Energy, S.A.B. de C.V. is an oil and gas company operating primarily in Argentina and Mexico. It is engaged in the upstream sector, producing crude oil and natural gas, as well as midstream activities. The company exports hydrocarbons and operates under regulatory frameworks in both Argentina and Mexico, facing risks related to exchange controls, export duties, and inflation in its key markets.",
+  "tags": [
+    "argentina-upstream-oil-and-gas",
+    "mexico-upstream-oil-and-gas",
+    "argentine-natural-gas-domestic-market",
+    "international-hydrocarbon-export-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VIST",
   "origin": {
-    "leaf": "471eb6ecd03cd41f078cfd5ba9b02372b12f22149c68d44c5fd618d837e96935",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.538Z",
-    "source": null,
+    "leaf": "e16ff27808f362db6e9899a62559ef731c9a0ecfd1d9f795adac5badbe253b18",
+    "parent": "755d62cf72e5b52c5da708fe57de3fbf591bdbd77a7ad82a59b60aca84190d7c",
+    "timestamp": "2026-07-31T06:15:05.297Z",
+    "source": "0001193125-25-076856",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/471eb6ecd03cd41f078cfd5ba9b02372b12f22149c68d44c5fd618d837e96935",
+    "verify": "https://origin.rootz.global/api/verify/e16ff27808f362db6e9899a62559ef731c9a0ecfd1d9f795adac5badbe253b18",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.538Z",
+    "exported_at": "2026-07-31T06:15:05.297Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

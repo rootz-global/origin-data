@@ -8,12 +8,16 @@
   "sic_description": "Pharmaceutical Preparations",
   "state_of_incorporation": "I0",
   "headquarters": null,
-  "founded": null,
+  "founded": "2013",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Abivax S.A. is a clinical-stage biopharmaceutical company incorporated in France in 2013. The company focuses on developing drug candidates for inflammatory diseases, with its lead candidate obefazimod currently in clinical trials. Abivax has no approved products or product revenues to date, and has reported net losses of €336.1 million, €176.2 million, and €147.7 million for the years ended December 31, 2025, 2024, and 2023, respectively.",
+  "tags": [
+    "inflammatory-diseases",
+    "biopharmaceuticals",
+    "clinical-stage-drug-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ABVX",
   "origin": {
-    "leaf": "b258fa83ff46f80bcdee0ea64516b65e5e05b392e67523476bab9f85efa6aa4d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.523Z",
-    "source": null,
+    "leaf": "1bc26cef306e217900ba426324db5556ada898acd2adcf4fe384fd823285904a",
+    "parent": "984267f2326b539012b89868ddd1fab6129231a60eb9bd61f11fcf5bc531544d",
+    "timestamp": "2026-07-31T06:15:05.159Z",
+    "source": "0001956827-26-000012",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b258fa83ff46f80bcdee0ea64516b65e5e05b392e67523476bab9f85efa6aa4d",
+    "verify": "https://origin.rootz.global/api/verify/1bc26cef306e217900ba426324db5556ada898acd2adcf4fe384fd823285904a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.523Z",
+    "exported_at": "2026-07-31T06:15:05.159Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

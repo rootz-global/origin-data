@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Smith & Nephew PLC is a global medical technology company operating across three segments: Orthopaedics, Sports Medicine & ENT, and Wound Management. The company develops and sells medical devices and products including orthopaedic implants, sports medicine equipment, ENT solutions, and advanced wound management products. It serves healthcare customers worldwide and focuses on innovation and accelerating growth in Sports Medicine and Advanced Wound Management.",
+  "tags": [
+    "orthopaedics",
+    "sports-medicine-&-ent",
+    "wound-management"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SNN",
   "origin": {
-    "leaf": "3a1aa654f5b985b02013e470dff342a2d3b48ff2ce7f2ed8be87c8c5a6af84e3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.460Z",
-    "source": null,
+    "leaf": "a1ca080c3479510eb8e565b9510387790d14539f528626750d7e46e4bdd1bdb9",
+    "parent": "636a489c9bb230f898cc7654a606d30ce16d48f54039c0d40d53afcae883e020",
+    "timestamp": "2026-07-31T06:15:04.537Z",
+    "source": "0001104659-26-028258",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3a1aa654f5b985b02013e470dff342a2d3b48ff2ce7f2ed8be87c8c5a6af84e3",
+    "verify": "https://origin.rootz.global/api/verify/a1ca080c3479510eb8e565b9510387790d14539f528626750d7e46e4bdd1bdb9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.460Z",
+    "exported_at": "2026-07-31T06:15:04.537Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

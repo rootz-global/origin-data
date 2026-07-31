@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NYAX",
+  "name": "Nayax Ltd.",
+  "cik": "0001901279",
+  "summary": "Nayax Ltd. is a technology company providing cashless payment solutions and management tools primarily for unattended retail and self-service markets. The company offers hardware payment terminals, software platforms, and data analytics services. Nayax integrates AI-powered tools using Large Language Models such as OpenAI's ChatGPT and Anthropic's Claude to enable natural language database queries for internal and customer-facing applications.",
+  "products": [
+    {
+      "name": "Cashless Payment Terminals",
+      "type": "hardware",
+      "description": "Payment devices designed for unattended retail and self-service environments."
+    },
+    {
+      "name": "AI-Powered Database Query Platform",
+      "type": "platform",
+      "description": "Platform integrating Large Language Models enabling natural language queries against company database for internal and customer use."
+    },
+    {
+      "name": "Management and Analytics Software",
+      "type": "software",
+      "description": "Proprietary software providing operational management and data analytics for unattended retail operators."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "OpenAI",
+      "partnership_type": "licensing",
+      "description": "API integration with ChatGPT Large Language Model for AI-powered query tools.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Anthropic",
+      "partnership_type": "licensing",
+      "description": "API integration with Claude Large Language Model for AI-powered query tools.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NYAX/profile",
+  "origin": {
+    "leaf": "5101a5553429ab3d75262770370c4f18ac9a9d868d353a11964cc921cc06fa10",
+    "parent": "47a0fc4e51c24c7faf373f72c138a4249a7a748c332ad14c2759455f2286c04c",
+    "timestamp": "2026-07-31T06:15:33.177Z",
+    "source": "profile:0001901279",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5101a5553429ab3d75262770370c4f18ac9a9d868d353a11964cc921cc06fa10",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.177Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

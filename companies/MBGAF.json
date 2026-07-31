@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Daimler AG is a German automotive manufacturer operating five segments: Mercedes-Benz Cars, Daimler Trucks, Mercedes-Benz Vans, Daimler Buses, and Daimler Financial Services. The company produces passenger cars under the Mercedes-Benz brand, commercial trucks, vans, and buses, while also providing financial services. In 2009, the company generated €78.9 billion in revenue across global markets.",
+  "tags": [
+    "passenger-vehicles",
+    "commercial-trucks",
+    "vans",
+    "buses",
+    "automotive-financial-services",
+    "ifrs",
+    "ias-16-property,-plant-and-equipment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MBGAF",
   "origin": {
-    "leaf": "eaff459b398acb4bcdbbdbe03aeb2c03fb41f416cc33ed059d89d26f7b1f6329",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.214Z",
-    "source": null,
+    "leaf": "cb494d4ad49b1131429919d6595e69c3c5cafb52c784dc08da4a3f8a7462aee1",
+    "parent": "68d36330e692db46e381cbc20485e1b40c6c8efa5664cea359c85215eeca75cf",
+    "timestamp": "2026-07-31T06:15:25.506Z",
+    "source": "0001047469-10-001729",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/eaff459b398acb4bcdbbdbe03aeb2c03fb41f416cc33ed059d89d26f7b1f6329",
+    "verify": "https://origin.rootz.global/api/verify/cb494d4ad49b1131429919d6595e69c3c5cafb52c784dc08da4a3f8a7462aee1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.214Z",
+    "exported_at": "2026-07-31T06:15:25.506Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TSAT",
+  "name": "Telesat Corp",
+  "cik": "0001845840",
+  "summary": "Telesat Corporation is a Canadian satellite operator providing broadband connectivity and broadcast services globally. It operates geostationary (GEO) satellites serving government, enterprise, and direct-to-home (DTH) television customers. Telesat is also developing the Telesat Lightspeed constellation, a low Earth orbit (LEO) satellite network designed to deliver high-capacity broadband services. The company competes in a highly regulated, capital-intensive industry facing competition from Starlink, Amazon LEO, and Eutelsat OneWeb.",
+  "products": [
+    {
+      "name": "GEO Satellite Services",
+      "type": "service",
+      "description": "Geostationary satellite capacity for broadcast, broadband, and government communications customers."
+    },
+    {
+      "name": "Telesat Lightspeed",
+      "type": "platform",
+      "description": "Low Earth orbit (LEO) satellite constellation under development for high-capacity broadband connectivity."
+    },
+    {
+      "name": "Direct-to-Home (DTH) Television Services",
+      "type": "service",
+      "description": "Satellite capacity supporting DTH television distribution primarily in North America."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "PSP Investments",
+      "partnership_type": "strategic",
+      "description": "Major shareholder with substantial governance rights over Telesat and involvement in financing arrangements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TSAT/profile",
+  "origin": {
+    "leaf": "fa4ad73b871737dd38bd4f7c10743ff8fa990feb5c84fd1e80fed14e3aa3a66f",
+    "parent": "fe41267f4f9426d9d0000f5528c26a97b4eaece221000fa498adbcce5075c13f",
+    "timestamp": "2026-07-31T06:15:33.334Z",
+    "source": "profile:0001845840",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fa4ad73b871737dd38bd4f7c10743ff8fa990feb5c84fd1e80fed14e3aa3a66f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.334Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

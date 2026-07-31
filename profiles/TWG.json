@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TWG",
+  "name": "Top Wealth Group Holding Ltd",
+  "cik": "0001978057",
+  "summary": "Top Wealth Group Holding Ltd (TWG) is a Hong Kong-based holding company operating through its subsidiary TW HK. The company provides financial services to clients, including mainland China residents, operating exclusively in Hong Kong as a special administrative region of China. The filing does not provide specific details about its core financial products or services beyond general references to its Hong Kong operations.",
+  "live_api": "https://origin.rootz.global/api/company/TWG/profile",
+  "origin": {
+    "leaf": "2b95426f162863208080c944ea90b89cfc6a55a41e2314fc9d523d158f5c2e37",
+    "parent": "0a33aacc113d5bb339964cdbd690fc41d07dbe3e526efb4e00589d9deeb76efd",
+    "timestamp": "2026-07-31T06:15:41.213Z",
+    "source": "profile:0001978057",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2b95426f162863208080c944ea90b89cfc6a55a41e2314fc9d523d158f5c2e37",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.213Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

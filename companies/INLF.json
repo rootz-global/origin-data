@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "INLIF Ltd (ticker: INLF) is a holding company operating through its PRC-based Operating Entity, Ewatt Robot Equipment Co., Ltd., a foreign-invested enterprise conducting business in mainland China. The filing does not provide specific details about the company's products or services in the excerpted section, focusing instead on regulatory and legal risk factors related to PRC operations.",
+  "tags": [
+    "mainland-china",
+    "cybersecurity-review-measures-(effective-february-15,-2022)",
+    "regulations-for-the-security-administration-of-network-data-security-(effective-january-1,-2025)",
+    "trial-administrative-measures-of-the-overseas-securities-offering-and-listing-by-domestic-companies-(effective-march-31,-2023)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/INLF",
   "origin": {
-    "leaf": "d438fb059775ab8ab86e257e6970ecdf5d8e200af93a903edbc4c897fee9adff",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.364Z",
-    "source": null,
+    "leaf": "862d3ac1a95e3dcdc688635f68e5d5968c5f0dc1472eacc2efb5bc75084f5455",
+    "parent": "aac5f70fe09092df4400a7126e1f35e89d6ee3228e6362ce0ea9fdd21d0d6e0b",
+    "timestamp": "2026-07-31T06:15:16.466Z",
+    "source": "0001213900-26-024760",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d438fb059775ab8ab86e257e6970ecdf5d8e200af93a903edbc4c897fee9adff",
+    "verify": "https://origin.rootz.global/api/verify/862d3ac1a95e3dcdc688635f68e5d5968c5f0dc1472eacc2efb5bc75084f5455",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.364Z",
+    "exported_at": "2026-07-31T06:15:16.466Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

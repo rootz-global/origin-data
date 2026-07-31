@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Diana Shipping Inc. is a Marshall Islands-incorporated company engaged in the ownership and operation of dry bulk vessels. The company charters its vessels to customers under time charters, generating revenues from the dry bulk shipping segment. Its fleet includes Capesize, Panamax, and Supramax vessel types transporting commodities such as iron ore, bauxite, soybeans, and corn in international seaborne trade.",
+  "tags": [
+    "dry-bulk-shipping",
+    "international-seaborne-trade",
+    "capesize-vessel-market",
+    "panamax-vessel-market",
+    "supramax-vessel-market",
+    "fueleu-maritime",
+    "eu-emissions-trading-system-(eu-ets)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DSX",
   "origin": {
-    "leaf": "27150b97923f2816cc0ffb3afa10812fb7cd79214c8ae65f6c1304a92179e739",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.682Z",
-    "source": null,
+    "leaf": "e03dd89a726ada3d9b2c75ede69a977e7799b1a43b5a8101b791d34650059c9a",
+    "parent": "e783278ab279d78263dce53444e2269657f94a463aeed568c636739e96eb108e",
+    "timestamp": "2026-07-31T06:15:11.948Z",
+    "source": "0001562762-26-000030",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/27150b97923f2816cc0ffb3afa10812fb7cd79214c8ae65f6c1304a92179e739",
+    "verify": "https://origin.rootz.global/api/verify/e03dd89a726ada3d9b2c75ede69a977e7799b1a43b5a8101b791d34650059c9a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.682Z",
+    "exported_at": "2026-07-31T06:15:11.948Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

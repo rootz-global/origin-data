@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TV",
+  "name": "GRUPO TELEVISA, S.A.B.",
+  "cik": "0000912892",
+  "summary": "Grupo Televisa, S.A.B. is a Mexican media and telecommunications company operating through Sky (satellite pay-TV, broadband internet, and mobile services in Mexico, Dominican Republic, and Central America) and Cable (pay-TV, broadband internet, digital telephony, and mobile services in Mexico). Following a January 2024 spin-off of its Other Businesses segment to Ollamani, S.A.B., the company focuses on its Sky and Cable segments, serving millions of revenue-generating units across multiple service categories.",
+  "products": [
+    {
+      "name": "Sky Pay Television",
+      "type": "service",
+      "description": "Satellite pay-TV service offered in Mexico, Dominican Republic, and Central America."
+    },
+    {
+      "name": "Sky Broadband Internet",
+      "type": "service",
+      "description": "Satellite broadband internet service offered through Innova in Mexico and Central America."
+    },
+    {
+      "name": "Sky Mobile",
+      "type": "service",
+      "description": "Mobile services offered through the Sky/Innova platform in its operating territories."
+    },
+    {
+      "name": "Cable Pay Television",
+      "type": "service",
+      "description": "Cable pay-TV service provided through the Company's Cable segment in Mexico."
+    },
+    {
+      "name": "Cable Broadband Internet",
+      "type": "service",
+      "description": "Cable broadband internet service provided through the Company's Cable segment in Mexico."
+    },
+    {
+      "name": "Cable Digital Telephony",
+      "type": "service",
+      "description": "Digital telephony service offered through the Company's Cable segment in Mexico."
+    },
+    {
+      "name": "Cable Mobile",
+      "type": "service",
+      "description": "Mobile services offered through the Company's Cable segment in Mexico."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TV/profile",
+  "origin": {
+    "leaf": "12535b28b4ce0f536a0ec6b5879e3aaf30eee3ed6e1644a73e199e0236adbf20",
+    "parent": "52afd797458d569837541ee4d009d7475f85ff1160f54be47316a0853cdf0da0",
+    "timestamp": "2026-07-31T06:15:33.841Z",
+    "source": "profile:0000912892",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/12535b28b4ce0f536a0ec6b5879e3aaf30eee3ed6e1644a73e199e0236adbf20",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.841Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

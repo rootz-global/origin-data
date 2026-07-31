@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMPP",
+  "name": "Imperial Petroleum Inc./Marshall Islands",
+  "cik": "0001876581",
+  "summary": "Imperial Petroleum Inc. is a Marshall Islands-incorporated provider of international seaborne transportation services. As of April 15, 2025, the company operates seven MR refined petroleum product tankers, two suezmax crude oil tankers, and three handysize drybulk carriers, totaling 751,000 dwt. The company serves oil producers, refineries, commodities traders, and industrial users of drybulk cargoes. It is managed by Stealth Maritime, a privately owned company controlled by the Vafias Group.",
+  "products": [
+    {
+      "name": "MR Refined Petroleum Product Tankers",
+      "type": "service",
+      "description": "Seven medium range tankers carrying gasoline, diesel, fuel oil, jet fuel, edible oils, and chemicals."
+    },
+    {
+      "name": "Suezmax Tankers",
+      "type": "service",
+      "description": "Two suezmax tankers carrying crude oil on spot and time charter employment."
+    },
+    {
+      "name": "Handysize Drybulk Carriers",
+      "type": "service",
+      "description": "Three handysize carriers transporting iron ore, coal, grains, bauxite, phosphate, and fertilizers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Stealth Maritime",
+      "partnership_type": "strategic",
+      "description": "Fleet management partner controlled by the Vafias Group, managing company operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Maxim Group LLC",
+      "partnership_type": "strategic",
+      "description": "Co-manager of the company's at-the-market equity offering program, terminated March 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Virtu Americas LLC",
+      "partnership_type": "strategic",
+      "description": "Co-manager of the company's at-the-market equity offering program, terminated March 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "C3is Inc.",
+      "partnership_type": "strategic",
+      "description": "Affiliated spun-off company; Imperial Petroleum retains Series A Convertible Preferred Stock with $15 million liquidation preference.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMPP/profile",
+  "origin": {
+    "leaf": "24e7b794fa07fbf72fad702f027f1ff8e852fcb240b7af8d0fc3e474ec51201b",
+    "parent": "32ea1768505f5756cf32aebd050b5947229545ca260ae510fb72e9c05b5010bf",
+    "timestamp": "2026-07-31T06:15:39.944Z",
+    "source": "profile:0001876581",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/24e7b794fa07fbf72fad702f027f1ff8e852fcb240b7af8d0fc3e474ec51201b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.944Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

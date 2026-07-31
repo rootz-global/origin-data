@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CTW",
+  "name": "CTW Cayman",
+  "cik": "0002047148",
+  "summary": "CTW Cayman is a Cayman Islands holding company with substantive business operations in Japan. The company operates a platform that distributes free-to-play mobile and online games, primarily inspired by popular Japanese animation (anime IP). Revenue is generated through in-game purchases (top-ups) made by end-users. The company licenses intellectual property from third-party IP holders and partners with game developers to feature games on its platform.",
+  "products": [
+    {
+      "name": "Game Distribution Platform",
+      "type": "platform",
+      "description": "A platform distributing free-to-play mobile and online games inspired by Japanese animation IP, monetized through in-game purchases."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party IP holders",
+      "partnership_type": "licensing",
+      "description": "CTW licenses intellectual property from third-party IP holders to feature anime-inspired games on its platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party game developers",
+      "partnership_type": "development",
+      "description": "CTW collaborates with game developers to launch and distribute games, including flagship titles and sequels, on its platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CTW/profile",
+  "origin": {
+    "leaf": "97609e7d8038f353c64e49b7f05bff6d4bb338847b6081e09aea8c8083fb76b1",
+    "parent": "79e76d4758ea5af7d0b6b1fe8c838f2cc2c3afa79d95a57a55628caacd105201",
+    "timestamp": "2026-07-31T06:15:40.253Z",
+    "source": "profile:0002047148",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/97609e7d8038f353c64e49b7f05bff6d4bb338847b6081e09aea8c8083fb76b1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.253Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

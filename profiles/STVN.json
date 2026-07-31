@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "STVN",
+  "name": "Stevanato Group S.p.A.",
+  "cik": "0001849853",
+  "summary": "Stevanato Group S.p.A. is an Italian company that manufactures highly complex containment and injection products for biologic drugs and vaccines, primarily serving the life sciences sector. The company provides glass and polymer-based drug containment systems, including vials used in vaccination programs. It operates globally with manufacturing facilities subject to strict quality control standards.",
+  "products": [
+    {
+      "name": "Vials",
+      "type": "hardware",
+      "description": "Glass vials used for containment and distribution of biologic drugs and vaccines, including COVID-19 vaccines."
+    },
+    {
+      "name": "Drug Containment Systems",
+      "type": "hardware",
+      "description": "Highly complex containment and injection products for biologic drugs meeting strict quality and performance standards."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/STVN/profile",
+  "origin": {
+    "leaf": "e30f09db6b56bd3bf0cc8cbbbc9c84f136829b8aa55315df3c1a3d5765b9d9c0",
+    "parent": "355228264fcdae44fdd75ecdf261ef6b8e30022bd12ff11f2886ab9a16345c71",
+    "timestamp": "2026-07-31T06:15:31.408Z",
+    "source": "profile:0001849853",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e30f09db6b56bd3bf0cc8cbbbc9c84f136829b8aa55315df3c1a3d5765b9d9c0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.408Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

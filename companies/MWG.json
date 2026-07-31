@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Multi Ways Holdings Ltd is a Singapore-based company engaged in the sales and rental of heavy construction equipment. The company serves customers in the infrastructure, building construction, mining, offshore and marine, and oil and gas industries. Revenue is derived primarily from equipment sales, with rental operations largely serving customers in Singapore on a short-term to mid-term project basis.",
+  "tags": [
+    "infrastructure-construction",
+    "building-construction",
+    "mining",
+    "offshore-and-marine",
+    "oil-and-gas"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MWG",
   "origin": {
-    "leaf": "79efe3edffea9f840a5b8ce8dba8af910f8bdf7f8edf9652f6ece9163fd19f4f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.210Z",
-    "source": null,
+    "leaf": "2f055df8747b3255ea69e63f3683ef50b337e68030cc0d29abdf533018def0c4",
+    "parent": "6c82cb00ec4b421adcb84322860948462f7865b4c075b51025fb9af863459b14",
+    "timestamp": "2026-07-31T06:15:20.174Z",
+    "source": "0001641172-25-012321",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/79efe3edffea9f840a5b8ce8dba8af910f8bdf7f8edf9652f6ece9163fd19f4f",
+    "verify": "https://origin.rootz.global/api/verify/2f055df8747b3255ea69e63f3683ef50b337e68030cc0d29abdf533018def0c4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.210Z",
+    "exported_at": "2026-07-31T06:15:20.174Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

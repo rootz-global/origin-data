@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GMHS",
+  "name": "Gamehaus Holdings Inc.",
+  "cik": "0002000530",
+  "summary": "Gamehaus Holdings Inc. is a Cayman Islands exempted company that conducts all operations through its subsidiaries, including PRC-based entities. The company operates in the mobile gaming industry, providing game publishing support services. It screens, tests, and publishes mobile games in partnership with developer partners, and generates revenue through mobile game publishing and related services in China.",
+  "products": [
+    {
+      "name": "Mobile Game Publishing Services",
+      "type": "service",
+      "description": "Screening, testing, and publishing mobile games through developer partnerships, including adding features and functionalities to extend game lifecycle."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Developer partners (unnamed)",
+      "partnership_type": "development",
+      "description": "Third-party game developers who develop games that Gamehaus publishes and supports.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GMHS/profile",
+  "origin": {
+    "leaf": "e949827e9a0884881c8a6b759316338bb81ec46cda9c65441ef1acbd7b07d876",
+    "parent": "6563ba3570ebcb08b034d1cd7cadfe4ec362f8626fb39c7c1e233152fe1293f3",
+    "timestamp": "2026-07-31T06:15:43.285Z",
+    "source": "profile:0002000530",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e949827e9a0884881c8a6b759316338bb81ec46cda9c65441ef1acbd7b07d876",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.285Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Brenmiller Energy Ltd. is an Israeli energy technology company that develops and sells Thermal Energy Storage (TES) systems targeting the industrial heat sector. The company operates through demonstration projects, pilots, and initial commercial projects in Israel and abroad. It has a fully owned subsidiary, Brenmiller Energy U.S. Inc., incorporated in Delaware.",
+  "tags": [
+    "industrial-heat-sector",
+    "alternative-energy-/-energy-storage"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BNRG",
   "origin": {
-    "leaf": "f96427e25ebb6ff2705b8a9a6ec0efc2321fb907937d5e89a72137650168d89b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.617Z",
-    "source": null,
+    "leaf": "50d9324bd9ff84bf29c1a217725444a37b368fd863183b9ec2c2cfc3776ab901",
+    "parent": "40eb7d15d1399fa164919ea5cdd4a0fcd7074467cd6d7e8de55c71137ca8f867",
+    "timestamp": "2026-07-31T06:15:21.918Z",
+    "source": "0001213900-26-034046",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f96427e25ebb6ff2705b8a9a6ec0efc2321fb907937d5e89a72137650168d89b",
+    "verify": "https://origin.rootz.global/api/verify/50d9324bd9ff84bf29c1a217725444a37b368fd863183b9ec2c2cfc3776ab901",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.617Z",
+    "exported_at": "2026-07-31T06:15:21.918Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

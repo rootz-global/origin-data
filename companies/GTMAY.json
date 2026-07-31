@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Grupo TMM SAB is a Mexican transportation and logistics holding company operating in maritime, ports and terminals, and logistics industries. It operates five offshore vessels on time charter to PEMEX (Mexico's national oil company), as well as a chemical tanker, a tanker, and a liquefied petroleum gas tanker chartered to third parties. The company also operates ports, terminals, and warehousing businesses primarily in Mexico.",
+  "tags": [
+    "maritime-transportation",
+    "ports-and-terminals",
+    "logistics-and-warehousing",
+    "oil-and-gas-support-services",
+    "mexican-gulf-of-mexico-operations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GTMAY",
   "origin": {
-    "leaf": "c1a210f9c18af0a101ec82040aae1373ddf84f896d36a7ac2822883fe3ec00ee",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.316Z",
-    "source": null,
+    "leaf": "42ed706c94dae48abbec05725e0eb00b902eed00c2849c5c78a0285894a06adc",
+    "parent": "33a83ebfe7a457013f1c4a5ab3d2efc7b8fecf988d5dbb65155ed30baa97a0ab",
+    "timestamp": "2026-07-31T06:15:26.152Z",
+    "source": "0001140361-25-039087",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c1a210f9c18af0a101ec82040aae1373ddf84f896d36a7ac2822883fe3ec00ee",
+    "verify": "https://origin.rootz.global/api/verify/42ed706c94dae48abbec05725e0eb00b902eed00c2849c5c78a0285894a06adc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.316Z",
+    "exported_at": "2026-07-31T06:15:26.152Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

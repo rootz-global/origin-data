@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Femto Technologies Inc. is an Israeli-based company developing the Sensera Device, a medical/health technology product. The company also had plans to construct a medical cannabis farm, which was suspended due to proximity to the Gaza Strip and ongoing war conditions. Operations have been significantly delayed due to the Israel-Hamas war, with product launch anticipated for Q2 2025.",
+  "tags": [
+    "medical-technology",
+    "medical-cannabis"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FMTOF",
   "origin": {
-    "leaf": "dcdc5062c33a62b6a9d91ec3a22b1277d17979fc31435b43d732482665a15f8c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.703Z",
-    "source": null,
+    "leaf": "6ab632378ad0a4077ad2a1e4e05b20af3a40ceb769085094c9240e4d73a70829",
+    "parent": "ee7a8d8f38d618b93578d23e05a3898ca82dd3f6800cf57974b13b0def7e460b",
+    "timestamp": "2026-07-31T06:15:22.503Z",
+    "source": "0001641172-25-001834",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dcdc5062c33a62b6a9d91ec3a22b1277d17979fc31435b43d732482665a15f8c",
+    "verify": "https://origin.rootz.global/api/verify/6ab632378ad0a4077ad2a1e4e05b20af3a40ceb769085094c9240e4d73a70829",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.703Z",
+    "exported_at": "2026-07-31T06:15:22.503Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ZOOZ Strategy Ltd. is an Israeli company that adopted bitcoin as its primary treasury reserve asset in July 2025, using proceeds from a Private Placement to purchase approximately 1,047 bitcoins as of December 31, 2025. The company also operates a Legacy Business focused on EV ultra-fast charging infrastructure and related flywheel technology, which it continues to commercialize while exploring strategic alternatives.",
+  "tags": [
+    "bitcoin-treasury-management",
+    "electric-vehicle-charging-infrastructure",
+    "twap-execution",
+    "vwap-execution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZOOZ",
   "origin": {
-    "leaf": "415f1c9888c3edbd84e743ea900019f3577870355f395014c16a4edf3633367e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.539Z",
-    "source": null,
+    "leaf": "b3eb498a0444164d8c02557fe9d15158bd68eba75bdf355554e0e78bc829cd0c",
+    "parent": "285b919d03669898ef5166aed80750895dae8a96ebf962c962ecac84b16fb411",
+    "timestamp": "2026-07-31T06:15:17.704Z",
+    "source": "0001493152-26-013109",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/415f1c9888c3edbd84e743ea900019f3577870355f395014c16a4edf3633367e",
+    "verify": "https://origin.rootz.global/api/verify/b3eb498a0444164d8c02557fe9d15158bd68eba75bdf355554e0e78bc829cd0c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.539Z",
+    "exported_at": "2026-07-31T06:15:17.704Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

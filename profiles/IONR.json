@@ -1,0 +1,99 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IONR",
+  "name": "ioneer Ltd",
+  "cik": "0001896084",
+  "summary": "ioneer Ltd is developing the Rhyolite Ridge Project, a lithium-boron mine and processing facility in Esmeralda County, Nevada, on BLM-administered public land. The company plans to produce lithium carbonate and boric acid, targeting the battery materials and industrial boron markets. ioneer holds binding offtake agreements covering approximately 90% of first three years of lithium carbonate production and 100% of first four years of boric acid production.",
+  "products": [
+    {
+      "name": "Lithium Carbonate",
+      "type": "hardware",
+      "description": "Technical grade lithium carbonate produced from the Rhyolite Ridge lithium-boron deposit in Nevada."
+    },
+    {
+      "name": "Boric Acid",
+      "type": "hardware",
+      "description": "Industrial boric acid produced as a co-product from the Rhyolite Ridge lithium-boron deposit."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Sibanye-Stillwater",
+      "partnership_type": "strategic",
+      "description": "Agreed 50% joint venture for US$490M contribution; Sibanye completed US$70M strategic investment in 2021 but withdrew from JV in February 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "EcoPro Innovation",
+      "partnership_type": "strategic",
+      "description": "Binding 3-year offtake agreement for 7,000 tpa of lithium carbonate; also R&D MOU for lithium clay signed October 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ford Motor Company",
+      "partnership_type": "strategic",
+      "description": "Binding 5-year offtake agreement for 7,000 tpa of technical grade lithium carbonate.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Prime Planet Energy & Solutions (PPES)",
+      "partnership_type": "strategic",
+      "description": "Binding 5-year offtake agreement for 4,000 tpa of lithium carbonate; JV between Toyota and Panasonic.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dragonfly Energy Holdings Corp.",
+      "partnership_type": "strategic",
+      "description": "3-year commercial offtake agreement for variable surplus lithium carbonate tonnes after existing commitments are met.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dalian Jinma Boron Technology Group Co. Ltd",
+      "partnership_type": "strategic",
+      "description": "Binding offtake agreement for 105,000 tpa of boric acid with distribution rights for China and Taiwan.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fluor",
+      "partnership_type": "development",
+      "description": "Top-tier mining and engineering partner engaged for project development and engineering.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Veolia",
+      "partnership_type": "development",
+      "description": "Processing partner engaged for Rhyolite Ridge Project development.",
+      "start_date": null
+    },
+    {
+      "partner_name": "AtkinsRealis (SNC Lavalin)",
+      "partnership_type": "development",
+      "description": "Engineering partner engaged for Rhyolite Ridge Project development.",
+      "start_date": null
+    },
+    {
+      "partner_name": "U.S. Department of Energy Loan Programs Office",
+      "partnership_type": "strategic",
+      "description": "Closed US$996 million loan under ATVM program in January 2025 to support development of Rhyolite Ridge processing facility.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IONR/profile",
+  "origin": {
+    "leaf": "e428a09a4bef7dda8c097b372722dd139b8f40c33c402da13d64c3f0d78b5fcc",
+    "parent": "6f1ad69051fb9dfe3da5cccf57ffad7bc59c860f99c4a7afa7e937a14fcd1762",
+    "timestamp": "2026-07-31T06:15:37.783Z",
+    "source": "profile:0001896084",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e428a09a4bef7dda8c097b372722dd139b8f40c33c402da13d64c3f0d78b5fcc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.783Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

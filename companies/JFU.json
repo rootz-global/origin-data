@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "9F Inc. (JFU) is a China-based financial services company operating through a VIE structure. It conducts business via contractual arrangements with its Variable Interest Entities (VIEs) and their subsidiaries, which hold licenses, approvals, and key assets essential for operations. The company operates websites and apps under its domain names and trademarks, providing financial services to customers in China through its PRC subsidiaries and VIEs.",
+  "tags": [
+    "financial-services-in-china",
+    "online-financial-platforms"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JFU",
   "origin": {
-    "leaf": "27363f246e07fb130e001f62cbb8727fa9d03fb113c8ec27f1175854b31d82fd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.565Z",
-    "source": null,
+    "leaf": "d13af4bf301358453ad418e661d6a3a7367ef321e795e21902cc64243bb5f229",
+    "parent": "7a232c8142fcff2c209e5c8f6b6208706de801c1ce0649b2070e61f92decba83",
+    "timestamp": "2026-07-31T06:15:17.806Z",
+    "source": "0001213900-25-073649",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/27363f246e07fb130e001f62cbb8727fa9d03fb113c8ec27f1175854b31d82fd",
+    "verify": "https://origin.rootz.global/api/verify/d13af4bf301358453ad418e661d6a3a7367ef321e795e21902cc64243bb5f229",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.565Z",
+    "exported_at": "2026-07-31T06:15:17.806Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VQSSF",
+  "name": "VIQ Solutions Inc.",
+  "cik": "0001777765",
+  "summary": "VIQ Solutions Inc. is a technology company transitioning its software product offerings from license sales to a SaaS model. The company provides digital content capture, transcription, and management solutions, serving customers through software products that integrate with enterprise workflows and mobile operating systems. VIQ pursues growth through acquisitions and sells solutions to new and existing customers across multiple markets.",
+  "products": [
+    {
+      "name": "SaaS Software Platform",
+      "type": "platform",
+      "description": "Cloud-based software offering transitioned from perpetual license model to subscription-based SaaS delivery."
+    },
+    {
+      "name": "Mobile Software Products",
+      "type": "software",
+      "description": "Software products dependent on interoperability with mobile operating systems to deliver user experience."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VQSSF/profile",
+  "origin": {
+    "leaf": "a020e7606ebfcc5a7cb4f4c10cb271674c230518cf41f55a587965888cd3b0ff",
+    "parent": "ebd1ea093009c23b2d3d536a1a0336817172a856788023e8dd8a31fa97c85d0a",
+    "timestamp": "2026-07-31T06:15:53.059Z",
+    "source": "profile:0001777765",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a020e7606ebfcc5a7cb4f4c10cb271674c230518cf41f55a587965888cd3b0ff",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.059Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

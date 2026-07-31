@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Altamira Therapeutics Ltd. is a biopharmaceutical company focused on developing RNA delivery technology, including the xPhore platform and product candidates AM-401 and AM-411, both in preclinical development. The company is repositioning from legacy assets including Bentrio nasal spray (protection against airborne allergens and viruses) and AM-125 (treatment of vertigo), seeking to divest or partner these assets while advancing RNA delivery platforms through out-licensing.",
+  "tags": [
+    "rna-delivery-therapeutics",
+    "biopharmaceuticals",
+    "nasal-spray-allergy-and-virus-protection",
+    "vertigo-treatment",
+    "current-good-manufacturing-practices-(cgmp)",
+    "current-good-clinical-practice-(cgcp)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CYTOF",
   "origin": {
-    "leaf": "66b4c28f25472e51e99572f6b48341ffe75006ffc7f682c4a58a4bdfe0dc90c1",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.735Z",
-    "source": null,
+    "leaf": "7227ba7b6047325a4d1268f51d1ab1169d757faa834ec3bfecc90f9564d181f9",
+    "parent": "e7d4faa94d628e7fc38e11aa8134c44a71fbcd6dfee978f19c688b59bea41202",
+    "timestamp": "2026-07-31T06:15:22.734Z",
+    "source": "0001213900-25-037199",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/66b4c28f25472e51e99572f6b48341ffe75006ffc7f682c4a58a4bdfe0dc90c1",
+    "verify": "https://origin.rootz.global/api/verify/7227ba7b6047325a4d1268f51d1ab1169d757faa834ec3bfecc90f9564d181f9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.735Z",
+    "exported_at": "2026-07-31T06:15:22.734Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

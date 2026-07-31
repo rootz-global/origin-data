@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Julong Holding Ltd (JLHL) is a company incorporated and operating under PRC jurisdiction that completed its initial public offering and listing on the Nasdaq Stock Market in June 2025. The provided filing excerpt focuses primarily on regulatory compliance matters related to CSRC filings, cybersecurity, data security, and personal information protection under PRC law. Specific products or core business activities are not described in the provided text.",
+  "tags": [
+    "prc-cybersecurity-law",
+    "data-security-law",
+    "personal-information-protection-law-(pipl)",
+    "cybersecurity-review-measures",
+    "regulations-on-security-protection-of-critical-information-infrastructure",
+    "confidentiality-and-archives-administration-provisions"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JLHL",
   "origin": {
-    "leaf": "37ad32ea2be5d540bfb5f00ca2c6d5f62a440e3d77cb609a3a869bfa37fbddf7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.110Z",
-    "source": null,
+    "leaf": "26b53350fea2cf28e67e25314e44ecd1a8e6190ea8907b37c7381e669f8af3fc",
+    "parent": "71c7c6d55a904d0b30ebe48440cab8ea870950c7ed5d2440f71ae4dd1fba7a95",
+    "timestamp": "2026-07-31T06:15:14.917Z",
+    "source": "0001493152-26-006699",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/37ad32ea2be5d540bfb5f00ca2c6d5f62a440e3d77cb609a3a869bfa37fbddf7",
+    "verify": "https://origin.rootz.global/api/verify/26b53350fea2cf28e67e25314e44ecd1a8e6190ea8907b37c7381e669f8af3fc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.110Z",
+    "exported_at": "2026-07-31T06:15:14.917Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

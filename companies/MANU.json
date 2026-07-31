@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Manchester United plc is a professional football club competing in England's Premier League and European competitions including the Champions League and Europa League. The company generates revenue through four streams: Sponsorship, Retail/merchandising/apparel/product licensing, Broadcasting, and Matchday ticket sales. It also operates a womens first team, youth academy, and MUTV media channel distributed via linear and digital platforms.",
+  "tags": [
+    "professional-football/soccer",
+    "sports-broadcasting-and-media-rights",
+    "sports-sponsorship-and-commercial-partnerships",
+    "sports-retail-and-licensed-merchandise",
+    "digital-media-and-content"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MANU",
   "origin": {
-    "leaf": "5dcca101173d6b792f6f720338ca26a92757726cf095d30fd24316f9a3ffc3c3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.788Z",
-    "source": null,
+    "leaf": "b78d03a44872042cee01c260f88f0780b6252baa9582f1b0c81e67266bcdb406",
+    "parent": "c27301d88956aa83348ddbcb67fa71e3561f4871ddad6395b7ebb7e319d6253e",
+    "timestamp": "2026-07-31T06:15:06.484Z",
+    "source": "0001104659-25-091251",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5dcca101173d6b792f6f720338ca26a92757726cf095d30fd24316f9a3ffc3c3",
+    "verify": "https://origin.rootz.global/api/verify/b78d03a44872042cee01c260f88f0780b6252baa9582f1b0c81e67266bcdb406",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.788Z",
+    "exported_at": "2026-07-31T06:15:06.484Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

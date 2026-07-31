@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "UCAR",
+  "name": "U Power Ltd",
+  "cik": "0001939780",
+  "summary": "U Power Ltd is a Cayman Islands holding company conducting operations through PRC-based subsidiaries. The company operates in China's new energy vehicle sector, providing EV-related services including auto dealership activities. It holds business licenses and auto dealer filings in China. The company transfers funds to its subsidiary Energy U Limited and has not paid dividends to investors as of the filing date.",
+  "products": [
+    {
+      "name": "Auto Dealer Services",
+      "type": "service",
+      "description": "New energy vehicle dealership and related services operated through PRC subsidiaries under auto dealer filings."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/UCAR/profile",
+  "origin": {
+    "leaf": "4d9350a0555d060b979aeb7025e142a2ae74541f2617b025ef4a76fe5b6462c2",
+    "parent": "a0983b36a75f58f6a5ecf3c0932840291053b9e3b1d51cb1ffd4554cd17f2602",
+    "timestamp": "2026-07-31T06:15:49.902Z",
+    "source": "profile:0001939780",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4d9350a0555d060b979aeb7025e142a2ae74541f2617b025ef4a76fe5b6462c2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.902Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

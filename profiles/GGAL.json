@@ -1,0 +1,70 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GGAL",
+  "name": "GRUPO FINANCIERO GALICIA SA",
+  "cik": "0001114700",
+  "summary": "Grupo Financiero Galicia SA is an Argentine financial holding company operating through subsidiaries including Banco Galicia and Naranja X. It provides banking services, credit cards (Visa, Mastercard, American Express), insurance activities, and financial instruments. Key products include credit cards managing over 15 million cards, deposit accounts, loans, securities, and insurance products across Argentina.",
+  "products": [
+    {
+      "name": "Banco Galicia Banking Services",
+      "type": "service",
+      "description": "Retail and corporate banking including loans, deposits, and financial instruments."
+    },
+    {
+      "name": "Naranja X",
+      "type": "platform",
+      "description": "Financial services and credit card platform operating independently within the group."
+    },
+    {
+      "name": "Visa Credit Cards",
+      "type": "service",
+      "description": "Visa-branded credit cards including Gold, Platinum, Signature, and Domestic variants."
+    },
+    {
+      "name": "American Express Credit Cards",
+      "type": "service",
+      "description": "AmEx-branded credit cards including Gold, Platinum, and Signature variants."
+    },
+    {
+      "name": "MasterCard Credit Cards",
+      "type": "service",
+      "description": "MasterCard-branded credit cards including Platinum, Black, and other variants."
+    },
+    {
+      "name": "Insurance Products",
+      "type": "service",
+      "description": "Insurance revenue and reinsurance contracts generating income from insurance activities."
+    },
+    {
+      "name": "Galicia Ms",
+      "type": "service",
+      "description": "New credit card product launched in 2024 with 932,934 cards outstanding."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "HSBC Argentina",
+      "partnership_type": "acquisition",
+      "description": "Grupo Galicia acquired HSBC businesses in Argentina, triggering restructuring provisions of Ps.287,485 million as of December 31, 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GGAL/profile",
+  "origin": {
+    "leaf": "a0f0afd8aaac3fb05010c0ccd0d432a16aa62feac945f5b0d85462da0fd236e1",
+    "parent": "d8ae887bddef0813e5431437e1d7485264509f52425cf1faff39bf54438d99fd",
+    "timestamp": "2026-07-31T06:15:29.856Z",
+    "source": "profile:0001114700",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a0f0afd8aaac3fb05010c0ccd0d432a16aa62feac945f5b0d85462da0fd236e1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.856Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

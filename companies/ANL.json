@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Adlai Nortye Ltd. is a Cayman Islands holding company with operating subsidiaries in the United States and mainland China focused on biopharmaceutical development. The company conducts daily operations through its U.S. and PRC subsidiaries. Specific drug candidates and therapeutic areas are referenced but not detailed in the provided excerpt. The company has not yet declared dividends and relies on subsidiary operations for cash requirements.",
+  "tags": [
+    "biopharmaceuticals",
+    "drug-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ANL",
   "origin": {
-    "leaf": "098d49c74cdcfc3f98db3e994b5e1086a6c5debbadb8c9bf322171e8d8282526",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.480Z",
-    "source": null,
+    "leaf": "5b2461546e27a6d87764c04b39adda75fff3ca57480951a77e004bb35f7b80f3",
+    "parent": "838014415a6b12e1644dd1c0fa8bd627e7a727dc88736e5511ace52550ab7adc",
+    "timestamp": "2026-07-31T06:15:11.234Z",
+    "source": "0001213900-25-037591",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/098d49c74cdcfc3f98db3e994b5e1086a6c5debbadb8c9bf322171e8d8282526",
+    "verify": "https://origin.rootz.global/api/verify/5b2461546e27a6d87764c04b39adda75fff3ca57480951a77e004bb35f7b80f3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.480Z",
+    "exported_at": "2026-07-31T06:15:11.234Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

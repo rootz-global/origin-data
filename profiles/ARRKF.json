@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ARRKF",
+  "name": "ARRAS MINERALS CORP.",
+  "cik": "0001855743",
+  "summary": "Arras Minerals Corp. is an exploration-stage mining company focused on mineral exploration in Kazakhstan. The company holds an option (Beskauga Option) on the Beskauga Project in the Pavlodar region of Kazakhstan, targeting gold, copper, silver, and zinc deposits. Arras has reported Mineral Resources but has not established any reserves or generated revenues, relying on equity financing to fund operations.",
+  "products": [
+    {
+      "name": "Beskauga Project",
+      "type": "service",
+      "description": "Mineral exploration project in Pavlodar, Kazakhstan targeting gold, copper, silver, and zinc deposits under an option agreement."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Teck",
+      "partnership_type": "strategic",
+      "description": "Teck Alliance Agreement signed December 7, 2023, giving Teck the option to purchase 51%-75% ownership of designated property and oversee mineral exploration.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ARRKF/profile",
+  "origin": {
+    "leaf": "7a89bcfea5fd4346400748a36964981cd4e39df37a0ee17079a2b320c5b10bb8",
+    "parent": "154ea12105dd099ce2eb551fe3d7d95c7bfeab9a33b889f32ff0e6f638acaa6e",
+    "timestamp": "2026-07-31T06:15:52.652Z",
+    "source": "profile:0001855743",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7a89bcfea5fd4346400748a36964981cd4e39df37a0ee17079a2b320c5b10bb8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.652Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

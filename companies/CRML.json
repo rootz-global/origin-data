@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Critical Metals Corp. (CRML) is a mining exploration and evaluation company focused on the development of critical metals and minerals. It operates the Tanbreez Project in Greenland and the Wolfsberg Project in Austria, targeting heavy rare earth elements (HREEs), lithium, and other critical minerals. Both projects are at the exploration and evaluation stage with no commercial production achieved to date.",
+  "tags": [
+    "mining-exploration-and-evaluation",
+    "heavy-rare-earth-elements-(hrees)",
+    "lithium",
+    "critical-metals-and-minerals"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CRML",
   "origin": {
-    "leaf": "bd14b4c5677588acf64a4b9ee1ee3f796c174cde42613a158297b4f65d88df73",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.109Z",
-    "source": null,
+    "leaf": "8ad2f0c37683ed27711ae018b57afd8c7a4f464899abc32ff5a385595c169e71",
+    "parent": "7ee79f2fcd5b51a1ee4cb12d6a1a2428a5f801da8f950c358289a665cc9f03ba",
+    "timestamp": "2026-07-31T06:15:09.145Z",
+    "source": "0001213900-25-096254",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bd14b4c5677588acf64a4b9ee1ee3f796c174cde42613a158297b4f65d88df73",
+    "verify": "https://origin.rootz.global/api/verify/8ad2f0c37683ed27711ae018b57afd8c7a4f464899abc32ff5a385595c169e71",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.109Z",
+    "exported_at": "2026-07-31T06:15:09.145Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

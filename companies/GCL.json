@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "GCL Global Holdings Ltd is a video game distributor operating primarily in Asia. The company distributes and sells console games, game codes, and gaming content compatible with Sony PlayStation, Microsoft Xbox, and PCs. It generates revenue primarily from distributing video games from international PC and video game publishers and studios, with game distribution accounting for over 86.8% to 93.3% of total consolidated revenue across fiscal years 2023-2025.",
+  "tags": [
+    "video-game-distribution-in-asia",
+    "console-gaming-(sony-playstation,-microsoft-xbox)",
+    "pc-gaming",
+    "digital-content-delivery",
+    "retail-game-distribution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GCL",
   "origin": {
-    "leaf": "f74d9b3b65664eb4169497f73a738bf3f4c4ca64a38741ec649fea66ba839ef6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.360Z",
-    "source": null,
+    "leaf": "bf973caab074b41f90c609028078a3eeceb36c0fd1516f072abca31ba5e1f90f",
+    "parent": "a9685ec333080919f1a3ce9aa4ec2234ee8b991c49c4c3e1d9c86f5c584002f4",
+    "timestamp": "2026-07-31T06:15:16.451Z",
+    "source": "0001213900-25-069672",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f74d9b3b65664eb4169497f73a738bf3f4c4ca64a38741ec649fea66ba839ef6",
+    "verify": "https://origin.rootz.global/api/verify/bf973caab074b41f90c609028078a3eeceb36c0fd1516f072abca31ba5e1f90f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.360Z",
+    "exported_at": "2026-07-31T06:15:16.451Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

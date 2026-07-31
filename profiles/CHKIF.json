@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CHKIF",
+  "name": "CHINA SOUTHERN AIRLINES CO LTD",
+  "cik": "0001041668",
+  "summary": "China Southern Airlines Co Ltd is a major Chinese commercial airline operating domestic and international passenger and cargo air transportation services. The company operates extensive route networks emphasizing short- to medium-haul domestic routes, as well as international routes. It is subject to CAAC regulation covering route allocation, airport operations, air traffic control, and pricing mechanisms including fuel surcharges.",
+  "products": [
+    {
+      "name": "Domestic Passenger Air Transport",
+      "type": "service",
+      "description": "Scheduled passenger flights on domestic routes across China, including short- and medium-haul segments."
+    },
+    {
+      "name": "International Passenger Air Transport",
+      "type": "service",
+      "description": "Scheduled passenger flights on international routes, competing primarily with non-Chinese airlines."
+    },
+    {
+      "name": "Cargo and Mail Transport",
+      "type": "service",
+      "description": "Air cargo and mail transportation services on domestic and international routes."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CHKIF/profile",
+  "origin": {
+    "leaf": "3d742f8435b74a8da97afaab5fe2398dc2720f84d687c0d0a182edab0caea488",
+    "parent": "924f4ac887e55d94c4e67ee79ea9d02f5ea8fd7cd5a68b3c745410b351cfa632",
+    "timestamp": "2026-07-31T06:15:52.086Z",
+    "source": "profile:0001041668",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3d742f8435b74a8da97afaab5fe2398dc2720f84d687c0d0a182edab0caea488",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.086Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

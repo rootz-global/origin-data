@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "D-MARKET Electronic Services & Trading, operating as Hepsiburada, is a Turkish e-commerce company offering a marketplace platform connecting buyers and merchants, direct product sales, and financial technology services through Hepsipay, including Buy-Now-Pay-Later and consumer finance loans. The company operates mobile apps and websites, provides last-mile delivery logistics, and offers advertising services to merchants in Türkiye.",
+  "tags": [
+    "e-commerce",
+    "financial-technology-/-payments",
+    "last-mile-delivery-/-logistics",
+    "digital-advertising",
+    "consumer-finance"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HEPS",
   "origin": {
-    "leaf": "c4a81f588136a8ad1fdd53f197551249d507039ec3eb535c75c01d7d0c44f786",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.131Z",
-    "source": null,
+    "leaf": "f26b97404a26593d9fdf43ee45dbe1f9434510694beb126df3ae418b896fac11",
+    "parent": "388b68c9ebf59df1f71237495c54ebfcf2f58f840e85544795eb18063f37d370",
+    "timestamp": "2026-07-31T06:15:09.290Z",
+    "source": "0001104659-25-041729",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c4a81f588136a8ad1fdd53f197551249d507039ec3eb535c75c01d7d0c44f786",
+    "verify": "https://origin.rootz.global/api/verify/f26b97404a26593d9fdf43ee45dbe1f9434510694beb126df3ae418b896fac11",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.131Z",
+    "exported_at": "2026-07-31T06:15:09.290Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

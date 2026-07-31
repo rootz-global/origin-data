@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Epsium Enterprise Ltd is a British Virgin Islands holding company that conducts operations through its 80%-owned Macau subsidiary, Companhia de Comercio Luz Limitada (Luz). Luz is an import trading and wholesaler of premium alcoholic beverages in Macau, including Chinese liquor, French cognac, Scottish whiskey, fine wine, and Champagne. Epsium is a top wholesaler of high-end Chinese liquor in Macau and also sold small quantities of tea and fruit juice in 2022.",
+  "tags": [
+    "macau-premium-alcoholic-beverage-wholesale",
+    "macau-import-trading"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EPSM",
   "origin": {
-    "leaf": "6182fc8bf75b394efb648fd8bd035ff8977476c093a978d7a43139215bed1eec",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.901Z",
-    "source": null,
+    "leaf": "4e95cca2a7c88a288a2e213432f71cd77f2e54a028a1d58e77a719dc15b0c2b3",
+    "parent": "87fdb21155a619832903a7002a60e90c1400570406767d0f141cdec939637bc7",
+    "timestamp": "2026-07-31T06:15:19.065Z",
+    "source": "0001213900-25-037751",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6182fc8bf75b394efb648fd8bd035ff8977476c093a978d7a43139215bed1eec",
+    "verify": "https://origin.rootz.global/api/verify/4e95cca2a7c88a288a2e213432f71cd77f2e54a028a1d58e77a719dc15b0c2b3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.901Z",
+    "exported_at": "2026-07-31T06:15:19.065Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

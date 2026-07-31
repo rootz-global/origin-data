@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "DouYu International Holdings Ltd is a China-based holding company incorporated in the Cayman Islands that operates through PRC subsidiaries and variable interest entities (VIEs). The company generates revenues primarily in RMB through its PRC operations. The filing excerpt focuses heavily on regulatory and currency risk disclosures but references a live streaming and game-related platform business structure typical of its operations in China.",
+  "tags": [
+    "online-live-streaming",
+    "gaming-entertainment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DOYU",
   "origin": {
-    "leaf": "31e276ebcb4cd8c3564d9362248c4c490bc9808a2a722bca2f236ce10b078cc3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.018Z",
-    "source": null,
+    "leaf": "ab3685c0fb99afa92405e8418d6ffe0c696dd7f3d9930e07d8bfb90cfff5ff6c",
+    "parent": "00b97786ed27a60210946e296ff819d5b4b3f7cf4a1191fffa3800731069e7ab",
+    "timestamp": "2026-07-31T06:15:14.164Z",
+    "source": "0001410578-25-000965",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/31e276ebcb4cd8c3564d9362248c4c490bc9808a2a722bca2f236ce10b078cc3",
+    "verify": "https://origin.rootz.global/api/verify/ab3685c0fb99afa92405e8418d6ffe0c696dd7f3d9930e07d8bfb90cfff5ff6c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.018Z",
+    "exported_at": "2026-07-31T06:15:14.164Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

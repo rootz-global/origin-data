@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "U Power Ltd is a Cayman Islands holding company conducting operations through PRC-based subsidiaries. The company operates in China's new energy vehicle sector, providing EV-related services including auto dealership activities. It holds business licenses and auto dealer filings in China. The company transfers funds to its subsidiary Energy U Limited and has not paid dividends to investors as of the filing date.",
+  "tags": [
+    "new-energy-vehicles-(china)",
+    "electric-vehicle-services-(china)",
+    "cybersecurity-review-measures-(prc)",
+    "regulations-on-network-data-security-administration-(prc)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UCAR",
   "origin": {
-    "leaf": "70830967270422347cdadf2f545a1733572c1950bbda4394ba8466bf0618a72c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.670Z",
-    "source": null,
+    "leaf": "0887bfa775666b7c3cb0bb5e764b00b918beae6e2386529255fc74dfb0ca2af0",
+    "parent": "cab9f70dde32861dc3961d6e17718e34952008b45aaf83d71420d75d4139e519",
+    "timestamp": "2026-07-31T06:15:22.267Z",
+    "source": "0001213900-25-044284",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/70830967270422347cdadf2f545a1733572c1950bbda4394ba8466bf0618a72c",
+    "verify": "https://origin.rootz.global/api/verify/0887bfa775666b7c3cb0bb5e764b00b918beae6e2386529255fc74dfb0ca2af0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.670Z",
+    "exported_at": "2026-07-31T06:15:22.267Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

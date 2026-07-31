@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Hub Cyber Security Ltd. is a cybersecurity company focused on secured data fabric and confidential computing solutions. The company targets large corporations and government entities, offering network security products and services. It has pursued growth through acquisitions, including its most recent acquisition of BST. The company operates in a rapidly evolving network security market and is incorporated in Israel with securities listed on Nasdaq.",
+  "tags": [
+    "large-corporations",
+    "government-entities",
+    "network-security",
+    "cybersecurity"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HUBC",
   "origin": {
-    "leaf": "4a0afaa378394b58a3d24beb9b2bb1f5c895c5d8e26ea9510e23e0d1699b8e19",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.744Z",
-    "source": null,
+    "leaf": "c57a3e0716d035c16a2ee8a5d16486a76ffe853e65c79a17a54344f31289f680",
+    "parent": "4edc130b0f2ba18ce107cf67e8e6d68239003e91405aee90689c47197bd08916",
+    "timestamp": "2026-07-31T06:15:22.768Z",
+    "source": "0001213900-25-038038",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4a0afaa378394b58a3d24beb9b2bb1f5c895c5d8e26ea9510e23e0d1699b8e19",
+    "verify": "https://origin.rootz.global/api/verify/c57a3e0716d035c16a2ee8a5d16486a76ffe853e65c79a17a54344f31289f680",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.744Z",
+    "exported_at": "2026-07-31T06:15:22.768Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

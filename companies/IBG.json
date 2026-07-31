@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Innovation Beverage Group Ltd (IBG) is a beverage company that develops, markets, and sells alcoholic and non-alcoholic beverage brands. The company distributes its products through distributors, retailers, and brokers across various geographic markets, and pursues direct-to-consumer (DTC) arrangements with national accounts. IBG also pursues acquisitions of businesses, assets, or securities that provide strategic fit, and continuously works to expand its product portfolio and brand extensions.",
+  "tags": [
+    "alcoholic-beverages",
+    "non-alcoholic-beverages",
+    "direct-to-consumer-(dtc)-national-accounts",
+    "on-premise-establishments",
+    "retail-distribution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IBG",
   "origin": {
-    "leaf": "a40b6b340b7ab3b84fe42187adff7880fd02117e52c84a1d52d226830d2cb2c6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.574Z",
-    "source": null,
+    "leaf": "6f1184166b3b089953c544d45a0beed0fedec16a898524212025f5e90626c907",
+    "parent": "f2e5b2449326a2336682ab9fa278d6d6e7797b8868618ade65dc4b64b039ce5b",
+    "timestamp": "2026-07-31T06:15:21.605Z",
+    "source": "0001731122-25-000769",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a40b6b340b7ab3b84fe42187adff7880fd02117e52c84a1d52d226830d2cb2c6",
+    "verify": "https://origin.rootz.global/api/verify/6f1184166b3b089953c544d45a0beed0fedec16a898524212025f5e90626c907",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.574Z",
+    "exported_at": "2026-07-31T06:15:21.605Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

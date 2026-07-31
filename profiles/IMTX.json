@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMTX",
+  "name": "Immatics N.V.",
+  "cik": "0001809196",
+  "summary": "Immatics N.V. is a clinical-stage biopharmaceutical company focused on the development and discovery of T cell redirecting immunotherapies for cancer treatment. The company develops two main platform technologies: TCR-T cell therapies (patient-specific cellular therapies) and TCR bispecific molecules. Immatics has no approved products and generates no product revenue, operating through research, development, and collaboration agreements.",
+  "products": [
+    {
+      "name": "TCR-T Cell Therapy Product Candidates",
+      "type": "platform",
+      "description": "Patient-specific T cell therapies engineered with T cell receptors targeting cancer-specific antigens, manufactured on a per-patient basis."
+    },
+    {
+      "name": "TCR Bispecific Product Candidates",
+      "type": "platform",
+      "description": "Bispecific molecules utilizing T cell receptor technology to redirect T cells against cancer targets; novel biologic approach."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMTX/profile",
+  "origin": {
+    "leaf": "76612b4e0f1677fa89dfb88c6a66819ab6b218ac4beaf179900be23588c507f6",
+    "parent": "87c24de323835c8fcda59357e823d7777d58b18836acbb20533fcb0429146346",
+    "timestamp": "2026-07-31T06:15:34.348Z",
+    "source": "profile:0001809196",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/76612b4e0f1677fa89dfb88c6a66819ab6b218ac4beaf179900be23588c507f6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.348Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

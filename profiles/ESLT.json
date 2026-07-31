@@ -1,0 +1,131 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ESLT",
+  "name": "ELBIT SYSTEMS LTD",
+  "cik": "0001027664",
+  "summary": "Elbit Systems Ltd is an Israeli defense electronics company providing a broad range of systems and products for defense, homeland security, and commercial aviation. Products include C4ISR systems, unmanned aircraft systems, precision guided munitions, electronic warfare systems, electro-optic systems, night-vision devices, cyber-defense systems, space and satellite-based capabilities, vehicle survivability systems, ammunition, and training and simulation services, sold primarily to governmental entities and prime contractors worldwide.",
+  "products": [
+    {
+      "name": "C4ISR Systems",
+      "type": "platform",
+      "description": "Command, control, communications, computers, intelligence, surveillance and reconnaissance systems."
+    },
+    {
+      "name": "Radio Systems",
+      "type": "hardware",
+      "description": "Radio communication systems sold in Europe and Israel under C4I and Cyber segment."
+    },
+    {
+      "name": "Command and Control Systems",
+      "type": "platform",
+      "description": "Military command and control systems for defense customers."
+    },
+    {
+      "name": "Electronic Warfare Systems",
+      "type": "hardware",
+      "description": "EW systems including counter-unmanned aircraft systems (C-UAS)."
+    },
+    {
+      "name": "Electro-Optic Systems",
+      "type": "hardware",
+      "description": "Electro-optic and space systems sold under ISTAR and EW segment."
+    },
+    {
+      "name": "Night-Vision Systems",
+      "type": "hardware",
+      "description": "Night-vision devices sold under Elbit Systems of America (ESA) segment."
+    },
+    {
+      "name": "Precision Guided Munitions (PGM)",
+      "type": "hardware",
+      "description": "Precision guided munitions sold in Asia-Pacific and Israel under Aerospace segment."
+    },
+    {
+      "name": "Unmanned Aircraft Systems (UAS)",
+      "type": "platform",
+      "description": "Remotely piloted aircraft systems for defense and security applications."
+    },
+    {
+      "name": "Unmanned Surface Vessels",
+      "type": "hardware",
+      "description": "Autonomous surface vessels for maritime defense applications."
+    },
+    {
+      "name": "Ammunition and Munitions",
+      "type": "hardware",
+      "description": "Tank, artillery, and mortar ammunition sold primarily in Israel and Europe under Land segment."
+    },
+    {
+      "name": "Vehicle Survivability and Force Protection Systems",
+      "type": "hardware",
+      "description": "Systems to enhance survivability and protection of military vehicles."
+    },
+    {
+      "name": "SIGINT Systems",
+      "type": "hardware",
+      "description": "Signals intelligence systems for defense customers."
+    },
+    {
+      "name": "Cyber-Defense Systems",
+      "type": "software",
+      "description": "Cybersecurity and information assurance solutions for military and government clients."
+    },
+    {
+      "name": "Maritime Systems",
+      "type": "platform",
+      "description": "Maritime defense systems sold under both ISTAR/EW and ESA segments."
+    },
+    {
+      "name": "Border and Perimeter Security Systems",
+      "type": "platform",
+      "description": "Homeland security solutions for border and perimeter surveillance."
+    },
+    {
+      "name": "Training and Simulation Services",
+      "type": "service",
+      "description": "Defense training and simulation solutions, including services in Europe."
+    },
+    {
+      "name": "Medical Devices",
+      "type": "hardware",
+      "description": "Medical devices sold under the ESA segment, with declining sales noted in 2025."
+    },
+    {
+      "name": "Space and Satellite-Based Defense Capabilities",
+      "type": "hardware",
+      "description": "Space systems included within Electro-Optic systems under ISTAR and EW segment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Israel Innovation Authority (IIA)",
+      "partnership_type": "development",
+      "description": "Partially funds R&D activities conducted in Israel; Elbit repays via royalties of 2%-5% on product sales.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Israel Ministry of Defense (IMOD)",
+      "partnership_type": "strategic",
+      "description": "Major customer and funding entity; Elbit may owe royalties on certain sales from IMOD-funded technologies.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ESLT/profile",
+  "origin": {
+    "leaf": "b8545d0d702247a914b169d094d1911fa8e313e47484a1b034c1865f0069b632",
+    "parent": "0fe7fbef2c2daca84c72b442be7b9ef04e1007cd7fe7489c09d33aabbb062d53",
+    "timestamp": "2026-07-31T06:15:28.432Z",
+    "source": "profile:0001027664",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b8545d0d702247a914b169d094d1911fa8e313e47484a1b034c1865f0069b632",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.432Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BTDR",
+  "name": "Bitdeer Technologies Group",
+  "cik": "0001899123",
+  "summary": "Bitdeer Technologies Group is a technology company specializing in cryptocurrency mining, offering self-mining operations, hash rate sharing, and hosting services. The company develops and sells ASIC mining rigs under the SEALMINER brand, operates mining datacenters globally, and is expanding into HPC and AI cloud services. Bitdeer also has an ASIC chip design business relying on third-party foundry partners for manufacturing.",
+  "products": [
+    {
+      "name": "SEALMINER A2",
+      "type": "hardware",
+      "description": "ASIC mining rig developed by Bitdeer for Bitcoin mining, with external sales shipment expected to begin March 2025."
+    },
+    {
+      "name": "Hash Rate Sharing",
+      "type": "service",
+      "description": "Service allowing customers to purchase shares of Bitdeer's mining hash rate output."
+    },
+    {
+      "name": "Hosting Services",
+      "type": "service",
+      "description": "Mining datacenter hosting services for third-party miners."
+    },
+    {
+      "name": "HPC and AI Cloud",
+      "type": "platform",
+      "description": "High-performance computing and AI cloud services Bitdeer is expanding into as a new business segment."
+    },
+    {
+      "name": "Self-Mining",
+      "type": "service",
+      "description": "Bitdeer operates its own Bitcoin mining fleet to generate cryptocurrency rewards directly."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party foundry partner",
+      "partnership_type": "OEM",
+      "description": "Bitdeer's ASIC and mining rig business depends on supplies from an unnamed third-party foundry partner for chip manufacturing.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BTDR/profile",
+  "origin": {
+    "leaf": "53ec09c0a2a5d34119714d6a6b9677a770b4aaca16e527fb9882f9099c48208b",
+    "parent": "edce93085276894bca8442bf736e69ba7c833ae82626ae21d7de4cca3f91cd6c",
+    "timestamp": "2026-07-31T06:15:33.148Z",
+    "source": "profile:0001899123",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/53ec09c0a2a5d34119714d6a6b9677a770b4aaca16e527fb9882f9099c48208b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.148Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

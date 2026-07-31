@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Kingsoft Cloud Holdings Ltd is a leading cloud service provider in China, offering public cloud services, enterprise cloud services, and cloud infrastructure services. The company operates through PRC subsidiaries and variable interest entities (VIEs), providing cloud computing solutions to customers across various industries in China. It is structured as a Cayman Islands holding company conducting operations through PRC-based subsidiaries and VIEs.",
+  "tags": [
+    "cloud-computing",
+    "enterprise-it-services",
+    "china-technology-sector"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KC",
   "origin": {
-    "leaf": "9d56070151b023d8aac2264f2d3b2130048b171499b3d566d7a875fce41caf4b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.697Z",
-    "source": null,
+    "leaf": "ea5f99107209647c96df4cb65aa29fc831a08eb2ee8126e52ad40674fd6ebf8b",
+    "parent": "97d9df7199b798eb4f4f4ec8a3b2e936c7cf459b9f6fbcf6a7951c422e12e7ef",
+    "timestamp": "2026-07-31T06:15:06.088Z",
+    "source": "0001410578-25-000732",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9d56070151b023d8aac2264f2d3b2130048b171499b3d566d7a875fce41caf4b",
+    "verify": "https://origin.rootz.global/api/verify/ea5f99107209647c96df4cb65aa29fc831a08eb2ee8126e52ad40674fd6ebf8b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.697Z",
+    "exported_at": "2026-07-31T06:15:06.088Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

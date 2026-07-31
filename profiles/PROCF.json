@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PROCF",
+  "name": "Sofgen Pharma S.A.",
+  "cik": "0001863362",
+  "summary": "Procaps Group S.A. (Sofgen Pharma S.A.) is a pharmaceutical company headquartered in Barranquilla, Colombia, operating across Latin America and other emerging markets. The company manufactures and commercializes pharmaceutical products through subsidiaries including Procaps S.A. and operates business segments managed by general managers. It provides pharmaceutical manufacturing, marketing, and R&D services, with operations spanning multiple Latin American countries.",
+  "products": [
+    {
+      "name": "Procaps Farma",
+      "type": "service",
+      "description": "Pharmaceutical products for Colombian operations, including commercial management and international marketing for health professionals across Latin America."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Moore Colombia",
+      "partnership_type": "strategic",
+      "description": "Consulting firm providing specialized professional services including interim CFO services to Procaps.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PROCF/profile",
+  "origin": {
+    "leaf": "e9f5ead0b40be0e3157222aa1fbb2b11d2ef3d01c851f7d483ca7572c7c29763",
+    "parent": "5601cf8fff4a4def4d3b719c892f72b0054e9c9b88b0d37d2c6b60abcf615f95",
+    "timestamp": "2026-07-31T06:15:52.579Z",
+    "source": "profile:0001863362",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e9f5ead0b40be0e3157222aa1fbb2b11d2ef3d01c851f7d483ca7572c7c29763",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.579Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

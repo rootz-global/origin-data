@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "MKDWELL Tech Inc. (MKD) is an automotive technology supplier with facilities in Taiwan and mainland China. The company manufactures products for the automotive industry, including vehicle control systems and related technologies, supplying components to automotive vehicle manufacturers. MKD also has plans to expand into scenic area camping ground operations in Mainland China, including camper van sales and management services, though this segment has not yet commenced operations.",
+  "tags": [
+    "automotive-manufacturing",
+    "electric-vehicle-market",
+    "camping-and-recreational-vehicle-market-(planned)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MKDW",
   "origin": {
-    "leaf": "2d2fcdeba25537adc0bc20e9f1c7efeddae3c3201f884930d631d8ed6bf6ee4e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.853Z",
-    "source": null,
+    "leaf": "13e36f2f1f739dfb215a858dccd59257b0d1fd6a16199aa76a156a2b8e32dd22",
+    "parent": "afa1368355901fab2af42209cad2cfc697dadc71e4374b3a273b8ad98a9d5354",
+    "timestamp": "2026-07-31T06:15:18.860Z",
+    "source": "0001641172-25-002607",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2d2fcdeba25537adc0bc20e9f1c7efeddae3c3201f884930d631d8ed6bf6ee4e",
+    "verify": "https://origin.rootz.global/api/verify/13e36f2f1f739dfb215a858dccd59257b0d1fd6a16199aa76a156a2b8e32dd22",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.853Z",
+    "exported_at": "2026-07-31T06:15:18.860Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

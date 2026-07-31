@@ -1,0 +1,76 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BIYA",
+  "name": "Baiya International Group Inc.",
+  "cik": "0001944712",
+  "summary": "Baiya International Group Inc. is a Cayman Islands holding company operating through its VIE, Shenzhen Gongwuyuan Network Technology Co., Ltd., in China. It provides HR technology services via the Gongwuyuan Platform, offering job matching, entrusted recruitment, project outsourcing, and labor dispatching services for blue-collar workers in the flexible employment market. The platform includes SaaS-enabled HR management, Yun Dan Bao payment assurance, electronic contracts, and payroll services, covering over 5 provinces and 30 cities across China.",
+  "products": [
+    {
+      "name": "Gongwuyuan Platform",
+      "type": "platform",
+      "description": "Cloud-based internet platform providing crowdsourcing recruitment and SaaS-enabled HR solutions for flexible employment marketplace."
+    },
+    {
+      "name": "Yun Dan Bao",
+      "type": "service",
+      "description": "Optional payment assurance feature on the Gongwuyuan Platform for transactions between workers, employers, and HR service companies."
+    },
+    {
+      "name": "Intelligent HR Management",
+      "type": "software",
+      "description": "One-click integrated management system for recruitment, payroll, payroll advance, and electronic contract management."
+    },
+    {
+      "name": "Job Matching Service",
+      "type": "service",
+      "description": "Intermediary service connecting Employing Companies with HR Service Companies to fulfill labor needs."
+    },
+    {
+      "name": "Entrusted Recruitment Service",
+      "type": "service",
+      "description": "Recruitment service where Gongwuyuan selects HR Service Companies confidentially to fulfill Employing Companies' labor needs."
+    },
+    {
+      "name": "Project Outsourcing Service",
+      "type": "service",
+      "description": "Project-based labor outsourcing service where Gongwuyuan fulfills customer assignments via HR Service Companies."
+    },
+    {
+      "name": "Labor Dispatching Service",
+      "type": "service",
+      "description": "Direct worker dispatch service to customers without third-party HR companies; being strategically reduced due to negative gross profit."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Tencent WeChat",
+      "partnership_type": "strategic",
+      "description": "Gongwuyuan Platform integrated with WeChat for app availability and distribution.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Alipay",
+      "partnership_type": "strategic",
+      "description": "Gongwuyuan Platform integrated with Alipay for app availability and distribution.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BIYA/profile",
+  "origin": {
+    "leaf": "bb7c99236022bd2cb859eb73aac7a238329a8fe07c32fb5cccc9c8b99d4e051d",
+    "parent": "643bd7f196de9ffe217ed9cb812085166b42564e1a1438213a5d41f4fcb3b490",
+    "timestamp": "2026-07-31T06:15:49.377Z",
+    "source": "profile:0001944712",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bb7c99236022bd2cb859eb73aac7a238329a8fe07c32fb5cccc9c8b99d4e051d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.377Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

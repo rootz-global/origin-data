@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Radware Ltd. is a cybersecurity and application delivery solutions provider offering products and services for network security, application security, and cloud security. Its solutions include DDoS protection, web application firewalls, bot management, and application delivery controllers. Radware sells primarily through independent distributors, VARs, OEMs, and global system integrators, serving enterprise and cloud customers globally.",
+  "tags": [
+    "cybersecurity",
+    "application-delivery",
+    "cloud-security",
+    "enterprise-networking",
+    "government",
+    "open-source-software",
+    "ai-technologies",
+    "enterprise-resource-planning-(erp)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RDWR",
   "origin": {
-    "leaf": "0b8f77b29342e0d625385d11258b66046609f2110ab0bfc93ee251721cb0e5f6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.065Z",
-    "source": null,
+    "leaf": "c87db8a694995a738b8ff865cb5d377754bc7032875ec0182d04cbc7387580dc",
+    "parent": "8de5139b4006ae2d88caee92d01c457692f2993cf4e8cf5bee89d18904e00727",
+    "timestamp": "2026-07-31T06:15:08.826Z",
+    "source": "0001178913-26-001923",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0b8f77b29342e0d625385d11258b66046609f2110ab0bfc93ee251721cb0e5f6",
+    "verify": "https://origin.rootz.global/api/verify/c87db8a694995a738b8ff865cb5d377754bc7032875ec0182d04cbc7387580dc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.065Z",
+    "exported_at": "2026-07-31T06:15:08.826Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

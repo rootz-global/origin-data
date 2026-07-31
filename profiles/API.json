@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "API",
+  "name": "Agora, Inc.",
+  "cik": "0001802883",
+  "summary": "Agora, Inc. is a technology company operating in China through a VIE structure. It provides real-time engagement platform services and technical consulting. Revenue is generated through subsidiaries and VIE entities, with third-party revenues of $133.3 million in 2024. The company operates via wholly foreign-owned subsidiaries (WFOEs) and variable interest entities (VIEs) under PRC regulations.",
+  "products": [
+    {
+      "name": "Real-Time Engagement Platform",
+      "type": "platform",
+      "description": "Platform providing real-time engagement services to third-party customers, generating $133.3M in revenue in 2024."
+    },
+    {
+      "name": "Technical Consulting Services",
+      "type": "service",
+      "description": "Intercompany technical consulting services provided by subsidiaries, eliminated at consolidation."
+    },
+    {
+      "name": "Research and Development Services",
+      "type": "service",
+      "description": "R&D services charged intercompany between primary beneficiary of VIE and other subsidiaries."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/API/profile",
+  "origin": {
+    "leaf": "c4bc5e6773d8fefb6bba5ac30631500b89a5c6e47bc418d298d96ca4eb69c23a",
+    "parent": "b00b60f8152fe8e0116973708315ef3d9b2854b15702e90cf902ed3544ea28a2",
+    "timestamp": "2026-07-31T06:15:38.056Z",
+    "source": "profile:0001802883",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c4bc5e6773d8fefb6bba5ac30631500b89a5c6e47bc418d298d96ca4eb69c23a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.056Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

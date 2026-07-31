@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NVGS",
+  "name": "Navigator Holdings Ltd.",
+  "cik": "0001581804",
+  "summary": "Navigator Holdings Ltd. is a Marshall Islands corporation that provides seaborne transportation services for liquefied gases, including petrochemical gases (ethane, ethylene) and liquefied petroleum gas (LPG). The company operates a fleet of liquefied gas carriers, deploys vessels through the Unigas Pool and direct charters, and provides in-house and third-party technical management services. It serves a limited number of customers across global markets.",
+  "products": [
+    {
+      "name": "Liquefied Gas Carrier Transportation",
+      "type": "service",
+      "description": "Seaborne transportation of liquefied gases including ethane, ethylene, and LPG via owned fleet of carriers."
+    },
+    {
+      "name": "Unigas Pool Deployment",
+      "type": "service",
+      "description": "Vessel deployment and employment through the Unigas Pool arrangement for liquefied gas carriers."
+    },
+    {
+      "name": "In-house Technical Management",
+      "type": "service",
+      "description": "Technical management services provided directly by Navigator for certain vessels in its fleet."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unigas Pool",
+      "partnership_type": "strategic",
+      "description": "Navigator operates several vessels through the Unigas Pool for vessel employment and deployment.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NVGS/profile",
+  "origin": {
+    "leaf": "348c2e9993bce228923cb42c1f54d78533636f1ab4ad34e0066d06cc346ad605",
+    "parent": "8cb8db8b3ed1bfaf8244ec0bd4373cfab34ea02dbd406ff4c5d536aead063355",
+    "timestamp": "2026-07-31T06:15:34.458Z",
+    "source": "profile:0001581804",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/348c2e9993bce228923cb42c1f54d78533636f1ab4ad34e0066d06cc346ad605",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.458Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

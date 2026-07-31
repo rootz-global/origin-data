@@ -1,0 +1,71 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LAES",
+  "name": "SEALSQ Corp",
+  "cik": "0001951222",
+  "summary": "SEALSQ Corp is a fabless semiconductor company focused on post-quantum cryptography (PQC) semiconductors and secure hardware for IoT devices. It develops and sells semiconductor chips, public key infrastructure (PKI) platforms, and customized security offerings through ASICs. The company is transitioning from traditional semiconductor chips toward post-quantum semiconductor technologies, and also invests in quantum-as-a-service, satellite-based IoT security via WISeSat, and digital asset treasury strategies including Bitcoin, Ethereum, HBAR, and WECAN tokens.",
+  "products": [
+    {
+      "name": "Post-Quantum Cryptography Semiconductors",
+      "type": "hardware",
+      "description": "Semiconductor chips designed to resist quantum computing attacks, targeting IoT and connected device security."
+    },
+    {
+      "name": "Customized Security ASICs",
+      "type": "hardware",
+      "description": "Application-specific integrated circuits offering customized security solutions for customers."
+    },
+    {
+      "name": "Public Key Infrastructure (PKI) Platform",
+      "type": "platform",
+      "description": "Sensitive PKI platform used for secure identity and cryptographic services."
+    },
+    {
+      "name": "Quantum-as-a-Service",
+      "type": "service",
+      "description": "Cloud-based quantum computing service offering for enterprise and IoT applications."
+    },
+    {
+      "name": "Quantum Spatial Orbital Cloud (QSOC)",
+      "type": "platform",
+      "description": "Satellite-based secure post-quantum IoT communication initiative dependent on WISeSat orbital capacity."
+    },
+    {
+      "name": "Quantix Edge Security Facility",
+      "type": "service",
+      "description": "Facility in Spain offering post-quantum chip design services and IP licensing."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "WISeKey",
+      "partnership_type": "strategic",
+      "description": "Parent company providing supporting functions via service agreements and WISeSat orbital capacity for QSOC initiative.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ICAlps",
+      "partnership_type": "acquisition",
+      "description": "Acquisition subject to French foreign investment regulations; expected to generate synergies and financial benefits.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LAES/profile",
+  "origin": {
+    "leaf": "7d2ff7ed0936417d50c0831366dd137f00324c8b493a5b375683065ae209fd23",
+    "parent": "974582628e34c09dcb2f44acbf2105553f9f063944b6f5fdbb08c66642b6ab66",
+    "timestamp": "2026-07-31T06:15:36.011Z",
+    "source": "profile:0001951222",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7d2ff7ed0936417d50c0831366dd137f00324c8b493a5b375683065ae209fd23",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.011Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

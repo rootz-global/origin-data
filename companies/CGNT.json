@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0131",
-  "summary": null,
-  "tags": [],
+  "summary": "Cognyte Software Ltd. is a security analytics software company that provides solutions primarily to government agencies worldwide, including national, regional, and local governments. Its products support defense, homeland security, and intelligence programs. The company generates the substantial majority of its revenue from government contracts and operates across more than a dozen countries, with key operations in Brazil, Bulgaria, Cyprus, Germany, India, Israel, and Romania.",
+  "tags": [
+    "government-and-public-sector",
+    "defense-and-homeland-security",
+    "intelligence-agencies",
+    "emerging-markets",
+    "ai-regulation-compliance",
+    "data-privacy-and-protection",
+    "trade-compliance",
+    "anti-corruption-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CGNT",
   "origin": {
-    "leaf": "031097fe6feecd7b4edd5bd8189650303f9db4a3bc5bcb2665b5286808886b60",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.314Z",
-    "source": null,
+    "leaf": "56164a8e0dd24c15687a8ed03151aab0ddde6d68c4e07e22c6d1748b1ad14b3c",
+    "parent": "2f888175acbe62c9dc52f1d70c0e44e30a950e1d566fe103846a17fe44110497",
+    "timestamp": "2026-07-31T06:15:10.241Z",
+    "source": "0001824814-26-000021",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/031097fe6feecd7b4edd5bd8189650303f9db4a3bc5bcb2665b5286808886b60",
+    "verify": "https://origin.rootz.global/api/verify/56164a8e0dd24c15687a8ed03151aab0ddde6d68c4e07e22c6d1748b1ad14b3c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.314Z",
+    "exported_at": "2026-07-31T06:15:10.241Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

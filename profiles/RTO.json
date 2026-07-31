@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RTO",
+  "name": "RENTOKIL INITIAL PLC /FI",
+  "cik": "0000930157",
+  "summary": "Rentokil Initial plc is a global services company providing pest control, hygiene, and related facility services. The company operates through multiple service lines including pest control treatments, washroom hygiene services, and other specialist services to commercial and residential customers across numerous international markets.",
+  "live_api": "https://origin.rootz.global/api/company/RTO/profile",
+  "origin": {
+    "leaf": "07f19364ba90cda89e9894686ae44ed7e0bcde14e9f3bb930fa09c80ac77b86f",
+    "parent": "8427f17ad3f873c33d1a9472d8a55636acb94ce6c338a2090cf996976c322953",
+    "timestamp": "2026-07-31T06:15:29.248Z",
+    "source": "profile:0000930157",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/07f19364ba90cda89e9894686ae44ed7e0bcde14e9f3bb930fa09c80ac77b86f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.248Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

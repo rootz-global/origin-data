@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FORTY",
+  "name": "FORMULA SYSTEMS (1985) LTD",
+  "cik": "0001045986",
+  "summary": "Formula Systems (1985) Ltd. is an Israeli holding company operating through subsidiaries Sapiens International, Magic Software Enterprises, Matrix IT, and Michpal. Sapiens provides software solutions for the insurance industry. Magic Software offers low-code/no-code platforms and IT consulting. Matrix delivers IT outsourcing and staffing services. Michpal develops payroll, HR, and financial management software. The group pursues an M&A growth strategy to expand customer base and geographic footprint.",
+  "products": [
+    {
+      "name": "Sapiens Insurance Platform",
+      "type": "software",
+      "description": "Software solutions for the insurance industry including underwriting and policy management"
+    },
+    {
+      "name": "Magic Software Low-Code/No-Code Platform",
+      "type": "platform",
+      "description": "Low-code/no-code development platform with API layer, analytics, and cloud computing capabilities"
+    },
+    {
+      "name": "Paperless Platform",
+      "type": "platform",
+      "description": "Cloud-based platform for digital and online paperless accounting management for finance professionals"
+    },
+    {
+      "name": "Heshev Platform",
+      "type": "platform",
+      "description": "Cloud-native technology platform for managing financial and business operations for accountants and bookkeepers"
+    },
+    {
+      "name": "Michpal Payroll and HR Software",
+      "type": "software",
+      "description": "Software solutions for payroll management, HR processes, and financial operations"
+    },
+    {
+      "name": "Y-IT Fleet Management Platform",
+      "type": "platform",
+      "description": "Technology platform for managing and optimizing transportation operations and vehicle fleets in Israel"
+    },
+    {
+      "name": "Meida HR Solutions",
+      "type": "software",
+      "description": "Advanced solutions for recruitment and human resources management processes"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FORTY/profile",
+  "origin": {
+    "leaf": "d97e0b9603a3a920db3b6ad0a4df3f8a13b40f409a90bd8032ae73e1c34c98a4",
+    "parent": "11618777bb04d41ad361bf4104bf42c624559f0d85506ace1ba74de3caf86034",
+    "timestamp": "2026-07-31T06:15:33.509Z",
+    "source": "profile:0001045986",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d97e0b9603a3a920db3b6ad0a4df3f8a13b40f409a90bd8032ae73e1c34c98a4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.509Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

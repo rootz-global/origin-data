@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Vesta Real Estate Corporation, S.A.B. de C.V. is a Mexican real estate company that develops, acquires, and leases industrial properties in Mexico. The company operates a portfolio of industrial facilities leased to tenants across specific industrial sectors. Its revenues are primarily derived from rental income, with leases indexed to inflation or denominated in U.S. dollars.",
+  "tags": [
+    "industrial-real-estate",
+    "mexico-real-estate-market",
+    "industrial-leasing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VTMX",
   "origin": {
-    "leaf": "25e2ed9f7f876168ccbb36a2353b9c233230641a208df02b77b3c2d4325e62f0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.796Z",
-    "source": null,
+    "leaf": "ff1f8e959087bda42bc249327a9697e83fb6da96e78ccd9d7fa404aa4402f28f",
+    "parent": "cc323b8afeb58d5ccab567a19ff59c0f860dfee52f760e574b0a70708c189bee",
+    "timestamp": "2026-07-31T06:15:06.515Z",
+    "source": "0001969373-26-000010",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/25e2ed9f7f876168ccbb36a2353b9c233230641a208df02b77b3c2d4325e62f0",
+    "verify": "https://origin.rootz.global/api/verify/ff1f8e959087bda42bc249327a9697e83fb6da96e78ccd9d7fa404aa4402f28f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.796Z",
+    "exported_at": "2026-07-31T06:15:06.515Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

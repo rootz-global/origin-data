@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "LexinFintech Holdings Ltd. is a Chinese fintech company operating primarily through variable interest entities (VIEs) in China. The company provides online consumer finance and lending services, with VIEs contributing 77.2% of revenues in 2024. It operates under a Cayman Islands holding company structure, using contractual arrangements to control its PRC-based VIEs due to foreign investment restrictions in China.",
+  "tags": [
+    "online-consumer-finance",
+    "china-fintech"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LX",
   "origin": {
-    "leaf": "5567d7a43230b63b00364b40942067ebecdd5adec6b08c2e22859e4a2dd984a7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.529Z",
-    "source": null,
+    "leaf": "0006b98a9314e8c7cd91c9030ff5fc9939072060e7bed251687a64ac122ce402",
+    "parent": "b7fc50786963307966b2212611c225aba21554c7f4009d0da67f35540cd1a9b8",
+    "timestamp": "2026-07-31T06:15:11.448Z",
+    "source": "0000950170-25-055749",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5567d7a43230b63b00364b40942067ebecdd5adec6b08c2e22859e4a2dd984a7",
+    "verify": "https://origin.rootz.global/api/verify/0006b98a9314e8c7cd91c9030ff5fc9939072060e7bed251687a64ac122ce402",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.529Z",
+    "exported_at": "2026-07-31T06:15:11.448Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

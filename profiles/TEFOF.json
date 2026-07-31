@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TEFOF",
+  "name": "TELEFONICA S A",
+  "cik": "0000814052",
+  "summary": "Telefonica S.A. is a global telecommunications company providing fixed and mobile telephony, broadband, TV, and digital services. It operates FTTx fiber networks, LTE mobile networks, and digital platforms across Europe and Latin America. Key operations include subsidiaries in Spain, Germany, Brazil, and a UK joint venture (VMED O2 UK Limited) with Liberty Global plc.",
+  "products": [
+    {
+      "name": "FTTx Fiber Networks",
+      "type": "service",
+      "description": "Fiber-to-the-x broadband network infrastructure deployed across key markets."
+    },
+    {
+      "name": "LTE Mobile Networks",
+      "type": "service",
+      "description": "4G LTE mobile network services expanded across most operations."
+    },
+    {
+      "name": "TV and Digital Services",
+      "type": "platform",
+      "description": "Television and digital content services leveraging digital market opportunities."
+    },
+    {
+      "name": "Euro Commercial Paper Program",
+      "type": "service",
+      "description": "Short-term debt financing instrument used for liquidity management."
+    },
+    {
+      "name": "Medium-Term Note Program",
+      "type": "service",
+      "description": "Debt instrument program used to meet future capital requirements."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Liberty Global plc",
+      "partnership_type": "strategic",
+      "description": "Joint venture partner in VMED O2 UK Limited, operating telecommunications services in the UK.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TEFOF/profile",
+  "origin": {
+    "leaf": "062d327fd8c35ccf597663aaa99ad20e0f95dcfe3ecac66b7aaac7364bed2acf",
+    "parent": "6d3d98caa4654eece453e266907037bef6afeeb57ce627076660e8c35cc16771",
+    "timestamp": "2026-07-31T06:15:52.034Z",
+    "source": "profile:0000814052",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/062d327fd8c35ccf597663aaa99ad20e0f95dcfe3ecac66b7aaac7364bed2acf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.034Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

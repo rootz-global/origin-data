@@ -12,12 +12,20 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Genius Sports Ltd is a technology company that provides sports data, betting technology, and advertising solutions. Its core offerings include official sports data feeds, outsourced oddsmaking, computer vision-based tracking via GeniusIQ, and advertising technology platforms including FanHub and BetVision. The company serves sportsbooks, sports leagues, broadcasters, and advertisers globally, holding long-term contracts with rights holders including the NFL and Football DataCo.",
+  "tags": [
+    "sports-betting",
+    "sports-data-and-technology",
+    "sports-advertising",
+    "broadcast-enhancement",
+    "fan-engagement",
+    "performance-analysis",
+    "prediction-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 2700,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GENI",
   "origin": {
-    "leaf": "69ba6aa57dc440f6d1c82dca8a6a9bcf89581a223c9a3a54b266f6847127ef66",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.066Z",
-    "source": null,
+    "leaf": "8689d1fd63b976b23abb604c0c4e68b620da62fd74b940eb1beb6b5fc3f0c1fc",
+    "parent": "53d133f900e05e6d33f0d3b6b031c6bf951ded5ba39cbc33ebf2ec5127b48858",
+    "timestamp": "2026-07-31T06:15:08.831Z",
+    "source": "0001193125-26-110749",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/69ba6aa57dc440f6d1c82dca8a6a9bcf89581a223c9a3a54b266f6847127ef66",
+    "verify": "https://origin.rootz.global/api/verify/8689d1fd63b976b23abb604c0c4e68b620da62fd74b940eb1beb6b5fc3f0c1fc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.066Z",
+    "exported_at": "2026-07-31T06:15:08.831Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

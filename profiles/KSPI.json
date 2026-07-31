@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KSPI",
+  "name": "Joint Stock Co Kaspi.kz",
+  "cik": "0001985487",
+  "summary": "Kaspi.kz is a Kazakhstan-based Super App company operating a two-sided platform model. It provides financial technology services including consumer finance, merchant finance, and micro business finance through its Fintech Platform, as well as payments and marketplace services. The company operates Kaspi Bank and has expanded internationally, including acquiring a controlling stake in Hepsiburada in Türkiye.",
+  "products": [
+    {
+      "name": "Fintech Platform",
+      "type": "platform",
+      "description": "Provides consumer finance, merchant finance, and micro business finance with automated big data-driven loan approval."
+    },
+    {
+      "name": "Kaspi Bank",
+      "type": "service",
+      "description": "Banking services including retail deposits, current accounts, and business deposit products for merchants."
+    },
+    {
+      "name": "Super App",
+      "type": "platform",
+      "description": "Two-sided Super App connecting consumers and merchants across payments, marketplace, and fintech services."
+    },
+    {
+      "name": "Business Deposit Product",
+      "type": "service",
+      "description": "Dedicated deposit product for merchants offering competitive interest and immediate access to funds, launched August 2024."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KSPI/profile",
+  "origin": {
+    "leaf": "4c127fa6fc8ab1b74bd9320a3555a41800e82545ebff2fb21167845737caa63a",
+    "parent": "34787a161ad4fc13aece7304f586146053a03e51dae9b2e85dfbb3010f758f7f",
+    "timestamp": "2026-07-31T06:15:29.349Z",
+    "source": "profile:0001985487",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4c127fa6fc8ab1b74bd9320a3555a41800e82545ebff2fb21167845737caa63a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.349Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

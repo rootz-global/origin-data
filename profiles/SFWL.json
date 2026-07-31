@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SFWL",
+  "name": "SHENGFENG DEVELOPMENT Ltd",
+  "cik": "0001863218",
+  "summary": "Shengfeng Development Limited is a Cayman Islands holding company that conducts logistics operations in China through its VIE, Shengfeng Logistics Group Co., Ltd., established in 2001. The company provides transportation and warehouse storage management services across numerous provinces in China via over 50 subsidiaries. It completed its IPO in April 2023. The company is also expanding into software and technology consulting through Singularity Digital and into Vietnam with Shengfeng Viet Nam for transportation and warehouse storage management.",
+  "products": [
+    {
+      "name": "Transportation and Warehouse Storage Management",
+      "type": "service",
+      "description": "Core logistics service provided across multiple Chinese provinces through VIE subsidiaries."
+    },
+    {
+      "name": "Supply Chain Management",
+      "type": "service",
+      "description": "Supply chain management services offered through various regional subsidiaries in China."
+    },
+    {
+      "name": "Enterprise Digitalization Solutions",
+      "type": "software",
+      "description": "Software and technology consulting including enterprise digitalization solutions via Singularity Digital."
+    },
+    {
+      "name": "Low Altitude Transportation and Cargo Packaging",
+      "type": "service",
+      "description": "Transportation and cargo packaging service offered through Fujian Shengfeng Fulai Low Altitude Comprehensive Service Co., Ltd."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SFWL/profile",
+  "origin": {
+    "leaf": "ba8689448fe89e6b977866dbcc97a9fa87c7829192539d373a97372f2d7fb3e1",
+    "parent": "86b2a5c50eeb56832a6cc6392e0b4b77eb7829a6542a633f592a6f95a7b641a8",
+    "timestamp": "2026-07-31T06:15:42.037Z",
+    "source": "profile:0001863218",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ba8689448fe89e6b977866dbcc97a9fa87c7829192539d373a97372f2d7fb3e1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.037Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

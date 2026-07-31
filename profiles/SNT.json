@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SNT",
+  "name": "Senstar Technologies Corp",
+  "cik": "0001993727",
+  "summary": "Senstar Technologies Corp is a security technology company that develops and sells perimeter intrusion detection systems, video management software, and integrated security solutions. Its products include sensor-based fence and buried cable detection systems, video analytics platforms, and unified security management software. The company serves government, critical infrastructure, utilities, transportation, and commercial end-markets globally, with operations and customers across North America, EMEA, and APAC regions.",
+  "products": [
+    {
+      "name": "Perimeter Intrusion Detection Systems",
+      "type": "hardware",
+      "description": "Sensor-based systems including fence-mounted and buried cable detectors for perimeter security."
+    },
+    {
+      "name": "Video Management Software",
+      "type": "software",
+      "description": "Software platform for managing and analyzing video surveillance feeds."
+    },
+    {
+      "name": "Unified Security Management Software",
+      "type": "platform",
+      "description": "Integrated platform combining perimeter detection, video, and access control management."
+    },
+    {
+      "name": "Video Analytics",
+      "type": "software",
+      "description": "Analytics software for automated detection and classification of security events from video."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SNT/profile",
+  "origin": {
+    "leaf": "814d7b1af5ae05230f28fe6b81e92a660bbd18969fdba54c7819759ff56c60c3",
+    "parent": "6624a24e299042e6799b1e4634d20ed17201fd7a2cd8ad7de8366e3ff8629d19",
+    "timestamp": "2026-07-31T06:15:42.270Z",
+    "source": "profile:0001993727",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/814d7b1af5ae05230f28fe6b81e92a660bbd18969fdba54c7819759ff56c60c3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.270Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

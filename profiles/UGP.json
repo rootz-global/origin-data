@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "UGP",
+  "name": "ULTRAPAR HOLDINGS INC",
+  "cik": "0001094972",
+  "summary": "Ultrapar Holdings Inc is a Brazilian conglomerate operating in fuel distribution (Ipiranga), liquefied petroleum gas distribution (Ultragaz), and logistics infrastructure. The company distributes fuels and lubricants through a network of service stations, distributes LPG to residential and commercial customers, and has invested in Hidrovias, one of Latin America's largest integrated logistics service providers, with strategic focus on mobility, energy, and agribusiness logistics.",
+  "products": [
+    {
+      "name": "Ipiranga Fuel Distribution",
+      "type": "service",
+      "description": "Distribution of fuels and lubricants through a network of service stations across Brazil"
+    },
+    {
+      "name": "Ultragaz LPG Distribution",
+      "type": "service",
+      "description": "Distribution of liquefied petroleum gas to residential, commercial, and industrial customers"
+    },
+    {
+      "name": "Hidrovias Logistics",
+      "type": "service",
+      "description": "Integrated logistical services including waterway transportation, serving agribusiness and other sectors in Latin America"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Hidrovias",
+      "partnership_type": "strategic",
+      "description": "Ultrapar acquired an equity participation in Hidrovias, one of Latin America's largest integrated logistics service providers, to expand logistics infrastructure capabilities",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/UGP/profile",
+  "origin": {
+    "leaf": "64d99e6c04833307d218b953668c120cf63a380ba357bfe87c0930533019f147",
+    "parent": "e8f3ccc358793abfc191e0af47cbc1fbf34b30422ea438d21bfd69ceced9d605",
+    "timestamp": "2026-07-31T06:15:30.321Z",
+    "source": "profile:0001094972",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/64d99e6c04833307d218b953668c120cf63a380ba357bfe87c0930533019f147",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.321Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

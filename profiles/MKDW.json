@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MKDW",
+  "name": "MKDWELL Tech Inc.",
+  "cik": "0001991332",
+  "summary": "MKDWELL Tech Inc. (MKD) is an automotive technology supplier with facilities in Taiwan and mainland China. The company manufactures products for the automotive industry, including vehicle control systems and related technologies, supplying components to automotive vehicle manufacturers. MKD also has plans to expand into scenic area camping ground operations in Mainland China, including camper van sales and management services, though this segment has not yet commenced operations.",
+  "products": [
+    {
+      "name": "Automotive vehicle control systems",
+      "type": "hardware",
+      "description": "Control system technologies supplied to automotive vehicle manufacturers."
+    },
+    {
+      "name": "Fatigue identification systems",
+      "type": "hardware",
+      "description": "Vehicle safety technology for detecting driver fatigue."
+    },
+    {
+      "name": "Wireless charging systems",
+      "type": "hardware",
+      "description": "Wireless charging technology for automotive applications."
+    },
+    {
+      "name": "Camper van sales and management services",
+      "type": "service",
+      "description": "Planned future business offering camper van sales and scenic camping ground operations in Mainland China; not yet commenced."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MKDW/profile",
+  "origin": {
+    "leaf": "ae8030fa552305d41eecdcd81b1852c7751d385fc66c5f08d0a8e28b54acc2b9",
+    "parent": "7f282e2be9923f7e5d08bded3346bb6f57720e7416d62e82aeb1a7a14c85b579",
+    "timestamp": "2026-07-31T06:15:45.473Z",
+    "source": "profile:0001991332",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ae8030fa552305d41eecdcd81b1852c7751d385fc66c5f08d0a8e28b54acc2b9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:45.473Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

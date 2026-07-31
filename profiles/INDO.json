@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "INDO",
+  "name": "Indonesia Energy Corp Ltd",
+  "cik": "0001757840",
+  "summary": "Indonesia Energy Corporation Limited is a Cayman Islands-incorporated oil and gas exploration and production company focused on Indonesia. It operates the Kruh Block (258 km2, South Sumatra) through subsidiary PT Green World Nusantara under a KSO with Pertamina, and holds exploration rights to the Citarum Block under a PSC. The company produces crude oil and seeks to develop additional hydrocarbon assets in Indonesia.",
+  "products": [
+    {
+      "name": "Crude Oil Production",
+      "type": "service",
+      "description": "Oil production from Kruh Block onshore South Sumatra under KSO agreement with Pertamina"
+    },
+    {
+      "name": "Oil and Gas Exploration",
+      "type": "service",
+      "description": "Exploration activities at Citarum Block under a Production Sharing Contract with SKK Migas"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "PT Pertamina (Persero)",
+      "partnership_type": "strategic",
+      "description": "KSO (Joint Operation Partnership) for operatorship of Kruh Block, amended in August 2023 to extend through September 2035",
+      "start_date": null
+    },
+    {
+      "partner_name": "SKK Migas",
+      "partnership_type": "strategic",
+      "description": "Regulatory contractor relationship under PSC for Citarum Block exploration",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/INDO/profile",
+  "origin": {
+    "leaf": "7a0a949e4debc079796a86ef46fcbfe98eb28ed2c8e7bbab88ec7c55b533616e",
+    "parent": "77c8c9cc63695066e4c5ba0a7869c0d19ddc5e2d729ead75adadcd382cb6cebb",
+    "timestamp": "2026-07-31T06:15:43.271Z",
+    "source": "profile:0001757840",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7a0a949e4debc079796a86ef46fcbfe98eb28ed2c8e7bbab88ec7c55b533616e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.271Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

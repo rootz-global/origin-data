@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Gamehaus Holdings Inc. is a Cayman Islands exempted company that conducts all operations through its subsidiaries, including PRC-based entities. The company operates in the mobile gaming industry, providing game publishing support services. It screens, tests, and publishes mobile games in partnership with developer partners, and generates revenue through mobile game publishing and related services in China.",
+  "tags": [
+    "mobile-gaming",
+    "china-(prc)",
+    "cybersecurity-review-measures-(prc)",
+    "pcaob-audit-inspection-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GMHS",
   "origin": {
-    "leaf": "538631362f7c72d8d67aba053451ce5ca988fe8c49769ca58b169b7655b392a2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.517Z",
-    "source": null,
+    "leaf": "a772a27c74cb25acbdba83dbbcd16f81cb9fae5986811cb97b8078c20de5353b",
+    "parent": "9428081c45bc055e521b503a734a0c4020d2914dea848560478e59544b5f0614",
+    "timestamp": "2026-07-31T06:15:17.491Z",
+    "source": "0001493152-25-019002",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/538631362f7c72d8d67aba053451ce5ca988fe8c49769ca58b169b7655b392a2",
+    "verify": "https://origin.rootz.global/api/verify/a772a27c74cb25acbdba83dbbcd16f81cb9fae5986811cb97b8078c20de5353b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.517Z",
+    "exported_at": "2026-07-31T06:15:17.491Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

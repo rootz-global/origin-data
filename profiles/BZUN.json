@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BZUN",
+  "name": "Baozun Inc.",
+  "cik": "0001625414",
+  "summary": "Baozun Inc. is a China-based brand e-commerce service provider that offers end-to-end e-commerce solutions to brand partners, including IT infrastructure, digital marketing, customer service, and warehousing and fulfillment. The company operates through subsidiaries and a VIE structure (Shanghai Zunyi), which holds an ICP license and provides brand e-commerce services. Substantially all revenues are derived from operations in the PRC.",
+  "products": [
+    {
+      "name": "Brand E-commerce Services",
+      "type": "service",
+      "description": "End-to-end e-commerce solutions for brand partners including IT infrastructure, digital marketing, customer service, and fulfillment."
+    },
+    {
+      "name": "ICP License Services",
+      "type": "service",
+      "description": "Internet Content Provider licensed services operated through VIE entity Shanghai Zunyi for brand e-commerce."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BZUN/profile",
+  "origin": {
+    "leaf": "aa7deedac072b14df7217ab5bdc2cd650d66b0c870cabfa5a96b237795ad7454",
+    "parent": "57492703c566ba62292b47e46abb61a8a9beb97a73392f333bef762eb4b26fa1",
+    "timestamp": "2026-07-31T06:15:40.210Z",
+    "source": "profile:0001625414",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/aa7deedac072b14df7217ab5bdc2cd650d66b0c870cabfa5a96b237795ad7454",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.210Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Arcos Dorados Holdings Inc. is the world's largest McDonald's franchisee, operating and franchising McDonald's restaurants across Latin America and the Caribbean. The company operates company-owned restaurants and sub-franchises locations, serving quick-service restaurant (QSR) food and beverage products under the McDonald's brand. It operates in multiple countries including Argentina, Brazil, Venezuela, Ecuador, Uruguay, and others in the region.",
+  "tags": [
+    "quick-service-restaurant-(qsr)",
+    "latin-america-and-the-caribbean-food-services",
+    "food-delivery-platforms",
+    "oecd-pillar-two-global-anti-base-erosion-model-rules",
+    "foreign-corrupt-practices-act-(fcpa)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ARCO",
   "origin": {
-    "leaf": "72abeb784b9c6f287d8b1d3c77c0e288af2b73643429eeee4d63b3780cbfd782",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.926Z",
-    "source": null,
+    "leaf": "a483c1b9ee4b3c93862fd1606602cceed99c301df612848f946f964c81e6ce22",
+    "parent": "a2042dfebdba226483e50b213625d74de2542d35aa6d8ae96949260a1467188c",
+    "timestamp": "2026-07-31T06:15:07.327Z",
+    "source": "0001628280-25-020727",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/72abeb784b9c6f287d8b1d3c77c0e288af2b73643429eeee4d63b3780cbfd782",
+    "verify": "https://origin.rootz.global/api/verify/a483c1b9ee4b3c93862fd1606602cceed99c301df612848f946f964c81e6ce22",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.926Z",
+    "exported_at": "2026-07-31T06:15:07.327Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

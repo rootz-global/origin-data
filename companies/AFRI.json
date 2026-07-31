@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Forafric Global PLC is a Gibraltar-incorporated company primarily operating in Morocco, engaged in the agricultural commodities processing business. The company processes and distributes flour and other milled grain products. It is heavily reliant on a related-party supplier for substantially all of its raw materials and serves customers predominantly located in Morocco.",
+  "tags": [
+    "agricultural-commodities-processing",
+    "morocco-consumer-and-commercial-food-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AFRI",
   "origin": {
-    "leaf": "5b7594a6f007c3b4c5ec890070575b86b17da8ce45d0659fa6a2645511e04549",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.770Z",
-    "source": null,
+    "leaf": "ea78e95c51ca72f91f4117ad44d963bfde08706ba33abc183ff78d4a23c74b28",
+    "parent": "0fa984b1346c88542284c6e544d6f22b00b704dffcd604a047138391057ea9d8",
+    "timestamp": "2026-07-31T06:15:12.379Z",
+    "source": "0001641172-25-007838",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5b7594a6f007c3b4c5ec890070575b86b17da8ce45d0659fa6a2645511e04549",
+    "verify": "https://origin.rootz.global/api/verify/ea78e95c51ca72f91f4117ad44d963bfde08706ba33abc183ff78d4a23c74b28",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.770Z",
+    "exported_at": "2026-07-31T06:15:12.379Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SUPX",
+  "name": "SuperX AI Technology Ltd",
+  "cik": "0001897087",
+  "summary": "SuperX AI Technology Limited (formerly Junee Limited) is a BVI-incorporated holding company. Through its wholly-owned subsidiary OPS HK, it provides interior design and fit-out services in Hong Kong. In June 2025, the company rebranded and shifted its principal business focus to artificial intelligence (AI) data center solutions. Most subsidiaries are currently investment holding companies with no operations.",
+  "products": [
+    {
+      "name": "Interior Design and Fit-Out Services",
+      "type": "service",
+      "description": "Interior design and fit-out services provided in Hong Kong through subsidiary OPS HK."
+    },
+    {
+      "name": "AI Data Center Solutions",
+      "type": "platform",
+      "description": "Newly adopted principal business focus on artificial intelligence data center solutions as of June 2025."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SUPX/profile",
+  "origin": {
+    "leaf": "754aece983d93ecae91c70b5b3cdad0342c1eb1ac2921cc1b57109e8d5a3c543",
+    "parent": "253e1c911473b16c3d3196e31906328a642bdf25d9b4320a82ca82d3b07ee13c",
+    "timestamp": "2026-07-31T06:15:37.686Z",
+    "source": "profile:0001897087",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/754aece983d93ecae91c70b5b3cdad0342c1eb1ac2921cc1b57109e8d5a3c543",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.686Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

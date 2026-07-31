@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LND",
+  "name": "BrasilAgro - Brazilian Agricultural Real Estate Co",
+  "cik": "0001499849",
+  "summary": "BrasilAgro - Brazilian Agricultural Real Estate Company is a Brazilian company engaged in the acquisition, development, and sale of agricultural real estate properties in Brazil. The company produces agricultural commodities including grains (such as soybeans) and sugarcane. It operates by acquiring undervalued rural properties, developing them for agricultural production, and selling them at a profit, with a fiscal year running July 1 to June 30.",
+  "products": [
+    {
+      "name": "Grain Production",
+      "type": "service",
+      "description": "Agricultural production of grains including soybeans, with planting season September to December and harvest February to July."
+    },
+    {
+      "name": "Sugarcane Production",
+      "type": "service",
+      "description": "Agricultural production of sugarcane with planting season February to May and harvest April to November."
+    },
+    {
+      "name": "Agricultural Real Estate",
+      "type": "service",
+      "description": "Acquisition, development, and sale of rural agricultural properties in Brazil."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Bank of New York",
+      "partnership_type": "strategic",
+      "description": "Acts as ADS depositary, converting dividends from reais to U.S. dollars for ADS holders.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LND/profile",
+  "origin": {
+    "leaf": "ca94f22fa098b58f7929995696fcd2d3153e58eecfcc1a7aba54754f64cafed6",
+    "parent": "fc6c6c1e1ca573efc80c788ee10355ddd6a0b35d375b143a2a02260542de8d16",
+    "timestamp": "2026-07-31T06:15:36.516Z",
+    "source": "profile:0001499849",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ca94f22fa098b58f7929995696fcd2d3153e58eecfcc1a7aba54754f64cafed6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.516Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

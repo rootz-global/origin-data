@@ -8,12 +8,15 @@
   "sic_description": "Insurance Agents, Brokers & Service",
   "state_of_incorporation": null,
   "headquarters": null,
-  "founded": null,
+  "founded": "2023",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Cheche Group Inc. is a Cayman Islands holding company operating through a VIE structure in China. It conducts business via its VIE and subsidiaries in China, engaged in value-added telecommunications services (VATS) and internet-related business. The company generates revenues primarily through its VIE and subsidiaries, with consolidated net revenues of approximately RMB 3.47 billion in 2024 and RMB 3.30 billion in 2023.",
+  "tags": [
+    "value-added-telecommunications-services-(vats)",
+    "internet-related-business-in-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CCG",
   "origin": {
-    "leaf": "41e4e1f526dda8def4afeff94b20ab705cb90879724e6caf9b75d14ca90aeea7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.351Z",
-    "source": null,
+    "leaf": "a028042b1dd4bdff20db6bd45767a5b324c958f099de8fd24803c38b85521e01",
+    "parent": "a5c30504050f2606417b97849c9c6afeff8a81ec20c9d26eb8368498401aa51a",
+    "timestamp": "2026-07-31T06:15:16.419Z",
+    "source": "0001641172-25-005406",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/41e4e1f526dda8def4afeff94b20ab705cb90879724e6caf9b75d14ca90aeea7",
+    "verify": "https://origin.rootz.global/api/verify/a028042b1dd4bdff20db6bd45767a5b324c958f099de8fd24803c38b85521e01",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.351Z",
+    "exported_at": "2026-07-31T06:15:16.419Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "So-Young International Inc. is a Cayman Islands holding company that operates an online platform in mainland China focused on medical aesthetics. It provides services including information, booking, and community features for users seeking cosmetic and aesthetic medical procedures. Operations are conducted through subsidiaries and consolidated affiliated entities (VIEs) in mainland China, which contributed approximately 80% of total revenues in 2024.",
+  "tags": [
+    "medical-aesthetics",
+    "online-healthcare-services",
+    "china-internet-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SY",
   "origin": {
-    "leaf": "7782bf1c90508a28dc8868ebbb53b91b9080ce31056aca1e85d480fd093f2da8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.757Z",
-    "source": null,
+    "leaf": "42e6f692b94950910fadd5aaa3570c9c66021e49bd4ebd72dcb1aa98391dff88",
+    "parent": "3e059483569dbdab3f052f9c01e3e16f6fe41fa787cec65a8f793c118d63918a",
+    "timestamp": "2026-07-31T06:15:12.311Z",
+    "source": "0001410578-25-000800",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7782bf1c90508a28dc8868ebbb53b91b9080ce31056aca1e85d480fd093f2da8",
+    "verify": "https://origin.rootz.global/api/verify/42e6f692b94950910fadd5aaa3570c9c66021e49bd4ebd72dcb1aa98391dff88",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.757Z",
+    "exported_at": "2026-07-31T06:15:12.311Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

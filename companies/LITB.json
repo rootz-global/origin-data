@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "LightInTheBox Holding Co., Ltd. is a Cayman Islands holding company that conducts e-commerce operations through subsidiaries in Singapore, Hong Kong, the PRC, the United States, and Netherlands. The company generates all revenue from countries outside the PRC. Operations include product procurement, website operation, and research and development conducted primarily through PRC subsidiaries.",
+  "tags": [
+    "international-e-commerce",
+    "cross-border-retail"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LITB",
   "origin": {
-    "leaf": "8380da31a89c90abd7462c9e869d2b1837345f8b3edd8f7f71c4965887da9886",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.603Z",
-    "source": null,
+    "leaf": "7c9dfd1056bce5f9c3f92857924b7765aa5259d3e64183453f4949fd693eb17b",
+    "parent": "a22fdf8501f2004a13379795e579281bf1fe19f42a7548bbcb6d82ba80a069c8",
+    "timestamp": "2026-07-31T06:15:17.951Z",
+    "source": "0001104659-26-038848",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8380da31a89c90abd7462c9e869d2b1837345f8b3edd8f7f71c4965887da9886",
+    "verify": "https://origin.rootz.global/api/verify/7c9dfd1056bce5f9c3f92857924b7765aa5259d3e64183453f4949fd693eb17b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.603Z",
+    "exported_at": "2026-07-31T06:15:17.951Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

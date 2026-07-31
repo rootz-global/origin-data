@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Zapp Electric Vehicles Group Ltd is an early-stage electric powered two-wheel vehicle (EVP2W) company. Its first product is the i300 urban electric motorcycle, featuring portable battery packs that do not require dedicated charging infrastructure. The company has commenced a small number of customer deliveries in 2024 and plans to commercially launch the i300 in Thailand, Europe, and India. Zapp has a history of losses since inception and relies on external financing to fund operations.",
+  "tags": [
+    "electric-powered-two-wheel-vehicle-(evp2w)",
+    "urban-electric-motorcycles",
+    "thailand",
+    "europe",
+    "india"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZAPPF",
   "origin": {
-    "leaf": "debababa68689ea64128db920699e19015d99564cb33ea3c9fb43f915f993a63",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.726Z",
-    "source": null,
+    "leaf": "c3fac288c54cbca483cd4dce049083111d100265023a1e39d51849292f7fa8c1",
+    "parent": "00b9335535b24d78091146ddb0c48355aa06dbba3a7cb6b65b9eeccca1f8d49b",
+    "timestamp": "2026-07-31T06:15:22.698Z",
+    "source": "0000950170-25-011073",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/debababa68689ea64128db920699e19015d99564cb33ea3c9fb43f915f993a63",
+    "verify": "https://origin.rootz.global/api/verify/c3fac288c54cbca483cd4dce049083111d100265023a1e39d51849292f7fa8c1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.726Z",
+    "exported_at": "2026-07-31T06:15:22.698Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

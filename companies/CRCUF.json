@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Canagold Resources Ltd. (formerly Canarc Resource Corp.) is a Canadian mineral exploration company focused on the exploration and development of gold and silver mineral properties. The company holds mineral property interests and conducts exploration activities aimed at discovering commercially viable ore bodies. It does not currently generate revenue from production and relies on external financing for operations.",
+  "tags": [
+    "gold-exploration-and-mining",
+    "silver-exploration-and-mining",
+    "junior-mining-and-mineral-exploration",
+    "international-financial-reporting-standards-(ifrs)-as-issued-by-the-iasb",
+    "sec-regulation-s-k-mineral-resource/reserve-definitions"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CRCUF",
   "origin": {
-    "leaf": "e2fa0079d339a406f5c1a5b8077cc8374fa1ee838792ccf5b0c16c7859bd0166",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.292Z",
-    "source": null,
+    "leaf": "7779b54301105cf708bb992ca5c49bbcd6221f4363fa5fd210979e45e49b40dd",
+    "parent": "6876b4851fc20bb6b56bb2a4888f14a388c1b0475b2eec324d5cde32897f442b",
+    "timestamp": "2026-07-31T06:15:16.013Z",
+    "source": "0001654954-25-004881",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e2fa0079d339a406f5c1a5b8077cc8374fa1ee838792ccf5b0c16c7859bd0166",
+    "verify": "https://origin.rootz.global/api/verify/7779b54301105cf708bb992ca5c49bbcd6221f4363fa5fd210979e45e49b40dd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.292Z",
+    "exported_at": "2026-07-31T06:15:16.013Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

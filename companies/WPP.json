@@ -12,12 +12,20 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "WPP plc is a global group providing media intelligence, data solutions, creative services, production capabilities, enterprise solutions, and strategic counsel on national, multinational, and global scales. As of 31 December 2025, the Group had 98,655 employees, revenue of £13,550 million, and operating profit of £382 million. WPP operates WPP Open, an agentic marketing platform connecting people, tools, data, and intelligence to deliver end-to-end marketing including planning, media, production, and commerce.",
+  "tags": [
+    "advertising-and-marketing-communications",
+    "media-intelligence",
+    "data-and-technology-services",
+    "creative-services",
+    "production-services",
+    "enterprise-marketing-solutions",
+    "eu-ai-act"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 98655,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WPP",
   "origin": {
-    "leaf": "15aca39d02abfe07fbbbfe86e5005e03119c939b204a85634f830702f6ef5a5d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.741Z",
-    "source": null,
+    "leaf": "657ea0698c1402741d72e6adffb53e7dfd270dfc24405e5bf13b4602a152e8fe",
+    "parent": "9918b76e4e9d4b0b0b00c4f4c95acbb654baaf39630ea7a40dcb2fbd260c8609",
+    "timestamp": "2026-07-31T06:15:06.281Z",
+    "source": "0001628280-26-019643",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/15aca39d02abfe07fbbbfe86e5005e03119c939b204a85634f830702f6ef5a5d",
+    "verify": "https://origin.rootz.global/api/verify/657ea0698c1402741d72e6adffb53e7dfd270dfc24405e5bf13b4602a152e8fe",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.741Z",
+    "exported_at": "2026-07-31T06:15:06.281Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

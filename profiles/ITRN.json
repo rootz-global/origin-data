@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ITRN",
+  "name": "Ituran Location & Control Ltd.",
+  "cik": "0001337117",
+  "summary": "Ituran Location & Control Ltd. provides stolen vehicle recovery (SVR) services and telematics products, including vehicle location and tracking systems using radio frequency (RF) and GPS technologies. The company operates primarily in Israel, Brazil, and Argentina, serving insurance companies, car manufacturers, and individual subscribers. Its services include automatic vehicle location (AVL), fleet management, and telematics-based security products installed in vehicles to enable tracking and recovery.",
+  "products": [
+    {
+      "name": "Stolen Vehicle Recovery (SVR) Services",
+      "type": "service",
+      "description": "Vehicle tracking and recovery service that locates stolen vehicles and notifies law enforcement agencies."
+    },
+    {
+      "name": "Telematics Products",
+      "type": "hardware",
+      "description": "Vehicle-installed end-units using RF and GPS technology for location tracking and theft prevention."
+    },
+    {
+      "name": "Automatic Vehicle Location (AVL) Products",
+      "type": "hardware",
+      "description": "Hardware products enabling automatic tracking of vehicle location for security and fleet management."
+    },
+    {
+      "name": "Fleet Management Services",
+      "type": "service",
+      "description": "Telematics-based services for managing and tracking commercial vehicle fleets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Insurance companies",
+      "partnership_type": "strategic",
+      "description": "Insurance companies mandate or incentivize subscribers to use Ituran SVR services and telematics products in Israel, Brazil, and Argentina.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Car manufacturers",
+      "partnership_type": "OEM",
+      "description": "Ituran maintains business relationships with car manufacturers in certain operating territories for product integration.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ITRN/profile",
+  "origin": {
+    "leaf": "2146073e99d863fec05b0f93adccb01a2ab8b99303b4be3403c9dfe1f37a1b3f",
+    "parent": "838ba0daddc13091fdd87c589c58003ce18049aa85f5e6c4ad32bfd5a4e83ed2",
+    "timestamp": "2026-07-31T06:15:34.814Z",
+    "source": "profile:0001337117",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2146073e99d863fec05b0f93adccb01a2ab8b99303b4be3403c9dfe1f37a1b3f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.814Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

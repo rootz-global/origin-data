@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HAFN",
+  "name": "Hafnia Ltd",
+  "cik": "0001815779",
+  "summary": "Hafnia Ltd is a product tanker company operating a combined fleet of vessels that transport oil products, petroleum products, chemicals, and other liquid bulk cargoes. The company acts as registered owner, bareboat charterer, or technical manager of its vessels, organized into TC Vessels, Pool Vessels, and JV Vessels. Hafnia provides commercial and technical management services for its own fleet and some joint venture vessels, but does not provide technical management to third-party vessel owners.",
+  "products": [
+    {
+      "name": "Product Tanker Operations",
+      "type": "service",
+      "description": "Transportation of oil products, petroleum products, chemicals, and other liquids in bulk via owned, chartered, and JV vessels."
+    },
+    {
+      "name": "Technical Management Services",
+      "type": "service",
+      "description": "Technical management provided for Hafnia-owned vessels and select joint venture vessels, excluding third-party vessels."
+    },
+    {
+      "name": "Commercial Pool Management",
+      "type": "service",
+      "description": "Commercial management of Pool Vessels within the company's combined fleet structure."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HAFN/profile",
+  "origin": {
+    "leaf": "b7a15698718416bcdb10996622654470999c1251268df11e3e22079b62451ec7",
+    "parent": "6cde4f1b1c957cee8d8fca9adedef93167944b209e16f057e81af3f0f0387518",
+    "timestamp": "2026-07-31T06:15:31.310Z",
+    "source": "profile:0001815779",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b7a15698718416bcdb10996622654470999c1251268df11e3e22079b62451ec7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.310Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

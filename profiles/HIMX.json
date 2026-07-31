@@ -1,0 +1,81 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HIMX",
+  "name": "Himax Technologies, Inc.",
+  "cik": "0001342338",
+  "summary": "Himax Technologies, Inc. designs and sells display drivers and non-driver semiconductor products. Display drivers for TFT-LCD and OLED panels accounted for 80.0% of 2025 revenues. Non-driver products include Timing Controllers (TCON), LCoS microdisplay, CMOS image sensors, wafer level optics (WLO), 3D sensing, and WiseEye ultralow power AI sensing solutions targeting notebooks, AR/VR, automotive, surveillance, and AI applications.",
+  "products": [
+    {
+      "name": "Display Drivers",
+      "type": "hardware",
+      "description": "Semiconductor drivers for large, small, and medium-sized TFT-LCD and OLED panel applications."
+    },
+    {
+      "name": "Timing Controller (TCON)",
+      "type": "hardware",
+      "description": "TCON for TV, notebook, monitor, automotive display, and OLED panels."
+    },
+    {
+      "name": "LCoS Microdisplay",
+      "type": "hardware",
+      "description": "Liquid crystal on silicon displays for industrial, AR/VR, automotive HUDs, and projector applications."
+    },
+    {
+      "name": "CMOS Image Sensor",
+      "type": "hardware",
+      "description": "Always-on image sensors for human vision and machine vision AI applications with ultralow power consumption."
+    },
+    {
+      "name": "Wafer Level Optics (WLO)",
+      "type": "hardware",
+      "description": "Optical components used in 3D sensing and co-packaged optics (CPO) technology."
+    },
+    {
+      "name": "3D Sensing Solutions",
+      "type": "hardware",
+      "description": "Structured Light, Time-of-Flight module solutions, and 3D decoder ICs for e-payment, access control, and AR applications."
+    },
+    {
+      "name": "WiseEye Ultralow Power AI Sensing",
+      "type": "platform",
+      "description": "AI sensing platform offering total solutions, discrete components, or modules for notebooks, smart home, AR glasses, and surveillance."
+    },
+    {
+      "name": "Co-Packaged Optics (CPO)",
+      "type": "hardware",
+      "description": "CPO technology leveraging WLO to integrate silicon photonic chips and optical connectors for HPC and AI bandwidth demands."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "FOCI Fiber Optic Communications, Inc.",
+      "partnership_type": "strategic",
+      "description": "Joint development and unveiling of co-packaged optics (CPO) technology leveraging Himax WLO in June 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dell",
+      "partnership_type": "OEM",
+      "description": "WiseEye AI solution adopted by Dell in 2022 and expanded to other leading notebook vendors.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HIMX/profile",
+  "origin": {
+    "leaf": "faaebd46ba97a5f40d4ce1d0bf18df80aeb900f1e744550ebc2094ea12bfc4ef",
+    "parent": "3ef98412e84bca980152a887b51b1293034f61bf5c08ba07c9b0b97a7c2caa50",
+    "timestamp": "2026-07-31T06:15:34.261Z",
+    "source": "profile:0001342338",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/faaebd46ba97a5f40d4ce1d0bf18df80aeb900f1e744550ebc2094ea12bfc4ef",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.261Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

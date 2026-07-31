@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Petrobras (Petroleo Brasileiro SA) is a Brazilian integrated energy company engaged in exploration and production of oil and gas, refining, transportation and marketing of petroleum products, and gas and low carbon energies. The company operates across upstream and downstream segments, manages mergers and acquisitions, and is subject to Brazilian energy regulation and material contracts.",
+  "tags": [
+    "exploration-&-production",
+    "refining,-transportation-&-marketing",
+    "gas-&-low-carbon-energies",
+    "mergers-and-acquisitions"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PBR",
   "origin": {
-    "leaf": "d1669ac233807e5db35451f93bf2c0f46b7e90950059817f29f2bdd36f1c760a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.301Z",
-    "source": null,
+    "leaf": "14c9120c2f8c3f0e98f943fbc5abb2e1d4e8ae6c51e3a366a9d3b4caca7f1bd2",
+    "parent": "260c6d156b32079221a02c839ccef220e1ed72e3921eb39df4bc224004010587",
+    "timestamp": "2026-07-31T06:15:02.696Z",
+    "source": "0001292814-25-001352",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d1669ac233807e5db35451f93bf2c0f46b7e90950059817f29f2bdd36f1c760a",
+    "verify": "https://origin.rootz.global/api/verify/14c9120c2f8c3f0e98f943fbc5abb2e1d4e8ae6c51e3a366a9d3b4caca7f1bd2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.301Z",
+    "exported_at": "2026-07-31T06:15:02.697Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

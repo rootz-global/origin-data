@@ -12,12 +12,21 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Turkcell Iletisim Hizmetleri A.S. is a Turkish telecommunications company providing mobile and fixed broadband services in Turkey and internationally. It offers postpaid and prepaid mobile services, fiber broadband, ADSL, cable, IPTV, and digital services. The company also operates financial services through its Techfin segment, including Paycell Europe, and insurance through Turkcell Dijital Sigorta. As of December 31, 2024, it served approximately 45.2 million total group subscribers.",
+  "tags": [
+    "mobile-telecommunications---turkey",
+    "fixed-broadband---turkey",
+    "financial-technology-services",
+    "digital-insurance",
+    "international-telecommunications",
+    "digital-education",
+    "ifrs-(international-financial-reporting-standards)",
+    "ias-29-(hyperinflation-accounting)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 22228,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TKC",
   "origin": {
-    "leaf": "880ea873259e3f209660751fa138c0dc22e09a5856275d0358d7791f15c69c8a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.624Z",
-    "source": null,
+    "leaf": "cb7592d11ae1cfd94cc4d2fc99a89f008dde3ac9d3950a1fd73374663922797f",
+    "parent": "3697f82ceab26bb6d616e6f780a5542c6cc019661d2ed122a77260187ae85cf9",
+    "timestamp": "2026-07-31T06:15:05.833Z",
+    "source": "0001104659-25-041364",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/880ea873259e3f209660751fa138c0dc22e09a5856275d0358d7791f15c69c8a",
+    "verify": "https://origin.rootz.global/api/verify/cb7592d11ae1cfd94cc4d2fc99a89f008dde3ac9d3950a1fd73374663922797f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.624Z",
+    "exported_at": "2026-07-31T06:15:05.833Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

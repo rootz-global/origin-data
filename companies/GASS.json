@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "StealthGas Inc. is a Marshall Islands-incorporated shipping company specializing in the transportation of liquefied petroleum gas (LPG). The company operates a fleet of small and medium range LPG carriers, including vessels in the 3,000 to 11,000 cbm segment and Handysize segment. As of April 1, 2025, it operated 31 LPG carriers, including three joint venture vessels, deploying them on time charters and in the spot market globally.",
+  "tags": [
+    "small-lpg-carrier-shipping-(3,000–11,000-cbm)",
+    "handysize-lpg-carrier-shipping",
+    "medium-gas-carrier-(mgc)-shipping",
+    "international-lpg-seaborne-transportation",
+    "spot-market-lpg-chartering",
+    "time-charter-lpg-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GASS",
   "origin": {
-    "leaf": "06ddfdf0acfc6bf1e37265ed84d8582cd3332adc96e5d3e5b24ddb1be350ecb6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.589Z",
-    "source": null,
+    "leaf": "f5ff5ad644ac9ad685f58d5a8253d2ce4be8159896d86b94af185676f0372b22",
+    "parent": "b296aa11945218525891ff180da0d372f6935529e87e2758e4a6cdbfedf3e9f9",
+    "timestamp": "2026-07-31T06:15:11.647Z",
+    "source": "0001193125-25-100460",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/06ddfdf0acfc6bf1e37265ed84d8582cd3332adc96e5d3e5b24ddb1be350ecb6",
+    "verify": "https://origin.rootz.global/api/verify/f5ff5ad644ac9ad685f58d5a8253d2ce4be8159896d86b94af185676f0372b22",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.589Z",
+    "exported_at": "2026-07-31T06:15:11.647Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

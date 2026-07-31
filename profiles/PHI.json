@@ -1,0 +1,71 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PHI",
+  "name": "PLDT Inc.",
+  "cik": "0000078150",
+  "summary": "PLDT Inc. is the Philippines' leading telecommunications company providing fixed line, mobile, and data services. Through subsidiaries including Smart Communications and Sun Broadband, PLDT offers local exchange, international gateway, mobile voice and data, broadband internet, and enterprise solutions. The company operates nationwide and competes in mobile, data, and voice segments against Globe and Dito, serving both consumer and enterprise customers.",
+  "products": [
+    {
+      "name": "Fixed Line Local Exchange",
+      "type": "service",
+      "description": "Local telephone services via PLDT's extensive fixed line and transmission network nationwide."
+    },
+    {
+      "name": "Mobile Voice and Data (Smart)",
+      "type": "service",
+      "description": "Mobile telecommunications services including voice, SMS, and mobile broadband via Smart Communications."
+    },
+    {
+      "name": "Sun Broadband",
+      "type": "service",
+      "description": "Mobile and broadband internet services offered under the Sun brand via SBI subsidiary."
+    },
+    {
+      "name": "International Gateway Facility",
+      "type": "service",
+      "description": "International voice and data services with direct interconnection agreements with foreign carriers."
+    },
+    {
+      "name": "Fixed Broadband Internet",
+      "type": "service",
+      "description": "Consumer and enterprise broadband internet access services delivered over fixed infrastructure."
+    },
+    {
+      "name": "Enterprise Data Services",
+      "type": "service",
+      "description": "Enterprise resource planning, CRM, broadband, and IP-based solutions for corporate clients."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "PAPTELCO members",
+      "partnership_type": "strategic",
+      "description": "Interconnection agreements with PAPTELCO and non-PAPTELCO fixed and mobile carriers in the Philippines.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Foreign carriers",
+      "partnership_type": "strategic",
+      "description": "Direct interconnection agreements with foreign carriers for international call termination.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PHI/profile",
+  "origin": {
+    "leaf": "c7ac8ad23a1a2da2b6f40b0abf17bf326d562edb768037d4f4980ece311fa1d9",
+    "parent": "de4d4d79303fe7e96c54f9277377b64cf183cd5f2d892978604e9a559c79cb8f",
+    "timestamp": "2026-07-31T06:15:30.892Z",
+    "source": "profile:0000078150",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c7ac8ad23a1a2da2b6f40b0abf17bf326d562edb768037d4f4980ece311fa1d9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.892Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

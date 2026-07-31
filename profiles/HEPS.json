@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HEPS",
+  "name": "D-MARKET Electronic Services & Trading",
+  "cik": "0001850235",
+  "summary": "D-MARKET Electronic Services & Trading, operating as Hepsiburada, is a Turkish e-commerce company offering a marketplace platform connecting buyers and merchants, direct product sales, and financial technology services through Hepsipay, including Buy-Now-Pay-Later and consumer finance loans. The company operates mobile apps and websites, provides last-mile delivery logistics, and offers advertising services to merchants in Türkiye.",
+  "products": [
+    {
+      "name": "Hepsiburada Marketplace",
+      "type": "platform",
+      "description": "Online marketplace connecting buyers and third-party merchants for product sales in Türkiye."
+    },
+    {
+      "name": "Direct Sales",
+      "type": "service",
+      "description": "First-party retail business selling products directly to customers through Hepsiburada platform."
+    },
+    {
+      "name": "Hepsipay",
+      "type": "service",
+      "description": "Financial technology service offering Buy-Now-Pay-Later and consumer finance loan products."
+    },
+    {
+      "name": "Advertising Services",
+      "type": "service",
+      "description": "Advertising solutions offered to merchants on the Hepsiburada platform."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Kaspi",
+      "partnership_type": "strategic",
+      "description": "Kaspi controls the majority of voting rights in D-MARKET following a Change of Control event.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HEPS/profile",
+  "origin": {
+    "leaf": "2e767b6ee8b1f88c2ab913e4a014c79b3bb506ab7cc1ea59d09e60c3917604dd",
+    "parent": "0364a139d606236c9b6668adc027eabfa42d7cfdfbf55aa6b0c11b82cf24d270",
+    "timestamp": "2026-07-31T06:15:34.866Z",
+    "source": "profile:0001850235",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2e767b6ee8b1f88c2ab913e4a014c79b3bb506ab7cc1ea59d09e60c3917604dd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.866Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JFU",
+  "name": "9F Inc.",
+  "cik": "0001619544",
+  "summary": "9F Inc. (JFU) is a China-based financial services company operating through a VIE structure. It conducts business via contractual arrangements with its Variable Interest Entities (VIEs) and their subsidiaries, which hold licenses, approvals, and key assets essential for operations. The company operates websites and apps under its domain names and trademarks, providing financial services to customers in China through its PRC subsidiaries and VIEs.",
+  "products": [
+    {
+      "name": "Websites and Apps",
+      "type": "platform",
+      "description": "Online platforms operated under 9F Inc. domain names and trademarks through VIE contractual arrangements in China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JFU/profile",
+  "origin": {
+    "leaf": "472966b3eda2a0efdf2d2542de36b47e10c5fa0096c717e71d41ad7977660b07",
+    "parent": "c2557080baa6793cca0653cf7968b358c83fe3c71827be34c19ddf7272ad16a7",
+    "timestamp": "2026-07-31T06:15:43.674Z",
+    "source": "profile:0001619544",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/472966b3eda2a0efdf2d2542de36b47e10c5fa0096c717e71d41ad7977660b07",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.674Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

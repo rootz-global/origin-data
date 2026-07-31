@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "IMMUTEP Ltd is an Australian development-stage biopharmaceutical company focused on immunotherapeutic products for cancer and autoimmune diseases, all related to LAG-3 (lymphocyte activation gene 3). Its five programs include eftilagimod alfa (efti/IMP321), IMP701 (ieramilimab), IMP731, IMP761, and an early-stage anti-LAG-3 small molecule. Efti, its most advanced candidate, is being evaluated in Phase II and Phase III trials in combination with pembrolizumab (MSD) and avelumab (Merck KGaA/Pfizer). The company also sells LAG-3 research reagents.",
+  "tags": [
+    "oncology-/-immuno-oncology",
+    "autoimmune-diseases",
+    "biopharmaceutical-research-reagents"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IMMP",
   "origin": {
-    "leaf": "4f516cd0095e7bfe5ae4d34e77c536aaa5d579819f5ca2f18da471dd97ce2ca4",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.513Z",
-    "source": null,
+    "leaf": "3570b570fa37105509d959b614fc1c8faf4bf288c9fd7277b83bce885e56ee4f",
+    "parent": "01ed5dab11767b07fb32f9f5a1dc674a845d8280062a11c32db3e35d6b840192",
+    "timestamp": "2026-07-31T06:15:17.476Z",
+    "source": "0001193125-25-249346",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4f516cd0095e7bfe5ae4d34e77c536aaa5d579819f5ca2f18da471dd97ce2ca4",
+    "verify": "https://origin.rootz.global/api/verify/3570b570fa37105509d959b614fc1c8faf4bf288c9fd7277b83bce885e56ee4f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.513Z",
+    "exported_at": "2026-07-31T06:15:17.476Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

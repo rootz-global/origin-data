@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ferroglobe PLC is a global producer of silicon metal, silicon-based alloys, manganese-based alloys, and other specialty alloys. The company sells these products primarily to manufacturers in the steel, aluminum, polysilicon, silicone, and photovoltaic/solar industries. Ferroglobe operates mining and metallurgical manufacturing facilities across the United States, Spain, France, Canada, China, South Africa, Norway, Venezuela, and Argentina, and also operates hydropower plants to support its energy-intensive production processes.",
+  "tags": [
+    "steel",
+    "aluminum",
+    "polysilicon",
+    "silicone",
+    "photovoltaic/solar"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GSM",
   "origin": {
-    "leaf": "1c8e61d4e6939705fea91ef16911db4ff2a10b77fdc22eadfb2affc2da1c8cac",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.197Z",
-    "source": null,
+    "leaf": "b967ed2b9b05f0d26154ace4d68cc7a5c1899ddaf9054d08a56f6b0be4b9d0fd",
+    "parent": "f34274f684553b524cdc3f5297d0d98a5889c252391834a5ae363c0a34a6ba1f",
+    "timestamp": "2026-07-31T06:15:09.658Z",
+    "source": "0001104659-26-034859",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1c8e61d4e6939705fea91ef16911db4ff2a10b77fdc22eadfb2affc2da1c8cac",
+    "verify": "https://origin.rootz.global/api/verify/b967ed2b9b05f0d26154ace4d68cc7a5c1899ddaf9054d08a56f6b0be4b9d0fd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.197Z",
+    "exported_at": "2026-07-31T06:15:09.658Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

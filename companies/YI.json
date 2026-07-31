@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "111, Inc. (YI) is a China-based technology-driven company operating in the pharmaceutical and healthcare sector. It operates online retail and wholesale pharmaceutical platforms, connecting patients, doctors, and pharmacies. The company runs B2C and B2B healthcare platforms, providing prescription and over-the-counter drugs, health products, and other pharmaceutical services primarily through its PRC subsidiaries, with its holding structure based in the Cayman Islands.",
+  "tags": [
+    "online-pharmaceutical-retail",
+    "pharmaceutical-wholesale",
+    "healthcare-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YI",
   "origin": {
-    "leaf": "3e2155df1ec5b5af7863d3c7e689ecdd5445138c7e5a89abb5818c71044aa27e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.479Z",
-    "source": null,
+    "leaf": "4a080bedb8f5b91731903e402d05626e89dcb57c39c8e18eab79b3b725fee3a5",
+    "parent": "941cc285f96591ad32eebbda1d8af7dc5e479fb1b43fa1be0573c546146c2efa",
+    "timestamp": "2026-07-31T06:15:17.341Z",
+    "source": "0001410578-25-000964",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3e2155df1ec5b5af7863d3c7e689ecdd5445138c7e5a89abb5818c71044aa27e",
+    "verify": "https://origin.rootz.global/api/verify/4a080bedb8f5b91731903e402d05626e89dcb57c39c8e18eab79b3b725fee3a5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.479Z",
+    "exported_at": "2026-07-31T06:15:17.341Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

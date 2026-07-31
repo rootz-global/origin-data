@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DIDIY",
+  "name": "DiDi Global Inc.",
+  "cik": "0001764757",
+  "summary": "DiDi Global Inc. is a mobility technology platform primarily operating in China, offering ride-hailing services including standard ride-hailing and a hitch (carpooling) service. The company connects riders with drivers through its app-based platform. DiDi has faced regulatory scrutiny including a cybersecurity review in China and has implemented extensive data security and safety measures across its platform operations.",
+  "products": [
+    {
+      "name": "Ride-Hailing Service",
+      "type": "platform",
+      "description": "App-based platform connecting riders with drivers for on-demand transportation in China and other markets."
+    },
+    {
+      "name": "Hitch Service",
+      "type": "platform",
+      "description": "Carpooling/shared ride service that was suspended for over a year in 2018 following safety incidents and later relaunched with new protocols."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DIDIY/profile",
+  "origin": {
+    "leaf": "d232d81ca75a4771b223dde4cbf9b4c78b654811e90a377294977416eb429674",
+    "parent": "9851487e70ebe24ecbd75a0e2364ad5ec5d6f3092f48a4d73794de9a338739ee",
+    "timestamp": "2026-07-31T06:15:29.015Z",
+    "source": "profile:0001764757",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d232d81ca75a4771b223dde4cbf9b4c78b654811e90a377294977416eb429674",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.015Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

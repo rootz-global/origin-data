@@ -1,0 +1,123 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AUDC",
+  "name": "AUDIOCODES LTD",
+  "cik": "0001086434",
+  "summary": "AudioCodes Ltd. is an Israel-based provider of voice communications solutions for enterprises, contact centers, and service providers. Its offerings include voice networking infrastructure (SBCs, IP phones, media gateways, routers), cloud-based platforms (Live Platform for UCaaS PSTN connectivity), and Voice AI applications (Voca CIC contact center, Meeting Insights, Interaction Insights compliance recording, VoiceAI Connect). The company supports Microsoft Teams, Webex Calling, and Zoom Phone environments through hardware, software, and managed services.",
+  "products": [
+    {
+      "name": "Live Platform",
+      "type": "platform",
+      "description": "Cloud-based service delivery platform for PSTN connectivity and AI-based voice services across UCaaS environments including Teams, Webex, and Zoom."
+    },
+    {
+      "name": "Voca CIC",
+      "type": "software",
+      "description": "AI-first, omnichannel contact center solution for Microsoft Teams with built-in conversational AI and LLM integrations."
+    },
+    {
+      "name": "Meeting Insights",
+      "type": "software",
+      "description": "AI-powered solution that records meetings and auto-generates meeting minutes for Teams, Zoom, and Google Meet."
+    },
+    {
+      "name": "Interaction Insights",
+      "type": "software",
+      "description": "SaaS-based multitenant compliance and interaction recording solution supporting voice, video, IM, and screen sharing."
+    },
+    {
+      "name": "VoiceAI Connect",
+      "type": "service",
+      "description": "Managed service hub connecting conversational AI platforms, telephony systems, LLMs, and cognitive speech services."
+    },
+    {
+      "name": "Live Hub",
+      "type": "platform",
+      "description": "Self-service SaaS solution for building and integrating voice conversational AI with existing voice infrastructure."
+    },
+    {
+      "name": "One Voice Operations Center (OVOC)",
+      "type": "software",
+      "description": "Network and device configuration, monitoring, and management tool for VoIP networks."
+    },
+    {
+      "name": "AudioCodes Routing Manager (ARM)",
+      "type": "software",
+      "description": "Call routing management solution for complex VoIP networks."
+    },
+    {
+      "name": "Session Border Controllers (SBC)",
+      "type": "hardware",
+      "description": "Virtual and physical SBCs for secure voice connectivity, introduced in 2006 and continuously enhanced."
+    },
+    {
+      "name": "IP Phones",
+      "type": "hardware",
+      "description": "Range of IP phone devices supporting Microsoft Teams, Webex Calling, and Zoom Phone UCaaS environments."
+    },
+    {
+      "name": "RX Series Meeting Room Solutions",
+      "type": "hardware",
+      "description": "Meeting room devices with AI-powered video and audio collaboration capabilities for hybrid workplaces."
+    },
+    {
+      "name": "Multi-Service Business Routers",
+      "type": "hardware",
+      "description": "Multi-service routers and analog gateways for enterprise voice networking, introduced in 2008."
+    },
+    {
+      "name": "Device Manager",
+      "type": "software",
+      "description": "Administration and monitoring tool for business phones and meeting room solutions."
+    },
+    {
+      "name": "AudioCodes Intelligent Meeting Room",
+      "type": "service",
+      "description": "AI-enhanced meeting room solution combining RX devices, visual AI from multiple cameras, and conversational AI summaries."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Certified Microsoft Operator Connect Accelerator; Voca CIC certified for Microsoft Teams; Live Platform supports Teams Operator Connect.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cisco Webex",
+      "partnership_type": "strategic",
+      "description": "Certified as Webex Cloud Connect Enablement Partner; IP phones certified for Webex Calling.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Zoom",
+      "partnership_type": "strategic",
+      "description": "Certified as Zoom Provider Exchange Accelerator; Live Platform supports Zoom Phone connectivity.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Meeting Insights supports recording and transcription for Google Meet meetings.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AUDC/profile",
+  "origin": {
+    "leaf": "5bd91f7f33f37aae24362c785189848e83092a467d321b985d0013550e37c694",
+    "parent": "e80b46f45a7f18e41ddc530cfdb8e806fee7fc7e584446cff2e545a3bb82af1d",
+    "timestamp": "2026-07-31T06:15:38.801Z",
+    "source": "profile:0001086434",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5bd91f7f33f37aae24362c785189848e83092a467d321b985d0013550e37c694",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.801Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

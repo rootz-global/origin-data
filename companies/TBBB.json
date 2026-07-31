@@ -8,12 +8,16 @@
   "sic_description": "Retail-Grocery Stores",
   "state_of_incorporation": "D8",
   "headquarters": null,
-  "founded": null,
+  "founded": "2005",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "BBB Foods Inc. operates a chain of hard discount grocery retail stores in Mexico, focused on serving customers with fixed or low incomes. Founded in 2005, the company operates stores across 17 states in central Mexico, offering consumer staples, necessities, and private label products at low prices through a discount retail format supported by its own distribution network.",
+  "tags": [
+    "hard-discount-grocery-retail-in-mexico",
+    "low--and-fixed-income-consumer-segment",
+    "central-mexico-regional-markets-across-17-states"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TBBB",
   "origin": {
-    "leaf": "3f63b073a4763e03d0b20c4422531a255fa8028dc7b12fcf9d37a6006ade191b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.692Z",
-    "source": null,
+    "leaf": "84dc1ef5db0c8ec1f04c9ac4cb2ac21d86cccfb1c7ec7aca1ec5cddd51f3738e",
+    "parent": "27e0f8b889007dbcc6e9f8f44f8ccd4de43400c7f200f53c29de78d888c33f03",
+    "timestamp": "2026-07-31T06:15:06.067Z",
+    "source": "0001193125-26-140232",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3f63b073a4763e03d0b20c4422531a255fa8028dc7b12fcf9d37a6006ade191b",
+    "verify": "https://origin.rootz.global/api/verify/84dc1ef5db0c8ec1f04c9ac4cb2ac21d86cccfb1c7ec7aca1ec5cddd51f3738e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.692Z",
+    "exported_at": "2026-07-31T06:15:06.067Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,74 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AIFU",
+  "name": "AIFU Inc.",
+  "cik": "0001413855",
+  "summary": "AIFU Inc. is a China-based insurance intermediary that distributes life and property & casualty insurance products through a network of registered sales agents and claims adjustors. The company operates digital platforms including FA APP, RONS DOP, and RONS Guanjia to support agents and customers. For 2024, top insurance partners included Sinatay, Ping An, Greatwall, Aeon, and Rui. As of December 31, 2024, AIFU had 58,398 registered sales agents and 2,677 claims adjustors.",
+  "products": [
+    {
+      "name": "FA APP",
+      "type": "platform",
+      "description": "Mobile application and WeChat mini program launched September 2017 providing end-to-end sales support services to insurance sales agents."
+    },
+    {
+      "name": "RONS DOP (RONS Assistant Digital Operating Platform)",
+      "type": "platform",
+      "description": "Digital operating platform empowering agents in online customer engagement."
+    },
+    {
+      "name": "RONS Guanjia",
+      "type": "platform",
+      "description": "Comprehensive digital customer service platform for insurance customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Sinatay Life Insurance Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Top insurance company partner accounting for 9.8% of total net revenues in 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ping An Property & Casualty Insurance Company of China",
+      "partnership_type": "strategic",
+      "description": "Top insurance company partner accounting for 9.7% of total net revenues in 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Greatwall Life Insurance Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Top insurance company partner accounting for 6.6% of total net revenues in 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Aeon Life Insurance Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Top insurance company partner accounting for 6.2% of total net revenues in 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Rui Life Insurance Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Top insurance company partner accounting for 4.8% of total net revenues in 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AIFU/profile",
+  "origin": {
+    "leaf": "c10c5f69d51d7baa4526f10ff4ac14f6e9b65be0bbb43a00cd50070022973352",
+    "parent": "1a0d6d4dd173352e5caa4c7aaea4091b33c990f05c0669ae64a9fd4655d119e0",
+    "timestamp": "2026-07-31T06:15:39.648Z",
+    "source": "profile:0001413855",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c10c5f69d51d7baa4526f10ff4ac14f6e9b65be0bbb43a00cd50070022973352",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.648Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

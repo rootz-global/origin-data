@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PHYS",
+  "name": "Sprott Physical Gold Trust",
+  "cik": "0001477049",
+  "summary": "Sprott Physical Gold Trust (PHYS) is a closed-end trust that holds physical gold bullion on behalf of unitholders. Each unit represents an equal, fractional, undivided ownership interest in the net assets of the Trust. Gold is stored at the Royal Canadian Mint as London Good Delivery bars. Unitholders may redeem units for physical gold bullion or cash. The Trust is managed by Sprott Asset Management LP and trades on the NYSE Arca and TSX.",
+  "products": [
+    {
+      "name": "Sprott Physical Gold Trust Units",
+      "type": "service",
+      "description": "Publicly traded units representing fractional ownership in physical gold bullion stored at the Royal Canadian Mint as London Good Delivery bars."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Royal Canadian Mint",
+      "partnership_type": "strategic",
+      "description": "Custodian responsible for storing the Trust's physical gold bullion as London Good Delivery bars.",
+      "start_date": null
+    },
+    {
+      "partner_name": "RBC Dexia",
+      "partnership_type": "strategic",
+      "description": "Service provider engaged by the Trust, referenced as custodian or related service role.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sprott Asset Management LP",
+      "partnership_type": "strategic",
+      "description": "Manager of the Trust responsible for selling physical gold bullion to pay expenses and cover redemptions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PHYS/profile",
+  "origin": {
+    "leaf": "3608e96f4bd7ac6023d81ccd4f73e9f4d409f0b4ca314fe81b74eb1526ca55d8",
+    "parent": "bd700a4114fd9d1822addc96fa54d8f902c7d2feab7e84e7d995cd7a61441364",
+    "timestamp": "2026-07-31T06:15:29.204Z",
+    "source": "profile:0001477049",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3608e96f4bd7ac6023d81ccd4f73e9f4d409f0b4ca314fe81b74eb1526ca55d8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.204Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

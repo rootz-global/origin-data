@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TSEM",
+  "name": "TOWER SEMICONDUCTOR LTD",
+  "cik": "0000928876",
+  "summary": "Tower Semiconductor Ltd (TSEM) is an independent specialty foundry that manufactures semiconductor wafers for customers across communications, consumer, automotive, medical, and industrial markets. The company operates multiple fabrication facilities (Fabs 2, 3, 7, 9, 10, 11) and provides specialty process technologies including SiGe, SiPho (silicon photonics), CMOS, and analog/mixed-signal processes. Tower serves as a pure-play foundry, producing wafers to customer specifications rather than designing its own end products.",
+  "products": [
+    {
+      "name": "Specialty Foundry Wafer Manufacturing",
+      "type": "service",
+      "description": "Custom semiconductor wafer fabrication using specialty process technologies for various end markets."
+    },
+    {
+      "name": "SiGe Process Technology",
+      "type": "service",
+      "description": "Silicon-germanium process technology for high-performance semiconductor devices."
+    },
+    {
+      "name": "Silicon Photonics (SiPho)",
+      "type": "service",
+      "description": "Silicon photonics process technology for optical interconnect and communications applications."
+    },
+    {
+      "name": "CMOS Process Technology",
+      "type": "service",
+      "description": "Complementary metal oxide semiconductor process for analog and mixed-signal applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Intel",
+      "partnership_type": "strategic",
+      "description": "Capacity corridor transaction granting Tower access to Fab 10 and Fab 11 for advanced technology production.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TSEM/profile",
+  "origin": {
+    "leaf": "5e832c0dee731ff75e6574c78df3ab2e45ebae9ca3509bb9524ea7babee024f4",
+    "parent": "c4ede53ead1ec0fb636a503b4b0ee6aa88595eab7404a091799fe6a5e553be08",
+    "timestamp": "2026-07-31T06:15:29.040Z",
+    "source": "profile:0000928876",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5e832c0dee731ff75e6574c78df3ab2e45ebae9ca3509bb9524ea7babee024f4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.040Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

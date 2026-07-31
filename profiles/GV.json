@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GV",
+  "name": "Visionary Holdings Inc.",
+  "cik": "0001892274",
+  "summary": "Visionary Holdings Inc. (GV) is a Canadian-based company operating in education services, real estate leasing, and life sciences. It historically enrolled international students in private schools and leased office space in Toronto. As of May 2024, it pivoted toward large health and elderly care, anti-aging, and high-end medical aesthetics services, partnering with Jiangsu Yike Regenerative Medicine Technology Co., Ltd.",
+  "products": [
+    {
+      "name": "Education Program",
+      "type": "service",
+      "description": "International student enrollment services for private schools in Canada."
+    },
+    {
+      "name": "Office Space Leasing",
+      "type": "service",
+      "description": "Leasing of office space to third parties at 95 & 105 Moatfield Drive, Toronto."
+    },
+    {
+      "name": "Large Health and Elderly Care Services",
+      "type": "service",
+      "description": "Emerging life sciences services covering health management, anti-aging, and high-end medical aesthetics."
+    },
+    {
+      "name": "High-End Medical Aesthetics",
+      "type": "service",
+      "description": "Aesthetic and anti-aging services transitioning from traditional plastic surgery to technology-integrated health."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Jiangsu Yike Regenerative Medicine Technology Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Partnership to transform real estate leasing into industrial real estate and build anti-aging and medical aesthetics service brand.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GV/profile",
+  "origin": {
+    "leaf": "e09339904f6fb0e405acf1a471405af411329a4edff5cf7e87e12ee4a5b3c608",
+    "parent": "a27a1c31790e944f9baa4c73c2f3533bdc90e4bb3a44474872753e8a8f6fe82e",
+    "timestamp": "2026-07-31T06:15:49.739Z",
+    "source": "profile:0001892274",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e09339904f6fb0e405acf1a471405af411329a4edff5cf7e87e12ee4a5b3c608",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.739Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

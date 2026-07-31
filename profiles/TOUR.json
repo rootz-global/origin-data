@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TOUR",
+  "name": "Tuniu Corp",
+  "cik": "0001597095",
+  "summary": "Tuniu Corp is a Cayman Islands-incorporated online leisure travel company operating in China through VIE contractual arrangements with Nanjing Tuniu. The company provides travel-related services and operates an online platform, holding ICP licenses and registered trademarks through its consolidated affiliated entities. Its business is conducted via Beijing Tuniu, its wholly owned PRC subsidiary, and Nanjing Tuniu, its variable interest entity.",
+  "products": [
+    {
+      "name": "Online Travel Platform",
+      "type": "platform",
+      "description": "Online platform for leisure travel services operated under ICP licenses and associated domain names held by Nanjing Tuniu."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Fangda Partners",
+      "partnership_type": "strategic",
+      "description": "PRC legal counsel advising on the legality and enforceability of VIE contractual arrangements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TOUR/profile",
+  "origin": {
+    "leaf": "3f5f6bb7765618404ec0def3cba14748ef5c9c2aa38fa6671a6a0620f1646d21",
+    "parent": "2ec5d21d49e35db4dc487c9eaa2f9094234736160aaa3b9ff3a88de128c0e541",
+    "timestamp": "2026-07-31T06:15:41.350Z",
+    "source": "profile:0001597095",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3f5f6bb7765618404ec0def3cba14748ef5c9c2aa38fa6671a6a0620f1646d21",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.350Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

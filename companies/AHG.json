@@ -8,12 +8,15 @@
   "sic_description": "Services-Business Services, NEC",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2016",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Akso Health Group is a Cayman Islands holding company that conducts business through U.S. subsidiaries and PRC subsidiaries in China. Its PRC subsidiaries hold a Class II Medical Device Selling Record Certificate and a Class III Medical Device Operation License, indicating operations in medical device distribution. The company previously operated through variable interest entities in China, which have since been dissolved from its structure.",
+  "tags": [
+    "medical-device-distribution-in-china",
+    "u.s.-subsidiary-operations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AHG",
   "origin": {
-    "leaf": "40adeb124025ad9de4fb10fdfc9c3be00ef916f7e73ac0cd571fea0d28512489",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.902Z",
-    "source": null,
+    "leaf": "bb9fc04021d5486e7bfdb3ecab39a116790bdfda12ccc23337201abcc1ce9209",
+    "parent": "87245513f68cbee1cf274c28528c5c763697618c2d1ab7e86bbd5f7eaa96de97",
+    "timestamp": "2026-07-31T06:15:07.224Z",
+    "source": "0001213900-25-076862",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/40adeb124025ad9de4fb10fdfc9c3be00ef916f7e73ac0cd571fea0d28512489",
+    "verify": "https://origin.rootz.global/api/verify/bb9fc04021d5486e7bfdb3ecab39a116790bdfda12ccc23337201abcc1ce9209",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.902Z",
+    "exported_at": "2026-07-31T06:15:07.224Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

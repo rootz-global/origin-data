@@ -3,20 +3,115 @@
   "ticker": "NEOG",
   "name": "NEOGEN CORP",
   "cik": "0000711377",
-  "summary": "Neogen Corporation and its subsidiaries develop, manufacture and market a diverse line of products and services dedicated to food and animal safety. Our Food Safety segment consists primarily of diagnostic test kits and complementary products (e.g., culture media) sold to food and animal feed producers and processors to preserve the safety and quality of food to prevent contamination and foodborne illnesses such as foodborne pathogens, spoilage organisms, natural toxins, food allergens, and rumi...",
+  "summary": "Neogen Corporation develops, manufactures, and markets products and services for food and animal safety. Its Food Safety segment offers diagnostic test kits, culture media, pathogen detection systems, allergen tests, ATP sanitation monitoring, and analytics software. Its Animal Safety segment provides veterinary instruments, pharmaceuticals, vaccines, parasiticides, rodent and insect control products, drug detection kits, and genomics testing services for livestock and companion animals worldwide.",
+  "products": [
+    {
+      "name": "Molecular Detection System (MDS)",
+      "type": "hardware",
+      "description": "Pathogen detection system using LAMP technology to amplify bacterial DNA for faster presumptive results."
+    },
+    {
+      "name": "Reveal",
+      "type": "hardware",
+      "description": "Lateral flow immunoassay products providing single-step qualitative test results for food safety."
+    },
+    {
+      "name": "Petrifilm",
+      "type": "hardware",
+      "description": "All-in-one plating systems for detection and enumeration of microorganisms in food and lab settings."
+    },
+    {
+      "name": "Soleris",
+      "type": "hardware",
+      "description": "System for detecting spoilage organisms like yeasts and molds in nutraceutical and food products."
+    },
+    {
+      "name": "Neogen Analytics",
+      "type": "software",
+      "description": "SaaS platform aggregating food safety testing data for trend analysis, compliance, and environmental monitoring."
+    },
+    {
+      "name": "Petrifilm Plate Reader Advanced",
+      "type": "hardware",
+      "description": "Instrument for objectively reading and analyzing Petrifilm plates, integrable with Neogen Analytics."
+    },
+    {
+      "name": "Ideal D3 and D3X Needles",
+      "type": "hardware",
+      "description": "Metal-detectable veterinary needles with enhanced strength for beef and swine industries."
+    },
+    {
+      "name": "Prima Tech",
+      "type": "hardware",
+      "description": "Precision veterinary instruments for injections, oral administration, artificial insemination, and animal identification."
+    },
+    {
+      "name": "BotVax B",
+      "type": "hardware",
+      "description": "USDA-approved vaccine for prevention of Type B botulism (Shaker Foal Syndrome) in horses."
+    },
+    {
+      "name": "Ramik / CyKill / Havoc",
+      "type": "hardware",
+      "description": "Rodent control products with active ingredients including diphacinone, bromethalin, brodifacoum, and zinc phosphide."
+    },
+    {
+      "name": "Provecta",
+      "type": "hardware",
+      "description": "Companion animal parasiticide products marketed under the Neogen brand."
+    },
+    {
+      "name": "Uniprim",
+      "type": "hardware",
+      "description": "Broad-spectrum veterinary antibiotic marketed by Neogen's Animal Safety segment."
+    },
+    {
+      "name": "StandGuard",
+      "type": "hardware",
+      "description": "Insecticide used in beef cattle for control of horn flies and lice."
+    },
+    {
+      "name": "Prozap",
+      "type": "hardware",
+      "description": "Insect control brand designed for large animal production including cattle and equine facilities."
+    },
+    {
+      "name": "SureKill",
+      "type": "hardware",
+      "description": "Broad-spectrum insecticide line for professional pest control applications."
+    },
+    {
+      "name": "Genomics Services",
+      "type": "service",
+      "description": "DNA genotyping, sequencing, and trait analysis for livestock and companion animals across six labs."
+    },
+    {
+      "name": "Neogen Sample Collection Solutions",
+      "type": "hardware",
+      "description": "Products for environmental monitoring, food sample preparation, transport, and sample handling consistency."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Zoetis Inc.",
+      "partnership_type": "strategic",
+      "description": "Definitive agreement to sell Neogen's Genomics business to Zoetis for $160 million, announced March 2, 2026.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/NEOG/profile",
   "origin": {
-    "leaf": "9f0a5ad993b0f2db74fc89aabe70b4f28bcffcf22d1fb9069c58998b5d86a393",
+    "leaf": "677dc23d4f1361cbed7eaf382db7a3106b45841beffd93969c97816a6c1e68c8",
     "parent": "a467eb600db4cb3485985e082fa716377eaec8c5d6170b023edef2ca4ee0687e",
-    "timestamp": "2026-04-12T03:12:55.651Z",
+    "timestamp": "2026-07-31T06:15:33.237Z",
     "source": "profile:0000711377",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9f0a5ad993b0f2db74fc89aabe70b4f28bcffcf22d1fb9069c58998b5d86a393",
+    "verify": "https://origin.rootz.global/api/verify/677dc23d4f1361cbed7eaf382db7a3106b45841beffd93969c97816a6c1e68c8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.651Z",
+    "exported_at": "2026-07-31T06:15:33.237Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

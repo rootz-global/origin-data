@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "YPF Sociedad Anonima is an Argentine integrated energy company engaged in the exploration, development, and production of crude oil and natural gas, as well as refining, transportation, and marketing of petroleum products. The company operates upstream oil and gas assets including in the Vaca Muerta formation, and conducts downstream refining and fuel distribution operations primarily in Argentina.",
+  "tags": [
+    "upstream-oil-and-gas-exploration-and-production",
+    "downstream-refining-and-fuel-distribution",
+    "argentine-energy-market",
+    "international-oil-and-gas-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YPF",
   "origin": {
-    "leaf": "1b45771c4934cd144de7ffc2487b0678ff4868824c4d14910eac28b7ffa76871",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.421Z",
-    "source": null,
+    "leaf": "c342d6c06314e669ff84d340885668f7eb4038785baa30c37f8691912b9555b7",
+    "parent": "62522f0e81aaf46f017395f8799ca562090058430f66bbf83052e5d06bb209de",
+    "timestamp": "2026-07-31T06:15:04.222Z",
+    "source": "0001193125-26-126363",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1b45771c4934cd144de7ffc2487b0678ff4868824c4d14910eac28b7ffa76871",
+    "verify": "https://origin.rootz.global/api/verify/c342d6c06314e669ff84d340885668f7eb4038785baa30c37f8691912b9555b7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.421Z",
+    "exported_at": "2026-07-31T06:15:04.222Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

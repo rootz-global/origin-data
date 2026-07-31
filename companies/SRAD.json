@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sportradar Group AG is a global sports technology company that provides sports data, analytics, and content to sports leagues, media companies, and betting operators. Its offerings include live data feeds, odds products, integrity services, streaming solutions, and marketing services. The company serves clients across betting, media, and sports organizations worldwide, leveraging AI and machine-learning technologies to deliver real-time sports data and insights.",
+  "tags": [
+    "sports-betting",
+    "sports-media-and-content",
+    "daily-fantasy-sports",
+    "sports-integrity-and-compliance",
+    "digital-sports-entertainment",
+    "artificial-intelligence-(ai)",
+    "machine-learning-technologies"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SRAD",
   "origin": {
-    "leaf": "b53188a787c12ecd21f695aae41f392b93b223a45635a8b85acce7fcae80722d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.640Z",
-    "source": null,
+    "leaf": "6bb79cf168d185cdc69155ef025dc1e85cb8795506edffb10032e203fa64bf0b",
+    "parent": "7ef9201ef8dcf99ebce3306b3e6277d18e62f93bb91a13abff3579748addf16b",
+    "timestamp": "2026-07-31T06:15:05.883Z",
+    "source": "0001104659-26-035485",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b53188a787c12ecd21f695aae41f392b93b223a45635a8b85acce7fcae80722d",
+    "verify": "https://origin.rootz.global/api/verify/6bb79cf168d185cdc69155ef025dc1e85cb8795506edffb10032e203fa64bf0b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.640Z",
+    "exported_at": "2026-07-31T06:15:05.883Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

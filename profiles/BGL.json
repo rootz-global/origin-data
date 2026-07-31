@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BGL",
+  "name": "Blue Gold Ltd",
+  "cik": "0002019435",
+  "summary": "Blue Gold Limited (BGL) is a mining company focused on gold operations in Ghana. Its primary asset is the Bogoso Prestea Mine, which it is working to restart. The company completed a Business Combination and operates under an investment agreement with Ghana establishing fixed fiscal and legal terms. It has signed a Gold Advance Payment Purchase Agreement (GAPPA) with Gerald Metals SARL to fund mine restart costs.",
+  "products": [
+    {
+      "name": "Bogoso Prestea Mine",
+      "type": "service",
+      "description": "Gold mining operation in Ghana currently in restart phase, subject to financing and conditions precedent."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Gerald Metals SARL",
+      "partnership_type": "strategic",
+      "description": "Gold Advance Payment Purchase Agreement (GAPPA) to fund certain costs related to the restart of the Bogoso Prestea Mine, subject to conditions precedent.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BGL/profile",
+  "origin": {
+    "leaf": "3174fad97f7c42ba51ace29878a024f7fe93c4e049ca741d2dd8b3dc2a659d03",
+    "parent": "a154c1fbe148631391759c79a479f28feeed3f4c0731c57adbd7762cf696f7fb",
+    "timestamp": "2026-07-31T06:15:43.898Z",
+    "source": "profile:0002019435",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3174fad97f7c42ba51ace29878a024f7fe93c4e049ca741d2dd8b3dc2a659d03",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.898Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

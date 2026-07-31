@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TAK",
+  "name": "TAKEDA PHARMACEUTICAL CO LTD",
+  "cik": "0001395064",
+  "summary": "Takeda Pharmaceutical Co Ltd is a global biopharmaceutical company focused on discovering, developing, and commercializing pharmaceutical products. Its portfolio includes treatments across gastroenterology, rare diseases, plasma-derived therapies, oncology, neuroscience, and vaccines. Key products include ENTYVIO, VYVANSE, and TAK-003 (dengue vaccine). The company operates research and development programs both in-house and through third-party collaborations, with products marketed across multiple international markets.",
+  "products": [
+    {
+      "name": "ENTYVIO",
+      "type": "service",
+      "description": "Pharmaceutical product marketed by Takeda, specific indication not detailed in excerpt."
+    },
+    {
+      "name": "VYVANSE",
+      "type": "service",
+      "description": "Pharmaceutical product marketed by Takeda, specific indication not detailed in excerpt."
+    },
+    {
+      "name": "TAK-003",
+      "type": "service",
+      "description": "Dengue vaccine candidate; received positive EMA opinion but U.S. BLA voluntarily withdrawn in July 2023."
+    },
+    {
+      "name": "Alofisel",
+      "type": "service",
+      "description": "Pharmaceutical product; Takeda working with EMA to voluntarily withdraw marketing authorization as of December 2024."
+    },
+    {
+      "name": "soticlestat",
+      "type": "service",
+      "description": "Pipeline product for Dravet syndrome and Lennox-Gastaut syndrome; failed phase 3 endpoints in June 2024."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TAK/profile",
+  "origin": {
+    "leaf": "8ee1daf6160cb0c898605b5ee9335ef1ce0b6978d26941716cdbba718305ed11",
+    "parent": "2c6d1056c47a6d19058097730ddae3a5454dfa1396e606974571440afc9c9628",
+    "timestamp": "2026-07-31T06:15:28.282Z",
+    "source": "profile:0001395064",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8ee1daf6160cb0c898605b5ee9335ef1ce0b6978d26941716cdbba718305ed11",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.282Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

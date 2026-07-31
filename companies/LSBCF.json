@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "LakeShore Biopharma Co., Ltd. is a biopharmaceutical company focused on the development and manufacturing of vaccines and immunological biologics. The company has established research and development bases in China, Singapore, and the Philippines. It pursues licensing, collaboration, and strategic arrangements to advance its product candidates, with international expansion plans for manufacturing and commercialization of immunological biologics.",
+  "tags": [
+    "vaccines",
+    "immunological-biologics",
+    "china",
+    "singapore",
+    "philippines",
+    "international-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LSBCF",
   "origin": {
-    "leaf": "717fbbe0cfe428e84b4b6366280820e9d77cb21968b7c67a6c913e0150233ea2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.505Z",
-    "source": null,
+    "leaf": "3ccf9b0176b2493aff852f62ad30503b8028997ed89338722b6d61181bf547e2",
+    "parent": "9d98d64902a2edc4bccd2bf125a46a3980d9b6c3f341260dec1c3a413eca0aab",
+    "timestamp": "2026-07-31T06:15:21.273Z",
+    "source": "0001213900-25-069880",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/717fbbe0cfe428e84b4b6366280820e9d77cb21968b7c67a6c913e0150233ea2",
+    "verify": "https://origin.rootz.global/api/verify/3ccf9b0176b2493aff852f62ad30503b8028997ed89338722b6d61181bf547e2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.505Z",
+    "exported_at": "2026-07-31T06:15:21.273Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

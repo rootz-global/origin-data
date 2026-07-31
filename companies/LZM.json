@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Lifezone Metals Ltd is an early-stage metals extraction and refining company focused on developing the Kabanga Nickel Project in Tanzania, which targets nickel, cobalt, and copper production. The company owns proprietary Hydromet Technology for metals processing and recycling, including a PGM recycling project with Glencore. Lifezone now owns 100% of Kabanga Nickel Limited following its acquisition of BHP's equity interest.",
+  "tags": [
+    "metals-extraction-and-mining",
+    "nickel,-cobalt,-and-copper-production",
+    "pgm-recycling",
+    "hydromet-technology-licensing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LZM",
   "origin": {
-    "leaf": "60e319e8b45181219d1449cde4cedce19fa9781fa23f0177ce6745a421efa2ee",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.699Z",
-    "source": null,
+    "leaf": "cbdc5d7a6d57c56952e8ce06ae7709b93077a2063c46e35b0f3109df4318b482",
+    "parent": "c3e1b863c5f01cd4dccb8de72138ca5278c1df47b89763336278137684d349c0",
+    "timestamp": "2026-07-31T06:15:12.035Z",
+    "source": "0001958217-26-000009",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/60e319e8b45181219d1449cde4cedce19fa9781fa23f0177ce6745a421efa2ee",
+    "verify": "https://origin.rootz.global/api/verify/cbdc5d7a6d57c56952e8ce06ae7709b93077a2063c46e35b0f3109df4318b482",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.699Z",
+    "exported_at": "2026-07-31T06:15:12.035Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

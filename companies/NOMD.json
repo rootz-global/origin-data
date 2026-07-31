@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nomad Foods Ltd is a leading European frozen food company that manufactures and sells branded frozen food products. Operating primarily in the UK, Italy, Germany, France, Serbia, and Croatia, the company competes in the frozen food market with branded products across categories including ready meals, fish, vegetables, and other frozen goods, facing competition from private label products and other branded producers.",
+  "tags": [
+    "frozen-food-retail---uk",
+    "frozen-food-retail---italy",
+    "frozen-food-retail---germany",
+    "frozen-food-retail---france",
+    "frozen-food-retail---serbia",
+    "frozen-food-retail---croatia"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NOMD",
   "origin": {
-    "leaf": "3fe97c8cd4e40f3710e7478be2271b85447688cd6ab53a895d0ea6a70e76e38e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.998Z",
-    "source": null,
+    "leaf": "c5933244ead68309e47404bd8a4785346f5422938be0b90841d6b17ba0d8b0c0",
+    "parent": "5e005ae5778cbe937d3e0eefd286a6f37519338f07a5394891fc9d846126c5e1",
+    "timestamp": "2026-07-31T06:15:07.875Z",
+    "source": "0001651717-26-000006",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3fe97c8cd4e40f3710e7478be2271b85447688cd6ab53a895d0ea6a70e76e38e",
+    "verify": "https://origin.rootz.global/api/verify/c5933244ead68309e47404bd8a4785346f5422938be0b90841d6b17ba0d8b0c0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.998Z",
+    "exported_at": "2026-07-31T06:15:07.876Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

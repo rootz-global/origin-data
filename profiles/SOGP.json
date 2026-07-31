@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SOGP",
+  "name": "Sound Group Inc.",
+  "cik": "0001783407",
+  "summary": "Sound Group Inc. is a Cayman Islands holding company that operates audio-focused social networking and entertainment platforms in China through VIE structures. Its primary operations are conducted via Guangzhou Lizhi Network Technology Co., Ltd. and Guangzhou Huanliao Network Technology Co., Ltd. The company provides value-added telecommunication and internet-related services, holding ICP Licenses and Internet Culture Operating Licenses. In 2024, VIEs accounted for 99.8% of total net revenues.",
+  "products": [
+    {
+      "name": "Lizhi Platform",
+      "type": "platform",
+      "description": "Audio social networking and entertainment platform operated through Guangzhou Lizhi Network Technology Co., Ltd."
+    },
+    {
+      "name": "Huanliao Platform",
+      "type": "platform",
+      "description": "Social networking platform operated through Guangzhou Huanliao Network Technology Co., Ltd."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SOGP/profile",
+  "origin": {
+    "leaf": "e11e3a08e77a037dce252af520515d67b4412ef598f2cf368bf15c65a7bd6fdd",
+    "parent": "a10f4ba6f29b4d1061425c8822d345469254ea7ddd157909bb3b2182092af3a6",
+    "timestamp": "2026-07-31T06:15:42.317Z",
+    "source": "profile:0001783407",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e11e3a08e77a037dce252af520515d67b4412ef598f2cf368bf15c65a7bd6fdd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.317Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Fidelis Insurance Holdings Ltd is a Bermuda-based specialty (re)insurance group operating in the Bermuda, London, and European markets. The company underwrites a range of insurance and reinsurance products focused on low-frequency, high-severity events, including property catastrophe, political risk, terrorism, cyber, and other specialty lines. It accesses retrocessional protection through traditional reinsurance contracts and catastrophe bond structures, and utilizes strategic underwriting partners including TFP.",
+  "tags": [
+    "specialty-insurance",
+    "property-catastrophe-reinsurance",
+    "political-risk-and-terrorism-insurance",
+    "cyber-insurance",
+    "bermuda-(re)insurance-market",
+    "london-(re)insurance-market",
+    "european-(re)insurance-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FIHL",
   "origin": {
-    "leaf": "87a7d93946ca82b32047382c4b60722e07b985549327ed7b4f5c02276c52c0f9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.942Z",
-    "source": null,
+    "leaf": "e2788d578ef7a9b69e8d95c61765dc83ea346907a139198440cc77a4393b9100",
+    "parent": "325a30545eb2f37e28a358d8d55f96ce5f6e4ecad51ee3685f4229d84b3bb372",
+    "timestamp": "2026-07-31T06:15:07.429Z",
+    "source": "0001628280-26-015356",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/87a7d93946ca82b32047382c4b60722e07b985549327ed7b4f5c02276c52c0f9",
+    "verify": "https://origin.rootz.global/api/verify/e2788d578ef7a9b69e8d95c61765dc83ea346907a139198440cc77a4393b9100",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.942Z",
+    "exported_at": "2026-07-31T06:15:07.429Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,96 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "XP",
+  "name": "XP Inc.",
+  "cik": "0001787425",
+  "summary": "XP Inc. is a Cayman Islands-incorporated financial services holding company operating primarily in Brazil. Through subsidiaries, it provides investment brokerage, asset management, insurance brokerage, digital banking, credit cards, and financial education services. Its core entity, XP CCTVM, is a Brazilian broker-dealer serving retail clients via the XP Investimentos, Clear, and Rico brands, as well as institutional and corporate clients, through an independent financial advisor (IFA) network and direct channels.",
+  "products": [
+    {
+      "name": "XP Investimentos",
+      "type": "platform",
+      "description": "Retail investment platform offering brokerage and investment products via IFA network and direct channel."
+    },
+    {
+      "name": "Clear",
+      "type": "platform",
+      "description": "Retail investment and brokerage brand accessing products via XP CCTVM."
+    },
+    {
+      "name": "Rico",
+      "type": "platform",
+      "description": "Retail investment brand accessing products via XP CCTVM."
+    },
+    {
+      "name": "XP Gesto mutual funds",
+      "type": "service",
+      "description": "Asset management focused on stocks and macro strategies for retail and institutional clients."
+    },
+    {
+      "name": "XP Vista passive and alternative funds",
+      "type": "service",
+      "description": "Manages passive index-tracking, fixed income, credit, real estate, and infrastructure mutual funds."
+    },
+    {
+      "name": "XP Advisory managed portfolios",
+      "type": "service",
+      "description": "Single-client mandates including exclusive funds and managed portfolios for high-net-worth retail clients."
+    },
+    {
+      "name": "XP Seguros insurance brokerage",
+      "type": "service",
+      "description": "Brazilian insurance broker offering retirement plans and life insurance products to retail clients."
+    },
+    {
+      "name": "XP Investments US brokerage",
+      "type": "service",
+      "description": "SEC/FINRA-registered broker-dealer providing securities and interdealer brokerage services in New York and Miami."
+    },
+    {
+      "name": "XP Educao digital content",
+      "type": "service",
+      "description": "Digital content and financial education services founded in 2003."
+    },
+    {
+      "name": "Banco XP",
+      "type": "service",
+      "description": "Brazilian bank offering digital banking and credit products to clients."
+    },
+    {
+      "name": "XP Cartoes credit cards",
+      "type": "service",
+      "description": "Credit card products offered to XP clients."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ita Unibanco Holding",
+      "partnership_type": "strategic",
+      "description": "Ita Unibanco was a major shareholder; entered Ita Transaction agreements in 2017; later segregated its XP investment via XPart spin-off in 2021.",
+      "start_date": null
+    },
+    {
+      "partner_name": "General Atlantic (GA Bermuda)",
+      "partnership_type": "strategic",
+      "description": "GA Bermuda was a founding shareholder contributing shares to XP Inc. at incorporation and participating in subsequent public offerings.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/XP/profile",
+  "origin": {
+    "leaf": "f18adf0427e16416f6eb41da0c1ebe4ca7a1332b4a6737534eec31defb67055a",
+    "parent": "103f535e2bf0f7431a54f3bb66ec35fd383fa71a6da5dd3c49d11b02eaa8c40f",
+    "timestamp": "2026-07-31T06:15:29.620Z",
+    "source": "profile:0001787425",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f18adf0427e16416f6eb41da0c1ebe4ca7a1332b4a6737534eec31defb67055a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.620Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

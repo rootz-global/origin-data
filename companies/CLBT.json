@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Cellebrite DI Ltd. provides AI-powered digital investigative and intelligence solutions, primarily serving law enforcement, defense, and intelligence agencies, which account for over 90% of revenue. Its software suite enables customers to access, collect, review, analyze, and manage digital investigative data from mobile phones and other digital devices. The company also serves enterprise customers and offers solutions for legal and compliance workflows.",
+  "tags": [
+    "law-enforcement-agencies",
+    "defense-and-intelligence-agencies",
+    "public-safety-agencies",
+    "enterprise-legal-and-compliance",
+    "digital-forensics-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CLBT",
   "origin": {
-    "leaf": "5e1c16ecd68fb49394ec3d0ae38eda4864ed52813e9e6dd5cf9309740e73d0e5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.731Z",
-    "source": null,
+    "leaf": "7b97e8f6c41ac15f43d5b08369661b900a5b4190add674b840862ff0a894ae58",
+    "parent": "a8e0e8d53edb3b21d6e812f8da129538eb6cdd201a357d098cd98decc43dfaab",
+    "timestamp": "2026-07-31T06:15:06.241Z",
+    "source": "0001628280-26-013790",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5e1c16ecd68fb49394ec3d0ae38eda4864ed52813e9e6dd5cf9309740e73d0e5",
+    "verify": "https://origin.rootz.global/api/verify/7b97e8f6c41ac15f43d5b08369661b900a5b4190add674b840862ff0a894ae58",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.731Z",
+    "exported_at": "2026-07-31T06:15:06.241Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,94 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GRFS",
+  "name": "Grifols SA",
+  "cik": "0001438569",
+  "summary": "Grifols S.A. is a vertically integrated global producer of plasma derivative therapeutics, founded in 1940 in Barcelona, Spain. The company collects plasma, manufactures protein-based therapies including immunoglobulins, albumin, A1PI, and clotting factors, and distributes them to healthcare providers in over 100 countries. It also develops in vitro diagnostics products, analytical instruments, reagents, and hospital infusion and nutrition solutions.",
+  "products": [
+    {
+      "name": "Immunoglobulins (IG)",
+      "type": "platform",
+      "description": "Plasma-derived protein therapies for immune deficiencies and immune-mediated conditions."
+    },
+    {
+      "name": "Albumin",
+      "type": "platform",
+      "description": "Plasma-derived protein used for severe burns, shock, and other critical conditions."
+    },
+    {
+      "name": "Alpha-1 Proteinase Inhibitor (A1PI)",
+      "type": "platform",
+      "description": "Plasma-derived therapy for A1PI deficiency and related emphysema."
+    },
+    {
+      "name": "Clotting Factors",
+      "type": "platform",
+      "description": "Plasma-derived therapies for hemophilia A and B and von Willebrand disease."
+    },
+    {
+      "name": "In Vitro Diagnostics Products",
+      "type": "hardware",
+      "description": "Analytical instruments, reagents, and software for clinical and blood bank laboratories."
+    },
+    {
+      "name": "Infusion Solutions and Nutrition Products",
+      "type": "service",
+      "description": "Hospital infusion solutions, nutrition products, and medical devices for clinics and hospitals."
+    },
+    {
+      "name": "Nucleic Acid Testing (NAT) Donor Screening",
+      "type": "platform",
+      "description": "Donor screening diagnostics acquired from Hologic in 2017."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Egypt's National Services Projects Organization (NSPO)",
+      "partnership_type": "strategic",
+      "description": "Joint venture operating plasma collection centers in Egypt.",
+      "start_date": null
+    },
+    {
+      "partner_name": "GIC Private Limited (Parette Investment Pte. Ltd.)",
+      "partnership_type": "strategic",
+      "description": "GIC acquired preferred shares representing 12.9% of Biomat Newco and 12.5% of Biomat USA for $990 million.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ImmunoTek GH, LLC",
+      "partnership_type": "strategic",
+      "description": "Joint operation (Biotek America LLC) for construction and acquisition of 28 plasma collection centers in the U.S.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Shanghai RAAS Blood Products Co Ltd",
+      "partnership_type": "strategic",
+      "description": "Grifols held equity stake in Shanghai RAAS; sold 20% stake to Haier group in 2024 for ~$1.8 billion.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Haier Group",
+      "partnership_type": "strategic",
+      "description": "Purchased Grifols' 20% equity stake in Shanghai RAAS for approximately $1.8 billion in June 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GRFS/profile",
+  "origin": {
+    "leaf": "0e39136f4eb11aa158f8f5d8ec76498ddb0a0112d514278d5d7e21151b768a05",
+    "parent": "64a4bf441f18c2008ef40ea97bef79a4e2b597dc7ec9ce51acd59847b7b45e04",
+    "timestamp": "2026-07-31T06:15:30.110Z",
+    "source": "profile:0001438569",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0e39136f4eb11aa158f8f5d8ec76498ddb0a0112d514278d5d7e21151b768a05",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.110Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

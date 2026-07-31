@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Elevra Lithium Ltd is an Australian-listed lithium exploration and development company focused on locating and developing economic deposits of lithium minerals. The company holds development stage properties and equity method investments in lithium projects across Canada, Australia, Ghana, and the United States, including the Carolina Lithium project and North American Lithium. It generates limited revenues primarily from lithium sales, having begun realizing revenues in Q3 2023 following a merger with Piedmont.",
+  "tags": [
+    "lithium-mining-and-exploration",
+    "electric-vehicle-battery-supply-chain",
+    "mineral-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ELVR",
   "origin": {
-    "leaf": "c32f6334b95e01a023fbb2cbe346a07f84ff9973e0ddbe7abd98c3d26bde404f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.087Z",
-    "source": null,
+    "leaf": "22ba433462f64bf742eca12ecaa836f4831722579510dac059bc72d9c01914ca",
+    "parent": "d4a78136c2849fe169b18b407c64abe94c9d1b3d3a2f2c8a398d799ea148dbc8",
+    "timestamp": "2026-07-31T06:15:08.970Z",
+    "source": "0001140361-25-040022",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c32f6334b95e01a023fbb2cbe346a07f84ff9973e0ddbe7abd98c3d26bde404f",
+    "verify": "https://origin.rootz.global/api/verify/22ba433462f64bf742eca12ecaa836f4831722579510dac059bc72d9c01914ca",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.087Z",
+    "exported_at": "2026-07-31T06:15:08.971Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

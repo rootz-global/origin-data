@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Vertical Aerospace Ltd. (EVTL) is a UK-based pre-revenue, early-stage aerospace company developing electric vertical take-off and landing (eVTOL) and hybrid-electric vertical take-off and landing aircraft. Its primary product is the Valo aircraft. The company has not yet manufactured any non-prototype aircraft or sold any aircraft to customers. It has received conditional pre-orders and is pursuing regulatory certification through its Flightpath 2030 strategy.",
+  "tags": [
+    "urban-air-mobility-(uam)",
+    "evtol-aircraft",
+    "ride-hailing-/-air-taxi",
+    "helicopter-market",
+    "ifrs-(international-financial-reporting-standards)",
+    "pcaob-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EVTL",
   "origin": {
-    "leaf": "4e20c698c6de86ec58265d3ddc40ba234a21692c0183fc79a3584c8d336318be",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.848Z",
-    "source": null,
+    "leaf": "3653eef9a4d88ee38257bada9fcb718cdab9c152821ad84b365869611b4dd841",
+    "parent": "b08ba8363b23ed5c309e4d1fab5212792acc2caaaffe19f12ed0070cb605b5ee",
+    "timestamp": "2026-07-31T06:15:12.880Z",
+    "source": "0001104659-26-033487",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4e20c698c6de86ec58265d3ddc40ba234a21692c0183fc79a3584c8d336318be",
+    "verify": "https://origin.rootz.global/api/verify/3653eef9a4d88ee38257bada9fcb718cdab9c152821ad84b365869611b4dd841",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.848Z",
+    "exported_at": "2026-07-31T06:15:12.880Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

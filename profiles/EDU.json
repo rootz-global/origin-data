@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EDU",
+  "name": "New Oriental Education & Technology Group Inc.",
+  "cik": "0001372920",
+  "summary": "New Oriental Education & Technology Group Inc. is a China-based private education company offering a diverse range of educational programs, services, and products to students of all ages across China. Its offerings include non-Academic after-school tutoring, intelligent learning systems and devices providing digital educational resources, and various other educational services. The company operates schools and learning centers nationwide and markets under the New Oriental brand.",
+  "products": [
+    {
+      "name": "Intelligent Learning Systems and Devices",
+      "type": "platform",
+      "description": "Digital educational resources delivered through intelligent learning systems and devices to K-9 and other students."
+    },
+    {
+      "name": "Non-Academic After-School Tutoring Services",
+      "type": "service",
+      "description": "After-school tutoring services for non-academic subjects offered to students across China."
+    },
+    {
+      "name": "New Oriental Brand Educational Programs",
+      "type": "service",
+      "description": "Diverse educational programs and courses marketed to student populations of all ages across China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EDU/profile",
+  "origin": {
+    "leaf": "c5125df5d51f0b2482307574a3572e8931fc1f2d4f26c1b45ec901a9a5ecc292",
+    "parent": "3c7d8a1bf89f2e2719434ee447b8d671c13f7551eba9db4a80cc7d1ed1c2038f",
+    "timestamp": "2026-07-31T06:15:29.677Z",
+    "source": "profile:0001372920",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c5125df5d51f0b2482307574a3572e8931fc1f2d4f26c1b45ec901a9a5ecc292",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.677Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

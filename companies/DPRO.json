@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Draganfly Inc. is a Canadian company that designs, develops, and sells unmanned aerial vehicles (UAVs/drones) and remotely piloted aircraft systems (RPAS) for commercial and civil applications. The company operates in rapidly evolving UAV markets, selling hardware products and related services. It conducts research and development of core UAV technologies, partly funded by commercial companies and the Canadian government, targeting markets including law enforcement, scientific research, and private sector commercial use.",
+  "tags": [
+    "commercial-uav-market",
+    "law-enforcement",
+    "scientific-research",
+    "private-sector-commercial-drone-services",
+    "canadian-civil-aviation",
+    "canadian-aviation-regulations-(cars)",
+    "special-flight-operations-certificates-(sfocs)",
+    "beyond-visual-line-of-sight-(bvlos)-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DPRO",
   "origin": {
-    "leaf": "336a32ee9a2f4a9b2254f265a7b0af0e45dc6ede1a9a95aea3df75f0c86408da",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.950Z",
-    "source": null,
+    "leaf": "a36dc2fb8a7e517074cdbbaf8ae758c25562e1c29fca32b8317b3de2eaee57f7",
+    "parent": "dee88544e4a4bcd6aaf0fa4a0af7521272e0816802a0461eb9d6709b92868f75",
+    "timestamp": "2026-07-31T06:15:13.525Z",
+    "source": "0001641172-25-000949",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/336a32ee9a2f4a9b2254f265a7b0af0e45dc6ede1a9a95aea3df75f0c86408da",
+    "verify": "https://origin.rootz.global/api/verify/a36dc2fb8a7e517074cdbbaf8ae758c25562e1c29fca32b8317b3de2eaee57f7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.950Z",
+    "exported_at": "2026-07-31T06:15:13.525Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

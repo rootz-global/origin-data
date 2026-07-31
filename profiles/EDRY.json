@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EDRY",
+  "name": "EuroDry Ltd.",
+  "cik": "0001731388",
+  "summary": "EuroDry Ltd. is a Marshall Islands-based company that owns and operates a fleet of drybulk vessels. The company transports drybulk cargoes under voyage charters and time charters, deploying vessels in spot markets, short-term and long-term time charters, and shipping pools. EuroDry actively manages fleet deployment, evaluates vessel acquisitions and disposals, and uses Forward Freight Agreement (FFA) contracts to hedge revenue exposure in the drybulk shipping market.",
+  "products": [
+    {
+      "name": "Voyage Charter Services",
+      "type": "service",
+      "description": "Transportation of drybulk cargo under spot market voyage charters where EuroDry pays voyage expenses."
+    },
+    {
+      "name": "Time Charter Services",
+      "type": "service",
+      "description": "Vessel leasing to charterers under short, medium, and long-term time charter agreements."
+    },
+    {
+      "name": "Ultramax Newbuilding Vessels",
+      "type": "hardware",
+      "description": "Two 63,500 dwt eco ultramax geared vessels under construction at Nantong Xiangyu Shipbuilding, scheduled delivery Q2-Q3 2027."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Eurochart",
+      "partnership_type": "strategic",
+      "description": "Affiliated broker providing chartering and vessel sale/purchase services; receives 1.25% commission on charters and 1% on vessel transactions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eurobulk",
+      "partnership_type": "strategic",
+      "description": "Affiliated ship manager providing technical and commercial management services under management agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eurobulk FE",
+      "partnership_type": "strategic",
+      "description": "Affiliated ship manager providing technical and commercial management services under management agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nantong Xiangyu Shipbuilding",
+      "partnership_type": "development",
+      "description": "Shipyard contracted in October 2024 to build two 63,500 dwt ultramax vessels for approximately $71.8 million total.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EDRY/profile",
+  "origin": {
+    "leaf": "899548a88a891b87ee06796c459aa15aa4442fedb67cf26bae666f1904b97a2c",
+    "parent": "e7488f54786c8f7d6654e7a7345c384e61b75a352e5f6283c567599ef439640a",
+    "timestamp": "2026-07-31T06:15:42.989Z",
+    "source": "profile:0001731388",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/899548a88a891b87ee06796c459aa15aa4442fedb67cf26bae666f1904b97a2c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.989Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

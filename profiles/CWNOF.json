@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CWNOF",
+  "name": "CHINESEWORLDNET COM INC",
+  "cik": "0001145898",
+  "summary": "ChineseWorldNet.Com Inc. is a Cayman Islands-incorporated shell company with no active operations as of December 31, 2024. Prior to April 28, 2014, it operated four businesses: a financial web portal (ChineseWorldNet.Com), an investor relations/PR business (NAI500), cross-border business conferences (Global Chinese Financial Forum), and financial content distribution. It sold all subsidiaries to Ningbo International Limited in 2014 and is currently seeking acquisition or investment opportunities.",
+  "products": [
+    {
+      "name": "ChineseWorldNet.Com Portal",
+      "type": "platform",
+      "description": "Financial web portal operated under the ChineseWorldNet.Com brand via www.chineseworldnet.com"
+    },
+    {
+      "name": "NAI500",
+      "type": "service",
+      "description": "Investor relations and public relations business via www.nai500.com and en.nai500.com"
+    },
+    {
+      "name": "Global Chinese Financial Forum",
+      "type": "service",
+      "description": "North America and Greater China cross-border business partnering conferences via www.gcff.ca"
+    },
+    {
+      "name": "Financial Content Distribution",
+      "type": "service",
+      "description": "Financial content and information distribution business operated through subsidiaries"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Shanghai Compass Venture Capital Investment Company Limited",
+      "partnership_type": "strategic",
+      "description": "Joint venture partner in CWN China Co., Ltd., a Chinese-Foreign Joint Venture Limited Liability Company established in April 2008",
+      "start_date": null
+    },
+    {
+      "partner_name": "Silver Lake Investment Partners, Ltd.",
+      "partnership_type": "strategic",
+      "description": "Acquired 25,000 shares of CWN Capital in October 2010, diluting CWN's ownership to 50%",
+      "start_date": null
+    },
+    {
+      "partner_name": "Goldpac Investments Partners Ltd.",
+      "partnership_type": "strategic",
+      "description": "Acquired 55,000 shares of CWN Capital in December 2010, diluting CWN's ownership to 23.8%",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ningbo International Limited",
+      "partnership_type": "strategic",
+      "description": "Purchased all of CWN's subsidiaries on April 28, 2014 for CDN$263,969 cash and a CDN$831,031 promissory note",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CWNOF/profile",
+  "origin": {
+    "leaf": "cff0917b5757a1d63cce35c2f8d2e9677adce1c3f083857c51c9d8a985916a6d",
+    "parent": "ba1f65c14b2f659b27f7ea26de70c2fa1f1e3629aead7329b301c115b0a6b330",
+    "timestamp": "2026-07-31T06:15:50.218Z",
+    "source": "profile:0001145898",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cff0917b5757a1d63cce35c2f8d2e9677adce1c3f083857c51c9d8a985916a6d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.218Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

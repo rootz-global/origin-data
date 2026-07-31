@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "QTTOY",
+  "name": "Qutoutiao Inc.",
+  "cik": "0001733298",
+  "summary": "Qutoutiao Inc. operates a mobile content platform in China, primarily through its Qutoutiao mobile application, which delivers light entertainment content including news, videos, and other digital content. The platform uses gamified user loyalty programs and innovative user account systems to attract and retain users. Revenue is generated primarily through advertising. The company operates through variable interest entities (VIEs) in China.",
+  "products": [
+    {
+      "name": "Qutoutiao",
+      "type": "platform",
+      "description": "Mobile application delivering light entertainment, news, finance, society and economy content with gamified loyalty programs for user engagement."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/QTTOY/profile",
+  "origin": {
+    "leaf": "55163288258a5c09b569efe78f0dfa385a5bb3b7d5aea1b59cf414c5e4d6c40c",
+    "parent": "8271bc91e3fb804ee3849eac7a7768a916826f2e2977f7114a7f5729bffd0987",
+    "timestamp": "2026-07-31T06:15:50.167Z",
+    "source": "profile:0001733298",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/55163288258a5c09b569efe78f0dfa385a5bb3b7d5aea1b59cf414c5e4d6c40c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.167Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

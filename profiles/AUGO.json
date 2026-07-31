@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AUGO",
+  "name": "Aura Minerals Inc.",
+  "cik": "0001468642",
+  "summary": "Aura Minerals Inc. is a mining company focused on the development and operation of gold, copper, and base metal projects in the Americas. The company operates mines across Brazil, Colombia, Honduras, Mexico, and the United States. Its culture framework, called Aura 360, emphasizes impacts on employees, communities, and the environment alongside corporate performance.",
+  "products": [
+    {
+      "name": "Gold",
+      "type": "hardware",
+      "description": "Gold extracted through mining operations across the Americas."
+    },
+    {
+      "name": "Copper",
+      "type": "hardware",
+      "description": "Copper produced from mining projects in the Americas."
+    },
+    {
+      "name": "Base Metals",
+      "type": "hardware",
+      "description": "Base metal products from mining development and operations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AUGO/profile",
+  "origin": {
+    "leaf": "a5febc358e38514e57af7741d981b58e7a790f45968def016e1a43232797cb9f",
+    "parent": "a5910bcf768ebe69484f5b1771955dbc4313340ae4dc2eebff6b51a994fda12d",
+    "timestamp": "2026-07-31T06:15:30.056Z",
+    "source": "profile:0001468642",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a5febc358e38514e57af7741d981b58e7a790f45968def016e1a43232797cb9f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.056Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

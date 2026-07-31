@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Viomi Technology Co., Ltd is a China-based company operating through variable interest entities (VIEs) including Beijing Viomi, Foshan Viomi, and Guangzhou Interconnect. The company generates revenues partly through its VIE structure, which contributed 90.2%, 88.9%, and 45.0% of revenues in 2022, 2023, and 2024 respectively. The filing focuses primarily on regulatory and structural risks related to its VIE arrangements under PRC law, with limited product-specific detail in this excerpt.",
+  "tags": [
+    "china-smart-home-market",
+    "consumer-electronics"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VIOT",
   "origin": {
-    "leaf": "41ddd727c87f88c0f4c3471617c69e8c2f0aa612c38ba05784c523cc57dec4fb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.332Z",
-    "source": null,
+    "leaf": "c4f5866ab40516c4e308220aa650bcb7975f505e45765f465db2dd694c5d59e3",
+    "parent": "fd6778eb8ce046eab157a5706fbad2a7f28d6705be1888b8d4a06d4f96308e81",
+    "timestamp": "2026-07-31T06:15:16.272Z",
+    "source": "0001104659-25-094717",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/41ddd727c87f88c0f4c3471617c69e8c2f0aa612c38ba05784c523cc57dec4fb",
+    "verify": "https://origin.rootz.global/api/verify/c4f5866ab40516c4e308220aa650bcb7975f505e45765f465db2dd694c5d59e3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.332Z",
+    "exported_at": "2026-07-31T06:15:16.272Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

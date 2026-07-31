@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Brookfield Property Partners L.P. is a limited partnership that owns and operates a diversified portfolio of commercial real estate assets, primarily office and retail properties. The company generates revenue through leasing space to tenants, managing properties, and investing in real estate through its Property Partnership, Holding Entities, and operating entities, with Brookfield Asset Management serving as its primary service provider and 100% owner of LP Units.",
+  "tags": [
+    "commercial-office-real-estate",
+    "retail-real-estate",
+    "real-estate-investment-and-asset-management",
+    "international-real-estate-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BPYPP",
   "origin": {
-    "leaf": "cff0db7024d2fd9918ba359b2a1c2274f14213a4f9f950dc15506792ac0c560f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.492Z",
-    "source": null,
+    "leaf": "fac2f055986e76abc0be99c886769e725d4a4ceeabc7f58d5b44242fb564dc4b",
+    "parent": "c180217bb7c831105f1ad6d14d50ed15295060b6defa63157379e2612172d1ea",
+    "timestamp": "2026-07-31T06:15:04.833Z",
+    "source": "0001545772-26-000006",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cff0db7024d2fd9918ba359b2a1c2274f14213a4f9f950dc15506792ac0c560f",
+    "verify": "https://origin.rootz.global/api/verify/fac2f055986e76abc0be99c886769e725d4a4ceeabc7f58d5b44242fb564dc4b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.492Z",
+    "exported_at": "2026-07-31T06:15:04.833Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

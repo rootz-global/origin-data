@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Telix Pharmaceuticals Ltd is a biopharmaceutical company focused on the development and commercialization of radiopharmaceuticals. Its commercial products include Illuccix, approved by the FDA, TGA, Health Canada, ANVISA, MHRA, and 19 European EEA member states, and Gozellix, approved by the FDA in March 2025. The company also has multiple product candidates in clinical development, including TLX250-Px and TLX101-Px, targeting various oncology indications.",
+  "tags": [
+    "oncology-radiopharmaceuticals",
+    "nuclear-medicine-diagnostics",
+    "radiopharmaceutical-therapeutics"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TLX",
   "origin": {
-    "leaf": "7a48793a80aaa31377321a06aa002bd02894d9fecca2266e7dd3313bc19420a7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.749Z",
-    "source": null,
+    "leaf": "13b2366caec2b113d4e1665fe7decdb50d80ea3b4f624baf1e9de22e1257e63c",
+    "parent": "3153bd33dcdd6cfc9bebac3c7f89fd45c7fe4a9cfde38dacb5e0626507ae9414",
+    "timestamp": "2026-07-31T06:15:06.312Z",
+    "source": "0001628280-26-009943",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7a48793a80aaa31377321a06aa002bd02894d9fecca2266e7dd3313bc19420a7",
+    "verify": "https://origin.rootz.global/api/verify/13b2366caec2b113d4e1665fe7decdb50d80ea3b4f624baf1e9de22e1257e63c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.749Z",
+    "exported_at": "2026-07-31T06:15:06.312Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

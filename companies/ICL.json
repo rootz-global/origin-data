@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ICL Group Ltd. is a global specialty minerals company that mines and processes potash, phosphate, and bromine from the Dead Sea and other sites. It produces fertilizers, specialty agricultural products, food additives, flame retardants, and industrial chemicals. ICL operates across multiple segments including potash, phosphate-based products, and industrial products, serving agricultural, food, and industrial markets worldwide.",
+  "tags": [
+    "agriculture-/-fertilizers",
+    "food-ingredients-and-additives",
+    "industrial-chemicals",
+    "flame-retardants",
+    "specialty-minerals",
+    "ifrs-(international-financial-reporting-standards)",
+    "sec-regulation-s-k-subpart-1300-(mineral-property-disclosure)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ICL",
   "origin": {
-    "leaf": "bbb4b94ef4ad4293e5656af949182a771d261d6cfabb756520ae70c519bc157d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.569Z",
-    "source": null,
+    "leaf": "5efcd45515adb1d12c51948ae714ffaa673aaf6f972fc9d4394c8ea9c6a43b62",
+    "parent": "c96ef7d4c9a663e6ddaa938b96ad6d5cc4d7dbbddfa81567a693e6736645951b",
+    "timestamp": "2026-07-31T06:15:05.533Z",
+    "source": "0001178913-26-000817",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bbb4b94ef4ad4293e5656af949182a771d261d6cfabb756520ae70c519bc157d",
+    "verify": "https://origin.rootz.global/api/verify/5efcd45515adb1d12c51948ae714ffaa673aaf6f972fc9d4394c8ea9c6a43b62",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.569Z",
+    "exported_at": "2026-07-31T06:15:05.533Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

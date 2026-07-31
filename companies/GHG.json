@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "GreenTree Hospitality Group Ltd. is a China-based hospitality and restaurant company that operates primarily through franchising and hotel management. The company derives its revenues primarily from operations in China, offering services in the travel, hospitality, and restaurant industries. It operates through subsidiaries in China and has listed its securities overseas as American Depositary Shares (ADSs).",
+  "tags": [
+    "hospitality-industry-in-china",
+    "restaurant-industry-in-china",
+    "hotel-franchising-in-china",
+    "travel-industry-in-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GHG",
   "origin": {
-    "leaf": "d75458a809c0b843eca244ac423877da17f3586c69dfa8baf83517c83573e650",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.119Z",
-    "source": null,
+    "leaf": "da2879cd8d3afaac53a5586111ac688d5129722b149f9dc0598ff9eb9f20cb49",
+    "parent": "f265719dcee78ba8dc528a5e4d894e827853430fa20f3627a9874e41b606a814",
+    "timestamp": "2026-07-31T06:15:14.967Z",
+    "source": "0001213900-25-037718",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d75458a809c0b843eca244ac423877da17f3586c69dfa8baf83517c83573e650",
+    "verify": "https://origin.rootz.global/api/verify/da2879cd8d3afaac53a5586111ac688d5129722b149f9dc0598ff9eb9f20cb49",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.119Z",
+    "exported_at": "2026-07-31T06:15:14.967Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

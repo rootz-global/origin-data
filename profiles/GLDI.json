@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLDI",
+  "name": "CREDIT SUISSE AG",
+  "cik": "0001053092",
+  "summary": "Credit Suisse AG is a financial institution that provides banking and financial services. The company processes payments related to Iranian diplomatic missions in Switzerland, including fees for ministerial government functions such as issuing passports and visas, as permitted under Swiss law. Additional business details are referenced in the attached Annual Report 2023, covering segments, risk management, regulatory matters, and organizational structure.",
+  "products": [
+    {
+      "name": "Banking and Financial Services",
+      "type": "service",
+      "description": "Broad financial services including segment operations detailed in Annual Report 2023 Note 4 Segment information."
+    },
+    {
+      "name": "Diplomatic Mission Payment Processing",
+      "type": "service",
+      "description": "Processing of de minimis payments related to Iranian diplomatic missions in Switzerland under Swiss law."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLDI/profile",
+  "origin": {
+    "leaf": "b097c573813b0956ccba5397cb9243a0314f5656d329ecbd1ca84eebcdc9a178",
+    "parent": "7c8f0d59b586528c49b5cbf59a1322ba6dff388a4d98ab9329f6a0ede49ded86",
+    "timestamp": "2026-07-31T06:15:54.286Z",
+    "source": "profile:0001053092",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b097c573813b0956ccba5397cb9243a0314f5656d329ecbd1ca84eebcdc9a178",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:54.286Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

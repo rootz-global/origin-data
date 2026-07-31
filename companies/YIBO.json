@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Planet Image International Limited is a company that manufactures and sells printer consumables including laser toner cartridges, inkjet cartridges, toner, and related accessories. It operates through subsidiaries in Mainland China, Hong Kong, the United States, the Netherlands, Italy, Germany, France, and the United Kingdom. The company also conducts electronic product research and development, technology development, and printer and consumable software design.",
+  "tags": [
+    "printer-consumables",
+    "electronic-peripherals",
+    "online-retail-of-toner-cartridge-products"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YIBO",
   "origin": {
-    "leaf": "b30615b0b7b4a0f81a1c53f35b5297087fd440a5a98bfee5ef8f616c6ebcad01",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.512Z",
-    "source": null,
+    "leaf": "e7b643d85914e9409e09579d088f6adf5f4a64ca8e52d734a32f6b9441a01e20",
+    "parent": "9556bd978ecfcb78aad343ffa94c4b452402144f1f7fae53361d6c62674870b2",
+    "timestamp": "2026-07-31T06:15:17.471Z",
+    "source": "0001213900-26-037444",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b30615b0b7b4a0f81a1c53f35b5297087fd440a5a98bfee5ef8f616c6ebcad01",
+    "verify": "https://origin.rootz.global/api/verify/e7b643d85914e9409e09579d088f6adf5f4a64ca8e52d734a32f6b9441a01e20",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.512Z",
+    "exported_at": "2026-07-31T06:15:17.471Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

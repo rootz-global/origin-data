@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EC",
+  "name": "ECOPETROL S.A.",
+  "cik": "0001444406",
+  "summary": "Ecopetrol S.A. is a Colombian integrated oil and gas company engaged in exploration, production, transportation, and refining of crude oil and natural gas. The company operates across upstream, midstream, and downstream segments, producing hydrocarbons and refined petroleum products. It is one of the largest companies in Latin America and is majority-owned by the Colombian government.",
+  "products": [
+    {
+      "name": "Crude Oil",
+      "type": "service",
+      "description": "Exploration and production of crude oil as a primary commodity."
+    },
+    {
+      "name": "Natural Gas",
+      "type": "service",
+      "description": "Exploration and production of natural gas."
+    },
+    {
+      "name": "Refined Petroleum Products",
+      "type": "service",
+      "description": "Downstream refining and sale of refined petroleum products."
+    },
+    {
+      "name": "Transportation Services",
+      "type": "service",
+      "description": "Midstream pipeline transportation of crude oil and natural gas."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EC/profile",
+  "origin": {
+    "leaf": "e4c8663a85af7af36d0ff0f221dbeed5abc67605bc288b74f6efca727b114c15",
+    "parent": "da7ce5af320cd52aa075a6f287856cd13f907da96926b14d87e45d071f43aa0b",
+    "timestamp": "2026-07-31T06:15:28.621Z",
+    "source": "profile:0001444406",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e4c8663a85af7af36d0ff0f221dbeed5abc67605bc288b74f6efca727b114c15",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.623Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "HUYA Inc. is a live streaming platform in mainland China focused on game live streaming and e-sports content. The company operates an open platform where broadcasters stream gameplay, e-sports tournaments, and game events. HUYA generates revenue primarily through virtual item sales, with revenue shared among the platform, broadcasters, and talent agencies. The company is undergoing a strategic transformation to expand its presence in the game industry and offer more game-related services.",
+  "tags": [
+    "online-game-live-streaming",
+    "e-sports-content-and-tournaments",
+    "online-entertainment-and-live-streaming-in-mainland-china",
+    "game-industry-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HUYA",
   "origin": {
-    "leaf": "fa3552b69a4a11cff88c829798ab4b46d12e11a11f738f51ba582baac6fd11ae",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.215Z",
-    "source": null,
+    "leaf": "4db3479dd5b6f2fb593463d63ba3748a8967f684443e8762badca8569cb33395",
+    "parent": "e72aaf4f35f9899fa7c6859ed6972331a5bd250625600bbd75f8485951187eb1",
+    "timestamp": "2026-07-31T06:15:09.758Z",
+    "source": "0001410578-25-000781",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fa3552b69a4a11cff88c829798ab4b46d12e11a11f738f51ba582baac6fd11ae",
+    "verify": "https://origin.rootz.global/api/verify/4db3479dd5b6f2fb593463d63ba3748a8967f684443e8762badca8569cb33395",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.215Z",
+    "exported_at": "2026-07-31T06:15:09.758Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

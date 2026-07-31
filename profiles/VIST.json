@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VIST",
+  "name": "Vista Energy, S.A.B. de C.V.",
+  "cik": "0001762506",
+  "summary": "Vista Energy, S.A.B. de C.V. is an oil and gas company operating primarily in Argentina and Mexico. It is engaged in the upstream sector, producing crude oil and natural gas, as well as midstream activities. The company exports hydrocarbons and operates under regulatory frameworks in both Argentina and Mexico, facing risks related to exchange controls, export duties, and inflation in its key markets.",
+  "products": [
+    {
+      "name": "Crude Oil",
+      "type": "service",
+      "description": "Production and export of crude oil primarily from Argentine operations."
+    },
+    {
+      "name": "Natural Gas",
+      "type": "service",
+      "description": "Production and sale of natural gas, subject to domestic market supply requirements in Argentina."
+    },
+    {
+      "name": "Liquid Petroleum Gas (LPG)",
+      "type": "service",
+      "description": "Production and export of liquid petroleum gas products subject to Argentine export duties."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VIST/profile",
+  "origin": {
+    "leaf": "2f2f89111d3c3f12f122e3a386f052e89f2a65b712fb8695430adf4edbf8d170",
+    "parent": "48d486f4562074f29bd90704c9af07b7f5b37d92703ae95760426fc253731a2b",
+    "timestamp": "2026-07-31T06:15:29.836Z",
+    "source": "profile:0001762506",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2f2f89111d3c3f12f122e3a386f052e89f2a65b712fb8695430adf4edbf8d170",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.836Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

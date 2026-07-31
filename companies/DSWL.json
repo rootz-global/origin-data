@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Deswell Industries Inc. is a manufacturer of injection-molded plastic parts and components, electronic products and subassemblies, and metallic molds and tooling. Operating through subsidiaries in Dongguan, Guangdong Province, China, with administration offices in Macao, the company supplies products to customers primarily in the United States, Europe, and Asia. It generates all revenues from manufacturing facilities located in the PRC.",
+  "tags": [
+    "united-states",
+    "european-union",
+    "china",
+    "hong-kong",
+    "southeast-asia"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DSWL",
   "origin": {
-    "leaf": "85a32f0589beb5d614a27dfde8e7947bf865a1b1c0f3af101ee09dde33923fa3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.545Z",
-    "source": null,
+    "leaf": "a290794cb7b27b52d8b9bfc35a3c974d9271a9520f4d38a3624ae2c828b8dbfc",
+    "parent": "907b212133c6416f5a5797983b7b6acd7b23ac5b75c8ee65a19dfb28afcd0c84",
+    "timestamp": "2026-07-31T06:15:17.731Z",
+    "source": "0001174947-25-001096",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/85a32f0589beb5d614a27dfde8e7947bf865a1b1c0f3af101ee09dde33923fa3",
+    "verify": "https://origin.rootz.global/api/verify/a290794cb7b27b52d8b9bfc35a3c974d9271a9520f4d38a3624ae2c828b8dbfc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.545Z",
+    "exported_at": "2026-07-31T06:15:17.731Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -8,12 +8,16 @@
   "sic_description": "Gold and Silver Ores",
   "state_of_incorporation": "A6",
   "headquarters": null,
-  "founded": null,
+  "founded": "1972",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Agnico Eagle Mines Limited is a Canadian-based international gold producer operating five 100%-owned mines in northwestern Quebec, northern Finland, northern Mexico, and Nunavut, Canada. The company produces gold along with byproduct metals including silver and zinc. Since formation in 1972, it has produced approximately 8.5 million ounces of gold, with 2012 production of 1,043,811 ounces at total cash costs of $640 per ounce net of byproduct revenues.",
+  "tags": [
+    "gold-mining-and-production",
+    "precious-metals-exploration-and-development",
+    "byproduct-metals-production"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AEM",
   "origin": {
-    "leaf": "a8195f6b799a05bd6cf9eb01a9bc7878d36d30806d2f7fe93c3114005968020f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.313Z",
-    "source": null,
+    "leaf": "9f34fda26584f216da30000f25de1f6b4673e7b66053141215e6ae58ff64eacc",
+    "parent": "51b4008342902ff7f4f3f2d2f1a1c5f1bcbf116ecaee80b70357771df29eafa4",
+    "timestamp": "2026-07-31T06:15:02.950Z",
+    "source": "0001047469-13-003581",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a8195f6b799a05bd6cf9eb01a9bc7878d36d30806d2f7fe93c3114005968020f",
+    "verify": "https://origin.rootz.global/api/verify/9f34fda26584f216da30000f25de1f6b4673e7b66053141215e6ae58ff64eacc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.313Z",
+    "exported_at": "2026-07-31T06:15:02.950Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

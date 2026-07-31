@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DRTS",
+  "name": "Alpha Tau Medical Ltd.",
+  "cik": "0001871321",
+  "summary": "Alpha Tau Medical Ltd. is a medical device company developing Alpha DaRT (Diffusing Alpha-emitters Radiation Therapy) technology, a novel radiation therapy approach for treating solid tumors. The company is conducting clinical trials for multiple cancer types including skin, oral, pancreatic, prostate, lung, liver, and brain cancers. Alpha Tau has not yet generated any revenue and has no products authorized for commercial sale in the United States.",
+  "products": [
+    {
+      "name": "Alpha DaRT",
+      "type": "hardware",
+      "description": "Diffusing Alpha-emitters Radiation Therapy technology for treatment of solid tumors, currently in clinical trials for multiple cancer indications."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DRTS/profile",
+  "origin": {
+    "leaf": "67f3d5903ccb14ef595c024050d2489f81f7e79fd774f61e13a0ba3758aa72b0",
+    "parent": "a4e2cee964d9fb120aa04814885e57d833152d1bc37095321dff3a79ab038b6f",
+    "timestamp": "2026-07-31T06:15:35.773Z",
+    "source": "profile:0001871321",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/67f3d5903ccb14ef595c024050d2489f81f7e79fd774f61e13a0ba3758aa72b0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.773Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

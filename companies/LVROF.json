@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Lavoro Ltd is a Latin American agricultural inputs distributor operating primarily in Brazil, Colombia, and other Latin American countries. The company distributes agrochemicals, fertilizers, and seeds to farmers, and operates retail facilities staffed by responsible technicians. Lavoro pursues growth through acquisitions and joint ventures in the agricultural sector, subject to regulatory oversight by Brazilian authorities including CADE, MAPA, ANVISA, and IBAMA.",
+  "tags": [
+    "agricultural-inputs-distribution",
+    "brazil",
+    "colombia",
+    "latin-america"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LVROF",
   "origin": {
-    "leaf": "dbc16e97f298f2f928bf7f8928bd7d58d2d7b3e774d66ff5044e5a9bfcff5f6b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.585Z",
-    "source": null,
+    "leaf": "5cee1c3f5b2c47e843c02e90aaeabc36dd363aef00a1c6a9aacf19f32c1840dd",
+    "parent": "fe99512735df916641f3c2890f06cdd518bf27df77bf03ee645e4599bbd4bb99",
+    "timestamp": "2026-07-31T06:15:27.301Z",
+    "source": "0001554855-25-002351",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dbc16e97f298f2f928bf7f8928bd7d58d2d7b3e774d66ff5044e5a9bfcff5f6b",
+    "verify": "https://origin.rootz.global/api/verify/5cee1c3f5b2c47e843c02e90aaeabc36dd363aef00a1c6a9aacf19f32c1840dd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.585Z",
+    "exported_at": "2026-07-31T06:15:27.301Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

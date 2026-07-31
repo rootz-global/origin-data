@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SOPH",
+  "name": "SOPHiA GENETICS SA",
+  "cik": "0001840706",
+  "summary": "SOPHiA GENETICS SA is a health technology company that operates the SOPHiA DDM Platform, an AI-driven precision medicine platform used by hospitals, laboratories, researchers, and medical personnel for disease diagnostic solutions. The platform supports data-driven healthcare analysis including genomics, and the company is expanding into additional data modalities such as anatomical pathology and proteomics. It competes in the precision medicine and next-generation sequencing (NGS) diagnostics market globally.",
+  "products": [
+    {
+      "name": "SOPHiA DDM Platform",
+      "type": "platform",
+      "description": "AI-driven precision medicine platform for disease diagnostic solutions supporting genomics and multimodal data analysis including NGS."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SOPH/profile",
+  "origin": {
+    "leaf": "34051e6748249bb9e0292ccaa362625bd305f9a7eac59315a29fa598b394ee9e",
+    "parent": "d0c147e24cf3ac871266539229ac40d8efd7b70c2c8621e02a4124a0f1276872",
+    "timestamp": "2026-07-31T06:15:37.494Z",
+    "source": "profile:0001840706",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/34051e6748249bb9e0292ccaa362625bd305f9a7eac59315a29fa598b394ee9e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.494Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

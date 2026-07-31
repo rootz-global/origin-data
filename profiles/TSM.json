@@ -1,0 +1,129 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TSM",
+  "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "cik": "0001046179",
+  "summary": "Taiwan Semiconductor Manufacturing Company Limited (TSMC) is a dedicated semiconductor foundry founded in 1987 in Taiwan. TSMC manufactures semiconductors using proprietary customer designs, offering CMOS logic, mixed-signal, RF, embedded memory, and BiCMOS processes. It also provides design, mask making, advanced packaging (3DFabric), and testing services. TSMC operates 300mm, 200mm, and 150mm wafer fabs globally and produced 34% of the Foundry 2.0 industry in 2024.",
+  "products": [
+    {
+      "name": "CMOS Logic Semiconductors",
+      "type": "hardware",
+      "description": "Mainstream semiconductor manufacturing using complementary metal-oxide-semiconductor process for logic devices."
+    },
+    {
+      "name": "Mixed-Signal/RF Semiconductors",
+      "type": "hardware",
+      "description": "Semiconductors combining analog and digital circuitry, including radio frequency applications."
+    },
+    {
+      "name": "Embedded Memory Semiconductors",
+      "type": "hardware",
+      "description": "Semiconductors combining logic and memory on a single chip."
+    },
+    {
+      "name": "BiCMOS Semiconductors",
+      "type": "hardware",
+      "description": "Semiconductors using CMOS transistors in conjunction with bipolar junction transistors."
+    },
+    {
+      "name": "TSMC 3DFabric",
+      "type": "service",
+      "description": "Advanced silicon stacking and packaging technology offered to customers."
+    },
+    {
+      "name": "Mask Making Services",
+      "type": "service",
+      "description": "Mask fabrication services supporting semiconductor design and manufacturing."
+    },
+    {
+      "name": "Testing Services",
+      "type": "service",
+      "description": "Semiconductor testing services offered directly or through outsourcing arrangements."
+    },
+    {
+      "name": "MEMS Semiconductors",
+      "type": "hardware",
+      "description": "Micro-electro-mechanical systems combining mechanical parts with analog and digital circuitry."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Advanced Micro Devices, Inc.",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Amazon Web Services, Inc.",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Broadcom Inc.",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Intel Corporation",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MediaTek Inc.",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NVIDIA Corporation",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NXP Semiconductors N.V.",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Qualcomm Inc.",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Renesas Electronics Corporation",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sony Semiconductor Solutions Corporation",
+      "partnership_type": "strategic",
+      "description": "Customer relationship for semiconductor wafer fabrication services.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TSM/profile",
+  "origin": {
+    "leaf": "7dcc70a139b9a8e24b94e36aba341e58d046feccdef4b2e5f828d1ecef1baee2",
+    "parent": "a7130755324a2975333323d7cb07d4f19b82cc7c06987374b6141ab117d3f909",
+    "timestamp": "2026-07-31T06:15:51.607Z",
+    "source": "profile:0001046179",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7dcc70a139b9a8e24b94e36aba341e58d046feccdef4b2e5f828d1ecef1baee2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.607Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "mF International Ltd is a British Virgin Islands holding company with three Operating Subsidiaries based in Hong Kong. The company provides financial services and related operations exclusively through its Hong Kong subsidiaries. It has no operations in mainland China, no VIE structure, and generates all revenues and profits from its Hong Kong-based Operating Subsidiaries serving clients primarily outside mainland China.",
+  "tags": [
+    "financial-services",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MFI",
   "origin": {
-    "leaf": "10e76946b29ca984c5a83940a90f1c8d898d20c472704ddbe376fe9f5ba7336d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.340Z",
-    "source": null,
+    "leaf": "9e6212fb025864e693db68024e9cdc4c7e4f954ffd57ae3720cfde29a9a72f1a",
+    "parent": "e61f92232549a293a84665a343abea544978108973906eca433cd501fa944f77",
+    "timestamp": "2026-07-31T06:15:10.357Z",
+    "source": "0001641172-25-005839",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/10e76946b29ca984c5a83940a90f1c8d898d20c472704ddbe376fe9f5ba7336d",
+    "verify": "https://origin.rootz.global/api/verify/9e6212fb025864e693db68024e9cdc4c7e4f954ffd57ae3720cfde29a9a72f1a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.340Z",
+    "exported_at": "2026-07-31T06:15:10.357Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

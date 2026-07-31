@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Cadeler A/S is an offshore wind installation company that generates revenue by utilizing its fleet of wind installation vessels for transportation and installation of offshore wind turbine generators and foundations, as well as provision of maintenance and decommissioning services. Its operating fleet includes A-Class, P-Class, M-Class, and O-Class vessels, with two A-Class new builds under construction at COSCO SHIPPING Heavy Industry Co. Ltd. in China.",
+  "tags": [
+    "offshore-wind-installation",
+    "offshore-wind-maintenance-and-decommissioning",
+    "offshore-construction"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CDLR",
   "origin": {
-    "leaf": "82c5831085e1cc3b63c3d65885ca7fa7f82ca9e67599f47b631ddc353bb72142",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.850Z",
-    "source": null,
+    "leaf": "500254ccbe61f27d0ce079a631808fec2ddb9126f57fca3bc233b8b521f4edbc",
+    "parent": "6ca202ebea259b1c0e957e6b1807a46e0868257f87697759a5c72f43312de6b6",
+    "timestamp": "2026-07-31T06:15:06.903Z",
+    "source": "0001978867-26-000022",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/82c5831085e1cc3b63c3d65885ca7fa7f82ca9e67599f47b631ddc353bb72142",
+    "verify": "https://origin.rootz.global/api/verify/500254ccbe61f27d0ce079a631808fec2ddb9126f57fca3bc233b8b521f4edbc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.850Z",
+    "exported_at": "2026-07-31T06:15:06.904Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

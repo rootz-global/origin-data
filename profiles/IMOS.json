@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMOS",
+  "name": "CHIPMOS TECHNOLOGIES INC",
+  "cik": "0001123134",
+  "summary": "ChipMOS Technologies Inc. is a semiconductor assembly and testing services company based in Taiwan. It provides testing services for memory and logic/mixed-signal semiconductors, assembly services, display panel driver semiconductor (LCD, OLED, automotive) assembly and testing, and bumping services. Operations are conducted at facilities in Hsinchu Science Park, Hsinchu Industrial Park, Chupei, and Southern Taiwan Science Park. Customers are primarily headquartered in Taiwan, with additional customers in Singapore and Japan.",
+  "products": [
+    {
+      "name": "Memory and Logic/Mixed-Signal Testing Services",
+      "type": "service",
+      "description": "Semiconductor testing services for memory and logic/mixed-signal chips."
+    },
+    {
+      "name": "Memory and Logic/Mixed-Signal Assembly Services",
+      "type": "service",
+      "description": "Semiconductor assembly services for memory and logic/mixed-signal chips."
+    },
+    {
+      "name": "Display Panel Driver Semiconductor Assembly and Testing",
+      "type": "service",
+      "description": "Assembly and testing services for LCD, OLED, automotive and other display panel driver semiconductors including DDIC and TDDI."
+    },
+    {
+      "name": "Bumping Services",
+      "type": "service",
+      "description": "Gold bumping and wafer-level bumping services for memory, logic/mixed-signal, and display panel driver semiconductors."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unigroup Guowei",
+      "partnership_type": "strategic",
+      "description": "Purchased 48% equity interest in Unimos Shanghai from ChipMOS BVI in March 2017 as a strategic investor.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Yangtze Memory",
+      "partnership_type": "strategic",
+      "description": "Acquired equity interests in Unimos Shanghai from Unigroup Guowei and other investors; held up to 50.94% equity interest.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Daypower Energy Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "ChipMOS acquired 10% shareholding in Daypower Energy in February 2023 and holds one board seat.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMOS/profile",
+  "origin": {
+    "leaf": "3c81404b24eee74e38028cad681075974e4dd5fb92aa3e1198adea9ba65e9542",
+    "parent": "a326f8bb4710c6c4548da1b492dd69596f2ccd99a80bb974d4ccbacf4bb5c28d",
+    "timestamp": "2026-07-31T06:15:34.480Z",
+    "source": "profile:0001123134",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3c81404b24eee74e38028cad681075974e4dd5fb92aa3e1198adea9ba65e9542",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.480Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

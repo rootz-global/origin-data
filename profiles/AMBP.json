@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AMBP",
+  "name": "Ardagh Metal Packaging S.A.",
+  "cik": "0001845097",
+  "summary": "Ardagh Metal Packaging S.A. (AMPSA) is a global manufacturer of metal beverage cans. The company produces aluminum and steel beverage packaging for customers in the beer, carbonated soft drinks, energy drinks, and other beverage segments. AMPSA operates production facilities across Europe and the Americas, supplying metal cans to major beverage brands under long-term customer contracts.",
+  "products": [
+    {
+      "name": "Metal Beverage Cans",
+      "type": "hardware",
+      "description": "Aluminum and steel beverage cans supplied to beer, carbonated soft drink, energy drink, and other beverage producers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AMBP/profile",
+  "origin": {
+    "leaf": "c17ba0d732b15b5ddb4fb5ff0603fa6cfa60d460fdc2528d7d1dc48b1e5d56f9",
+    "parent": "d15894d6b25d3f021bf97afc8e6d2fee7f59fff3dfa2469138bf9926ffcfc4ed",
+    "timestamp": "2026-07-31T06:15:33.002Z",
+    "source": "profile:0001845097",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c17ba0d732b15b5ddb4fb5ff0603fa6cfa60d460fdc2528d7d1dc48b1e5d56f9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.002Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

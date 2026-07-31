@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GAMB",
+  "name": "Gambling.com Group Ltd",
+  "cik": "0001839799",
+  "summary": "Gambling.com Group Ltd is an online gambling affiliate company that operates performance marketing websites and apps for the online gambling industry. The company provides lead generation services to online gambling operators, including iGaming and sports betting businesses, by directing online gamblers to operator websites. It earns revenue primarily when referred users register and deposit with gambling operators.",
+  "products": [
+    {
+      "name": "Gambling.com affiliate platform",
+      "type": "platform",
+      "description": "Performance marketing platform connecting online gamblers with licensed gambling operators via referral and lead generation."
+    },
+    {
+      "name": "Mobile apps",
+      "type": "software",
+      "description": "Apps distributed via Apple App Store and Google Play Store to promote and refer users to online gambling operators."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Apple App Store",
+      "partnership_type": "strategic",
+      "description": "Distribution platform for Gambling.com Group mobile apps.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google Play Store",
+      "partnership_type": "strategic",
+      "description": "Distribution platform for Gambling.com Group mobile apps.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GAMB/profile",
+  "origin": {
+    "leaf": "d6ddb4a0ce480fe27e8d8c6240014df7db2353e69360bfb7ad6326c0d8ebf174",
+    "parent": "eeb65494bcd3aac27625a08d7d513c5c69a6d87d452f27a3940715706948991b",
+    "timestamp": "2026-07-31T06:15:40.278Z",
+    "source": "profile:0001839799",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d6ddb4a0ce480fe27e8d8c6240014df7db2353e69360bfb7ad6326c0d8ebf174",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.278Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

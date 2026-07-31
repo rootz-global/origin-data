@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Grown Rogue International Inc. is a cannabis company operating through subsidiaries in the medical and adult-use marijuana industry. It is directly engaged in the cultivation, manufacture, possession, sale, and distribution of cannabis in Oregon's recreational market and Michigan's medical and recreational markets. The company also anticipates expanding into New Jersey and Illinois adult-use markets pending regulatory approval. It is regulated by Oregon's OLCC and Michigan's Cannabis Regulatory Agency.",
+  "tags": [
+    "recreational-cannabis---oregon",
+    "medical-cannabis---michigan",
+    "recreational-cannabis---michigan",
+    "recreational-cannabis---new-jersey-(pending)",
+    "recreational-cannabis---illinois-(pending)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GRUSF",
   "origin": {
-    "leaf": "8a6b756cb5d36a0ab60298423935e361f62559418600950a72a1ac028906712d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.359Z",
-    "source": null,
+    "leaf": "afc6dc73d2025e732e60dbea31aeb49868c1c442e957176cac5ed82d485348e6",
+    "parent": "5c401d4421f69789cc34fd289a056bf7effaeff35c582205e2aa71de28ecafd3",
+    "timestamp": "2026-07-31T06:15:16.448Z",
+    "source": "0001829126-25-003077",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8a6b756cb5d36a0ab60298423935e361f62559418600950a72a1ac028906712d",
+    "verify": "https://origin.rootz.global/api/verify/afc6dc73d2025e732e60dbea31aeb49868c1c442e957176cac5ed82d485348e6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.359Z",
+    "exported_at": "2026-07-31T06:15:16.448Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NMM",
+  "name": "Navios Maritime Partners L.P.",
+  "cik": "0001415921",
+  "summary": "Navios Maritime Partners L.P. is a Marshall Islands limited partnership operating in international shipping. The company owns and operates a diversified fleet of dry bulk vessels, tankers (crude oil and petroleum products), and containerships. It charters vessels under longer-term agreements and spot market arrangements, serving global trade routes involving dry bulk commodities, liquid cargoes, and containerized goods, with significant exposure to Asia Pacific trade.",
+  "products": [
+    {
+      "name": "Dry Bulk Vessel Operations",
+      "type": "service",
+      "description": "Ownership and chartering of dry bulk vessels transporting raw materials and commodities globally."
+    },
+    {
+      "name": "Tanker Operations",
+      "type": "service",
+      "description": "Ownership and chartering of tankers carrying crude oil, petroleum products, and other liquid cargoes."
+    },
+    {
+      "name": "Containership Operations",
+      "type": "service",
+      "description": "Ownership and chartering of containerships transporting finished and semi-finished containerized goods."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Navios Maritime Holdings Inc.",
+      "partnership_type": "strategic",
+      "description": "Affiliated company that may compete with Navios Maritime Partners; shares management and affiliates.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NMM/profile",
+  "origin": {
+    "leaf": "5f5949f35b9679b80c71bd3cf358b5db2e46b595d86d5f259313e05a6e199493",
+    "parent": "49bf0c3a886b9d156305ad083e425216bfe1bdcc1989b6c18c3f987326cf2a98",
+    "timestamp": "2026-07-31T06:15:33.288Z",
+    "source": "profile:0001415921",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5f5949f35b9679b80c71bd3cf358b5db2e46b595d86d5f259313e05a6e199493",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.288Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

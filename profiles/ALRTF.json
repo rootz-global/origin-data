@@ -1,0 +1,63 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ALRTF",
+  "name": "ALR Technologies SG Ltd.",
+  "cik": "0001930419",
+  "summary": "ALR Technologies SG Ltd. develops and markets diabetes management solutions, including the Diabetes Solution, an FDA-cleared and HIPAA-compliant diabetes management system for human health, and GluCurve, a modified version designed for animal health. The company relies on third-party distributors such as healthcare organizations, medical suppliers, and pharmaceutical companies to sell its products, targeting healthcare professionals and veterinarians in domestic and international markets.",
+  "products": [
+    {
+      "name": "Diabetes Solution",
+      "type": "platform",
+      "description": "FDA-cleared and HIPAA-compliant diabetes management system for human health sold through third-party distributors."
+    },
+    {
+      "name": "GluCurve",
+      "type": "platform",
+      "description": "Modified version of the Diabetes Solution designed for animal health diabetes management."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Independent healthcare organizations",
+      "partnership_type": "strategic",
+      "description": "Third-party distributors used to introduce and sell the Diabetes Solution and GluCurve products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Group purchasing organizations",
+      "partnership_type": "strategic",
+      "description": "Distribution partners leveraged to expand market reach for diabetes management products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Pharmaceutical companies",
+      "partnership_type": "strategic",
+      "description": "Third-party partners utilized to distribute Diabetes Solution and GluCurve to their networks.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Insulin providers",
+      "partnership_type": "strategic",
+      "description": "Distribution partners for introducing diabetes management products to end-users.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ALRTF/profile",
+  "origin": {
+    "leaf": "00e273d24ed7c4d36cce394d9728998dfe8f22ee927f4f83895b2b9635ddebd0",
+    "parent": "3bec157602c929a4277dbb84968cb016688d90640ee72b1e497c18ce3f84ef44",
+    "timestamp": "2026-07-31T06:15:47.809Z",
+    "source": "profile:0001930419",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/00e273d24ed7c4d36cce394d9728998dfe8f22ee927f4f83895b2b9635ddebd0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.809Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

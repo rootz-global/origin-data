@@ -1,0 +1,142 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GRVY",
+  "name": "GRAVITY Co., Ltd.",
+  "cik": "0001313310",
+  "summary": "GRAVITY Co., Ltd. is a Korean online and mobile game developer and publisher best known for Ragnarok Online, a massively multiplayer online role-playing game. The company develops, licenses, and publishes games based on the Ragnarok IP, including mobile titles such as Ragnarok Origin, Ragnarok X: Next Generation, Ragnarok M: Eternal Love, and THE RAGNAROK. It operates globally through direct publishing and licensing arrangements with overseas operators across Asia, the Americas, and other regions.",
+  "products": [
+    {
+      "name": "Ragnarok Online",
+      "type": "platform",
+      "description": "Flagship MMORPG on market for 23 years, generating 14.2% of 2024 total revenues."
+    },
+    {
+      "name": "Ragnarok Origin",
+      "type": "software",
+      "description": "Mobile game representing 42.1% of total 2024 revenues; distributed across Southeast Asia, Taiwan, and other markets."
+    },
+    {
+      "name": "Ragnarok X: Next Generation",
+      "type": "software",
+      "description": "Mobile game representing 10.6% of 2024 total revenues; licensed to Nuverse for Taiwan, HK, Macau, and Southeast Asia."
+    },
+    {
+      "name": "Ragnarok M: Eternal Love",
+      "type": "software",
+      "description": "Mobile game representing 10.6% of 2024 total revenues."
+    },
+    {
+      "name": "THE RAGNAROK (Ragnarok: Novice Heart)",
+      "type": "software",
+      "description": "Mobile game representing 10.7% of 2024 total revenues; launched in Taiwan, HK, Macau, Korea, and Southeast Asia."
+    },
+    {
+      "name": "Ragnarok Online II",
+      "type": "software",
+      "description": "Online game offered alongside Ragnarok Online; less commercially successful."
+    },
+    {
+      "name": "Requiem Online",
+      "type": "software",
+      "description": "Online game in company's portfolio beyond Ragnarok Online."
+    },
+    {
+      "name": "R.O.S.E. Online",
+      "type": "software",
+      "description": "Online game in company's portfolio."
+    },
+    {
+      "name": "Dragonica (Dragon Saga)",
+      "type": "software",
+      "description": "Online game known as Dragon Saga in the US, Canada, and South America except Brazil."
+    },
+    {
+      "name": "Ragnarok Landverse",
+      "type": "software",
+      "description": "Online game in company's current portfolio."
+    },
+    {
+      "name": "Ragnarok Idle Adventure",
+      "type": "software",
+      "description": "Mobile game launched in Thailand."
+    },
+    {
+      "name": "Ragnarok: Rebirth",
+      "type": "software",
+      "description": "Mobile game launched in Southeast Asia, Taiwan, Hong Kong, and Macau."
+    },
+    {
+      "name": "Ragnarok in Wonderland",
+      "type": "software",
+      "description": "Mobile game launched in Korea."
+    },
+    {
+      "name": "Ragnarok Begins",
+      "type": "software",
+      "description": "Mobile game launched in Taiwan, Hong Kong, and Macau."
+    },
+    {
+      "name": "Ragnarok M: Classic",
+      "type": "software",
+      "description": "Mobile game launched in Southeast Asia."
+    },
+    {
+      "name": "Ragnarok Adventure Plus",
+      "type": "software",
+      "description": "Mobile game launched globally."
+    },
+    {
+      "name": "Ragnarok V: Returns",
+      "type": "software",
+      "description": "Mobile game launched in Southeast Asia."
+    },
+    {
+      "name": "Generation Zombie",
+      "type": "software",
+      "description": "Mobile game launched globally."
+    },
+    {
+      "name": "Mirren: Millennium Tour",
+      "type": "software",
+      "description": "Mobile game launched in Korea."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "GungHo",
+      "partnership_type": "licensing",
+      "description": "Majority shareholder and licensee of GRAVITY's games in Japan; controls board of directors.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Shanghai The Dream Network Technology Co., Ltd. (Dream Square)",
+      "partnership_type": "development",
+      "description": "2015 development agreement to develop and distribute two mobile games based on Ragnarok Online contents; developed six mobile games total.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nuverse (Hong Kong) Limited",
+      "partnership_type": "licensing",
+      "description": "Licensee for Ragnarok X: Next Generation in Taiwan, HK, Macau, and Southeast Asia; accounted for 68.3% of 2024 mobile game license fee and royalty revenues.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GRVY/profile",
+  "origin": {
+    "leaf": "c88e23b639493940dae96ac59af35aa53bc49112a62a0a48a49b25615b6b42ad",
+    "parent": "5291f86666d8d27a5cdd4e041cd758797a404ccf3e5682954de3b801b71c5ff5",
+    "timestamp": "2026-07-31T06:15:36.463Z",
+    "source": "profile:0001313310",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c88e23b639493940dae96ac59af35aa53bc49112a62a0a48a49b25615b6b42ad",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.464Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

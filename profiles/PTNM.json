@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PTNM",
+  "name": "Pitanium Ltd",
+  "cik": "0002046573",
+  "summary": "Pitanium Ltd is a beauty and personal care company operating through its Operating Subsidiary, which markets skincare, haircare, and cosmetic products under the brands PITANIUM and BIG PI. The company sells through both offline retail channels and online platforms. Products are designed, developed, and produced via OEM and ODM suppliers. The company reported gross profit margins of 81.17% and 83.02% for fiscal years ended September 30, 2024 and 2025, respectively.",
+  "products": [
+    {
+      "name": "PITANIUM",
+      "type": "hardware",
+      "description": "Skincare, haircare, and cosmetic products sold under the PITANIUM brand through online and offline channels."
+    },
+    {
+      "name": "BIG PI",
+      "type": "hardware",
+      "description": "Beauty and personal care products sold under the BIG PI brand alongside PITANIUM offerings."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "OEM suppliers",
+      "partnership_type": "OEM",
+      "description": "Third-party manufacturers engaged to produce finished beauty and personal care products per company specifications.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ODM suppliers",
+      "partnership_type": "development",
+      "description": "Third-party suppliers involved in design, development, and production of products to diversify product range.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PTNM/profile",
+  "origin": {
+    "leaf": "bded91b0458ba490124b2a010c588748fe339d71a6313a0f45b9bf5a5d410b2d",
+    "parent": "d395b140dae8e33426d3c16391512f541b0ebaf37cd7bb33634f824c2d71a4a4",
+    "timestamp": "2026-07-31T06:15:38.840Z",
+    "source": "profile:0002046573",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bded91b0458ba490124b2a010c588748fe339d71a6313a0f45b9bf5a5d410b2d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.840Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "SimilarWeb Ltd. is a digital intelligence company that provides a platform delivering data-driven insights about website and app performance, online traffic, audience behavior, and competitive benchmarking. Its solutions serve marketing, sales, ecommerce, and investor research use cases. The platform aggregates data from multiple sources and uses artificial intelligence to generate actionable insights for organizations ranging from small businesses to large enterprises.",
+  "tags": [
+    "digital-intelligence-and-analytics",
+    "marketing-and-advertising",
+    "ecommerce",
+    "sales-intelligence",
+    "investor-research",
+    "enterprise-software",
+    "artificial-intelligence-and-machine-learning",
+    "automated-data-collection"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SMWB",
   "origin": {
-    "leaf": "71177d497cd91843075c8902e6a512d64055c53932eb5619ad6d57a6b87e8617",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.846Z",
-    "source": null,
+    "leaf": "e7a177ccfef4090bc2f7add674668f9221b88547925134994dce596a724a7268",
+    "parent": "bfb24071d4220bbce710548276824a63856f9400398ab31898c4eed99fc1521f",
+    "timestamp": "2026-07-31T06:15:12.870Z",
+    "source": "0001842731-26-000018",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/71177d497cd91843075c8902e6a512d64055c53932eb5619ad6d57a6b87e8617",
+    "verify": "https://origin.rootz.global/api/verify/e7a177ccfef4090bc2f7add674668f9221b88547925134994dce596a724a7268",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.846Z",
+    "exported_at": "2026-07-31T06:15:12.870Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

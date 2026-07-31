@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BSBR",
+  "name": "Banco Santander (Brasil) S.A.",
+  "cik": "0001471055",
+  "summary": "Banco Santander (Brasil) S.A. is a Brazilian financial institution offering banking products and services including lending, transaction monitoring, sanctions screening, and customer experience solutions enhanced by artificial intelligence. The bank operates under Brazilian Central Bank regulation and utilizes AI to reduce operational risk and improve services. It is subject to Brazilian financial regulations, data protection laws, and deposit-insurance system (FGC) obligations.",
+  "products": [
+    {
+      "name": "Transaction Monitoring",
+      "type": "service",
+      "description": "AI-enhanced transaction monitoring used to detect and flag suspicious financial activity."
+    },
+    {
+      "name": "Sanctions Screening",
+      "type": "service",
+      "description": "AI-powered sanctions screening to ensure regulatory compliance in financial operations."
+    },
+    {
+      "name": "Lending Services",
+      "type": "service",
+      "description": "Credit and lending products offered to customers as part of core banking operations."
+    },
+    {
+      "name": "Customer Experience Solutions",
+      "type": "service",
+      "description": "AI-driven tools to improve customer interactions and reduce operational risk."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BSBR/profile",
+  "origin": {
+    "leaf": "96a90eeabff1f125c7c5dfeb3161d5f0db02eb654b2084121492eca725c6b3ad",
+    "parent": "af845335606aac47f5edc33ae5314188056f5deedfcacc0289eaff2d8e5bf46b",
+    "timestamp": "2026-07-31T06:15:28.363Z",
+    "source": "profile:0001471055",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/96a90eeabff1f125c7c5dfeb3161d5f0db02eb654b2084121492eca725c6b3ad",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.363Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

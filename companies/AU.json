@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "AngloGold Ashanti PLC is a global gold mining company that explores, develops, and operates gold mines across multiple countries. Its principal product is gold. The company manages a portfolio of mining operations and projects, including assets in Colombia (La Colosa, Quebradona), and faces various regulatory, environmental, and operational challenges across its international mining portfolio.",
+  "tags": [
+    "gold-mining",
+    "mineral-exploration",
+    "mining-project-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AU",
   "origin": {
-    "leaf": "4b7d179af16549538bd33f0184e59209e761c013aab250057b0960f0a8103187",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.346Z",
-    "source": null,
+    "leaf": "5cbccb68d38d6a432aefb9e3f4835ac066c0ab4707f058e9f055205f74c1b67a",
+    "parent": "f1b9ae8252b0269239ba878b495202acf293c92e41087c4fe0195a08c03431f3",
+    "timestamp": "2026-07-31T06:15:03.415Z",
+    "source": "0001973832-26-000066",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4b7d179af16549538bd33f0184e59209e761c013aab250057b0960f0a8103187",
+    "verify": "https://origin.rootz.global/api/verify/5cbccb68d38d6a432aefb9e3f4835ac066c0ab4707f058e9f055205f74c1b67a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.346Z",
+    "exported_at": "2026-07-31T06:15:03.415Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

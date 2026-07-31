@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Cardiol Therapeutics Inc. is a clinical-stage biotechnology company focused on developing cannabidiol-based therapeutics for cardiovascular diseases. Its key product candidates target acute myocarditis and recurrent pericarditis, with a subcutaneous product candidate in early development. The company has no approved products and no revenue, relying on equity financing to fund ongoing Phase II clinical trials.",
+  "tags": [
+    "cardiovascular-disease-therapeutics",
+    "clinical-stage-biotechnology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CRDL",
   "origin": {
-    "leaf": "988dc80d4cdaf8e6e539f24203fefec4753e2f48dd1b5fa888e410fb751a644e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.040Z",
-    "source": null,
+    "leaf": "b1a81c562bf3d2cc65d2e0f1f5af15e575bb2be626fb49f6d1847127414c1a05",
+    "parent": "ab1d6fea974f7d9e3e93f74b7bf63a3a3ccba93f118e1c9c7cb95612f0db2c85",
+    "timestamp": "2026-07-31T06:15:14.384Z",
+    "source": "0001104659-24-041952",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/988dc80d4cdaf8e6e539f24203fefec4753e2f48dd1b5fa888e410fb751a644e",
+    "verify": "https://origin.rootz.global/api/verify/b1a81c562bf3d2cc65d2e0f1f5af15e575bb2be626fb49f6d1847127414c1a05",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.040Z",
+    "exported_at": "2026-07-31T06:15:14.384Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

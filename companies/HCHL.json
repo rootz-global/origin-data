@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Happy City Holdings Ltd is a Hong Kong-based company operating through subsidiaries in Hong Kong. The filing focuses heavily on regulatory and legal risk disclosures related to PRC and Hong Kong laws. Specific business operations, products, and services are not described in the provided excerpt, making it difficult to characterize the company's core business activities with precision.",
+  "tags": [
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HCHL",
   "origin": {
-    "leaf": "ec4fee378bd33838c25e5ffe5bf8557409a932251a25e38410b73bdc78c9692f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.568Z",
-    "source": null,
+    "leaf": "5821bc884ba0a01b09ad668121abbda262f6e0b9e234874e5090b871f71e92df",
+    "parent": "29e44bf040d3d16f684a083476261bb13fc5f71b26eb0f15e6fe88175de684df",
+    "timestamp": "2026-07-31T06:15:17.818Z",
+    "source": "0001213900-26-004364",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ec4fee378bd33838c25e5ffe5bf8557409a932251a25e38410b73bdc78c9692f",
+    "verify": "https://origin.rootz.global/api/verify/5821bc884ba0a01b09ad668121abbda262f6e0b9e234874e5090b871f71e92df",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.568Z",
+    "exported_at": "2026-07-31T06:15:17.818Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

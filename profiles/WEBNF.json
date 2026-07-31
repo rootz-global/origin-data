@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WEBNF",
+  "name": "WESTPAC BANKING CORP",
+  "cik": "0000719245",
+  "summary": "Westpac Banking Corp is an Australian banking and financial services institution. Based on the filing references, the company provides banking and financial services products. Specific business details are referenced in pages 144-148 of the full filing, covering history, development, and business overview, with organizational structure outlined on pages 107-108.",
+  "live_api": "https://origin.rootz.global/api/company/WEBNF/profile",
+  "origin": {
+    "leaf": "1c66efa35dcce8989f6f16400f877dcaf6107b975fe8a09dcb90ba4733985ec8",
+    "parent": "64dacbad8a762355655be405d8f002825125c7ae2c0133e60e145992ba623c83",
+    "timestamp": "2026-07-31T06:15:52.005Z",
+    "source": "profile:0000719245",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1c66efa35dcce8989f6f16400f877dcaf6107b975fe8a09dcb90ba4733985ec8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.005Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

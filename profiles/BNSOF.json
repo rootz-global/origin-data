@@ -1,0 +1,33 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BNSOF",
+  "name": "BONSO ELECTRONICS INTERNATIONAL INC",
+  "cik": "0000846546",
+  "summary": "Bonso Electronics International Inc. is a company with manufacturing operations in China and Hong Kong that designs and produces electronic products. The company derives approximately 56% of its sales from customers in the United States. The filing focuses heavily on regulatory and geopolitical risk disclosures related to its China-based operations rather than detailed product descriptions in this section.",
+  "partnerships": [
+    {
+      "partner_name": "Moore Stephens CPA Limited",
+      "partnership_type": "strategic",
+      "description": "Hong Kong affiliate of MSPC auditor; may assist as second staff in audit of the Company under MSPC supervision.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BNSOF/profile",
+  "origin": {
+    "leaf": "1f5e85de827dad86636abae29480b5907f9f5a3301a16115b53e3b3a8c14128e",
+    "parent": "bc8bd79b7bb2190ab2237f0e7a9ff5b0bef39ae06e581fd6c79ab4cb4442744f",
+    "timestamp": "2026-07-31T06:15:52.924Z",
+    "source": "profile:0000846546",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1f5e85de827dad86636abae29480b5907f9f5a3301a16115b53e3b3a8c14128e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.924Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

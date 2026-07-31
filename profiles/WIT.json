@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WIT",
+  "name": "WIPRO LTD",
+  "cik": "0001123799",
+  "summary": "Wipro Limited is a global IT services and consulting company offering digital transformation, cloud computing, AI/GenAI, cybersecurity, engineering R&D, and business process services to clients across industries. With over 230,000 employees across six continents, Wipro serves customers through its IT Services and IT Products segments, leveraging proprietary platforms like Lab45 GenAI and WeGA acceleration studio, organized into Strategic Market Units and Global Business Lines.",
+  "products": [
+    {
+      "name": "Lab45 GenAI Platform",
+      "type": "platform",
+      "description": "Proprietary GenAI platform helping clients unlock business value from AI within responsible AI guardrails."
+    },
+    {
+      "name": "Wipro Enterprise GenAI (WeGA)",
+      "type": "platform",
+      "description": "Acceleration studio for enterprise GenAI adoption and business value realization."
+    },
+    {
+      "name": "Wipro FullStride Cloud",
+      "type": "service",
+      "description": "Cloud transformation services offered as a Global Business Line."
+    },
+    {
+      "name": "Wipro Enterprise Futuring",
+      "type": "service",
+      "description": "Business transformation services offered as a Global Business Line."
+    },
+    {
+      "name": "Wipro Engineering Edge",
+      "type": "service",
+      "description": "Engineering and R&D services offered as a Global Business Line."
+    },
+    {
+      "name": "Wipro Consulting",
+      "type": "service",
+      "description": "Consulting services offered as a Global Business Line."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Duck Creek Technologies",
+      "partnership_type": "strategic",
+      "description": "Aggne, a Wipro majority-owned subsidiary, is a leading alliance partner of Duck Creek Technologies for property and casualty insurance platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WIT/profile",
+  "origin": {
+    "leaf": "04b5ddc8712ffd73de7e6ac1532df8e1e54d08b50627f41aa30493bb710ac425",
+    "parent": "3b922b8b2bc09833dac5ad385c2e5a70377e4a1c42386b29ab32f06625315a89",
+    "timestamp": "2026-07-31T06:15:28.940Z",
+    "source": "profile:0001123799",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/04b5ddc8712ffd73de7e6ac1532df8e1e54d08b50627f41aa30493bb710ac425",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.940Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

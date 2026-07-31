@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Brazil Potash Corp. is an exploration and development stage company focused on developing the Autazes Project, a potash mining project located in Brazil. The company plans to mine and produce potash, a key agricultural fertilizer input. It has no operating history, no active mine, and is working to obtain necessary permits, licenses, and financing to advance the Autazes Project toward commercial production.",
+  "tags": [
+    "potash-mining",
+    "agriculture/fertilizer",
+    "ifrs-as-issued-by-the-iasb"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GRO",
   "origin": {
-    "leaf": "64cbbaefdfde7b9785270962a6906817113fe0d2f13dcad84c955f5def093c2f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.964Z",
-    "source": null,
+    "leaf": "9d0a3fe6115a9d85bd10c240e2059fa16c3b709ee6323014bca3857afed17492",
+    "parent": "ad66148d020f0a5d90642cb6b9aea702583177f51139bd63f8be8553747e125f",
+    "timestamp": "2026-07-31T06:15:13.710Z",
+    "source": "0001193125-26-119937",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/64cbbaefdfde7b9785270962a6906817113fe0d2f13dcad84c955f5def093c2f",
+    "verify": "https://origin.rootz.global/api/verify/9d0a3fe6115a9d85bd10c240e2059fa16c3b709ee6323014bca3857afed17492",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.964Z",
+    "exported_at": "2026-07-31T06:15:13.710Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

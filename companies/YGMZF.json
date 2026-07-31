@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "MingZhu Logistics Holdings Ltd is a PRC-based logistics company primarily engaged in trucking services. The company holds a business license and road transport business license. It previously operated an air freight international freight forwarding agency business, which was suspended due to COVID-19 beginning in 2020. The company owns 6 PRC patents related to trucking service technologies, 1 trademark, and 17 copyright registrations including 16 software copyrights.",
+  "tags": [
+    "road-freight-and-trucking-logistics",
+    "international-air-freight-forwarding",
+    "u.s.-gaap",
+    "sarbanes-oxley-act-section-404",
+    "pcaob-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YGMZF",
   "origin": {
-    "leaf": "b702f4ab4e6ba76a3c9f9172084f1e39062fc49f4de49318f77d41cc1665ce52",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.776Z",
-    "source": null,
+    "leaf": "33a657c249773ddcbf3ed5fa32cfae00738e0f9178d5336ce87c00975ff8551e",
+    "parent": "82b7f0ba7fd23b64fe95a476dcc61903a3874cd8c53dbe32fd4a18be7887d161",
+    "timestamp": "2026-07-31T06:15:22.972Z",
+    "source": "0001213900-25-044189",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b702f4ab4e6ba76a3c9f9172084f1e39062fc49f4de49318f77d41cc1665ce52",
+    "verify": "https://origin.rootz.global/api/verify/33a657c249773ddcbf3ed5fa32cfae00738e0f9178d5336ce87c00975ff8551e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.776Z",
+    "exported_at": "2026-07-31T06:15:22.972Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

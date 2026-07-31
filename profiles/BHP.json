@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BHP",
+  "name": "BHP Group Ltd",
+  "cik": "0000811809",
+  "summary": "BHP Group Limited is a global resources company headquartered in Melbourne, Australia. It operates and holds interests in assets producing copper, iron ore, steelmaking coal, nickel, potash, uranium, and gold. BHP operates wholly owned and joint venture assets, with a primary listing on the Australian Securities Exchange and secondary listings on the London, Johannesburg, and New York stock exchanges.",
+  "products": [
+    {
+      "name": "Copper",
+      "type": "hardware",
+      "description": "Mined and produced copper from operated and non-operated assets."
+    },
+    {
+      "name": "Iron Ore",
+      "type": "hardware",
+      "description": "Mined and produced iron ore for steel manufacturing markets."
+    },
+    {
+      "name": "Steelmaking Coal",
+      "type": "hardware",
+      "description": "Metallurgical coal used in steel production, including from Daunia and Blackwater mines (divested FY2024)."
+    },
+    {
+      "name": "Nickel",
+      "type": "hardware",
+      "description": "Mined and produced nickel from operated assets."
+    },
+    {
+      "name": "Potash",
+      "type": "hardware",
+      "description": "Potash produced for agricultural fertilizer markets, a key growth focus."
+    },
+    {
+      "name": "Uranium",
+      "type": "hardware",
+      "description": "Uranium produced from operated assets."
+    },
+    {
+      "name": "Gold",
+      "type": "hardware",
+      "description": "Gold produced from operated assets."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BHP/profile",
+  "origin": {
+    "leaf": "3c198fedbce818eee9a0f8aa61b5a6e255f7f048aa9fde9db4c6decba8ff723f",
+    "parent": "8f06e1bd2b9339b1041e6944c1127740b6fe8218dadece8ba70a41bbb49e9288",
+    "timestamp": "2026-07-31T06:15:27.917Z",
+    "source": "profile:0000811809",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3c198fedbce818eee9a0f8aa61b5a6e255f7f048aa9fde9db4c6decba8ff723f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.918Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

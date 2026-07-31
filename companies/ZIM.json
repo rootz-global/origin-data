@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ZIM Integrated Shipping Services Ltd. is an Israeli-incorporated global container shipping company providing containerized cargo transportation services across international trade routes. The company charters most of its fleet rather than owning vessels outright and operates without significant ownership of port terminals. ZIM is subject to a Special State Share held by Israel and has entered into a merger agreement with Hapag-Lloyd AG valued at $35.00 per ordinary share.",
+  "tags": [
+    "global-container-shipping",
+    "international-containerized-freight-transport",
+    "ocean-cargo-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZIM",
   "origin": {
-    "leaf": "3486871abb87a026832890b9903e84bf071dca875b1fe92b656fd6e3eca8504f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.760Z",
-    "source": null,
+    "leaf": "b9056b5bdae150944721dbeb94b3658fd6d360f82a7303eff696e163e031d42c",
+    "parent": "9c5ae7c91868e43ef2ecb8b6ed8bf4ec6f65805e30cad63a92be47718eeb2141",
+    "timestamp": "2026-07-31T06:15:06.371Z",
+    "source": "0001178913-26-000784",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3486871abb87a026832890b9903e84bf071dca875b1fe92b656fd6e3eca8504f",
+    "verify": "https://origin.rootz.global/api/verify/b9056b5bdae150944721dbeb94b3658fd6d360f82a7303eff696e163e031d42c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.760Z",
+    "exported_at": "2026-07-31T06:15:06.371Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

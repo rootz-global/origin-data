@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "PagSeguro Digital Ltd. is a Brazilian financial technology company providing digital payment solutions primarily in Brazil. The company offers payment processing services, point-of-sale (POS) devices, digital accounts, credit products, and investment brokerage services through subsidiaries including BancoSeguro S.A., PagSeguro Brazil, MOIP (formerly Wirecard Brazil), and PagInvest. It serves merchants and consumers through e-commerce and mobile payment platforms, operating under the PagSeguro brand.",
+  "tags": [
+    "digital-payments",
+    "e-commerce",
+    "mobile-payments",
+    "financial-services-/-fintech",
+    "credit-and-lending",
+    "investment-brokerage",
+    "lgpd-(lei-geral-de-proteção-de-dados)---brazilian-data-protection-law",
+    "ai-tools-integration"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PAGS",
   "origin": {
-    "leaf": "a5ea73e4ee7828872761a7ee4ad325fb9eb953ad6c295026fe572e69972d7bc7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.798Z",
-    "source": null,
+    "leaf": "2e0cc91029dd8b2a102210c8c661cdcdbdd7ce7e5406300eb05c36b6dfc2836d",
+    "parent": "dc26b3decc2b3e47390c4182f3e6db6d9af89e9f2a2cb056f94c5e2e4f5b6798",
+    "timestamp": "2026-07-31T06:15:06.523Z",
+    "source": "0001628280-25-020406",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a5ea73e4ee7828872761a7ee4ad325fb9eb953ad6c295026fe572e69972d7bc7",
+    "verify": "https://origin.rootz.global/api/verify/2e0cc91029dd8b2a102210c8c661cdcdbdd7ce7e5406300eb05c36b6dfc2836d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.798Z",
+    "exported_at": "2026-07-31T06:15:06.523Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

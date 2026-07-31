@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Medicenna Therapeutics Corp. is a clinical-stage biopharmaceutical company focused on developing immunotherapies for cancer. Its pipeline includes MDNA11, a beta-only IL-2 superkine being evaluated in the Phase 1/2 ABILITY Study, and BiSKIT candidates. The company also has IL-4 and IL-13 based Empowered Cytokine programs, including work on recurrent glioblastoma (rGBM). Medicenna has no approved products or product revenue and relies on external funding for research and development.",
+  "tags": [
+    "oncology",
+    "immuno-oncology",
+    "glioblastoma-(gbm/rgbm)",
+    "cancer-immunotherapy",
+    "ifrs-(international-financial-reporting-standards)",
+    "cgmp-(good-manufacturing-practices)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MDNAF",
   "origin": {
-    "leaf": "45fb0ef54ddd45eea2cc45ad422783ef0c5c5e414a1dfb9198572bed43b6e152",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.324Z",
-    "source": null,
+    "leaf": "5a14182c4d6d52296cface384342167809ed9ba394aad9f007bd995372b3b469",
+    "parent": "ceb177ff7feaa52007d60c65202b205f6292d69a6bb6e46a1850f412eeb1d0e0",
+    "timestamp": "2026-07-31T06:15:26.226Z",
+    "source": "0001171843-23-004170",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/45fb0ef54ddd45eea2cc45ad422783ef0c5c5e414a1dfb9198572bed43b6e152",
+    "verify": "https://origin.rootz.global/api/verify/5a14182c4d6d52296cface384342167809ed9ba394aad9f007bd995372b3b469",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.324Z",
+    "exported_at": "2026-07-31T06:15:26.227Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

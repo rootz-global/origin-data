@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "BingEx Limited (ticker: FLX) is a Cayman Islands holding company that conducts operations primarily through PRC subsidiaries and a variable interest entity (VIE) in China. The company provides internet content and related services in China, subject to PRC restrictions on foreign direct investment. In 2022, 2023, and 2024, the VIE contributed 96.9%, 23.2%, and 18.5% of revenues respectively, following an internal group restructuring in 2023.",
+  "tags": [
+    "internet-content-services",
+    "china-digital-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FLX",
   "origin": {
-    "leaf": "32d41d22bc1ac37d3bd7ab3cd3d2833166230851f13c5c416f5de658e6ffcc56",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.927Z",
-    "source": null,
+    "leaf": "7de826133f898f748a2960af2010cb06d8608f2f714c6a0f92d6ab91d6873d9b",
+    "parent": "ddf1e83a7cf48babc00f49302927add427abd4cc21b4c772cee030ce8a59d57d",
+    "timestamp": "2026-07-31T06:15:13.326Z",
+    "source": "0001641172-25-006073",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/32d41d22bc1ac37d3bd7ab3cd3d2833166230851f13c5c416f5de658e6ffcc56",
+    "verify": "https://origin.rootz.global/api/verify/7de826133f898f748a2960af2010cb06d8608f2f714c6a0f92d6ab91d6873d9b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.927Z",
+    "exported_at": "2026-07-31T06:15:13.326Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

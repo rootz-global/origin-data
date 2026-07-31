@@ -7,13 +7,15 @@
   "sic": "7990",
   "sic_description": "Services-Miscellaneous Amusement & Recreation",
   "state_of_incorporation": "X0",
-  "headquarters": null,
-  "founded": null,
+  "headquarters": "London, United Kingdom",
+  "founded": "2014",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Brightstar Lottery PLC, organized in 2014 as a public limited company under the laws of England and Wales, conducts business through various subsidiaries and variable interest entities. The company operates in the lottery sector and is publicly traded on the NYSE under the ticker symbol BRSL. Its principal office is located in London, United Kingdom.",
+  "tags": [
+    "lottery"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BRSL",
   "origin": {
-    "leaf": "e96c2823b8637dfea3bb876bf1f95bada440080a940966e4a61565e9a86cb62a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.845Z",
-    "source": null,
+    "leaf": "7dc8525155a4b83391747762762bc5ce4bb869a254d7201df56e393cecf82a03",
+    "parent": "e29b79c132930266cc067e85469129d7a51513c793d19e3fed3729aff9eb9d3f",
+    "timestamp": "2026-07-31T06:15:06.877Z",
+    "source": "0001628280-26-011083",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e96c2823b8637dfea3bb876bf1f95bada440080a940966e4a61565e9a86cb62a",
+    "verify": "https://origin.rootz.global/api/verify/7dc8525155a4b83391747762762bc5ce4bb869a254d7201df56e393cecf82a03",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.845Z",
+    "exported_at": "2026-07-31T06:15:06.877Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

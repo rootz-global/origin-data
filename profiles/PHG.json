@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PHG",
+  "name": "KONINKLIJKE PHILIPS NV",
+  "cik": "0000313216",
+  "summary": "Koninklijke Philips NV is a health technology company focused on improving people's health and well-being. Philips operates through Diagnosis and Treatment, Connected Care, and Personal Health segments, offering products and services including medical imaging systems, patient monitoring, respiratory care, and consumer health products. The company also generates revenue through IP royalties and emphasizes artificial intelligence and health informatics in its product development.",
+  "products": [
+    {
+      "name": "Diagnosis and Treatment solutions",
+      "type": "hardware",
+      "description": "Medical imaging and diagnostic systems for clinical use."
+    },
+    {
+      "name": "Connected Care solutions",
+      "type": "platform",
+      "description": "Patient monitoring and respiratory care products and services."
+    },
+    {
+      "name": "Personal Health products",
+      "type": "hardware",
+      "description": "Consumer-facing health and wellness products."
+    },
+    {
+      "name": "IP Royalties",
+      "type": "service",
+      "description": "Licensing of Philips intellectual property to third parties."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PHG/profile",
+  "origin": {
+    "leaf": "e3ff2289d8b426b23b868a00d04ade303e5b53e10a631f8f35fa81a4359c4a51",
+    "parent": "a3ce762399ced6a0c3daa5d11f1d077d26c29625d25e43bbb53119dcd21b0ccb",
+    "timestamp": "2026-07-31T06:15:28.772Z",
+    "source": "profile:0000313216",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e3ff2289d8b426b23b868a00d04ade303e5b53e10a631f8f35fa81a4359c4a51",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.772Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

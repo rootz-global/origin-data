@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NAMI",
+  "name": "Jinxin Technology Holding Co",
+  "cik": "0001967631",
+  "summary": "Jinxin Technology Holding Company is a Cayman Islands holding company that conducts China-based operations through its WFOE, VIE (Shanghai Jinxin Network Technology Co., Ltd.), and VIE subsidiaries. The company previously provided online tutoring services but ceased those operations by end of 2021 following China's Alleviating Burden Opinion. It restructured its business and currently operates an internet platform holding personal information of more than one million users in China.",
+  "products": [
+    {
+      "name": "Shanghai Jinxin Internet Platform",
+      "type": "platform",
+      "description": "An internet platform operated by Shanghai Jinxin Network Technology Co., Ltd. serving over one million users in China."
+    },
+    {
+      "name": "Online Tutoring Services",
+      "type": "service",
+      "description": "Previously provided online tutoring services on academic subjects; ceased operations by end of 2021 due to regulatory changes."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Zhongjiao Enshi Education Technology (Shanghai) Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "VIE holds 52% equity interest; remaining 48% held by Shanghai Shijia Information Technology, Zhongjiao Leen Education Technology, and Shanghai Xiyan Enterprise Management Center.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NAMI/profile",
+  "origin": {
+    "leaf": "5ae6693b69bf392fa2b2d817292178fb362da8d11e98b9ab3104fac9fdabd27a",
+    "parent": "004b5d4f87a6a581127a6cbeb2ef0368dcb396bcfb4da1f801a0c8bc593c4141",
+    "timestamp": "2026-07-31T06:15:43.681Z",
+    "source": "profile:0001967631",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5ae6693b69bf392fa2b2d817292178fb362da8d11e98b9ab3104fac9fdabd27a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.681Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

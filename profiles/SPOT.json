@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SPOT",
+  "name": "Spotify Technology S.A.",
+  "cik": "0001639920",
+  "summary": "Spotify Technology S.A. operates a global audio streaming platform offering music, podcasts, audiobooks, and other content. The Service provides both free (ad-supported) and premium subscription tiers. Key features include personalized content recommendations powered by proprietary AI and machine learning algorithms. Spotify also offers advertising products targeting specific user demographics and runs the Spotify Partner Program, a monetization program for video content creators.",
+  "products": [
+    {
+      "name": "Spotify Premium",
+      "type": "service",
+      "description": "Paid subscription tier providing ad-free audio streaming of music, podcasts, and audiobooks."
+    },
+    {
+      "name": "Spotify Free",
+      "type": "service",
+      "description": "Ad-supported free tier of the Spotify streaming platform."
+    },
+    {
+      "name": "Spotify Advertising",
+      "type": "platform",
+      "description": "Advertising products enabling brands to target specific user demographic pools across the platform."
+    },
+    {
+      "name": "Spotify Partner Program",
+      "type": "platform",
+      "description": "Monetization program offering creators audience-driven payouts for eligible video streaming of their content on Spotify."
+    },
+    {
+      "name": "Audiobooks",
+      "type": "service",
+      "description": "Audiobook streaming offering expanded to additional markets in 2025."
+    },
+    {
+      "name": "AI Features",
+      "type": "software",
+      "description": "AI-powered product features and personalization tools integrated across Spotify's user experience."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SPOT/profile",
+  "origin": {
+    "leaf": "133695ba4705711d6b7d710c99276330ddc9cb9f3aaa68320d767ab15776fee7",
+    "parent": "d93cd8d1c785632a622b96aa5ccd6629a839c0fe842240cc4624a5011e5704c9",
+    "timestamp": "2026-07-31T06:15:28.117Z",
+    "source": "profile:0001639920",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/133695ba4705711d6b7d710c99276330ddc9cb9f3aaa68320d767ab15776fee7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.117Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

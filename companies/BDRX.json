@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Biodexa Pharmaceuticals Plc is an early-stage biopharmaceutical company focused on developing and licensing product candidates in clinical and preclinical development phases. The company aims to generate revenue through licensing partnerships, earning royalty and milestone income. It has incurred significant losses since inception, with an accumulated deficit of £155.67 million as of December 31, 2025, and no sources of recurring revenue.",
+  "tags": [
+    "biopharmaceuticals",
+    "clinical-stage-drug-development",
+    "preclinical-drug-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BDRX",
   "origin": {
-    "leaf": "670f49f88ce0ae40ec6ad197eebfb01f79cb5e32178947c4937f93d78d14a5ca",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.696Z",
-    "source": null,
+    "leaf": "4c7a35753d99e531b76e65bbe6085d51c9131f923a056e96e3d9de790d6226a0",
+    "parent": "93a8fc1b20c50ddd103e99792f41a5970a94093a3fd4296a43090d0812c1e0b8",
+    "timestamp": "2026-07-31T06:15:22.467Z",
+    "source": "0001214659-26-003921",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/670f49f88ce0ae40ec6ad197eebfb01f79cb5e32178947c4937f93d78d14a5ca",
+    "verify": "https://origin.rootz.global/api/verify/4c7a35753d99e531b76e65bbe6085d51c9131f923a056e96e3d9de790d6226a0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.696Z",
+    "exported_at": "2026-07-31T06:15:22.467Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

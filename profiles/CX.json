@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CX",
+  "name": "CEMEX SAB DE CV",
+  "cik": "0001076378",
+  "summary": "CEMEX S.A.B. de C.V. is a global building materials company that produces, distributes, and sells cement, ready-mix concrete, aggregates, and urbanization solutions. Operating across the United States, Mexico, Europe, and other markets, CEMEX serves infrastructure, residential, and commercial construction sectors. The company also offers digital solutions via its Cemex Go platform and provides sustainable urban development products through its Urbanization Solutions business.",
+  "products": [
+    {
+      "name": "Cement",
+      "type": "hardware",
+      "description": "Core building material produced and distributed globally across multiple markets."
+    },
+    {
+      "name": "Ready-Mix Concrete",
+      "type": "hardware",
+      "description": "Pre-mixed concrete product delivered to construction sites for infrastructure and building projects."
+    },
+    {
+      "name": "Aggregates",
+      "type": "hardware",
+      "description": "Construction aggregates including sand, gravel, and crushed stone for building applications."
+    },
+    {
+      "name": "Cemex Go",
+      "type": "platform",
+      "description": "Digital platform enhancing customer experience and leveraging AI-driven solutions for operations."
+    },
+    {
+      "name": "Urbanization Solutions",
+      "type": "service",
+      "description": "Sustainable urban development products and services for modern infrastructure needs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Neoris N.V.",
+      "partnership_type": "strategic",
+      "description": "CEMEX held a minority stake in Neoris, which was divested during 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CX/profile",
+  "origin": {
+    "leaf": "659f3a24716180378f623a8a5240664519ec65dc31ddfed953796bf932ca575f",
+    "parent": "bd99b428817773e4fd29d857b4f936fdd34fc8b2e5165bd0c37c7a489001fbac",
+    "timestamp": "2026-07-31T06:15:29.225Z",
+    "source": "profile:0001076378",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/659f3a24716180378f623a8a5240664519ec65dc31ddfed953796bf932ca575f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.225Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

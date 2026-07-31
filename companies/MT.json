@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ArcelorMittal is a global steel and mining company. The filing references business operations including steel products, raw materials sourcing, mineral reserves and resources, research and development, and sales and marketing. The company operates across multiple segments with a focus on sustainable development. Specific product lines, markets, and strategic transactions are detailed in referenced sections of the annual report.",
+  "tags": [
+    "steel",
+    "mining",
+    "raw-materials"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MT",
   "origin": {
-    "leaf": "99b894120946c1d8b84a9897119c3984e7c0f8c828fcbd1088acc92895501f01",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.359Z",
-    "source": null,
+    "leaf": "f157dfedd401b56214d6e3982f8bf85865272beeaf32d4059ba018e6513a0e9a",
+    "parent": "6672abddca261152119d3c785d5a0f89584e8f1f8504cbac8ef4ad7edc52125c",
+    "timestamp": "2026-07-31T06:15:03.574Z",
+    "source": "0001243429-26-000020",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/99b894120946c1d8b84a9897119c3984e7c0f8c828fcbd1088acc92895501f01",
+    "verify": "https://origin.rootz.global/api/verify/f157dfedd401b56214d6e3982f8bf85865272beeaf32d4059ba018e6513a0e9a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.359Z",
+    "exported_at": "2026-07-31T06:15:03.574Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

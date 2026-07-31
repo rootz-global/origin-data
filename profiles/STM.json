@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "STM",
+  "name": "STMicroelectronics N.V.",
+  "cik": "0000932787",
+  "summary": "STMicroelectronics N.V. is a global semiconductor company that designs, develops, manufactures, and sells integrated circuits and discrete devices. Its products serve a wide range of applications including automotive, industrial, personal electronics, communications, and computer peripherals. The company operates under a two-tier governance structure with a Supervisory Board and Managing Board, and is incorporated in the Netherlands.",
+  "live_api": "https://origin.rootz.global/api/company/STM/profile",
+  "origin": {
+    "leaf": "6bed6806e0b590c1620c7ee224f0029c541cae3643d859b5ee4c81e96638e8e3",
+    "parent": "b3e792041218ef0172e3c334c9fa26f8155b6a7f54028149cf6d11436f7b27fa",
+    "timestamp": "2026-07-31T06:15:28.654Z",
+    "source": "profile:0000932787",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6bed6806e0b590c1620c7ee224f0029c541cae3643d859b5ee4c81e96638e8e3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.654Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

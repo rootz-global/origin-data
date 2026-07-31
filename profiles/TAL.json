@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TAL",
+  "name": "TAL Education Group",
+  "cik": "0001499620",
+  "summary": "TAL Education Group is a China-based learning solutions provider offering after-school tutoring and enrichment learning services. Its products include AI-driven teaching tools using computer vision, speech recognition, and natural language processing. TAL also provides technology-powered learning solutions to private learning institutions in China. Net revenues grew from $1,019.8 million (FY2023) to $2,250.2 million (FY2025).",
+  "products": [
+    {
+      "name": "Enrichment Learning Services",
+      "type": "service",
+      "description": "After-school tutoring and enrichment learning for students, powered by AI-driven teaching methodologies."
+    },
+    {
+      "name": "Intelligent Class Content Development System",
+      "type": "platform",
+      "description": "Self-developed system supporting enrichment learning with AI-driven content development."
+    },
+    {
+      "name": "Learning Solutions for Private Institutions",
+      "type": "platform",
+      "description": "Technology-powered solutions enabling private learning institutions and teachers in China."
+    },
+    {
+      "name": "Online Learning Platform",
+      "type": "platform",
+      "description": "Digital platform with websites and mobile apps supporting interactive in-class discussions and post-class references."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TAL/profile",
+  "origin": {
+    "leaf": "28a9e7bf69c475b1e1557c2bb241d489e91b423b3c5b79ed70959b9f2c0326fc",
+    "parent": "690d2693e2808ad171a573dde99c9e58430a26950c20aeafcf6ad709f01f164c",
+    "timestamp": "2026-07-31T06:15:30.013Z",
+    "source": "profile:0001499620",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/28a9e7bf69c475b1e1557c2bb241d489e91b423b3c5b79ed70959b9f2c0326fc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.013Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

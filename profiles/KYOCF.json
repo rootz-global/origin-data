@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KYOCF",
+  "name": "KYOCERA CORP",
+  "cik": "0000057083",
+  "summary": "Kyocera Corporation is a Japanese multinational that manufactures and sells a broad range of products including fine ceramics components, semiconductor packages, electronic components, solar energy systems, cutting tools, medical and dental products, communications equipment, and information equipment. The company operates through consolidated subsidiaries across multiple industrial and consumer segments globally.",
+  "products": [
+    {
+      "name": "Fine Ceramics Components",
+      "type": "hardware",
+      "description": "Ceramic components used in industrial and electronic applications."
+    },
+    {
+      "name": "Semiconductor Packages",
+      "type": "hardware",
+      "description": "Packaging solutions for semiconductor devices."
+    },
+    {
+      "name": "Electronic Components",
+      "type": "hardware",
+      "description": "Various electronic parts for industrial and consumer use."
+    },
+    {
+      "name": "Solar Energy Systems",
+      "type": "hardware",
+      "description": "Solar power generation systems and related equipment."
+    },
+    {
+      "name": "Cutting Tools",
+      "type": "hardware",
+      "description": "Industrial cutting tools manufactured from ceramic and other materials."
+    },
+    {
+      "name": "Medical and Dental Products",
+      "type": "hardware",
+      "description": "Medical implants and dental components made from advanced ceramics."
+    },
+    {
+      "name": "Communications Equipment",
+      "type": "hardware",
+      "description": "Telecommunications devices and related equipment."
+    },
+    {
+      "name": "Information Equipment",
+      "type": "hardware",
+      "description": "Printers, copiers, and document management equipment."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KYOCF/profile",
+  "origin": {
+    "leaf": "1d7c7e36f03cb42c6fb06651cc05d63c70e6fed3f145c2781e9525c8a09c8850",
+    "parent": "0109c2c0b2abe5559543988098906685915b637dbba4c381b4dbb954772a7bf8",
+    "timestamp": "2026-07-31T06:15:52.071Z",
+    "source": "profile:0000057083",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1d7c7e36f03cb42c6fb06651cc05d63c70e6fed3f145c2781e9525c8a09c8850",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.071Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

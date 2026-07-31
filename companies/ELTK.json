@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Eltek Ltd. is an Israeli manufacturer of printed circuit boards (PCBs), producing complex, high-reliability PCBs for defense, aerospace, medical, and industrial electronics markets. The company operates manufacturing facilities in Israel, serving both domestic and international customers including military agencies. Eltek focuses on advanced PCB manufacturing processes and holds ISO 14001 environmental certification, while actively investing in new machinery to replace aging equipment.",
+  "tags": [
+    "defense",
+    "aerospace",
+    "medical-electronics",
+    "industrial-electronics",
+    "military-agencies",
+    "iso-14001"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ELTK",
   "origin": {
-    "leaf": "a2677b4a1e26b4b97e08242504a349e11936c5d8d6d1ff600290b69500748522",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.499Z",
-    "source": null,
+    "leaf": "76551a1b9c6bd41bd1f613353ddbd07cfae97163e1d044aca36980a4295ca6b2",
+    "parent": "a6c6a93c5a3b8b79d49f1bf094b32cbb5fad227d29f8b2f4cb1b2b9d9b161a8d",
+    "timestamp": "2026-07-31T06:15:17.422Z",
+    "source": "0001178913-26-001768",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a2677b4a1e26b4b97e08242504a349e11936c5d8d6d1ff600290b69500748522",
+    "verify": "https://origin.rootz.global/api/verify/76551a1b9c6bd41bd1f613353ddbd07cfae97163e1d044aca36980a4295ca6b2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.499Z",
+    "exported_at": "2026-07-31T06:15:17.422Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

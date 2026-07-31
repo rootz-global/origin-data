@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Ultratrex Inc. is a Cayman Islands-incorporated company with principal executive offices in Singapore. Based on the financial statements, the company generates revenue from the sale of goods (cost of goods sold is reported), with operations involving inventories, trade receivables, and contract liabilities. The filing is a special financial report under Rule 15d-2 covering the fiscal year ended June 30, 2025, but the Item 1 Business Description section does not provide specific product or service details.",
+  "tags": [
+    "international-financial-reporting-standards-(ifrs)-as-issued-by-the-iasb"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UTX",
   "origin": {
-    "leaf": "02d2127b19eb2dce8577a74b11d3f0f007450882cbe0ee5f781cdfc0fc3ad0b6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.302Z",
-    "source": null,
+    "leaf": "e747f3691ab177782f99f0d2b6ec65a030a8f4170441dd2894707ca1f4606234",
+    "parent": "03387e3b76cf72f112ad1b7d4c90776468d515a6bd71cde96e1b1538fa5111e9",
+    "timestamp": "2026-07-31T06:15:02.708Z",
+    "source": "0001213900-25-110936",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/02d2127b19eb2dce8577a74b11d3f0f007450882cbe0ee5f781cdfc0fc3ad0b6",
+    "verify": "https://origin.rootz.global/api/verify/e747f3691ab177782f99f0d2b6ec65a030a8f4170441dd2894707ca1f4606234",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.302Z",
+    "exported_at": "2026-07-31T06:15:02.708Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

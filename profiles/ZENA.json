@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZENA",
+  "name": "ZenaTech, Inc.",
+  "cik": "0001997403",
+  "summary": "ZenaTech, Inc. (ZENA) is a technology company listed on Nasdaq. The provided filing excerpt focuses primarily on risk factors related to tariffs, stock market volatility, Nasdaq listing requirements, going concern issues, and corporate governance obligations. The excerpt does not contain sufficient detail about specific products, services, or business operations to provide a complete factual business description.",
+  "live_api": "https://origin.rootz.global/api/company/ZENA/profile",
+  "origin": {
+    "leaf": "fa6586ad0a344951c22bef85510dbf01a8b2813924b825919bd85a937bae894c",
+    "parent": "0bd02d3f4679103c3e20e046daaca3dc061d178bb523bb11f6cead2728e598f1",
+    "timestamp": "2026-07-31T06:15:40.400Z",
+    "source": "profile:0001997403",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fa6586ad0a344951c22bef85510dbf01a8b2813924b825919bd85a937bae894c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.400Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

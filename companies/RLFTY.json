@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Relief Therapeutics Holding SA is a commercial-stage biopharmaceutical company focused on developing and commercializing pharmaceutical product candidates. The company has a collaboration partner for PKU GOLIKE, a product for phenylketonuria (PKU). Relief Therapeutics conducts clinical studies in the U.S., Europe, and Switzerland, seeking regulatory approvals from the FDA, EMA, and Swissmedic. The company has a history of operating losses and relies on third parties for clinical studies and manufacturing.",
+  "tags": [
+    "biopharmaceuticals",
+    "rare-diseases",
+    "clinical-stage-drug-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RLFTY",
   "origin": {
-    "leaf": "812fbbf48abbe4c4fbdd20b1e32fd022313f16c2cc0beaa0a4dfa6950925980f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.286Z",
-    "source": null,
+    "leaf": "c5d6ed0e7d2da1b714607ed4abc620d2ae931926d30fcd7343a291f1cf26a137",
+    "parent": "1f775eca41abd4d8012f89575f884dad3f7d8ed46e153762c26cfbfd422830dc",
+    "timestamp": "2026-07-31T06:15:25.960Z",
+    "source": "0001193125-24-125218",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/812fbbf48abbe4c4fbdd20b1e32fd022313f16c2cc0beaa0a4dfa6950925980f",
+    "verify": "https://origin.rootz.global/api/verify/c5d6ed0e7d2da1b714607ed4abc620d2ae931926d30fcd7343a291f1cf26a137",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.286Z",
+    "exported_at": "2026-07-31T06:15:25.960Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

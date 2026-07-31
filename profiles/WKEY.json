@@ -1,0 +1,80 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WKEY",
+  "name": "Wisekey International Holding S.A.",
+  "cik": "0001738699",
+  "summary": "WISeKey International Holding S.A. is a Swiss cybersecurity and semiconductor company providing cryptographic identity, authentication, and IoT security solutions. Its products include post-quantum cryptography semiconductors, secure microcontrollers, and platforms such as WISeID, WISeSat.Space (low earth orbit satellites), WISe.ART (NFT/tokenization), SEALCOIN, WISeContainer, and QUASAR. The company operates through subsidiaries including SEALSQ Corp and serves global customers in IoT, cybersecurity, and digital identity markets.",
+  "products": [
+    {
+      "name": "Post-Quantum Cryptography Semiconductors",
+      "type": "hardware",
+      "description": "Next-generation semiconductors designed to resist quantum computing attacks."
+    },
+    {
+      "name": "WISeID",
+      "type": "platform",
+      "description": "Digital identity platform being evolved to include Web 3.0 and Distributed Identity capabilities."
+    },
+    {
+      "name": "WISeSat.Space",
+      "type": "hardware",
+      "description": "Low earth orbit mini-satellites and picosatellites for secure IoT connectivity."
+    },
+    {
+      "name": "WISe.ART",
+      "type": "platform",
+      "description": "Platform for tokenization and NFT-based digital art authentication."
+    },
+    {
+      "name": "SEALCOIN",
+      "type": "platform",
+      "description": "Blockchain-based token platform with planned deployment timeline."
+    },
+    {
+      "name": "WISeContainer",
+      "type": "software",
+      "description": "Secure container solution for data and application protection."
+    },
+    {
+      "name": "QUASAR",
+      "type": "platform",
+      "description": "Platform under R&D and sales/marketing investment by WISeKey."
+    },
+    {
+      "name": "ASICs",
+      "type": "hardware",
+      "description": "Customized security offerings through application-specific integrated circuits."
+    },
+    {
+      "name": "Quantum-as-a-Service",
+      "type": "service",
+      "description": "Cloud-based quantum computing service under investment by the company."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Organisation Internationale pour la Sécurité des Transactions Electroniques (OISTE)",
+      "partnership_type": "licensing",
+      "description": "OISTE owns a cryptographic rootkey and has granted WISeKey a renewable 10-year exclusive license to use it.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WKEY/profile",
+  "origin": {
+    "leaf": "26face25c61d45d5e355eed09b50481dd29ed626d720ff417f40a365ef3b60cc",
+    "parent": "f48f461a04d81f26eadfe812e3c4f4bb4fc52c5e01588b06dccc89614b9eaa1d",
+    "timestamp": "2026-07-31T06:15:42.360Z",
+    "source": "profile:0001738699",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/26face25c61d45d5e355eed09b50481dd29ed626d720ff417f40a365ef3b60cc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.360Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

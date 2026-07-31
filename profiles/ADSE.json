@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ADSE",
+  "name": "Ads-Tec Energy Public Ltd Co",
+  "cik": "0001879248",
+  "summary": "Ads-Tec Energy Public Ltd Co develops and manufactures battery-buffered EV high-power charging systems and battery energy storage systems for commercial, industrial, and residential markets. Products include EV chargers for passenger and fleet applications, commercial and industrial battery storage systems, and residential photovoltaic coupling solutions. The company operates across three revenue streams: Charging, Commercial and Industrial, and Residential, primarily in Europe.",
+  "products": [
+    {
+      "name": "EV High-Power Charger",
+      "type": "hardware",
+      "description": "Battery-buffered high-power charging systems for passenger and fleet electric vehicles."
+    },
+    {
+      "name": "Commercial and Industrial Battery Storage System",
+      "type": "hardware",
+      "description": "Battery energy storage systems for decentralized power supply in commercial and industrial applications."
+    },
+    {
+      "name": "Residential Battery Storage System",
+      "type": "hardware",
+      "description": "Battery storage systems for residential photovoltaic coupling, connecting PV systems with heating and EV charging."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ADSE/profile",
+  "origin": {
+    "leaf": "20a9b4fb087bc077ef8b44112b074061a340f9c942690a8dbadb2229787ce86e",
+    "parent": "8b51d236fd02b7501a2b537a265d05b436f0065d6350d861d58f45b4149fbd65",
+    "timestamp": "2026-07-31T06:15:35.455Z",
+    "source": "profile:0001879248",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/20a9b4fb087bc077ef8b44112b074061a340f9c942690a8dbadb2229787ce86e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.455Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

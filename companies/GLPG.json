@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Galapagos NV is a Belgian clinical-stage biopharmaceutical company focused on discovering and developing novel medicines. Its primary product candidate is GLPG3667, being studied for systemic lupus erythematosus (SLE) and dermatomyositis (DM). The company is winding down its cell therapy activities and pursuing business development to acquire or license additional product candidates. It has a collaboration agreement with Gilead Sciences.",
+  "tags": [
+    "autoimmune-diseases",
+    "biopharmaceuticals",
+    "clinical-stage-drug-development",
+    "ifrs-accounting-standards-as-issued-by-iasb"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GLPG",
   "origin": {
-    "leaf": "163dd65999d886efe2374af04bb448fbbe6fd5209dae89b40907eff28d039961",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.895Z",
-    "source": null,
+    "leaf": "d40e6514fbca53d722e386356475dd7f23c87c88fd0c6a372b421476009c1dc3",
+    "parent": "49d9f7c5eede037935a18938d3ab2048ecec96472c5ff1b89793b8f4c0b978da",
+    "timestamp": "2026-07-31T06:15:07.193Z",
+    "source": "0001104659-26-035163",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/163dd65999d886efe2374af04bb448fbbe6fd5209dae89b40907eff28d039961",
+    "verify": "https://origin.rootz.global/api/verify/d40e6514fbca53d722e386356475dd7f23c87c88fd0c6a372b421476009c1dc3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.895Z",
+    "exported_at": "2026-07-31T06:15:07.193Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

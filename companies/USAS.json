@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Americas Gold & Silver Corp is a precious metals mining company operating two mines: the Galena Complex in Idaho, USA (silver-focused) and the Cosalá Operations in Sinaloa, Mexico (gold, silver, zinc, lead, copper). The company also holds the Relief Canyon gold mine in Nevada, USA, which has been suspended since August 2021 due to metallurgical challenges including carbonaceous material impacting gold recovery.",
+  "tags": [
+    "precious-metals-mining",
+    "silver-mining",
+    "gold-mining",
+    "base-metals-mining",
+    "ni-43-101",
+    "s-k-1300"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/USAS",
   "origin": {
-    "leaf": "65c25df10812c5b4345a157a0423d780a537a7d9ee385aa14d496cd5d7c9d79a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.937Z",
-    "source": null,
+    "leaf": "c9e08c80b8b414350ce5fd2ee77e4d22ad973235c07d8d4f3c10e28938e9de52",
+    "parent": "ee57fa538176cb4b6ded0dfca0276840962da722d1781c3440cf51cc22d6f5fb",
+    "timestamp": "2026-07-31T06:15:07.386Z",
+    "source": "0001477932-24-002432",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/65c25df10812c5b4345a157a0423d780a537a7d9ee385aa14d496cd5d7c9d79a",
+    "verify": "https://origin.rootz.global/api/verify/c9e08c80b8b414350ce5fd2ee77e4d22ad973235c07d8d4f3c10e28938e9de52",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.937Z",
+    "exported_at": "2026-07-31T06:15:07.386Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

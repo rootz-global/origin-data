@@ -1,0 +1,100 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BEPC",
+  "name": "Brookfield Renewable Corp",
+  "cik": "0001791863",
+  "summary": "Brookfield Renewable Corp (BEPC) is a renewable energy company operating as part of Brookfield Renewable Partners L.P. It owns and operates a diversified portfolio of renewable power assets including hydroelectric, wind, solar, and battery energy storage systems (BESS) across North America, Latin America, and Europe. The company markets and sells electricity generated from these assets and pursues growth through acquisitions and development of new renewable energy projects.",
+  "products": [
+    {
+      "name": "Hydroelectric Power Generation",
+      "type": "service",
+      "description": "Generation and sale of electricity from hydroelectric facilities across multiple geographies."
+    },
+    {
+      "name": "Wind Power Generation",
+      "type": "service",
+      "description": "Generation and sale of electricity from wind energy assets."
+    },
+    {
+      "name": "Solar Power Generation",
+      "type": "service",
+      "description": "Generation and sale of electricity from solar energy assets including distributed generation (DG) and concentrated solar power (CSP)."
+    },
+    {
+      "name": "Battery Energy Storage Systems (BESS)",
+      "type": "hardware",
+      "description": "Battery-based energy storage solutions integrated with renewable power operations."
+    },
+    {
+      "name": "Energy Marketing",
+      "type": "service",
+      "description": "Marketing and sale of electricity through Brookfield Renewable Trading and Marketing LP (BRTM)."
+    },
+    {
+      "name": "Carbon Capture and Storage (CCS)",
+      "type": "service",
+      "description": "Carbon capture and storage services referenced as part of growth strategy offerings."
+    },
+    {
+      "name": "eFuels",
+      "type": "service",
+      "description": "eFuels referenced as part of growth strategy within risk factors."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brookfield Asset Management Ltd.",
+      "partnership_type": "strategic",
+      "description": "Provides asset management services to Brookfield Renewable under a Master Services Agreement including management fees.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Brookfield Corporation",
+      "partnership_type": "strategic",
+      "description": "Parent entity with relationship governed by the Amended and Restated Relationship Agreement dated May 5, 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Brookfield Energy Marketing LP (BEM LP)",
+      "partnership_type": "strategic",
+      "description": "Indirect wholly-owned subsidiary of Brookfield Corporation involved in energy marketing activities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cameco Corporation",
+      "partnership_type": "strategic",
+      "description": "Cameco is referenced as a named entity in the filing context.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CEE Funds",
+      "partnership_type": "strategic",
+      "description": "Germany-based asset manager holding renewable energy funds targeting low-risk renewable investments, portfolio company of the Asset Management Company.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Brookfield Wealth Solutions Ltd.",
+      "partnership_type": "strategic",
+      "description": "Related party identified as a Brookfield Holder with involvement in governance and related party transactions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BEPC/profile",
+  "origin": {
+    "leaf": "65d1f1af4c7f4096dd9580b196b043b0ced66c65e6f5cbaaac9edff872e144c5",
+    "parent": "b2232832e1ca33bb2251d90b5c4ccc2bb1cc13448a000ffbe455e95270127a5b",
+    "timestamp": "2026-07-31T06:15:29.956Z",
+    "source": "profile:0001791863",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/65d1f1af4c7f4096dd9580b196b043b0ced66c65e6f5cbaaac9edff872e144c5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.956Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

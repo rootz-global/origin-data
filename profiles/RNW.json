@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RNW",
+  "name": "ReNew Energy Global plc",
+  "cik": "0001848763",
+  "summary": "ReNew Energy Global plc is a renewable energy company primarily operating in India, generating electricity through wind, solar, and hydro power projects. In the year ended March 31, 2025, wind power accounted for 45% and solar power 37% of total revenue. The company also conducts in-house EPC operations, module/cell manufacturing, and transmission projects, with power sold under long-term Power Purchase Agreements (PPAs) to utility-scale offtakers.",
+  "products": [
+    {
+      "name": "Wind Power Generation",
+      "type": "service",
+      "description": "Utility-scale wind energy projects generating electricity sold under long-term PPAs, accounting for 45% of total revenue in FY2025."
+    },
+    {
+      "name": "Solar Power Generation",
+      "type": "service",
+      "description": "Utility-scale solar energy projects generating electricity sold under long-term PPAs, accounting for 37% of total revenue in FY2025."
+    },
+    {
+      "name": "Hydro Power Generation",
+      "type": "service",
+      "description": "Hydroelectric power projects generating electricity subject to hydrological conditions."
+    },
+    {
+      "name": "EPC Operations",
+      "type": "service",
+      "description": "In-house Engineering, Procurement and Construction services for renewable energy project development."
+    },
+    {
+      "name": "PV Module/Cell Manufacturing",
+      "type": "hardware",
+      "description": "Manufacturing of solar photovoltaic modules and cells for use in solar power projects."
+    },
+    {
+      "name": "Transmission Projects",
+      "type": "service",
+      "description": "Development and operation of electricity transmission infrastructure connecting projects to the grid."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RNW/profile",
+  "origin": {
+    "leaf": "47b278db0cf4e88803197ace8801fbb707799c429bcaaef142c43f5796cca49f",
+    "parent": "252a4d2dd955e72430fbeece5c33ffe7e00480ee1b886440631efb9c623372e3",
+    "timestamp": "2026-07-31T06:15:33.564Z",
+    "source": "profile:0001848763",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/47b278db0cf4e88803197ace8801fbb707799c429bcaaef142c43f5796cca49f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.564Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AGRZ",
+  "name": "Agroz Inc.",
+  "cik": "0002009233",
+  "summary": "Agroz Inc. is a Malaysian-based company that builds, manages, and develops Controlled Environment Agriculture (CEA) vertical farms. The company grows and sells fresh produce, including fruits and vegetables, using advanced LED lighting, climate control systems, and horticultural technology. It operates under Malaysian regulations including the Food Act 1983 and FAMAA, and distributes produce to consumers and through distributors in Malaysia.",
+  "products": [
+    {
+      "name": "CEA Vertical Farms",
+      "type": "hardware",
+      "description": "Controlled Environment Agriculture vertical farming facilities using LED lighting, climate control systems, and advanced horticultural technology to grow fresh produce."
+    },
+    {
+      "name": "Fresh Produce (Fruits and Vegetables)",
+      "type": "service",
+      "description": "Vertically farmed fresh fruits and vegetables sold to consumers and distributors in Malaysia."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AGRZ/profile",
+  "origin": {
+    "leaf": "8fce3a6fb4c28b13d53c48a1294d70e928c22906c7c43287b28b2b0330db8be9",
+    "parent": "270a06e510924325a27982a8f3583ad21219c70f60d09785d7f3d4e9e2f77a84",
+    "timestamp": "2026-07-31T06:15:47.060Z",
+    "source": "profile:0002009233",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8fce3a6fb4c28b13d53c48a1294d70e928c22906c7c43287b28b2b0330db8be9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.060Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

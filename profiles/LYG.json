@@ -1,0 +1,71 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LYG",
+  "name": "Lloyds Banking Group plc",
+  "cik": "0001160106",
+  "summary": "Lloyds Banking Group plc is a UK-based integrated financial services provider operating under brands including Lloyds Bank. It offers retail banking, commercial banking, insurance, pensions, and investments. Key products include UK mortgages, current accounts, savings, workplace pensions, and sustainable financing. It is the UK's largest digital bank with approximately 21.5 million app users, serving retail and corporate customers across the UK and Europe.",
+  "products": [
+    {
+      "name": "Lloyds Premier",
+      "type": "service",
+      "description": "Mass affluent current account product launched as part of Retail franchise growth strategy."
+    },
+    {
+      "name": "Ready-Made Pensions",
+      "type": "service",
+      "description": "Simple long-term financial planning pension product, notably used by self-employed customers."
+    },
+    {
+      "name": "Workplace Pensions App",
+      "type": "platform",
+      "description": "Core app for workplace pension customers with over 750,000 users driving regular contributions."
+    },
+    {
+      "name": "UK Mortgages",
+      "type": "service",
+      "description": "Home lending including 17 billion lent to first-time buyers in 2025."
+    },
+    {
+      "name": "Sustainable Financing",
+      "type": "service",
+      "description": "Green and sustainable finance products; over 21 billion delivered in 2025, cumulative 70 billion since 2022."
+    },
+    {
+      "name": "Digital Banking App",
+      "type": "platform",
+      "description": "Mobile-first banking app with approximately 21.5 million customers, up 45% since 2021."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Schroders Personal Wealth",
+      "partnership_type": "strategic",
+      "description": "Full acquisition completed to accelerate integrated wealth management delivery.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Curve",
+      "partnership_type": "strategic",
+      "description": "Acquisition announced (subject to regulatory approval) to reinforce digital wallet and banking experiences.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LYG/profile",
+  "origin": {
+    "leaf": "a7166df2e21cd063b736254d05b36b1acd6cc3bfed716d64b3adedf8f20997f3",
+    "parent": "25f7f583d7732fa85136254ef990a69584c4a2a7d6a695865a831aaf26a519f2",
+    "timestamp": "2026-07-31T06:15:28.213Z",
+    "source": "profile:0001160106",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a7166df2e21cd063b736254d05b36b1acd6cc3bfed716d64b3adedf8f20997f3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.213Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

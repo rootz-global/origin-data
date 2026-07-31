@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AVAL",
+  "name": "Grupo Aval Acciones Y Valores S.A.",
+  "cik": "0001504764",
+  "summary": "Grupo Aval Acciones Y Valores S.A. is a Colombian financial holding company that operates through subsidiaries providing banking, pension and severance fund management, and financial services. The company also holds stakes in utilities, energy, gas transportation, and toll road concessions. It operates primarily in Colombia and other Latin American markets, offering retail and commercial banking products and asset management services.",
+  "products": [
+    {
+      "name": "Banking Services",
+      "type": "service",
+      "description": "Retail and commercial banking offered through subsidiary banks in Colombia and Latin America."
+    },
+    {
+      "name": "Pension and Severance Fund Management",
+      "type": "service",
+      "description": "Management of pension and severance funds, earning administration and performance-based fees."
+    },
+    {
+      "name": "Utilities and Energy Services",
+      "type": "service",
+      "description": "Participation in utilities, energy, gas transportation sectors through significant stakes in operating companies."
+    },
+    {
+      "name": "Toll Road Concessions",
+      "type": "service",
+      "description": "Investment and operation of toll road concession businesses in Colombia."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AVAL/profile",
+  "origin": {
+    "leaf": "75f7cac1725b03f205dcd72cda8699437ef35f3a4aa795ca651b9b515cba43a4",
+    "parent": "d9aba23a402586156271c20071191d5b395220972a30051e78f1312fa0c1da5c",
+    "timestamp": "2026-07-31T06:15:30.622Z",
+    "source": "profile:0001504764",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/75f7cac1725b03f205dcd72cda8699437ef35f3a4aa795ca651b9b515cba43a4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.622Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

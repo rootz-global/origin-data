@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EMBJ",
+  "name": "EMBRAER S.A.",
+  "cik": "0001355444",
+  "summary": "Embraer S.A. is a Brazilian aerospace manufacturer producing commercial, executive, and military aircraft, as well as providing aviation services and support. The company develops products including commercial jets, business jets, and defense aircraft. Embraer also pursues sustainable aviation initiatives, including SAF adoption and carbon neutrality targets, and operates globally with a significant concentration of operations in Brazil.",
+  "products": [
+    {
+      "name": "Commercial Jets",
+      "type": "hardware",
+      "description": "Commercial passenger aircraft manufactured for airline operators worldwide."
+    },
+    {
+      "name": "Executive Jets",
+      "type": "hardware",
+      "description": "Business aviation jets for corporate and private customers."
+    },
+    {
+      "name": "Military Aircraft",
+      "type": "hardware",
+      "description": "Defense aircraft and solutions for military customers."
+    },
+    {
+      "name": "Aviation Services and Support",
+      "type": "service",
+      "description": "Aftermarket services, maintenance, and support for Embraer aircraft fleet."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Fly Net Zero (aerospace sector representatives)",
+      "partnership_type": "strategic",
+      "description": "Commitment signed in 2021 to achieve net-zero emissions in aviation by 2050.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EMBJ/profile",
+  "origin": {
+    "leaf": "96a7e1e8e3774dab0fbe520844140a4bbf457875686a1f6c1c3648addab3da28",
+    "parent": "2af1f4e4acf4c7334a0408e89f2b5eb4d72efe296dce39b753bca830acb26b7a",
+    "timestamp": "2026-07-31T06:15:29.575Z",
+    "source": "profile:0001355444",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/96a7e1e8e3774dab0fbe520844140a4bbf457875686a1f6c1c3648addab3da28",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.575Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NWGL",
+  "name": "CL Workshop Group Ltd",
+  "cik": "0001948294",
+  "summary": "CL Workshop Group Ltd is a vertically-integrated forestry company headquartered in Macau with over 15 years of experience. It owns concession rights covering approximately 615,333 hectares of forest in Peru and operates two wood processing facilities there. Products include logs, decking, flooring, sawn timber, essential oils, and carbon credits, sold across Europe, South Asia, South America, North America, and China.",
+  "products": [
+    {
+      "name": "Logs",
+      "type": "hardware",
+      "description": "Raw timber harvested from Peruvian forests, primarily Cumaru and Estoraque hardwood species."
+    },
+    {
+      "name": "Decking",
+      "type": "hardware",
+      "description": "Ready-to-use wood decking products sold directly to end customers."
+    },
+    {
+      "name": "Flooring",
+      "type": "hardware",
+      "description": "Wood flooring products made from Cumaru and Estoraque hardwoods."
+    },
+    {
+      "name": "Sawn Timber",
+      "type": "hardware",
+      "description": "Processed timber cut to specification for construction and furniture use."
+    },
+    {
+      "name": "Essential Oils",
+      "type": "hardware",
+      "description": "Essential oils refined from timber in Peruvian forests, introduced in November 2020."
+    },
+    {
+      "name": "Carbon Credits",
+      "type": "service",
+      "description": "Carbon credits generated from forest operations, traded via subsidiary Nature Carbon Sink Limited."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NWGL/profile",
+  "origin": {
+    "leaf": "2428e837017b80e42fc0cf5fc179310cde762765e331895448c4d2ea6e1417f3",
+    "parent": "e813332763d309fe4d8d2d6adc09b753fd5cc72321b53391b0698cc865c9d3f8",
+    "timestamp": "2026-07-31T06:15:46.650Z",
+    "source": "profile:0001948294",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2428e837017b80e42fc0cf5fc179310cde762765e331895448c4d2ea6e1417f3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:46.651Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

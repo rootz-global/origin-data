@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "MoneyHero Ltd is an online financial services aggregator operating across Greater Southeast Asia, including Hong Kong, Singapore, Taiwan, and the Philippines. The company operates platforms that help users compare and apply for personal finance products such as credit cards, personal loans, and insurance. It also conducts insurance brokerage operations facilitating end-to-end user journeys, and generates revenue through clicks, leads, applications, and approved applications from commercial partners.",
+  "tags": [
+    "hong-kong",
+    "singapore",
+    "taiwan",
+    "philippines",
+    "greater-southeast-asia",
+    "google-analytics-4-(ga4)",
+    "universal-analytics-(ua)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MNY",
   "origin": {
-    "leaf": "b5f96c09bb555357e44a192e3bb0eb8f729fa0de2f3c36d4a618b000c933982f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.477Z",
-    "source": null,
+    "leaf": "ab80acc2aa32614e2be8fe241d51d56529723c6e21a93d4566f47d0b043f3bc5",
+    "parent": "babe4a7191c1df2d80db7fb45f2cfc674cffd34472c364626d07db135f134d91",
+    "timestamp": "2026-07-31T06:15:17.337Z",
+    "source": "0001213900-25-040169",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b5f96c09bb555357e44a192e3bb0eb8f729fa0de2f3c36d4a618b000c933982f",
+    "verify": "https://origin.rootz.global/api/verify/ab80acc2aa32614e2be8fe241d51d56529723c6e21a93d4566f47d0b043f3bc5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.477Z",
+    "exported_at": "2026-07-31T06:15:17.337Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

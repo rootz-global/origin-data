@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EONGY",
+  "name": "E.ON SE",
+  "cik": "0001136808",
+  "summary": "E.ON SE is a German energy company operating in continental Europe, the U.K., and the U.S. through subsidiaries E.ON Energie, E.ON Ruhrgas, E.ON Nordic, E.ON UK, and E.ON U.S. The company generates and distributes electricity and natural gas, and has divested non-core businesses including chemicals (Degussa), real estate (Viterra), aluminum, and oil segments to focus solely on energy.",
+  "products": [
+    {
+      "name": "Electricity distribution",
+      "type": "service",
+      "description": "Electricity generation and distribution across Central Europe, U.K., Nordic, and U.S. markets."
+    },
+    {
+      "name": "Natural gas distribution",
+      "type": "service",
+      "description": "Natural gas transmission, storage, trading, and supply across Europe via E.ON Ruhrgas and subsidiaries."
+    },
+    {
+      "name": "Gas storage",
+      "type": "service",
+      "description": "Underground gas storage services provided through Hungarian and other European operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "RAG",
+      "partnership_type": "strategic",
+      "description": "Joint control of Degussa; E.ON sold its 42.9% Degussa stake to RAG for approximately 2.8 billion euros in 2006.",
+      "start_date": null
+    },
+    {
+      "partner_name": "RWE",
+      "partnership_type": "strategic",
+      "description": "Asset swap of shareholdings in Hungary and Czech Republic energy distribution companies in August 2006.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MOL",
+      "partnership_type": "strategic",
+      "description": "ERI acquired 75% minus one share in MOL's gas trading, storage units, and 50% of Panrusgz in 2004-2005.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EONGY/profile",
+  "origin": {
+    "leaf": "209ea019baefc8fe61fb0b9c738a3fab6d14daa1cd620145b18b91c140e6b8ac",
+    "parent": "27328c64cf830ece0d95b85888770867cb8016337ce0602d6a679a9496fb1fda",
+    "timestamp": "2026-07-31T06:15:28.285Z",
+    "source": "profile:0001136808",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/209ea019baefc8fe61fb0b9c738a3fab6d14daa1cd620145b18b91c140e6b8ac",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.285Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

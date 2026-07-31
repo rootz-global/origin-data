@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "USAS",
+  "name": "Americas Gold & Silver Corp",
+  "cik": "0001286973",
+  "summary": "Americas Gold & Silver Corp is a precious metals mining company operating two mines: the Galena Complex in Idaho, USA (silver-focused) and the Cosalá Operations in Sinaloa, Mexico (gold, silver, zinc, lead, copper). The company also holds the Relief Canyon gold mine in Nevada, USA, which has been suspended since August 2021 due to metallurgical challenges including carbonaceous material impacting gold recovery.",
+  "products": [
+    {
+      "name": "Silver concentrates",
+      "type": "hardware",
+      "description": "Silver extracted from the Galena Complex in Idaho undergoing Recapitalization Plan since October 2019."
+    },
+    {
+      "name": "Gold, silver, zinc, lead, copper concentrates",
+      "type": "hardware",
+      "description": "Metals produced from the Cosalá Operations in Sinaloa, Mexico, restarted full production in Q4 2021."
+    },
+    {
+      "name": "Gold (Relief Canyon)",
+      "type": "hardware",
+      "description": "Gold from heap leach operation in Nevada, suspended since August 13, 2021 due to metallurgical issues."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/USAS/profile",
+  "origin": {
+    "leaf": "47f3751c7ff4325e759a924d3e15166fe454eecfc4f6299576861a2f7747bc8f",
+    "parent": "34ac254f99ba8c0a04ba540efc53f682fa1f503c87eb04b4c60bf1b27319ff29",
+    "timestamp": "2026-07-31T06:15:33.538Z",
+    "source": "profile:0001286973",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/47f3751c7ff4325e759a924d3e15166fe454eecfc4f6299576861a2f7747bc8f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.538Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

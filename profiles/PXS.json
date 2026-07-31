@@ -1,0 +1,63 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PXS",
+  "name": "Pyxis Tankers Inc.",
+  "cik": "0001640043",
+  "summary": "Pyxis Tankers Inc. is an international shipping company operating a fleet of product tankers and dry-bulk carriers. The company charters its vessels to customers in the refined petroleum products and dry-bulk commodity sectors. It employs third-party managers including International Tanker Management (ITM), Pyxis Maritime Corp., and Konkar Shipping Agencies to operate its business.",
+  "products": [
+    {
+      "name": "Product Tankers",
+      "type": "service",
+      "description": "Ocean-going vessels transporting refined petroleum products under time and spot charters."
+    },
+    {
+      "name": "Dry-Bulk Carriers",
+      "type": "service",
+      "description": "Vessels transporting dry-bulk commodities; two are scrubber-fitted for fuel flexibility."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "International Tanker Management (ITM)",
+      "partnership_type": "strategic",
+      "description": "Third-party manager responsible for operating the company's product tanker vessels.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Pyxis Maritime Corp.",
+      "partnership_type": "strategic",
+      "description": "Affiliated company providing operational and management services to Pyxis Tankers.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Konkar Shipping Agencies S.A.",
+      "partnership_type": "strategic",
+      "description": "Affiliated agency providing shipping agency and related services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ST Shipping (Glencore subsidiary)",
+      "partnership_type": "strategic",
+      "description": "Charterer of the Pyxis Karteria under a time charter, paying war risk insurance premiums.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PXS/profile",
+  "origin": {
+    "leaf": "a1e546d604e90ad8c00e023e119b6f3b35c4c08d8f2ddf85531f69af257ad33e",
+    "parent": "d50acfd002fd02b62da4a2bea2ac58360db37e96fee610d21218d6f897ff1560",
+    "timestamp": "2026-07-31T06:15:43.782Z",
+    "source": "profile:0001640043",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a1e546d604e90ad8c00e023e119b6f3b35c4c08d8f2ddf85531f69af257ad33e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.783Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

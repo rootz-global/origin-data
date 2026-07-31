@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Wallbox N.V. is a Dutch public limited liability company that develops and manufactures electric vehicle (EV) charging solutions. The company went public in October 2021 via a Business Combination with Kensington Capital Acquisition Corp. II on the NYSE under ticker WBX. Wallbox reports under IFRS in Euros and operates across multiple markets, offering hardware and software products for EV charging.",
+  "tags": [
+    "electric-vehicle-charging",
+    "european-markets",
+    "u.s.-markets",
+    "ifrs-(international-financial-reporting-standards)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WBX",
   "origin": {
-    "leaf": "122d0301f968bdf0587e406a3c8a6a8679956164435b7be0248887309b68747e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.588Z",
-    "source": null,
+    "leaf": "e77e07fe5d8fbba1bcae078d89876c95d18ddb5039a503b4584a70cb2043fb27",
+    "parent": "ea4f37c5e179517ba3d3982da509add71aa70c54dee658c5ef74a03e5bb7def4",
+    "timestamp": "2026-07-31T06:15:17.896Z",
+    "source": "0000950170-25-064203",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/122d0301f968bdf0587e406a3c8a6a8679956164435b7be0248887309b68747e",
+    "verify": "https://origin.rootz.global/api/verify/e77e07fe5d8fbba1bcae078d89876c95d18ddb5039a503b4584a70cb2043fb27",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.588Z",
+    "exported_at": "2026-07-31T06:15:17.896Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

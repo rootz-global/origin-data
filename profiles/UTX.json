@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "UTX",
+  "name": "Ultratrex Inc.",
+  "cik": "0002046954",
+  "summary": "Ultratrex Inc. is a Cayman Islands-incorporated company with principal executive offices in Singapore. Based on the financial statements, the company generates revenue from the sale of goods (cost of goods sold is reported), with operations involving inventories, trade receivables, and contract liabilities. The filing is a special financial report under Rule 15d-2 covering the fiscal year ended June 30, 2025, but the Item 1 Business Description section does not provide specific product or service details.",
+  "live_api": "https://origin.rootz.global/api/company/UTX/profile",
+  "origin": {
+    "leaf": "4f3bcb4bf4c6a699be1fad42d4b1be549a768471ac8705a449b6713cb7a06970",
+    "parent": "8c704147d45f4ece30229c3097f039992022368ccd358ef73ba36d580c5ffe16",
+    "timestamp": "2026-07-31T06:15:28.014Z",
+    "source": "profile:0002046954",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4f3bcb4bf4c6a699be1fad42d4b1be549a768471ac8705a449b6713cb7a06970",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.014Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

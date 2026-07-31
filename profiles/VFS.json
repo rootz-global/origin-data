@@ -1,0 +1,81 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VFS",
+  "name": "VinFast Auto Ltd.",
+  "cik": "0001913510",
+  "summary": "VinFast Auto Ltd. is a Vietnamese electric vehicle manufacturer that produces EVs, ICE vehicles (phased out in November 2022), and e-scooters. Products include VF 5, VF 8, VF 9, and VF e34 models. The company also offers battery subscription programs, EV charging services, after-sales maintenance, automobile leasing, and sells spare parts and components. VinFast operates manufacturing facilities in Vietnam and has expanded sales to North America and Europe.",
+  "products": [
+    {
+      "name": "VF 5",
+      "type": "hardware",
+      "description": "Electric vehicle delivered in Vietnam starting early 2023."
+    },
+    {
+      "name": "VF 8",
+      "type": "hardware",
+      "description": "Electric vehicle with deliveries in Vietnam and the U.S. market, including City Edition."
+    },
+    {
+      "name": "VF 9",
+      "type": "hardware",
+      "description": "Electric vehicle with deliveries in Vietnam and initial shipments to North America and Europe."
+    },
+    {
+      "name": "VF e34",
+      "type": "hardware",
+      "description": "Electric vehicle with initial deliveries in Vietnam."
+    },
+    {
+      "name": "E-scooters",
+      "type": "hardware",
+      "description": "Electric scooters available for leasing and battery subscription programs."
+    },
+    {
+      "name": "Battery Subscription Program",
+      "type": "service",
+      "description": "Fixed or variable monthly subscription for EV and e-scooter battery leasing based on mileage."
+    },
+    {
+      "name": "EV Charging Services",
+      "type": "service",
+      "description": "Charging services provided to electric vehicle customers."
+    },
+    {
+      "name": "After-Sales Maintenance Services",
+      "type": "service",
+      "description": "Maintenance services for ICE vehicles and EVs manufactured and sold by VinFast."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Vinhomes",
+      "partnership_type": "strategic",
+      "description": "Affiliate providing vouchers to new customers usable towards VinFast vehicle purchases as part of co-marketing programs in Vietnam.",
+      "start_date": null
+    },
+    {
+      "partner_name": "VHIZ JSC",
+      "partnership_type": "strategic",
+      "description": "VinFast transferred manufacturing park assets to VHIZ JSC; captive suppliers lease space to produce vehicle components on-site.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VFS/profile",
+  "origin": {
+    "leaf": "398e8c7a9e6203713a0e54e92a65823f017a1de9a5f1dcfba25f67f00e214117",
+    "parent": "2105bf0fd455bd063b01073ce2ee5b8e4a4429155678f11c9968ab9e1b0c8ddf",
+    "timestamp": "2026-07-31T06:15:29.722Z",
+    "source": "profile:0001913510",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/398e8c7a9e6203713a0e54e92a65823f017a1de9a5f1dcfba25f67f00e214117",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.722Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

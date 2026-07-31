@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Toro Corp. is a Marshall Islands-incorporated shipping company operating LPG carriers. The company charters liquefied petroleum gas (LPG) tanker vessels and previously operated Handysize tankers. Fleet management is handled by Castor Ships, a related party. Toro also holds a term loan to Castor and an investment in Castor's Series D Preferred Shares. In April 2025, Toro spun off its Handysize tanker segment into a separate publicly traded company called Robin.",
+  "tags": [
+    "lpg-seaborne-transportation",
+    "handysize-tanker-shipping",
+    "international-maritime-shipping",
+    "imo-2020-low-sulfur-fuel-requirements",
+    "international-ballast-water-convention",
+    "imo-ghg-emissions-reduction-measures",
+    "eu-decarbonization-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TORO",
   "origin": {
-    "leaf": "696c049ffcafd72d7419165185114016f53d95832ab496fc9e427936737b7d3e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.197Z",
-    "source": null,
+    "leaf": "998ca28c6a88b4f64f786ed7433c51ab4edea1af59afbeb8cf1d86fd18e99d3a",
+    "parent": "185edeb2e462e7a93be0983be5cf5c20d6fc8cb7d6e249912d30bd6fd162f4df",
+    "timestamp": "2026-07-31T06:15:15.522Z",
+    "source": "0001140361-25-013963",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/696c049ffcafd72d7419165185114016f53d95832ab496fc9e427936737b7d3e",
+    "verify": "https://origin.rootz.global/api/verify/998ca28c6a88b4f64f786ed7433c51ab4edea1af59afbeb8cf1d86fd18e99d3a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.197Z",
+    "exported_at": "2026-07-31T06:15:15.522Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

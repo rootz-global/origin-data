@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Cheetah Mobile Inc. is a China-based mobile internet company. Its business involves mobile utility applications and services, with operations primarily in the PRC. The company has PRC subsidiaries and Hong Kong entities, generates revenues partly in Renminbi, and has listed American Depositary Shares (ADSs) on U.S. markets. The filing focuses heavily on regulatory, currency, and compliance risks rather than specific product descriptions.",
+  "tags": [
+    "mobile-internet",
+    "china-(prc)",
+    "united-states-(ads-listing)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CMCM",
   "origin": {
-    "leaf": "2c815c0b801227e900526ea37d9bbdf4742ac2385ea73be9946547b7197220f3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.979Z",
-    "source": null,
+    "leaf": "187e078baab80bab89f629399cfea93d9527a7407701441b09015e1e83c1c4be",
+    "parent": "052f2295653991877be75e1f4a8b3dd19af891d14daf3bba6818cfbbfb91d6f6",
+    "timestamp": "2026-07-31T06:15:13.812Z",
+    "source": "0000950170-25-053935",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2c815c0b801227e900526ea37d9bbdf4742ac2385ea73be9946547b7197220f3",
+    "verify": "https://origin.rootz.global/api/verify/187e078baab80bab89f629399cfea93d9527a7407701441b09015e1e83c1c4be",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.979Z",
+    "exported_at": "2026-07-31T06:15:13.812Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

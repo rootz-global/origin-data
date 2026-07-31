@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HKD",
+  "name": "AMTD Digital Inc.",
+  "cik": "0001809691",
+  "summary": "AMTD Digital Inc. (HKD) operates across multiple business segments including digital financial services, media and entertainment (through TGE, which licenses L'Officiel and The Art Newspaper trademarks), hotel operation, hospitality and VIP services. The company conducts business on a global scale and licenses key intellectual property including domain names and trademarks from AMTD Group Inc. under a 20-year license agreement.",
+  "products": [
+    {
+      "name": "L'Officiel",
+      "type": "service",
+      "description": "Media publication brand licensed and operated by TGE, a subsidiary of AMTD Digital."
+    },
+    {
+      "name": "The Art Newspaper",
+      "type": "service",
+      "description": "Media publication brand licensed and operated by TGE, a subsidiary of AMTD Digital."
+    },
+    {
+      "name": "Hotel Operation and Hospitality Services",
+      "type": "service",
+      "description": "Hotel and VIP hospitality services with seasonal revenue fluctuations, higher in Q3 summer period."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "AMTD Group Inc.",
+      "partnership_type": "licensing",
+      "description": "20-year license agreement for domain names, trademarks including L'Officiel and The Art Newspaper, auto-renewing in 5-year terms.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HKD/profile",
+  "origin": {
+    "leaf": "fb5e2fd6fbad6dd1688d972a5d3c96e68f341742c19e3c7786af739b0d140bb2",
+    "parent": "eb1c75ee9db1d829bd6651fcd4b8b39a025c0b1bf2428dad134f2b9639f08f96",
+    "timestamp": "2026-07-31T06:15:36.196Z",
+    "source": "profile:0001809691",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fb5e2fd6fbad6dd1688d972a5d3c96e68f341742c19e3c7786af739b0d140bb2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.196Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

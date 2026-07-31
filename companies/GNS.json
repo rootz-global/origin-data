@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Genius Group Ltd is a global education and entrepreneur development company operating through multiple segments: Academy (GeniusU Edtech platform, Property Investors Network), Schools (Education Angels in New Zealand, Pro Education in Bali), and Resorts (Tau Game Lodge, Matla Game Lodge, Vision Villas, Genius Café). The company delivers digital and in-person entrepreneur education programs, early childhood education, property investment courses, and hospitality services across 103 countries with over 6 million students and users.",
+  "tags": [
+    "entrepreneur-education",
+    "early-childhood-education",
+    "property-investment-education",
+    "hospitality-and-eco-tourism",
+    "online-learning-platforms",
+    "ifrs"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GNS",
   "origin": {
-    "leaf": "6327d34e363238add56efe92a3980366085b41d27a9081f1451b215ce1897a1a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.511Z",
-    "source": null,
+    "leaf": "e0709f566377b1358286bad286727b755816ab47586328c1534aea9c80ef3412",
+    "parent": "f019fcb2fc9f94e537a7caefe6bad2fd384a5d6f372bdbfa69bd90ef44f41d66",
+    "timestamp": "2026-07-31T06:15:17.468Z",
+    "source": "0001493152-26-009371",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6327d34e363238add56efe92a3980366085b41d27a9081f1451b215ce1897a1a",
+    "verify": "https://origin.rootz.global/api/verify/e0709f566377b1358286bad286727b755816ab47586328c1534aea9c80ef3412",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.511Z",
+    "exported_at": "2026-07-31T06:15:17.468Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

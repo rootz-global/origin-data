@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nano Labs Ltd is a Cayman Islands holding company operating primarily through subsidiaries in China and Hong Kong. It is a leading Web 3.0 infrastructure and product solution provider in China, primarily engaged in the design and manufacturing of integrated circuits (ICs). The company completed its IPO on July 11, 2022, and a supplemental offering on September 27, 2022, listing Class A ordinary shares on the Nasdaq Stock Market.",
+  "tags": [
+    "web-3.0-infrastructure",
+    "integrated-circuit-design-and-manufacturing",
+    "china-technology-market",
+    "cybersecurity-review-measures-(prc)",
+    "trial-administrative-measures-of-overseas-securities-offering-and-listing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NA",
   "origin": {
-    "leaf": "69a3d292c59b13a12b67b1eda114f59fb7146a7d074cf3420a037063e8948a2d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.394Z",
-    "source": null,
+    "leaf": "ec26af022acf25c0fdb26a70121746340dec7ed9b3ccb3c1dec6d36dbcf4a867",
+    "parent": "169369886b1b7546187fef061373d4cb3dd46aa28cba7125aa54a5a57c1cd11c",
+    "timestamp": "2026-07-31T06:15:16.611Z",
+    "source": "0001213900-25-031065",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/69a3d292c59b13a12b67b1eda114f59fb7146a7d074cf3420a037063e8948a2d",
+    "verify": "https://origin.rootz.global/api/verify/ec26af022acf25c0fdb26a70121746340dec7ed9b3ccb3c1dec6d36dbcf4a867",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.394Z",
+    "exported_at": "2026-07-31T06:15:16.611Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

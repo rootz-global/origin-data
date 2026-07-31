@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Senstar Technologies Corp is a security technology company that develops and sells perimeter intrusion detection systems, video management software, and integrated security solutions. Its products include sensor-based fence and buried cable detection systems, video analytics platforms, and unified security management software. The company serves government, critical infrastructure, utilities, transportation, and commercial end-markets globally, with operations and customers across North America, EMEA, and APAC regions.",
+  "tags": [
+    "government-and-military",
+    "critical-infrastructure",
+    "utilities",
+    "transportation",
+    "commercial-and-industrial"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SNT",
   "origin": {
-    "leaf": "54fa41bb5851a3acfb6ea3431632df376f6be017627b3d3445375668a91257e5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.373Z",
-    "source": null,
+    "leaf": "330062473023ee29b19b5745b3565bd72b75c8a41fbeac7cfa11b8b26bc36c07",
+    "parent": "d439489aadae9e95e13551adbc2e2fba97f757508f31a522ee1b64f0ac7cf0d4",
+    "timestamp": "2026-07-31T06:15:16.492Z",
+    "source": "0001178913-25-001415",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/54fa41bb5851a3acfb6ea3431632df376f6be017627b3d3445375668a91257e5",
+    "verify": "https://origin.rootz.global/api/verify/330062473023ee29b19b5745b3565bd72b75c8a41fbeac7cfa11b8b26bc36c07",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.373Z",
+    "exported_at": "2026-07-31T06:15:16.492Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

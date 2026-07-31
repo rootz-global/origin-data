@@ -1,0 +1,81 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PLTS",
+  "name": "Platinum Analytics Cayman Ltd",
+  "cik": "0002053033",
+  "summary": "Platinum Analytics Cayman Ltd is a Cayman Islands company operating through its Singapore subsidiary, specializing in FX trading software development solutions, data analytics, and technology development for financial institutions in Asia and emerging markets. Its products include a Pricing Engine, Order Management System, Autohedger, AI Analytics Layer, and Developer APIs. It also operates an Electronic Communications Network (ECN) spot FX trading platform for institutional and enterprise clients.",
+  "products": [
+    {
+      "name": "Pricing Engine",
+      "type": "software",
+      "description": "Real-time price discovery engine aggregating liquidity, applying customizable spreads, and generating executable pricing for multiple currency pairs."
+    },
+    {
+      "name": "Order Management System (OMS)",
+      "type": "platform",
+      "description": "Handles trade execution workflows across spot and forward FX with full lifecycle tracking, STP support, and compliance features."
+    },
+    {
+      "name": "Autohedger",
+      "type": "software",
+      "description": "Proprietary mid-desk exposure management tool that automatically executes hedging strategies based on real-time position changes."
+    },
+    {
+      "name": "AI Analytics Layer",
+      "type": "software",
+      "description": "Machine learning-based framework generating market insights, detecting pricing anomalies, forecasting short-term movements, and interpreting market sentiment."
+    },
+    {
+      "name": "Developer APIs and Customization Tools",
+      "type": "platform",
+      "description": "Sandbox environments, APIs, and plug-ins enabling clients to extend trading workflows and integrate with third-party systems."
+    },
+    {
+      "name": "Platinum ECN",
+      "type": "platform",
+      "description": "Electronic Communications Network providing brokerage-based spot FX trading solutions for institutional and enterprise clients."
+    },
+    {
+      "name": "Platinum AI",
+      "type": "software",
+      "description": "AI-powered trading solution supporting high-volume trading and smart data analytics for improved decision-making."
+    },
+    {
+      "name": "Platinum Smart Trade",
+      "type": "platform",
+      "description": "Trading solution enabling rapid, low-latency trade execution tailored for Asian financial markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Monetary Authority of Singapore (MAS)",
+      "partnership_type": "strategic",
+      "description": "Received MAS Financial Sector Development Grant in 2019 to build the ECN platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kingswood Capital Partners, LLC",
+      "partnership_type": "strategic",
+      "description": "Served as representative of the underwriters for the Company's IPO on September 18, 2025.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PLTS/profile",
+  "origin": {
+    "leaf": "cedc05e54f9066faa036381bc751c2e9b46bf894d9613e51892858516075bc1f",
+    "parent": "436c80af87e16701d9ae57db6a1823ba507bc07f3d20349030a1ea09109490cf",
+    "timestamp": "2026-07-31T06:15:38.079Z",
+    "source": "profile:0002053033",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cedc05e54f9066faa036381bc751c2e9b46bf894d9613e51892858516075bc1f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.079Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

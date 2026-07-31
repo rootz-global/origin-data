@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ALYAF",
+  "name": "Alithya Group inc",
+  "cik": "0001734520",
+  "summary": "Alithya Group inc. is a Canadian IT consulting and digital strategy firm providing technology consulting, enterprise application services, and digital transformation solutions. The company was formed through a business combination between Old Alithya (Alithya Canada Inc.) and Edgewater Technology. It serves clients across Canada and the United States, generating revenues of CAD $279 million in fiscal year 2020, with operations structured around professional services and technology consulting.",
+  "products": [
+    {
+      "name": "IT Consulting Services",
+      "type": "service",
+      "description": "Technology consulting and digital strategy services for enterprise clients in Canada and the US."
+    },
+    {
+      "name": "Enterprise Application Services",
+      "type": "service",
+      "description": "Implementation and integration of enterprise applications for business clients."
+    },
+    {
+      "name": "Digital Transformation Solutions",
+      "type": "service",
+      "description": "End-to-end digital transformation advisory and execution services."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ALYAF/profile",
+  "origin": {
+    "leaf": "b28bfa8e10c39683276123a26ddae201dfe3b10574e43bfc1f4d2b1e38172a5e",
+    "parent": "8e7043a028ad9e9f29d5ba0c7c7551ecf3363316ebc1c8e5d98c757fbecd4f01",
+    "timestamp": "2026-07-31T06:15:41.151Z",
+    "source": "profile:0001734520",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b28bfa8e10c39683276123a26ddae201dfe3b10574e43bfc1f4d2b1e38172a5e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.151Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

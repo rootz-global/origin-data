@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Lilium N.V. is developing the Lilium Jet, an electric vertical takeoff and landing (eVTOL) regional air mobility (RAM) aircraft powered by electric jet engines. The company is pursuing type certification, and plans to sell jets to operators and offer aftermarket services via its Lilium POWER-ON customer service organization, covering training, maintenance, material management, flight operations support, and digital solutions.",
+  "tags": [
+    "regional-air-mobility-(ram)",
+    "evtol-aircraft",
+    "turnkey-enterprise-aviation",
+    "private-and-fractional-aircraft-sales",
+    "aftermarket-aviation-services",
+    "visual-flight-rule-(vfr)-certification",
+    "all-weather-certification-(planned)",
+    "airworthiness-requirements-(pdr/cdr-review-process)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LILMF",
   "origin": {
-    "leaf": "7036de1b86104895273e2fbfe8f4de7e9b985afb7335905a231c260e438be3eb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.749Z",
-    "source": null,
+    "leaf": "f6d8609d00d26df56a4aab684e8dec7c80a0cc7b38ad4b6442f11bac9df8f9c8",
+    "parent": "5bc3438dd8cbb8dae69919ccc30389a540b77d70cfc93200d82483a6644d830e",
+    "timestamp": "2026-07-31T06:15:22.791Z",
+    "source": "0001410578-24-000206",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7036de1b86104895273e2fbfe8f4de7e9b985afb7335905a231c260e438be3eb",
+    "verify": "https://origin.rootz.global/api/verify/f6d8609d00d26df56a4aab684e8dec7c80a0cc7b38ad4b6442f11bac9df8f9c8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.749Z",
+    "exported_at": "2026-07-31T06:15:22.791Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

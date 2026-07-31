@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SNN",
+  "name": "SMITH & NEPHEW PLC",
+  "cik": "0000845982",
+  "summary": "Smith & Nephew PLC is a global medical technology company operating across three segments: Orthopaedics, Sports Medicine & ENT, and Wound Management. The company develops and sells medical devices and products including orthopaedic implants, sports medicine equipment, ENT solutions, and advanced wound management products. It serves healthcare customers worldwide and focuses on innovation and accelerating growth in Sports Medicine and Advanced Wound Management.",
+  "products": [
+    {
+      "name": "Orthopaedics Products",
+      "type": "hardware",
+      "description": "Orthopaedic implants and related surgical devices"
+    },
+    {
+      "name": "Sports Medicine & ENT Products",
+      "type": "hardware",
+      "description": "Sports medicine and ear, nose, and throat surgical solutions"
+    },
+    {
+      "name": "Advanced Wound Management (AWM) Products",
+      "type": "service",
+      "description": "Advanced wound care and management products"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SNN/profile",
+  "origin": {
+    "leaf": "56759c4a8603c1269496ab7ec1076bb7ed91478fda404f876affc253a1639a45",
+    "parent": "8a58cf95f1142a23817dae5503001b7a34379a3ce086e6b05c3c336356acc7df",
+    "timestamp": "2026-07-31T06:15:29.377Z",
+    "source": "profile:0000845982",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/56759c4a8603c1269496ab7ec1076bb7ed91478fda404f876affc253a1639a45",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.377Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PMEDF",
+  "name": "Predictmedix Inc.",
+  "cik": "0001868079",
+  "summary": "Predictmedix Inc. is an AI-based health screening company that develops and licenses proprietary artificial intelligence software for health and safety screening products. Its primary product, the Infectious Disease Screening Station (IDSS), screens individuals for signs of infectious disease. The company also has development-stage products for impairment screening (alcohol/cannabis) and mental health screening. It licenses its AI software to third-party fabricators and sellers, primarily Juiceworks Exhibits in North America.",
+  "products": [
+    {
+      "name": "Infectious Disease Screening Station (IDSS) / Safe Entry System",
+      "type": "hardware",
+      "description": "AI-powered station that screens individuals for infectious disease symptoms; fabricated and sold by Juiceworks in North America under a licensing arrangement."
+    },
+    {
+      "name": "Impairment Screening Station",
+      "type": "hardware",
+      "description": "Development-stage station designed to rapidly screen large numbers of people for alcohol or cannabis impairment."
+    },
+    {
+      "name": "Mental Health Screening Station",
+      "type": "hardware",
+      "description": "Development-stage station intended for mental health screening; not yet introduced to market."
+    },
+    {
+      "name": "AI Licensing Software",
+      "type": "software",
+      "description": "Proprietary AI software licensed on a recurring monthly fee basis for use in each Safe Entry Station sold or leased."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "All Canadian Display Company Ltd (Juiceworks Exhibits)",
+      "partnership_type": "OEM",
+      "description": "Informal arrangement where Juiceworks fabricates, markets, and sells the Safe Entry System in North America; company receives licensing fees per unit.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Deepspatial Inc.",
+      "partnership_type": "strategic",
+      "description": "Key officers (Dr. Kushwah, Mr. Kales, Mr. Malhotra) split time between Predictmedix and Deepspatial, an AI-driven geodemographic profiling company.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PMEDF/profile",
+  "origin": {
+    "leaf": "6abf865d90d613f85e956c65669fc71f4ee3c63370f234c27988caf1fca54328",
+    "parent": "f2feafb0dc5fbf9f4a62d53104bb2efb3cf8f5ea546fa2af6247d1ea948acb91",
+    "timestamp": "2026-07-31T06:15:53.002Z",
+    "source": "profile:0001868079",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6abf865d90d613f85e956c65669fc71f4ee3c63370f234c27988caf1fca54328",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.002Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

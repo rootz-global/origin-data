@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Hongli Group Inc. is a Cayman Islands holding company that, through contractual arrangements (VIE structure) with Hongli Shandong, operates a cold roll formed steel profile manufacturing business in mainland China. The company consolidates Hongli Shandong's operations via a series of contractual agreements established in April 2021. It is listed on a U.S. exchange under ticker HLP and does not directly own equity in its PRC operating entities.",
+  "tags": [
+    "cold-roll-formed-steel-profile-manufacturing",
+    "china-manufacturing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HLP",
   "origin": {
-    "leaf": "c441482127cceb0b2ae7079e77093b9a059eddec3a3aeb5d01024ec1fee7f745",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.425Z",
-    "source": null,
+    "leaf": "a9ccf49e957d589c9dcc7d73740dcf5377bbb56c011af23377f7eecfa94637eb",
+    "parent": "140667b9ea68857397d528d7d615db79e4f186089b0273fc480679ac878dfe14",
+    "timestamp": "2026-07-31T06:15:16.850Z",
+    "source": "0001213900-25-042120",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c441482127cceb0b2ae7079e77093b9a059eddec3a3aeb5d01024ec1fee7f745",
+    "verify": "https://origin.rootz.global/api/verify/a9ccf49e957d589c9dcc7d73740dcf5377bbb56c011af23377f7eecfa94637eb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.425Z",
+    "exported_at": "2026-07-31T06:15:16.850Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

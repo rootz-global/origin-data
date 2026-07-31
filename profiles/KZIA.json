@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KZIA",
+  "name": "KAZIA THERAPEUTICS LTD",
+  "cik": "0001075880",
+  "summary": "Kazia Therapeutics Ltd is an Australian biotechnology company focused on oncology drug development. Its lead product candidate is Paxalisib (formerly GDC-0084), a small molecule inhibitor of the PI3K/Akt/mTOR pathway for cancer treatment. Its second candidate is EVT801, a small molecule selective inhibitor of VEGFR3. The company has not yet commercialized any products and finances operations primarily through equity issuances, Australian government R&D grants, and licensing arrangements.",
+  "products": [
+    {
+      "name": "Paxalisib (formerly GDC-0084)",
+      "type": "platform",
+      "description": "Small molecule inhibitor of the PI3K/Akt/mTOR pathway currently in clinical trials for oncology indications."
+    },
+    {
+      "name": "EVT801",
+      "type": "platform",
+      "description": "Small molecule selective inhibitor of vascular endothelial growth factor receptor 3 (VEGFR3) in clinical trials."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Alumni Capital L.P.",
+      "partnership_type": "strategic",
+      "description": "Equity line of credit facility providing additional financing for operations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KZIA/profile",
+  "origin": {
+    "leaf": "37df3f195f3ac8f3257a7bfa7ace5ffb93cab0084b6e684d8b71a5d91b6ff2e7",
+    "parent": "9898935c129c2120ffeab37670d3077f67d56ca6ecd6181874bac00b66f1deff",
+    "timestamp": "2026-07-31T06:15:41.559Z",
+    "source": "profile:0001075880",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/37df3f195f3ac8f3257a7bfa7ace5ffb93cab0084b6e684d8b71a5d91b6ff2e7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.559Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

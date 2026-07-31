@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AAPG",
+  "name": "ASCENTAGE PHARMA GROUP INTERNATIONAL",
+  "cik": "0002023311",
+  "summary": "Ascentage Pharma Group International is a clinical-stage biopharmaceutical company focused on developing novel therapies for cancers and other life-threatening diseases. The company has commercialized olverembatinib in China, a BCR-ABL inhibitor approved by China's NMPA for certain leukemia indications. It conducts operations primarily in China and the United States, with multiple drug candidates in clinical and preclinical development stages.",
+  "products": [
+    {
+      "name": "olverembatinib",
+      "type": "service",
+      "description": "BCR-ABL inhibitor approved by China's NMPA, commercialized in China for leukemia; also under development for U.S. regulatory approval."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Leading biotechnology companies and research institutions",
+      "partnership_type": "strategic",
+      "description": "Collaborations and licensing arrangements with biotechnology companies and research institutions to develop drug candidates.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AAPG/profile",
+  "origin": {
+    "leaf": "69e221741456de408ddd9b093c7ce54b26f3f1a01666f1c8e53d773375066909",
+    "parent": "18d0ae73d1f6943507d92a620a19bc71a8a7d3c3d987d5f0fa2f52e46f7862aa",
+    "timestamp": "2026-07-31T06:15:33.063Z",
+    "source": "profile:0002023311",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/69e221741456de408ddd9b093c7ce54b26f3f1a01666f1c8e53d773375066909",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.063Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

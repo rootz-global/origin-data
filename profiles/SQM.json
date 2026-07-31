@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SQM",
+  "name": "CHEMICAL & MINING CO OF CHILE INC",
+  "cik": "0000909037",
+  "summary": "SQM (Sociedad Química y Minera de Chile) is a Chilean mining and chemical company that extracts and produces lithium, potassium nitrate, iodine, and other specialty chemicals and fertilizers primarily from the Salar de Atacama in northern Chile. Its products serve markets including electric vehicle batteries, agriculture, and industrial applications. SQM holds leasehold rights over mineral resources in the Salar de Atacama through subsidiary SQM Salar SpA under agreements with Corfo expiring December 31, 2030.",
+  "products": [
+    {
+      "name": "Lithium",
+      "type": "hardware",
+      "description": "Lithium compounds used in electric vehicle batteries and energy storage applications."
+    },
+    {
+      "name": "Potassium Nitrate",
+      "type": "hardware",
+      "description": "Specialty fertilizer and industrial chemical derived from Salar de Atacama mineral resources."
+    },
+    {
+      "name": "Iodine",
+      "type": "hardware",
+      "description": "Industrial iodine products extracted from Chilean mineral deposits."
+    },
+    {
+      "name": "Specialty Plant Nutrition Products",
+      "type": "hardware",
+      "description": "Fertilizers and related agricultural chemicals sold to global markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Codelco",
+      "partnership_type": "strategic",
+      "description": "Partnership agreement signed May 31, 2024 to form a joint entity for lithium and potassium production in Salar de Atacama from 2031 to 2060.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Corfo",
+      "partnership_type": "licensing",
+      "description": "Chilean government entity that owns Salar de Atacama mineral rights and leases them to SQM Salar SpA under SQM-Corfo Agreements expiring December 31, 2030.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SQM/profile",
+  "origin": {
+    "leaf": "eeb380c2bde295163283fa56be330e8c556d2d647d085b095ec687113454a16e",
+    "parent": "94c90140d7d19cca60030a4322b39974f8dbd509bcd16b2e9bc30e446f8e13ce",
+    "timestamp": "2026-07-31T06:15:28.898Z",
+    "source": "profile:0000909037",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/eeb380c2bde295163283fa56be330e8c556d2d647d085b095ec687113454a16e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.898Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

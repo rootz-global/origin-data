@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MINBY",
+  "name": "MINEBEA MITSUMI Inc.",
+  "cik": "0001034983",
+  "summary": "MINEBEA MITSUMI Inc. is a Japanese manufacturer incorporated in 1951, originally specializing in miniature ball bearings. Following its 2017 merger with MITSUMI ELECTRIC CO., LTD., it expanded its product portfolio. The company manufactures precision components and electromechanical devices, operating plants, sales offices, and research and development centers globally, with shares listed on the Tokyo Stock Exchange and Nagoya Stock Exchange.",
+  "products": [
+    {
+      "name": "Miniature Ball Bearings",
+      "type": "hardware",
+      "description": "Precision miniature ball bearings, the original core product of the company since its founding in 1951."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MINBY/profile",
+  "origin": {
+    "leaf": "eb8091c9bf0902ec6e5cd7dd6dba69cd44414e09155414176e9f0d76602d5dee",
+    "parent": "ba3f4a3e3edb87305c9ae5bc8cfe2633eef01dfc6c76d12de4ffacbf4a632b38",
+    "timestamp": "2026-07-31T06:15:30.008Z",
+    "source": "profile:0001034983",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/eb8091c9bf0902ec6e5cd7dd6dba69cd44414e09155414176e9f0d76602d5dee",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.008Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

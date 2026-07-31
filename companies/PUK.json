@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Prudential plc (PUK) is an international financial services group providing life insurance, health insurance, and asset management products. The company operates across multiple segments, focusing on long-term savings and protection products. Its business model encompasses new business generation, investment management, and free surplus generation, with operations structured around distinct geographic and product segments.",
+  "tags": [
+    "life-insurance",
+    "health-insurance",
+    "asset-management",
+    "long-term-savings"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PUK",
   "origin": {
-    "leaf": "8d68498c913860e8828aad3acec5d244c3e614ae826da846798d8c438eff33b9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.366Z",
-    "source": null,
+    "leaf": "1a220c60bb1e1cd076dd71ed2bf95652e9745563e21b8bf5a4647922d73c2df8",
+    "parent": "8cd6231521248e7d3f81e37fb52c17d885475990b8fc246c38ed6c5b920508e5",
+    "timestamp": "2026-07-31T06:15:03.666Z",
+    "source": "0001628280-26-021178",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8d68498c913860e8828aad3acec5d244c3e614ae826da846798d8c438eff33b9",
+    "verify": "https://origin.rootz.global/api/verify/1a220c60bb1e1cd076dd71ed2bf95652e9745563e21b8bf5a4647922d73c2df8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.366Z",
+    "exported_at": "2026-07-31T06:15:03.666Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

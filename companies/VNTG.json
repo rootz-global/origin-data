@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Vantage Corp is a Singapore-based shipbroking services company that also operates in Dubai. The company provides shipbroking services, facilitating transactions in the tanker market among other shipping segments. It uses a cloud-based operational control program called Opswiz for managing documentation. The company completed its initial public offering in June 2025 and plans to expand globally through joint ventures, acquisitions, and strategic alliances, with potential entry into Houston and Geneva markets.",
+  "tags": [
+    "shipbroking",
+    "tanker-market",
+    "singapore",
+    "dubai"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VNTG",
   "origin": {
-    "leaf": "fb8e49963cd50a955d97c071ef48851d652dd44e7323fe0a661f88c3908fc506",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.794Z",
-    "source": null,
+    "leaf": "53206eb64ba656e46d223873320df170c50fff1416a9dcd130368ae50b6e1613",
+    "parent": "81b7543a5fb06958b407318c17ae814f1f7a8549fcf78a16b0d6c8f006e84453",
+    "timestamp": "2026-07-31T06:15:18.636Z",
+    "source": "0001641172-25-021092",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fb8e49963cd50a955d97c071ef48851d652dd44e7323fe0a661f88c3908fc506",
+    "verify": "https://origin.rootz.global/api/verify/53206eb64ba656e46d223873320df170c50fff1416a9dcd130368ae50b6e1613",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.794Z",
+    "exported_at": "2026-07-31T06:15:18.636Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

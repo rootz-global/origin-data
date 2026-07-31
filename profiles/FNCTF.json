@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FNCTF",
+  "name": "ORANGE",
+  "cik": "0001038143",
+  "summary": "Orange is a multinational telecommunications operator providing mobile, fixed-line, broadband, and B2B/enterprise services across multiple countries. The company operates telecommunications networks, offers cloud services, cybersecurity solutions, and IT services to consumer and business customers. Orange has a significant presence in Europe and Africa, and served as the sole network provider for broadcasts at the Paris 2024 Olympic Games.",
+  "products": [
+    {
+      "name": "Mobile Services",
+      "type": "service",
+      "description": "Mobile telecommunications services offered to consumer and business customers across multiple countries."
+    },
+    {
+      "name": "Fixed-Line Services",
+      "type": "service",
+      "description": "Fixed-line telephone and broadband connectivity services for residential and business customers."
+    },
+    {
+      "name": "Cloud Services",
+      "type": "platform",
+      "description": "Cloud-based solutions and services offered to B2B and enterprise customers."
+    },
+    {
+      "name": "Cybersecurity Services",
+      "type": "service",
+      "description": "Security solutions protecting networks, data and infrastructure for business and government customers."
+    },
+    {
+      "name": "B2B/Enterprise IT Services",
+      "type": "service",
+      "description": "Integrated IT and telecommunications services for business and government clients."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FNCTF/profile",
+  "origin": {
+    "leaf": "488b52b18dcfc218e5fd8e6bcb8a2dd830b424fb6188bd1e4b228adfa2839330",
+    "parent": "77b765289f65c2a201eb677d18c05caf9bf7bf230918e5c06b6e0dba27492692",
+    "timestamp": "2026-07-31T06:15:52.023Z",
+    "source": "profile:0001038143",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/488b52b18dcfc218e5fd8e6bcb8a2dd830b424fb6188bd1e4b228adfa2839330",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.023Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

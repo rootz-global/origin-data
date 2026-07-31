@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "RoyaLand Co Ltd. is a Bermuda-incorporated company developing a blockchain-based virtual world game called 'the Realm,' which uses an in-game currency called '$Royal.' The company has made very little progress in game development as of fiscal year ended June 30, 2025. It offers equity incentives under a 2023 Equity Incentive Plan and reports under IFRS with a June 30 fiscal year end.",
+  "tags": [
+    "online-gaming",
+    "virtual-worlds",
+    "blockchain-based-entertainment",
+    "ifrs-(international-financial-reporting-standards)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RLNDF",
   "origin": {
-    "leaf": "e91e2757d5c5263704ec02727399798d5c66a1e56d64b0934b90d7ae3ff7f6b6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.602Z",
-    "source": null,
+    "leaf": "1512891d9ff41cf37021df1dbde21fa9d2d0d1dbb4c202b80ce5b033ef65bfcf",
+    "parent": "00b08f11e19e4c16282bb81e32e01d1c4bca6fc66942f79ed06a07a272b6244e",
+    "timestamp": "2026-07-31T06:15:27.397Z",
+    "source": "0001213900-25-104706",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e91e2757d5c5263704ec02727399798d5c66a1e56d64b0934b90d7ae3ff7f6b6",
+    "verify": "https://origin.rootz.global/api/verify/1512891d9ff41cf37021df1dbde21fa9d2d0d1dbb4c202b80ce5b033ef65bfcf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.602Z",
+    "exported_at": "2026-07-31T06:15:27.397Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

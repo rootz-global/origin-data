@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "ALR Technologies SG Ltd. develops and markets diabetes management solutions, including the Diabetes Solution, an FDA-cleared and HIPAA-compliant diabetes management system for human health, and GluCurve, a modified version designed for animal health. The company relies on third-party distributors such as healthcare organizations, medical suppliers, and pharmaceutical companies to sell its products, targeting healthcare professionals and veterinarians in domestic and international markets.",
+  "tags": [
+    "human-health-diabetes-management",
+    "animal-health-diabetes-management",
+    "healthcare-providers-and-administrators",
+    "veterinary-medicine",
+    "fda-clearance",
+    "hipaa-compliance",
+    "u.s.-gaap"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ALRTF",
   "origin": {
-    "leaf": "24541452da85ac2c4eeb80820f8e23cc1982569038ee0549843ef88bb720b8a8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.236Z",
-    "source": null,
+    "leaf": "75e15154ce71caef9c4be7f9706bd854c170a751be0c724084e420b8530a3a61",
+    "parent": "a2e4fc45bef1cdceb1415662b7b43f6e949933ae21908bde99662eb6ac86c44f",
+    "timestamp": "2026-07-31T06:15:20.281Z",
+    "source": "0001903596-25-000224",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/24541452da85ac2c4eeb80820f8e23cc1982569038ee0549843ef88bb720b8a8",
+    "verify": "https://origin.rootz.global/api/verify/75e15154ce71caef9c4be7f9706bd854c170a751be0c724084e420b8530a3a61",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.236Z",
+    "exported_at": "2026-07-31T06:15:20.281Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

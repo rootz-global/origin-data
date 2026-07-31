@@ -1,0 +1,75 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SGHC",
+  "name": "Super Group (SGHC) Ltd",
+  "cik": "0001878057",
+  "summary": "Super Group (SGHC) Ltd is an online sports betting and casino gaming company operating internationally. It offers online sports wagering and casino gaming products through its platforms, utilizing third-party technology providers for casino content, sportsbook technology, sports data, payment processing, and identity verification. The company relies on strategic relationships with land-based casinos, sports teams, event planners, local licensing partners, and advertisers to market and offer its products across multiple jurisdictions.",
+  "products": [
+    {
+      "name": "Online Sports Betting",
+      "type": "platform",
+      "description": "Online sports wagering platform offering betting on sporting events with real-time odds and data."
+    },
+    {
+      "name": "Online Casino Gaming",
+      "type": "platform",
+      "description": "Online casino gaming platform offering various casino games including random number generator-based games."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party casino content providers",
+      "partnership_type": "licensing",
+      "description": "Providers supplying casino content, product and technology for online gaming offerings.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party sportsbook technology providers",
+      "partnership_type": "strategic",
+      "description": "Providers supplying sportsbook technology infrastructure for online sports wagering.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party sports data providers",
+      "partnership_type": "strategic",
+      "description": "Providers supplying real-time and accurate data for sporting events.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party payment processors",
+      "partnership_type": "strategic",
+      "description": "Processors handling customer deposits and withdrawals on company platforms.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Land-based casinos",
+      "partnership_type": "strategic",
+      "description": "Strategic relationships to offer and market products in certain jurisdictions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sports teams",
+      "partnership_type": "strategic",
+      "description": "Strategic relationships to market and offer products in certain jurisdictions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SGHC/profile",
+  "origin": {
+    "leaf": "c77202198373f82ba7965b6c2197160812ca034ea45cf7a946ae16b1cbb1e470",
+    "parent": "1d16d51d753cc4829c877d41b7ff7e5bbb7939186ba54d4a0e13d52ce6ea8a20",
+    "timestamp": "2026-07-31T06:15:30.478Z",
+    "source": "profile:0001878057",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c77202198373f82ba7965b6c2197160812ca034ea45cf7a946ae16b1cbb1e470",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.478Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

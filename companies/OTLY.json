@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Oatly Group AB is a Swedish food and beverage company that produces oat-based products, including oatmilk, ice cream, yogurt alternatives, spreads, and cooking products. Its flagship product is Barista Edition oatmilk. Oatly sources oats from suppliers in Sweden, Canada, the UK, Baltic states, Australia, and Finland, and sells products globally through retail and foodservice channels.",
+  "tags": [
+    "plant-based-dairy-alternatives",
+    "retail-food-and-beverage",
+    "foodservice",
+    "international-consumer-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/OTLY",
   "origin": {
-    "leaf": "798e895b1a7b2bfa94d5b3b6c8fea6655a001ab5043b3ed56400518b57ac1512",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.656Z",
-    "source": null,
+    "leaf": "7ddc70a85b90ec14e5eedd81e4e53ad55bf18edb7f939881ea8067352f7e4ace",
+    "parent": "ee8191edcbe44bbb4043db959272eb2b933684b84c885fec0d20b98528d49013",
+    "timestamp": "2026-07-31T06:15:11.826Z",
+    "source": "0001843586-26-000004",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/798e895b1a7b2bfa94d5b3b6c8fea6655a001ab5043b3ed56400518b57ac1512",
+    "verify": "https://origin.rootz.global/api/verify/7ddc70a85b90ec14e5eedd81e4e53ad55bf18edb7f939881ea8067352f7e4ace",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.656Z",
+    "exported_at": "2026-07-31T06:15:11.826Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

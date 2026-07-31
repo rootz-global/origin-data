@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VIPS",
+  "name": "Vipshop Holdings Ltd",
+  "cik": "0001529192",
+  "summary": "Vipshop Holdings Ltd operates Vipshop Online Platform (vip.com and vipshop.com), a Chinese e-commerce platform specializing in online discount retail. The company sells products from brand partners to consumers, processing orders and payments through its proprietary platform and systems. It also maintains intellectual property including patents, trademarks, copyrights covering software products, and registered domain names critical to its operations.",
+  "products": [
+    {
+      "name": "Vipshop Online Platform",
+      "type": "platform",
+      "description": "Online discount retail e-commerce platform operating under vip.com and vipshop.com for product orders and payments."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VIPS/profile",
+  "origin": {
+    "leaf": "4d90b6ab7e4acdf774024462437b36829da5a8710ac7b568eebbb886e5a45b1d",
+    "parent": "31ac15c47a870517f4e32c9b347d6180e8ce02fac1b1bbe76948c4a3792a7497",
+    "timestamp": "2026-07-31T06:15:29.880Z",
+    "source": "profile:0001529192",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4d90b6ab7e4acdf774024462437b36829da5a8710ac7b568eebbb886e5a45b1d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.880Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

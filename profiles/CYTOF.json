@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CYTOF",
+  "name": "Altamira Therapeutics Ltd.",
+  "cik": "0001601936",
+  "summary": "Altamira Therapeutics Ltd. is a biopharmaceutical company focused on developing RNA delivery technology, including the xPhore platform and product candidates AM-401 and AM-411, both in preclinical development. The company is repositioning from legacy assets including Bentrio nasal spray (protection against airborne allergens and viruses) and AM-125 (treatment of vertigo), seeking to divest or partner these assets while advancing RNA delivery platforms through out-licensing.",
+  "products": [
+    {
+      "name": "xPhore",
+      "type": "platform",
+      "description": "RNA delivery platform technology in preclinical development intended for out-licensing."
+    },
+    {
+      "name": "AM-401",
+      "type": "platform",
+      "description": "RNA delivery drug product candidate in preclinical development."
+    },
+    {
+      "name": "AM-411",
+      "type": "platform",
+      "description": "RNA delivery drug product candidate in preclinical development."
+    },
+    {
+      "name": "Bentrio",
+      "type": "hardware",
+      "description": "Nasal spray for protection against airborne allergens and viruses; legacy asset under divestiture."
+    },
+    {
+      "name": "AM-125",
+      "type": "service",
+      "description": "Development program for treatment of vertigo; legacy asset being partnered or divested."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Altamira Medica AG",
+      "partnership_type": "strategic",
+      "description": "51% stake in subsidiary sold on November 21, 2023 as partial spin-off of Bentrio nasal spray business.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CYTOF/profile",
+  "origin": {
+    "leaf": "c6ec932b12af64a9bccb50bfaaa04419ce4616f92f053a621402231e9be2a8f1",
+    "parent": "d2a0370d2c8b6029468c872ec1b4fea938ca8c7aa6ce8e991466fef70cd92c93",
+    "timestamp": "2026-07-31T06:15:50.096Z",
+    "source": "profile:0001601936",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c6ec932b12af64a9bccb50bfaaa04419ce4616f92f053a621402231e9be2a8f1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.096Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

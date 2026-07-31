@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "ESGL Holdings Ltd, through its main operating subsidiary Environmental Solutions (Asia) Pte Ltd, provides waste collection, disposal, and treatment services primarily in Singapore, focusing on hazardous chemical wastes such as acids. The company processes recyclable waste materials into circular products including Fluorspar, Kao Lin, regenerated acids, copper, and zinc, selling to local and international end users, traders, and overseas refiners.",
+  "tags": [
+    "environmental-services-and-waste-management",
+    "hazardous-chemical-waste-treatment",
+    "circular-economy-and-recycled-commodities",
+    "semiconductor-and-electronics-industry-waste-disposal"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/OIO",
   "origin": {
-    "leaf": "aae0658a0e33f8224974d764f10b47afd0c941f465f1cbfacc8fcc29133c16b7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.115Z",
-    "source": null,
+    "leaf": "ccd747167d60d28061287aceb0159456817bef85cc3bfe0b5c2cc736733d4368",
+    "parent": "51996f231f7af0f5116f0440105c39ea2733f5a6d9b1bf76ba3f61e3a5ae344c",
+    "timestamp": "2026-07-31T06:15:14.944Z",
+    "source": "0001641172-25-006599",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/aae0658a0e33f8224974d764f10b47afd0c941f465f1cbfacc8fcc29133c16b7",
+    "verify": "https://origin.rootz.global/api/verify/ccd747167d60d28061287aceb0159456817bef85cc3bfe0b5c2cc736733d4368",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.115Z",
+    "exported_at": "2026-07-31T06:15:14.944Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

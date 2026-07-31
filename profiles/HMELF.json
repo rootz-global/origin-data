@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HMELF",
+  "name": "Hold Me Ltd",
+  "cik": "0001853630",
+  "summary": "Hold Me Ltd is an Israeli company operating in the digital payments market, offering digital wallet and payment platform solutions. The company previously licensed its technology to Galileo Tech Ltd., its sole customer, which discontinued the licensing agreement. As of December 31, 2024, the company has no active customers and has not generated revenues, while seeking new customers in the digital payments and financial services space.",
+  "products": [
+    {
+      "name": "Digital Wallet",
+      "type": "platform",
+      "description": "A digital wallet solution for consumers and merchants in the digital payments ecosystem."
+    },
+    {
+      "name": "Digital Payment Platform",
+      "type": "platform",
+      "description": "A platform enabling digital payments for financial institutions, merchants, consumers, and retailers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Galileo Tech Ltd.",
+      "partnership_type": "licensing",
+      "description": "Previous sole customer under a licensing agreement that was discontinued; no revenues generated in 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HMELF/profile",
+  "origin": {
+    "leaf": "7d640983dd6c280e81d2105b8b766c48da62cb88beec864347c9f236b61f205f",
+    "parent": "23da8a7e6e99b7c557bcf78547de68fe3079167a5a3beb859d282c2214337020",
+    "timestamp": "2026-07-31T06:15:53.824Z",
+    "source": "profile:0001853630",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7d640983dd6c280e81d2105b8b766c48da62cb88beec864347c9f236b61f205f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.824Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

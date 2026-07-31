@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AFRI",
+  "name": "Forafric Global PLC",
+  "cik": "0001903870",
+  "summary": "Forafric Global PLC is a Gibraltar-incorporated company primarily operating in Morocco, engaged in the agricultural commodities processing business. The company processes and distributes flour and other milled grain products. It is heavily reliant on a related-party supplier for substantially all of its raw materials and serves customers predominantly located in Morocco.",
+  "products": [
+    {
+      "name": "Flour",
+      "type": "hardware",
+      "description": "Milled wheat flour produced and distributed primarily in Morocco."
+    },
+    {
+      "name": "Milled grain products",
+      "type": "hardware",
+      "description": "Processed agricultural commodity products derived from grain milling operations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AFRI/profile",
+  "origin": {
+    "leaf": "8ad2a271881d5bb5543819367cb7e946fd392794b03fdef7be9250eae6a0a13c",
+    "parent": "79aeb9e10c49881f00887295aca14494a12b333e290385ec9a907ded38da5aff",
+    "timestamp": "2026-07-31T06:15:38.580Z",
+    "source": "profile:0001903870",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8ad2a271881d5bb5543819367cb7e946fd392794b03fdef7be9250eae6a0a13c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.580Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

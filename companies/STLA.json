@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Stellantis N.V. is a global automotive manufacturer formed through the merger of Fiat Chrysler Automobiles and PSA Group. The company designs, engineers, manufactures, and sells vehicles and related parts and services across multiple brands. Its operations span multiple geographic segments and it provides financial services related to its automotive business.",
+  "tags": [
+    "north-america",
+    "europe",
+    "middle-east-&-africa",
+    "south-america",
+    "asia-pacific"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/STLA",
   "origin": {
-    "leaf": "88258adffdbc957137afa8a0720881d88b13e2b77ce2c569221bf982ce8f01c4",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.411Z",
-    "source": null,
+    "leaf": "aef0b0ac99e27388f00edf106428732de8f63f6e2bc9c3a4800b8119efe230af",
+    "parent": "1f410c3e16ee6954f269e0eab3172fb5db7d325ebc36903f72cdaa7545576e4c",
+    "timestamp": "2026-07-31T06:15:04.183Z",
+    "source": "0001605484-26-000021",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/88258adffdbc957137afa8a0720881d88b13e2b77ce2c569221bf982ce8f01c4",
+    "verify": "https://origin.rootz.global/api/verify/aef0b0ac99e27388f00edf106428732de8f63f6e2bc9c3a4800b8119efe230af",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.411Z",
+    "exported_at": "2026-07-31T06:15:04.183Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

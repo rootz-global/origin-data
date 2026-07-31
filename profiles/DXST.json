@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DXST",
+  "name": "Decent Holding Inc.",
+  "cik": "0001958133",
+  "summary": "Decent Holding Inc. (DXST) is a Cayman Islands holding company operating through its Chinese subsidiary, Shandong Dingxin Ecology Environmental Co., Ltd. The company specializes in wastewater treatment (particularly protein-rich industrial wastewater), ecological river restoration and water quality management, and microbial products for pollutant removal. For fiscal year 2025, river water quality management contributed ~51% of revenue, wastewater treatment ~32%, and microbial products ~16%.",
+  "products": [
+    {
+      "name": "Wastewater Treatment Services",
+      "type": "service",
+      "description": "Protein-rich industrial wastewater treatment using centrifugal separation, ultrafiltration, nanofiltration, reverse osmosis, and spray drying to extract reusable proteins and polysaccharides."
+    },
+    {
+      "name": "River Water Quality Management",
+      "type": "service",
+      "description": "Ecological river restoration and river ecosystem management to enhance water quality in urban and environmental settings."
+    },
+    {
+      "name": "Microbial Products",
+      "type": "hardware",
+      "description": "Microbial products used for pollutant removal and water quality enhancement in industrial and environmental applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Yantai University",
+      "partnership_type": "development",
+      "description": "Memorandum of understanding for scientific research and development collaboration.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Craft Capital Management LLC",
+      "partnership_type": "strategic",
+      "description": "Acted as representative of underwriters for the Company's January 2025 IPO on Nasdaq Capital Market.",
+      "start_date": null
+    },
+    {
+      "partner_name": "D. Boral Capital LLC",
+      "partnership_type": "strategic",
+      "description": "Acted as sole placement agent for the November 2025 follow-on offering raising approximately US$8.0 million.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DXST/profile",
+  "origin": {
+    "leaf": "4b653910260b41004f22c1e6ea508eafedf94795002c160968aba191e9e31066",
+    "parent": "293975056fde33bc412238e0a1fb2b683f00d51d7e9e7dec2376868827be034e",
+    "timestamp": "2026-07-31T06:15:40.469Z",
+    "source": "profile:0001958133",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4b653910260b41004f22c1e6ea508eafedf94795002c160968aba191e9e31066",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.469Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

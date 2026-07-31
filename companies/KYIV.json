@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Kyivstar Group Ltd. is a leading telecommunications provider and digital business operating in Ukraine. Through its subsidiary JSC Kyivstar and UTC, it provides mobile and fixed-line telecommunications services. The company operates a combined telecommunications network across Ukraine, offering connectivity services to consumers and businesses, while also pursuing digital business initiatives.",
+  "tags": [
+    "mobile-telecommunications",
+    "fixed-line-telecommunications",
+    "digital-services",
+    "ukraine-consumer-market",
+    "ukraine-business-to-government-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KYIV",
   "origin": {
-    "leaf": "304ec9e96a0c6754572f06187ff6b23259bf3d81572d1d27ffe74d156068dfa2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.847Z",
-    "source": null,
+    "leaf": "5d83b7460a252e1313d4a45afcffb917087d671d78950ed8ab365db9b91d7679",
+    "parent": "b6af1d208dea4e1ef93ec97105d6ac788165549af4c490fd69123168082ca82c",
+    "timestamp": "2026-07-31T06:15:06.886Z",
+    "source": "0002062440-26-000006",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/304ec9e96a0c6754572f06187ff6b23259bf3d81572d1d27ffe74d156068dfa2",
+    "verify": "https://origin.rootz.global/api/verify/5d83b7460a252e1313d4a45afcffb917087d671d78950ed8ab365db9b91d7679",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.847Z",
+    "exported_at": "2026-07-31T06:15:06.886Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

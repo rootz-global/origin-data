@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AEG",
+  "name": "AEGON LTD.",
+  "cik": "0000769218",
+  "summary": "Aegon Ltd. is a Bermuda-incorporated international financial services group headquartered in Schiphol, The Netherlands. The company provides life insurance, pension, asset management, and financial protection products and services. It operates across multiple segments including Americas, United Kingdom, International, and Aegon Asset Management, serving customers through various insurance and investment solutions prepared under IFRS accounting standards.",
+  "products": [
+    {
+      "name": "Life Insurance",
+      "type": "service",
+      "description": "Life insurance products offered across Americas, UK, and International segments."
+    },
+    {
+      "name": "Pension Products",
+      "type": "service",
+      "description": "Pension and retirement savings products for individual and institutional customers."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Investment and asset management services provided through Aegon Asset Management segment."
+    },
+    {
+      "name": "5.500% Fixed-to-Floating Rate Subordinated Notes due 2048",
+      "type": "service",
+      "description": "Subordinated notes listed on NYSE under ticker AG48."
+    },
+    {
+      "name": "5.100% Subordinated Notes due 2049",
+      "type": "service",
+      "description": "Subordinated notes issued by Aegon Funding Company LLC, listed on NYSE under ticker AEFC."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AEG/profile",
+  "origin": {
+    "leaf": "d6d4cc2c5682f56738f1897014e6654f43e9409442425615861e11c97a05ed87",
+    "parent": "6771aead871676670426c2be90ea347eb9bd2a0fd965255c1efd0a882eb058d5",
+    "timestamp": "2026-07-31T06:15:29.535Z",
+    "source": "profile:0000769218",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d6d4cc2c5682f56738f1897014e6654f43e9409442425615861e11c97a05ed87",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.535Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

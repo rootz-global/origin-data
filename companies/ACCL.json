@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Acco Group Holdings Ltd provides professional corporate services through its Operating Subsidiaries, primarily in Hong Kong and Singapore. Its services include corporate secretarial services, accounting, tax computation, annual compliance, company formation, and intellectual property (IP) registration. The company serves business clients requiring statutory record maintenance, regulatory compliance, and related professional services. Revenue is derived from both recurring services such as annual compliance and one-time services such as company formation and IP registration.",
+  "tags": [
+    "corporate-secretarial-and-compliance-services",
+    "accounting-and-tax-services",
+    "intellectual-property-registration",
+    "hong-kong-professional-services-market",
+    "singapore-professional-services-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ACCL",
   "origin": {
-    "leaf": "d2017035ab97fc54863c21f28169a7fecc001dfeb7926f7ef977b4173452716a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.906Z",
-    "source": null,
+    "leaf": "4cdcf6d8751d90dd442191be3741335091bb3ac407b9dbd06e86c40fe1ed2024",
+    "parent": "0ff25f1a5ff9b33e3af2b885fc50e1815bd97fec372db2313061e18fb623d96c",
+    "timestamp": "2026-07-31T06:15:19.090Z",
+    "source": "0001213900-25-111270",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d2017035ab97fc54863c21f28169a7fecc001dfeb7926f7ef977b4173452716a",
+    "verify": "https://origin.rootz.global/api/verify/4cdcf6d8751d90dd442191be3741335091bb3ac407b9dbd06e86c40fe1ed2024",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.906Z",
+    "exported_at": "2026-07-31T06:15:19.090Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

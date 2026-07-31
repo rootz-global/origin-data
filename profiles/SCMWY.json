@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SCMWY",
+  "name": "SWISSCOM AG",
+  "cik": "0001069336",
+  "summary": "Swisscom AG is Switzerland's leading telecommunications company, offering fixed-line telephony, mobile communications, broadband internet (xDSL), and enterprise solutions. It operates through segments including Fixnet, Swisscom Mobile, and Solutions. As of end of 2006, Swisscom served approximately 3.747 million fixed-line access lines, 4.632 million mobile subscribers, and 1.368 million xDSL lines, primarily in Switzerland.",
+  "products": [
+    {
+      "name": "Fixed-line telephony",
+      "type": "service",
+      "description": "PSTN and ISDN fixed-line access and calling services for residential and business customers in Switzerland."
+    },
+    {
+      "name": "Swisscom Mobile",
+      "type": "service",
+      "description": "Mobile telecommunications services with approximately 4.632 million subscribers as of end of 2006."
+    },
+    {
+      "name": "xDSL broadband internet",
+      "type": "service",
+      "description": "Broadband internet access services via DSL technology, with 1.368 million lines as of end of 2006."
+    },
+    {
+      "name": "Swisscom Solutions",
+      "type": "service",
+      "description": "Enterprise and business communications solutions including fixed-line and data services for corporate customers."
+    },
+    {
+      "name": "Wholesale broadband access",
+      "type": "service",
+      "description": "Wholesale ADSL and bitstream access services provided to third-party telecommunications competitors."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SCMWY/profile",
+  "origin": {
+    "leaf": "2247f34843712c8da6594483ab672f40e6e3ad4dfb07a5788e82002be9f4d22e",
+    "parent": "59ca019abb09b7cd668a0cc22fb1838016248c40fe2991fb20f68d0fb33678cd",
+    "timestamp": "2026-07-31T06:15:28.368Z",
+    "source": "profile:0001069336",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2247f34843712c8da6594483ab672f40e6e3ad4dfb07a5788e82002be9f4d22e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.368Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

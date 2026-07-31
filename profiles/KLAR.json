@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KLAR",
+  "name": "Klarna Group plc",
+  "cik": "0002003292",
+  "summary": "Klarna Group plc is a global payments network and shopping platform connecting consumers and merchants. It offers buy now pay later (BNPL) solutions, the Klarna card (a Visa card), payment processing via API integrations, and advertising solutions. Klarna partners with merchants across verticals, channels, and geographies, enabling checkout financing, consumer acquisition, and direct merchant-consumer relationships. It holds banking and electronic money licenses and operates across numerous jurisdictions.",
+  "products": [
+    {
+      "name": "Klarna Payments",
+      "type": "platform",
+      "description": "Allows merchants to add Klarna as a payment method to online checkout via API or partner PSP platforms."
+    },
+    {
+      "name": "Klarna Card",
+      "type": "service",
+      "description": "A Visa card enabling consumers to access Klarna payment methods in physical stores or online without merchant integration."
+    },
+    {
+      "name": "Advertising Solutions",
+      "type": "service",
+      "description": "Innovative advertising products enabling merchants to reach consumers through Klarna's network."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Adyen",
+      "partnership_type": "strategic",
+      "description": "Serves as merchant of record (MoR), enabling Klarna to reach merchants without direct individual integration.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Stripe",
+      "partnership_type": "strategic",
+      "description": "Serves as merchant of record (MoR), bringing merchants to Klarna's network.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Visa",
+      "partnership_type": "strategic",
+      "description": "Card network partner for the Klarna card product, subject to PCI-DSS and card network standards.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KLAR/profile",
+  "origin": {
+    "leaf": "840e0fc787e82e9f9cd4da0877d994d1f6018053d9d8f5c4b15b7792f85ffbfa",
+    "parent": "f388ac349027b1ae98784859a69233220c014537a8396786f3820498f6f6b58d",
+    "timestamp": "2026-07-31T06:15:30.734Z",
+    "source": "profile:0002003292",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/840e0fc787e82e9f9cd4da0877d994d1f6018053d9d8f5c4b15b7792f85ffbfa",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.734Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

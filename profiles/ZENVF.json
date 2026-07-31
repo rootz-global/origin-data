@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZENVF",
+  "name": "Zenvia Inc.",
+  "cik": "0001836934",
+  "summary": "Zenvia Inc. is a Brazil-based company listed on the Nasdaq Capital Market under the symbol ZENV since July 23, 2021. The filing excerpt focuses primarily on corporate governance, legal proceedings, dividend policy, and share listing details rather than product or service descriptions. Zenvia has acquired companies such as Kanon Servicos em Tecnologia da Informacao Ltda. and operates through subsidiaries, but specific product and service details are not described in this section.",
+  "live_api": "https://origin.rootz.global/api/company/ZENVF/profile",
+  "origin": {
+    "leaf": "91d971e2f0c9f0f12f3b38b890751b47bafc81a5caa5dc1dceeb8cac0b29e5e2",
+    "parent": "bdf18f35a9a740e2424859c4b1a2ca3366fbab3d7997c0fec1a16cb3a57971dd",
+    "timestamp": "2026-07-31T06:15:53.784Z",
+    "source": "profile:0001836934",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/91d971e2f0c9f0f12f3b38b890751b47bafc81a5caa5dc1dceeb8cac0b29e5e2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.784Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

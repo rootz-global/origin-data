@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ARCO",
+  "name": "Arcos Dorados Holdings Inc.",
+  "cik": "0001508478",
+  "summary": "Arcos Dorados Holdings Inc. is the world's largest McDonald's franchisee, operating and franchising McDonald's restaurants across Latin America and the Caribbean. The company operates company-owned restaurants and sub-franchises locations, serving quick-service restaurant (QSR) food and beverage products under the McDonald's brand. It operates in multiple countries including Argentina, Brazil, Venezuela, Ecuador, Uruguay, and others in the region.",
+  "products": [
+    {
+      "name": "McDonald's Restaurant Operations",
+      "type": "service",
+      "description": "Company-operated McDonald's quick-service restaurants offering food and beverage products across Latin America and the Caribbean."
+    },
+    {
+      "name": "McDonald's Franchised Restaurants",
+      "type": "service",
+      "description": "Sub-franchised McDonald's restaurant locations operated by franchisees under Arcos Dorados' master franchise agreements."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "McDonald's",
+      "partnership_type": "licensing",
+      "description": "Master Franchise Agreements (MFAs) granting Arcos Dorados the right to operate and sub-franchise McDonald's restaurants across Latin America and the Caribbean.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ARCO/profile",
+  "origin": {
+    "leaf": "c22b42d64cb6688a2a623ef22f85902280a55e066e874263dba50fb7407c62f7",
+    "parent": "8ba07cf63c1efcd75cdc1dce843a2c408980de91d16cf7412c345923a929d9f3",
+    "timestamp": "2026-07-31T06:15:33.408Z",
+    "source": "profile:0001508478",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c22b42d64cb6688a2a623ef22f85902280a55e066e874263dba50fb7407c62f7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.408Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

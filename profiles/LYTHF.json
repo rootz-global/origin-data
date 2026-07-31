@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LYTHF",
+  "name": "Lytus Technologies Holdings PTV. Ltd.",
+  "cik": "0001816319",
+  "summary": "Lytus Technologies Holdings PTV. Ltd. is a foreign private issuer operating a streaming and internet services platform primarily in India. The company offers an integrated online platform for streaming, internet services, and healthcare services. It reported approximately 1 million paid home subscribers, equating to a claimed 4 million user base calculated using an industry average of 4.4 users per household in India.",
+  "products": [
+    {
+      "name": "Lytus Online Platform",
+      "type": "platform",
+      "description": "Integrated streaming and internet services platform targeting subscribers in India with collective and integrated offerings."
+    },
+    {
+      "name": "Healthcare Services Platform",
+      "type": "service",
+      "description": "Healthcare-related services offered through the Lytus platform, subject to liability risks inherent in the healthcare industry."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LYTHF/profile",
+  "origin": {
+    "leaf": "e213f844222c47d318a8eb65f5a4009194684d41478446b6bbcd656c737f14f0",
+    "parent": "f0a7ae1ee7fffa9f40e63997887c137ed42fe4ac553c4dc95ee6dcf7f14a3c51",
+    "timestamp": "2026-07-31T06:15:29.458Z",
+    "source": "profile:0001816319",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e213f844222c47d318a8eb65f5a4009194684d41478446b6bbcd656c737f14f0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.458Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

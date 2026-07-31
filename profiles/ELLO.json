@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ELLO",
+  "name": "Ellomay Capital Ltd.",
+  "cik": "0000946394",
+  "summary": "Ellomay Capital Ltd. is an Israeli-based renewable energy company that develops, constructs, and operates solar, pumped storage, and waste-to-energy (WtE) plants across Europe and Israel. Key assets include the Talasol Solar Plant, WtE plants in the Netherlands, a 156 MW pumped storage project at Manara Cliff in Israel, and holdings in Dorad Energy Ltd. and Ellomay Luzon Energy Infrastructures Ltd.",
+  "products": [
+    {
+      "name": "Talasol Solar Plant",
+      "type": "hardware",
+      "description": "Large-scale solar photovoltaic power plant generating electricity from solar energy."
+    },
+    {
+      "name": "Manara Pumped Storage Project",
+      "type": "hardware",
+      "description": "156 MW pumped storage hydroelectric project under construction at Manara Cliff, Israel."
+    },
+    {
+      "name": "Waste-to-Energy Plants",
+      "type": "hardware",
+      "description": "WtE facilities in the Netherlands converting waste materials into energy."
+    },
+    {
+      "name": "Dorad Power Plant",
+      "type": "hardware",
+      "description": "Natural gas power plant in Israel operated by Dorad Energy Ltd., in which Ellomay holds a stake."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ellomay Luzon Energy Infrastructures Ltd. (f/k/a U. Dori Energy Infrastructures Ltd.)",
+      "partnership_type": "strategic",
+      "description": "Joint control partnership in Israeli energy infrastructure operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dorad Energy Ltd.",
+      "partnership_type": "strategic",
+      "description": "Minority holdings partnership in an Israeli natural gas power plant.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ELLO/profile",
+  "origin": {
+    "leaf": "a874b4e78fa3596bf684173876ce118395d212c1697c3a260be73ee628a62671",
+    "parent": "546ff37ae82a8e9f845481e45628bb715aeabd949bf896690c304801a958347c",
+    "timestamp": "2026-07-31T06:15:37.838Z",
+    "source": "profile:0000946394",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a874b4e78fa3596bf684173876ce118395d212c1697c3a260be73ee628a62671",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.838Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

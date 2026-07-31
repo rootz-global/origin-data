@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "BW LPG Ltd is a leading LPG shipping company operating a fleet of Very Large Gas Carriers (VLGCs) and other LPG vessels. The Group provides LPG transportation services globally, generating revenue through spot market voyages, time charters, and Contracts of Affreightment (CoAs). It also operates a Product Services segment engaged in LPG trading, leveraging arbitrage opportunities and chartered-in vessels to optimize shipping routes and profitability.",
+  "tags": [
+    "lpg-shipping",
+    "lpg-trading",
+    "petrochemical-transport",
+    "middle-east-to-asia-shipping-routes",
+    "global-gas-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BWLP",
   "origin": {
-    "leaf": "7b0cccb59eecf26f562ad2456999ea4cf10ec204340ba7de6bad7bae68167335",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.818Z",
-    "source": null,
+    "leaf": "ad00ec2744fda216fcf83e677bb0af18b58ef467436a1d75d896c5bd3b02b2df",
+    "parent": "97fa736ca1609986bd517e27a2ad39e252c1d925050ef76a3d419b8d44575d39",
+    "timestamp": "2026-07-31T06:15:06.654Z",
+    "source": "0001104659-26-037215",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7b0cccb59eecf26f562ad2456999ea4cf10ec204340ba7de6bad7bae68167335",
+    "verify": "https://origin.rootz.global/api/verify/ad00ec2744fda216fcf83e677bb0af18b58ef467436a1d75d896c5bd3b02b2df",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.818Z",
+    "exported_at": "2026-07-31T06:15:06.654Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AMTD",
+  "name": "AMTD IDEA GROUP",
+  "cik": "0001769731",
+  "summary": "AMTD IDEA Group is a Cayman Islands holding company operating across financial services, media, entertainment, and hospitality. Its businesses include capital market solutions, digital financial services, insurance intermediary services through AMTD Risk Solutions Group Limited, luxury and fashion media, motion picture production, and hospitality services through its consolidated entity TGE. The company operates primarily in Asia, Europe, the United Kingdom, and the United States.",
+  "products": [
+    {
+      "name": "Capital Market Solutions",
+      "type": "service",
+      "description": "Underwriting and financial advisory services for capital markets transactions."
+    },
+    {
+      "name": "Digital Financial Services",
+      "type": "platform",
+      "description": "Digital financial products and services including insurance distribution via online platform."
+    },
+    {
+      "name": "Insurance Intermediary Services",
+      "type": "service",
+      "description": "Online insurance product recommendations and brokerage through AMTD Risk Solutions Group Limited."
+    },
+    {
+      "name": "Print Publications and Digital Media",
+      "type": "service",
+      "description": "Luxury, fashion, and arts media content including print and digital publications via TGE."
+    },
+    {
+      "name": "Motion Picture Production",
+      "type": "service",
+      "description": "Co-production and financial investment in motion pictures through TGE."
+    },
+    {
+      "name": "Hospitality Services",
+      "type": "service",
+      "description": "Hotel ownership and hospitality operations through TGE."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AMTD/profile",
+  "origin": {
+    "leaf": "a126af66de3ce3badd3f84d97e819fd5a944c6769d583b2ae212ced4952f439a",
+    "parent": "8eadb222ef3e169e0b2315ff4411db6142a0964fee5305b06da4056c8c6d392d",
+    "timestamp": "2026-07-31T06:15:41.743Z",
+    "source": "profile:0001769731",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a126af66de3ce3badd3f84d97e819fd5a944c6769d583b2ae212ced4952f439a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.743Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

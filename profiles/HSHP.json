@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HSHP",
+  "name": "Himalaya Shipping Ltd.",
+  "cik": "0001959455",
+  "summary": "Himalaya Shipping Ltd. is a Bermuda-incorporated dry bulk shipping company that owns and operates a fleet of dry bulk vessels engaged in international maritime trade. The company maintains hull and machinery insurance, war risks insurance, and protection and indemnity insurance for its fleet. It operates under international maritime regulations including MARPOL and SOLAS conventions.",
+  "products": [
+    {
+      "name": "Dry Bulk Vessel Operations",
+      "type": "service",
+      "description": "Ownership and operation of dry bulk vessels for international maritime cargo transport."
+    },
+    {
+      "name": "Loss of Hire Insurance Coverage",
+      "type": "service",
+      "description": "Fleet covered at $30,000 per day with a 14-day deductible for loss of hire insurance."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "International Group of Protection and Indemnity Clubs",
+      "partnership_type": "strategic",
+      "description": "P&I insurance provided by member clubs covering approximately 90% of world commercial tonnage.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HSHP/profile",
+  "origin": {
+    "leaf": "a0a2aa927d22fb0daac7a0ead21f14ccc6e0eefa708f025ab607b454f882442b",
+    "parent": "5acb261ab763b37d6b10423eed8545dc3b60a5caefe68159adcea97dea41ceea",
+    "timestamp": "2026-07-31T06:15:35.696Z",
+    "source": "profile:0001959455",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a0a2aa927d22fb0daac7a0ead21f14ccc6e0eefa708f025ab607b454f882442b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.696Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

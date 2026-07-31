@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KEN",
+  "name": "Kenon Holdings Ltd.",
+  "cik": "0001611005",
+  "summary": "Kenon Holdings Ltd. is a holding company that owns and operates businesses in the energy sector. Its primary asset is OPC Energy, an Israeli-listed power generation company operating in Israel and the United States through its subsidiary CPV Group. OPC develops, constructs, and operates power plants including natural gas and renewable energy projects. Kenon also holds a remaining interest in Qoros, a Chinese automotive company, which it is in the process of selling.",
+  "products": [
+    {
+      "name": "OPC Israel Power Generation",
+      "type": "service",
+      "description": "Natural gas-fired and renewable power generation and supply in Israel"
+    },
+    {
+      "name": "CPV Group Projects",
+      "type": "service",
+      "description": "Power generation projects including renewables and natural gas in the United States"
+    },
+    {
+      "name": "CPV Renewables",
+      "type": "service",
+      "description": "Renewable energy subsidiary of CPV Group that raised $300 million equity financing in 2024"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CPV Renewables minority investor",
+      "partnership_type": "strategic",
+      "description": "CPV Renewables raised $300 million in equity financing for 33.33% equity interest in 2024",
+      "start_date": null
+    },
+    {
+      "partner_name": "Majority Qoros Shareholder",
+      "partnership_type": "strategic",
+      "description": "Agreement to sell Kenon's remaining interest in Qoros to the Majority Qoros Shareholder",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KEN/profile",
+  "origin": {
+    "leaf": "c5ff6779e6a0a417e63ad7e7693271ad04a594061c9b873b80e1057695157082",
+    "parent": "33de7238653c063efa57371a3d2e49eb7faed0574972320ca48ea317037a1381",
+    "timestamp": "2026-07-31T06:15:31.010Z",
+    "source": "profile:0001611005",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c5ff6779e6a0a417e63ad7e7693271ad04a594061c9b873b80e1057695157082",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.010Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "CCSC Technology International Holdings Ltd is a manufacturer of interconnect products, operating primarily through its PRC subsidiary CCSC Interconnect DG, a wholly-foreign owned enterprise based in China. The company produces interconnect products and conducts its manufacturing operations in China. It is listed on Nasdaq under ticker CCTG and completed its IPO with Class A Ordinary Shares traded on U.S. exchanges.",
+  "tags": [
+    "interconnect-products-manufacturing",
+    "china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CCTG",
   "origin": {
-    "leaf": "a92c4a79d465217cf3713a9ca400cf5510788fccf2f426e72a130b4a6347efc7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.590Z",
-    "source": null,
+    "leaf": "bb0be379e30e6b2a7e13bfc3dad7293169104bb60ec08c48377e447d904eb0bc",
+    "parent": "a1372ec619c2f16eb956103e6e2a65985bee2529fbb53d983496d3fe7ba8e018",
+    "timestamp": "2026-07-31T06:15:21.705Z",
+    "source": "0001213900-25-065153",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a92c4a79d465217cf3713a9ca400cf5510788fccf2f426e72a130b4a6347efc7",
+    "verify": "https://origin.rootz.global/api/verify/bb0be379e30e6b2a7e13bfc3dad7293169104bb60ec08c48377e447d904eb0bc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.590Z",
+    "exported_at": "2026-07-31T06:15:21.705Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

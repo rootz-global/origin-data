@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Cellectis S.A. is a clinical-stage biotechnology company developing allogeneic CAR T-cell immunotherapy product candidates, including UCART22 and UCART20x22, for cancer treatment. The company uses gene-editing technology to create off-the-shelf cell therapies. Cellectis licenses its technology and collaborates with partners including AstraZeneca, which has reserved 25 genetic targets under a Joint Research and Collaboration Agreement for development of up to 10 candidate products.",
+  "tags": [
+    "oncology",
+    "cell-therapy",
+    "gene-therapy",
+    "allogeneic-car-t-cell-immunotherapy",
+    "cgmp-(current-good-manufacturing-practice)",
+    "ind-(investigational-new-drug)-application",
+    "bla-(biologics-license-application)",
+    "atmp-regulation-(ec)-no-1394/2007"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CLLS",
   "origin": {
-    "leaf": "8c67985aa91c4821f9bc9be7b0c7618da0e4d7e6b6a290f297205a445fc618e7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.632Z",
-    "source": null,
+    "leaf": "d6efc86356c013d60f43d84f77ca2221b2a2815ed83ecc374de5cde4025dcd70",
+    "parent": "9bf3db7ab6e7c757fb12ea72e3c9f6e8d1b70c8bb86c8014bc364bb55eb69f1e",
+    "timestamp": "2026-07-31T06:15:11.745Z",
+    "source": "0001193125-26-116428",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8c67985aa91c4821f9bc9be7b0c7618da0e4d7e6b6a290f297205a445fc618e7",
+    "verify": "https://origin.rootz.global/api/verify/d6efc86356c013d60f43d84f77ca2221b2a2815ed83ecc374de5cde4025dcd70",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.632Z",
+    "exported_at": "2026-07-31T06:15:11.745Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

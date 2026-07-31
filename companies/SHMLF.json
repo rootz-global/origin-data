@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "SHL Telemedicine Ltd provides telemedicine and telehealth services, offering remote cardiac and medical monitoring solutions to private pay consumers and through business customers including health plans, employers, and government agencies. The company operates the Mediton Group in Israel, which provides healthcare services. SHL develops and markets medical devices used by subscribers alongside software platforms for telemedicine service delivery across multiple international markets.",
+  "tags": [
+    "telehealth-and-telemedicine-services",
+    "private-pay-consumers",
+    "health-plans-and-insurers",
+    "employers",
+    "government-agencies",
+    "israeli-healthcare-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SHMLF",
   "origin": {
-    "leaf": "b492d39cf26c00366c1117b321e3c5407f9b906e6baead2948be187babd74982",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.529Z",
-    "source": null,
+    "leaf": "6709559e4dd324dcae1139ca7ee095a61dfc0775823870c9c5a666c19eb5d682",
+    "parent": "eb2d77d9aa1476779860cf4a440cc3811281edb50060158fa4c2ab4eda1ea816",
+    "timestamp": "2026-07-31T06:15:26.984Z",
+    "source": "0001178913-25-001815",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b492d39cf26c00366c1117b321e3c5407f9b906e6baead2948be187babd74982",
+    "verify": "https://origin.rootz.global/api/verify/6709559e4dd324dcae1139ca7ee095a61dfc0775823870c9c5a666c19eb5d682",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.529Z",
+    "exported_at": "2026-07-31T06:15:26.984Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

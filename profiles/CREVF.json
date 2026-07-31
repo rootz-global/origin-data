@@ -1,0 +1,91 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CREVF",
+  "name": "Carbon Revolution Public Ltd Co",
+  "cik": "0001960208",
+  "summary": "Carbon Revolution Public Limited Company is an Irish-incorporated, early-stage technology company that designs and manufactures single-piece carbon fiber wheels for the global automotive industry. Founded in 2007 and operating out of Geelong, Australia, it supplies lightweight carbon fiber wheels—up to 40-50% lighter than aluminum—to major OEMs including Ford, Ferrari, General Motors, Renault, Jaguar Land Rover, and Lamborghini, across both internal combustion engine and electric vehicle platforms.",
+  "products": [
+    {
+      "name": "Single-piece Carbon Fiber Wheels",
+      "type": "hardware",
+      "description": "Lightweight carbon fiber wheels for OEM automotive applications, offering up to 40-50% weight saving over aluminum."
+    },
+    {
+      "name": "Diamond Weave Technology",
+      "type": "hardware",
+      "description": "Patent-pending surface finish technology providing aesthetic carbon fiber appearance on wheel face."
+    },
+    {
+      "name": "Thermal Barrier Coating (TBC)",
+      "type": "hardware",
+      "description": "Proprietary coating technology providing increased thermal resistance to brake heat for track-use wheels."
+    },
+    {
+      "name": "Aftersales/Aftermarket Wheels",
+      "type": "hardware",
+      "description": "Carbon fiber wheels sold through aftersales and aftermarket channels across seven programs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ford",
+      "partnership_type": "OEM",
+      "description": "Supply of carbon fiber wheels for Ford GT, Mustang Shelby GT350R, GT500, and Mustang Dark Horse.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ferrari",
+      "partnership_type": "OEM",
+      "description": "Supply of carbon fiber wheels for 488 Pista, F8 Tributo, F8 Spider, SF90 Stradale, 812 Competizione, 296 GTB and GTS.",
+      "start_date": null
+    },
+    {
+      "partner_name": "General Motors",
+      "partnership_type": "OEM",
+      "description": "Supply of carbon fiber wheels for Chevrolet Corvette Z06/Z07, E-Ray, and Corvette ZR1.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Renault",
+      "partnership_type": "OEM",
+      "description": "Supply of carbon fiber wheels for Megane RS Trophy R.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Jaguar Land Rover",
+      "partnership_type": "OEM",
+      "description": "Supply of carbon fiber wheels for Range Rover Sport SV, first SUV wheel program for Carbon Revolution.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Lamborghini",
+      "partnership_type": "OEM",
+      "description": "Supply of carbon fiber wheels for the Lamborghini Temerario; first program with Volkswagen Group.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Orion Infrastructure Capital (OIC)",
+      "partnership_type": "strategic",
+      "description": "OIC received preference shares as part of the post-Business Combination capital structure under Irish law.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CREVF/profile",
+  "origin": {
+    "leaf": "b9f54b2de6af469a9b176c7511805d3fcec3d4c3095399966f5eb43c25498f5f",
+    "parent": "0ecab42c68d66cde10fabf2b156141242fb1eab39d649b1f680288870fda9ff0",
+    "timestamp": "2026-07-31T06:15:50.231Z",
+    "source": "profile:0001960208",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b9f54b2de6af469a9b176c7511805d3fcec3d4c3095399966f5eb43c25498f5f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.231Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

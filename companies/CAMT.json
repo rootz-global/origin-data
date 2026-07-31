@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Camtek Ltd. is an Israeli company that develops, manufactures, and sells inspection and metrology systems for the semiconductor industry. Its systems are used by integrated device manufacturers, outsourced semiconductor assembly and test providers (OSATs), and foundries to inspect and measure semiconductor wafers and devices. Approximately 50% of revenues derive from products supporting AI applications, including high-bandwidth memory (HBM) and advanced packaging. The company serves customers primarily in the Asia Pacific region.",
+  "tags": [
+    "semiconductor-inspection-and-metrology-equipment",
+    "advanced-packaging",
+    "high-bandwidth-memory-(hbm)",
+    "artificial-intelligence-semiconductor-manufacturing",
+    "outsourced-semiconductor-assembly-and-test-(osat)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CAMT",
   "origin": {
-    "leaf": "ae4b9ab64264174041965dec7fe3b6b33d3c7d34f8eae27931cd57d7855befaf",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.560Z",
-    "source": null,
+    "leaf": "abdf0ac896c5b3729e0f726a8eb532a9d1b17dda2985b147cd03343f9659a12a",
+    "parent": "396a60414f76f57f8ffe0a2098b829cc24f75ddba98ae7685130c089a02e8f62",
+    "timestamp": "2026-07-31T06:15:05.463Z",
+    "source": "0001178913-26-001561",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ae4b9ab64264174041965dec7fe3b6b33d3c7d34f8eae27931cd57d7855befaf",
+    "verify": "https://origin.rootz.global/api/verify/abdf0ac896c5b3729e0f726a8eb532a9d1b17dda2985b147cd03343f9659a12a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.560Z",
+    "exported_at": "2026-07-31T06:15:05.463Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MOMO",
+  "name": "Hello Group Inc.",
+  "cik": "0001610601",
+  "summary": "Hello Group Inc. (MOMO) operates internet platforms in China, including online live broadcast services and social networking. The company provides virtual gifting features on its platforms, enabling users to send virtual gifts to live broadcasters. Hello Group is subject to extensive PRC regulations governing cybersecurity, data protection, online live broadcast, and virtual gifting, and holds personal information of over one million users.",
+  "products": [
+    {
+      "name": "Online Live Broadcast Platform",
+      "type": "platform",
+      "description": "Live broadcast service allowing users to send virtual gifts to broadcasters, subject to PRC regulatory requirements."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MOMO/profile",
+  "origin": {
+    "leaf": "af820e81b1da6b2499aef814ef3acfcdf346cda34f7b8d9dd356d5c7b51f075a",
+    "parent": "03d66bb6bfec73e9ae2c83e08287723146bacee7cb4cf655eb12c145631b1987",
+    "timestamp": "2026-07-31T06:15:34.924Z",
+    "source": "profile:0001610601",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/af820e81b1da6b2499aef814ef3acfcdf346cda34f7b8d9dd356d5c7b51f075a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.924Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

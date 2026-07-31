@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "AC Immune SA is a clinical-stage biopharmaceutical company focused on neurodegenerative diseases. It develops active immunotherapies (ACI-35.030, ACI-24.060, ACI-7104.056), small molecule drug programs (ACI-19764, an NLRP3 inhibitor; Morphomer Tau; Morphomer-a-syn), and diagnostics including PET tracers (PI-2620 Tau-PET, ACI-12589 and ACI-15916 alpha-synuclein PET, ACI-19626 TDP-43-PET). The company uses proprietary Morphomer and SupraAntigen technology platforms and relies on collaboration partners for clinical development.",
+  "tags": [
+    "neurodegenerative-diseases",
+    "central-nervous-system-(cns)",
+    "biopharmaceuticals",
+    "diagnostics-/-pet-imaging"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ACIU",
   "origin": {
-    "leaf": "a366d09a003929fb308feaf0b028be7c46208f992e9cc16f294f80f3fb650b84",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.743Z",
-    "source": null,
+    "leaf": "20a31fb1ad6ad17ba54d6bd7e573a4eb18171ea1f35b0d9197bba8c392b3df6a",
+    "parent": "6e3b8624c40b4a8c7239d4cf93af7f563ce67cbbe0d4ef71f798a43a10f73327",
+    "timestamp": "2026-07-31T06:15:12.260Z",
+    "source": "0001104659-26-027342",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a366d09a003929fb308feaf0b028be7c46208f992e9cc16f294f80f3fb650b84",
+    "verify": "https://origin.rootz.global/api/verify/20a31fb1ad6ad17ba54d6bd7e573a4eb18171ea1f35b0d9197bba8c392b3df6a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.743Z",
+    "exported_at": "2026-07-31T06:15:12.260Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

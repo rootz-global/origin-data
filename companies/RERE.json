@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ATRenew Inc. operates a pre-owned consumer electronics transactions and services platform in China under the AHS Recycle brand. The company collects, inspects, grades, and prices pre-owned consumer electronics, reselling them through its online marketplaces. It also provides recycling services for luxury goods, gold, and vintage liquor. ATRenew operates physical AHS stores, automated operations centers, and a merchant marketplace, generating revenue from price differences on direct transactions and fees from third-party marketplace transactions.",
+  "tags": [
+    "pre-owned-consumer-electronics",
+    "used-luxury-goods",
+    "used-gold",
+    "vintage-liquor",
+    "china-domestic-recycling-and-resale",
+    "international-resale-markets-(south-east-asia,-latin-america,-africa)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RERE",
   "origin": {
-    "leaf": "6f612eaf541fd9595a60deea4bad65cea61cb3312595f92770e99efe80da8f2b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.097Z",
-    "source": null,
+    "leaf": "8a087e313d8bdd4dfe7b1229b818cc6e9d6902e7711a6a412fb9f3fbea653e0a",
+    "parent": "a32d8fe3aad49596479dc68f64a3a945ad1f00ec7cb9a526e96d031899696f54",
+    "timestamp": "2026-07-31T06:15:09.040Z",
+    "source": "0000950170-25-053014",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6f612eaf541fd9595a60deea4bad65cea61cb3312595f92770e99efe80da8f2b",
+    "verify": "https://origin.rootz.global/api/verify/8a087e313d8bdd4dfe7b1229b818cc6e9d6902e7711a6a412fb9f3fbea653e0a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.097Z",
+    "exported_at": "2026-07-31T06:15:09.040Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

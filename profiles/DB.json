@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DB",
+  "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+  "cik": "0001159508",
+  "summary": "Deutsche Bank Aktiengesellschaft is a global banking institution offering a range of financial services including investment banking, corporate banking, private banking, asset management, and retail banking. The bank provides services such as lending, deposit-taking, securities trading, clearing and settlement, trust services, and wealth management to corporate, institutional, and private clients worldwide.",
+  "products": [
+    {
+      "name": "Investment Banking",
+      "type": "service",
+      "description": "Advisory, underwriting, and capital markets services for corporate and institutional clients."
+    },
+    {
+      "name": "Corporate Banking",
+      "type": "service",
+      "description": "Lending, trade finance, and treasury solutions for corporate clients."
+    },
+    {
+      "name": "Private Banking",
+      "type": "service",
+      "description": "Wealth management and private banking services for high-net-worth individuals."
+    },
+    {
+      "name": "Retail Banking",
+      "type": "service",
+      "description": "Deposit-taking and lending services for individual retail customers."
+    },
+    {
+      "name": "Clearing and Settlement",
+      "type": "service",
+      "description": "Large-scale clearing and settlement operations for financial transactions."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Investment fund management and asset management services for institutional and retail investors."
+    },
+    {
+      "name": "Digital Assets",
+      "type": "service",
+      "description": "Services related to digital assets, carrying operational, liquidity, and financial risks."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DB/profile",
+  "origin": {
+    "leaf": "326119df82c218f0ff947a419e8faa677a647d4fc70438a1cd57280104209bd5",
+    "parent": "bfc36f7987afa5f607012ab973e823fc7a37eb5bab46fd55985481a7bf8a4aed",
+    "timestamp": "2026-07-31T06:15:28.286Z",
+    "source": "profile:0001159508",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/326119df82c218f0ff947a419e8faa677a647d4fc70438a1cd57280104209bd5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.286Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

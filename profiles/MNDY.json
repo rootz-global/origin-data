@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MNDY",
+  "name": "monday.com Ltd.",
+  "cik": "0001845338",
+  "summary": "monday.com Ltd. is an Israeli-incorporated AI cloud-based work platform company founded in 2012. Its platform uses modular building blocks to create software applications and work management tools, serving as a connective layer across organizational systems. The company offers a product suite for specific industries and use cases, enabling digital transformation, organizational agility, AI-powered workflows, and operational efficiency for customers worldwide.",
+  "products": [
+    {
+      "name": "monday.com AI Work Platform",
+      "type": "platform",
+      "description": "AI cloud-based work platform with modular building blocks for creating software applications, work management tools, and AI-powered workflows."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MNDY/profile",
+  "origin": {
+    "leaf": "516595513651fabb3b99391d116dd5d29c9aaa55a9e4f4eb4112efe74da6f8d6",
+    "parent": "1e64be2aa932f1744f3688aed4355cb772be8c89813ec60fbc6189e254c1fc1f",
+    "timestamp": "2026-07-31T06:15:31.523Z",
+    "source": "profile:0001845338",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/516595513651fabb3b99391d116dd5d29c9aaa55a9e4f4eb4112efe74da6f8d6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.524Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

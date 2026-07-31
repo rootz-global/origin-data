@@ -1,0 +1,89 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMMP",
+  "name": "IMMUTEP Ltd",
+  "cik": "0001506184",
+  "summary": "IMMUTEP Ltd is an Australian development-stage biopharmaceutical company focused on immunotherapeutic products for cancer and autoimmune diseases, all related to LAG-3 (lymphocyte activation gene 3). Its five programs include eftilagimod alfa (efti/IMP321), IMP701 (ieramilimab), IMP731, IMP761, and an early-stage anti-LAG-3 small molecule. Efti, its most advanced candidate, is being evaluated in Phase II and Phase III trials in combination with pembrolizumab (MSD) and avelumab (Merck KGaA/Pfizer). The company also sells LAG-3 research reagents.",
+  "products": [
+    {
+      "name": "eftilagimod alfa (efti/IMP321)",
+      "type": "platform",
+      "description": "Recombinant LAG-3 protein immune activator used in combination with chemotherapy or immunotherapy for cancer treatment."
+    },
+    {
+      "name": "IMP701 (ieramilimab/LAG525)",
+      "type": "platform",
+      "description": "Antagonist antibody stimulating T cell proliferation in cancer patients, licensed to Novartis via CoStim acquisition."
+    },
+    {
+      "name": "IMP731",
+      "type": "platform",
+      "description": "Depleting antibody targeting T cells involved in autoimmunity; previously licensed and transferred back to Immutep."
+    },
+    {
+      "name": "IMP761",
+      "type": "platform",
+      "description": "Clinical-stage agonist antibody of LAG-3 developed for autoimmune disease applications."
+    },
+    {
+      "name": "Anti-LAG-3 small molecule program",
+      "type": "platform",
+      "description": "Early-stage research program targeting LAG-3 via small molecule approach."
+    },
+    {
+      "name": "LAG-3 research reagents",
+      "type": "service",
+      "description": "Commercial research reagents related to LAG-3, generating modest income for the company."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Merck & Co., Inc. (MSD)",
+      "partnership_type": "development",
+      "description": "Three clinical trial collaboration and supply agreements to evaluate efti combined with pembrolizumab in Phase II and Phase III trials.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Merck KGaA",
+      "partnership_type": "development",
+      "description": "Clinical trial collaboration and supply agreements to evaluate efti combined with avelumab in Phase I trials.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Pfizer",
+      "partnership_type": "development",
+      "description": "Clinical trial collaboration and supply agreements to evaluate efti combined with avelumab (PD-L1 antibody) in Phase I trials.",
+      "start_date": null
+    },
+    {
+      "partner_name": "EOC Pharma",
+      "partnership_type": "licensing",
+      "description": "Licensee conducting development and manufacturing of efti in China.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Novartis (via CoStim Pharmaceuticals)",
+      "partnership_type": "licensing",
+      "description": "IMP701 fully licensed to CoStim, subsequently acquired by Novartis, which is solely responsible for development and manufacturing.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMMP/profile",
+  "origin": {
+    "leaf": "0bb517cbb0345bc4c61e79a4f620576b24dcc0e4b4c78328138b3ae9f9c0cb41",
+    "parent": "25d4af27b4a1837519a3b474eec4d423c8dfcc6385cac3571731374b7e3461de",
+    "timestamp": "2026-07-31T06:15:43.258Z",
+    "source": "profile:0001506184",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0bb517cbb0345bc4c61e79a4f620576b24dcc0e4b4c78328138b3ae9f9c0cb41",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.258Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CINT",
+  "name": "CI&T Inc",
+  "cik": "0001868995",
+  "summary": "CI&T Inc is a global technology transformation company founded in 1995 in Brazil, offering tech-integrated business solutions combining AI, business strategy, customer experience design, and software engineering. The company serves large enterprises and fast-growing companies across industries, delivering end-to-end digital transformation through onsite, nearshore, and distributed teams across 11 countries, with over 7,993 professionals. Key offerings include application modernization, agentic software development, data and AI platforms, and strategic consulting.",
+  "products": [
+    {
+      "name": "CI&T FLOW",
+      "type": "platform",
+      "description": "AI management system for software and digital development, offering hyper-productivity through AI-powered engines."
+    },
+    {
+      "name": "Agentic Software Development Life Cycle",
+      "type": "service",
+      "description": "Embeds AI agents across end-to-end software development including planning, design, development, testing, and operations."
+    },
+    {
+      "name": "Application and Legacy Modernization",
+      "type": "service",
+      "description": "Redesign, refactoring, and migration of legacy systems to cloud-native architectures using AI-enabled engineering."
+    },
+    {
+      "name": "Data and AI Platform",
+      "type": "platform",
+      "description": "Enterprise-scale data platforms and AI solutions supporting analytics, automation, and AI-enabled decision-making."
+    },
+    {
+      "name": "AI Capacity Augmentation",
+      "type": "service",
+      "description": "Integrates AI tools and agents into delivery and operational workflows to enhance workforce productivity."
+    },
+    {
+      "name": "Strategy and Experience Consulting (Box1824)",
+      "type": "service",
+      "description": "Strategic consulting focused on business strategy, customer experience, and organizational transformation."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Advent International",
+      "partnership_type": "strategic",
+      "description": "Global private equity firm made a strategic minority investment in CI&T in 2019 to accelerate global growth strategy.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CINT/profile",
+  "origin": {
+    "leaf": "18874fb9e3d45c3483ee46b89db432df07380b5d0519b322402c387f047e6577",
+    "parent": "10a04ebd7ceec2828c883d7c7ea8d3401611ff13b9ef22b8e659c173b0cb4bd8",
+    "timestamp": "2026-07-31T06:15:35.642Z",
+    "source": "profile:0001868995",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/18874fb9e3d45c3483ee46b89db432df07380b5d0519b322402c387f047e6577",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.642Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "dLocal Ltd is a payment technology company that enables global enterprise merchants to accept payments (pay-in) and send payments (pay-out) in emerging markets, primarily in Latin America, Africa, and Asia. The company operates a payments processing platform supporting cross-border and local-to-local payment transactions, integrating multiple local payment methods and offering tools for merchants to manage collections and disbursements.",
+  "tags": [
+    "latin-america",
+    "africa",
+    "asia",
+    "emerging-markets-payment-processing",
+    "cross-border-payments",
+    "local-to-local-payments",
+    "cryptocurrencies-and-blockchain-technologies"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DLO",
   "origin": {
-    "leaf": "99997cc9c708cdfae23ddd86f516a46e809173cd943a0d2713a1dd97625d6e56",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.706Z",
-    "source": null,
+    "leaf": "1a264e3e7725b50bfac0faf1649d7eba906e5aeea8bfcb2923b56c74ce230c3c",
+    "parent": "f6c21b964ec5c0a28803cb1ac192a6c38561fa5a38dd89e02bffc03e71108e09",
+    "timestamp": "2026-07-31T06:15:06.132Z",
+    "source": "0002070979-26-000113",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/99997cc9c708cdfae23ddd86f516a46e809173cd943a0d2713a1dd97625d6e56",
+    "verify": "https://origin.rootz.global/api/verify/1a264e3e7725b50bfac0faf1649d7eba906e5aeea8bfcb2923b56c74ce230c3c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.706Z",
+    "exported_at": "2026-07-31T06:15:06.132Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

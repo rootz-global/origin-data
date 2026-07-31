@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Macro Bank Inc. (BMA) is an Argentine financial institution operating under the Financial Institutions Law. It provides banking services including loans, credit and debit card processing, deposits, and fee-based financial services. Its principal target markets are low- and middle-income individuals and SMEs. The bank holds public sector debt and Central Bank securities, and has historically grown through acquisitions.",
+  "tags": [
+    "low--and-middle-income-individuals",
+    "small-and-medium-enterprises-(smes)",
+    "argentine-retail-banking",
+    "argentine-public-sector-financing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BMA",
   "origin": {
-    "leaf": "73328d1309b471e20a21e81c797a1983d79ba2d08dde3eef080e9f94f972a61a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.640Z",
-    "source": null,
+    "leaf": "dbc6535e8d57238738f5e7dc1d03b58b727e485209c75990faa8a1e9645c0b51",
+    "parent": "3f932eb125667cf6b22a27720e8aacbdadafd18a47c3d527132012b55ba4d191",
+    "timestamp": "2026-07-31T06:15:05.882Z",
+    "source": "0001193125-25-087225",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/73328d1309b471e20a21e81c797a1983d79ba2d08dde3eef080e9f94f972a61a",
+    "verify": "https://origin.rootz.global/api/verify/dbc6535e8d57238738f5e7dc1d03b58b727e485209c75990faa8a1e9645c0b51",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.640Z",
+    "exported_at": "2026-07-31T06:15:05.882Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

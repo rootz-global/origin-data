@@ -1,0 +1,77 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CILJF",
+  "name": "CHINA LIFE INSURANCE CO LTD",
+  "cik": "0001268896",
+  "summary": "China Life Insurance Co. Ltd. is a major PRC-based life insurance company offering long-term and short-term life, accident, and health insurance policies. It was restructured from CLIC, receiving transferred policies issued on or after June 10, 1999. It also provides policy administration services to CLIC and investment management services through its asset management subsidiary.",
+  "products": [
+    {
+      "name": "Long-term life insurance policies",
+      "type": "service",
+      "description": "Policies with terms exceeding one year issued on or after June 10, 1999."
+    },
+    {
+      "name": "Short-term insurance policies",
+      "type": "service",
+      "description": "Stand-alone policies with terms of one year or less issued on or after June 10, 1999."
+    },
+    {
+      "name": "Accident and health insurance",
+      "type": "service",
+      "description": "Accident and short-term health insurance products offered in China."
+    },
+    {
+      "name": "Group supplemental medical insurance (fund type)",
+      "type": "service",
+      "description": "Group supplemental medical insurance policies transferred from CLIC."
+    },
+    {
+      "name": "Investment management services",
+      "type": "service",
+      "description": "Asset management services provided to CLIC through China Life's asset management subsidiary."
+    },
+    {
+      "name": "Policy administration services",
+      "type": "service",
+      "description": "Administration services provided to CLIC for policies retained by CLIC in the restructuring."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CLIC",
+      "partnership_type": "strategic",
+      "description": "Trademark license, policy administration, non-competition, and asset management service agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CLIC",
+      "partnership_type": "OEM",
+      "description": "Formed a joint property and casualty company with CLIC in 2006.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ministry of Finance (MOF)",
+      "partnership_type": "strategic",
+      "description": "MOF established a special purpose fund with CLIC to pay claims on non-transferred policies.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CILJF/profile",
+  "origin": {
+    "leaf": "8c9067a53c82a5186abb6b9484a06cbd68fcf4b8000df918eac210dfdf2c88dc",
+    "parent": "a80f5be2eeae425b028ec9aa1afc042d2963a42e8374ea4fe86bb4a06aecddfe",
+    "timestamp": "2026-07-31T06:15:51.923Z",
+    "source": "profile:0001268896",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8c9067a53c82a5186abb6b9484a06cbd68fcf4b8000df918eac210dfdf2c88dc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.923Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

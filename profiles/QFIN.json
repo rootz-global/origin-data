@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "QFIN",
+  "name": "Qfin Holdings, Inc.",
+  "cik": "0001741530",
+  "summary": "Qfin Holdings, Inc. (formerly 360 Finance) is a China-based Credit-Tech company that operates an online platform facilitating loans between borrowers and financial institution partners. The company provides credit assessment, loan facilitation, and collection services. It also distributes publicly-offered funds through a licensed subsidiary. Its platform leverages proprietary technology and data analytics to serve individual borrowers and collaborate with financial institutions.",
+  "products": [
+    {
+      "name": "Credit-Tech Platform",
+      "type": "platform",
+      "description": "Online platform facilitating loan origination and credit assessment services connecting borrowers with financial institution partners."
+    },
+    {
+      "name": "Fund Distribution Service",
+      "type": "service",
+      "description": "Distribution of publicly-offered funds via a CSRC-licensed fund sales subsidiary."
+    },
+    {
+      "name": "Collection Services",
+      "type": "service",
+      "description": "Loan collection services utilizing in-house personnel and third-party collection service providers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party payment platforms",
+      "partnership_type": "strategic",
+      "description": "Collaboration with third-party payment platforms to support loan facilitation operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "User acquisition and marketing agencies",
+      "partnership_type": "strategic",
+      "description": "Partnerships with user acquisition partners and marketing/brand promotion agencies for borrower acquisition.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Collection service providers",
+      "partnership_type": "strategic",
+      "description": "Third-party collection service providers engaged to assist with loan repayment collection.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Financial institution partners",
+      "partnership_type": "strategic",
+      "description": "Financial institutions that fund loan products facilitated through the company's platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/QFIN/profile",
+  "origin": {
+    "leaf": "4866686984c23a168d472288cdd05d5b981f4ff5dac1d84526660d487513c8c0",
+    "parent": "ecbfc3e195a928c9fdc8044772ded8896e8aa7dac02fdbd5fdf4ee8cb45e6d3b",
+    "timestamp": "2026-07-31T06:15:33.489Z",
+    "source": "profile:0001741530",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4866686984c23a168d472288cdd05d5b981f4ff5dac1d84526660d487513c8c0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.489Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

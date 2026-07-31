@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0531",
-  "summary": "Part I Item 1A. Risk Factors of this Form 10-K. v Table of Contents We note these risk factors for investors as contemplated by the PSLRA. Forward-looking statements should be construed in the light of such risks. It is impossible to predict or identify all potential risk factors. Consequently, readers should not consider the foregoing list to be a complete set of all potential risks and uncertainties. Readers are cautioned not to place undue reliance on any forward-looking statements, which spe...",
-  "tags": [],
+  "summary": "Worthington Enterprises, Inc. is a manufacturer operating in building products and consumer products segments. The company produces pressure cylinders, refrigerant and LPG cylinders, and related products. Recent acquisitions include LSI, Elgen, Ragasco, and Halo. The company completed a Separation from its former steel processing business and divested its Sustainable Energy Solutions operating segment during fiscal 2024.",
+  "tags": [
+    "building-products",
+    "consumer-products",
+    "pressure-cylinders",
+    "sustainable-energy-solutions-(divested)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WOR",
   "origin": {
-    "leaf": "bdf6476011dac318828a5e01de35b9a03251b1a3f7eb559dac04ec1559cc3403",
-    "parent": "f649d1b3d9fd4957ffef0e40b74239d463696904ba16857c07d9d9bccd8f7b96",
-    "timestamp": "2026-04-12T03:12:50.820Z",
-    "source": "0000950170-25-100137",
+    "leaf": "0908bd3d0f6dd6eda551a9672930560b8b7d3df77d4b95ea3305e05bc2f5c6be",
+    "parent": "fcbe7f392ac6911ca7205cac43486f1bdc18ece3dc921f2839fc439f84a2ad73",
+    "timestamp": "2026-07-31T06:15:06.673Z",
+    "source": "0000950170-25-100137, 0001193125-26-325872",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bdf6476011dac318828a5e01de35b9a03251b1a3f7eb559dac04ec1559cc3403",
+    "verify": "https://origin.rootz.global/api/verify/0908bd3d0f6dd6eda551a9672930560b8b7d3df77d4b95ea3305e05bc2f5c6be",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.820Z",
+    "exported_at": "2026-07-31T06:15:06.673Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

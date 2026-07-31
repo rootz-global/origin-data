@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "DarkIris Inc. is a mobile and online game publisher and developer operating primarily in Hong Kong and mainland China. The company operates a freemium model, offering free-to-download games monetized through in-game purchases. Its portfolio includes self-developed titles such as Taoyuan Three Kingdoms, Wei Shu & Wu, and licensed games such as Myth of the Floating Sky. Revenue for fiscal year 2025 was approximately $10.0 million, derived entirely from in-game purchases.",
+  "tags": [
+    "mobile-gaming",
+    "online-gaming",
+    "hong-kong",
+    "mainland-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DKI",
   "origin": {
-    "leaf": "3183c4c7953eca11c31bf5be14aa915a2aa0b2e57a3e0e6dd76c33b757392b0e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.322Z",
-    "source": null,
+    "leaf": "a216c0fb6ef6cbd1323ac7fe9c2d539628d028f1f1003e145c1aa1d74c2fe271",
+    "parent": "78ae1cd70be797a65d45902036016770ba6210d6e40721ddbc0dd09548eb6efc",
+    "timestamp": "2026-07-31T06:15:20.586Z",
+    "source": "0001493152-26-004488",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3183c4c7953eca11c31bf5be14aa915a2aa0b2e57a3e0e6dd76c33b757392b0e",
+    "verify": "https://origin.rootz.global/api/verify/a216c0fb6ef6cbd1323ac7fe9c2d539628d028f1f1003e145c1aa1d74c2fe271",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.322Z",
+    "exported_at": "2026-07-31T06:15:20.586Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

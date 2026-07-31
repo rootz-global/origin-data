@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "INTR",
+  "name": "Inter & Co, Inc.",
+  "cik": "0001864163",
+  "summary": "Inter & Co, Inc. (INTR) is a Cayman Islands-incorporated digital financial services holding company operating primarily in Brazil. It offers banking, lending, investment, insurance, and other financial services through a digital platform. The company issues Class A and Class B common shares, with Class A shares also traded as Brazilian Depositary Receipts (BDRs) in Brazil.",
+  "products": [
+    {
+      "name": "Digital Banking",
+      "type": "platform",
+      "description": "Digital bank offering financial services to clients in Brazil"
+    },
+    {
+      "name": "BDRs (Brazilian Depositary Receipts)",
+      "type": "service",
+      "description": "Depositary receipts representing Class A common shares traded in Brazil"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/INTR/profile",
+  "origin": {
+    "leaf": "e9d19c723e7968a1eafb608e86fb81f174ea2b9b4c0c2e38faa5b3f937ba26a9",
+    "parent": "a9f6637b04c4d618e6a1dad7bd800db88abbb4a2690709997bf8a413ff225dea",
+    "timestamp": "2026-07-31T06:15:31.622Z",
+    "source": "profile:0001864163",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e9d19c723e7968a1eafb608e86fb81f174ea2b9b4c0c2e38faa5b3f937ba26a9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.622Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ACIU",
+  "name": "AC Immune SA",
+  "cik": "0001651625",
+  "summary": "AC Immune SA is a clinical-stage biopharmaceutical company focused on neurodegenerative diseases. It develops active immunotherapies (ACI-35.030, ACI-24.060, ACI-7104.056), small molecule drug programs (ACI-19764, an NLRP3 inhibitor; Morphomer Tau; Morphomer-a-syn), and diagnostics including PET tracers (PI-2620 Tau-PET, ACI-12589 and ACI-15916 alpha-synuclein PET, ACI-19626 TDP-43-PET). The company uses proprietary Morphomer and SupraAntigen technology platforms and relies on collaboration partners for clinical development.",
+  "products": [
+    {
+      "name": "ACI-35.030",
+      "type": "platform",
+      "description": "Active immunotherapy candidate in clinical development for neurodegenerative disease."
+    },
+    {
+      "name": "ACI-24.060",
+      "type": "platform",
+      "description": "Active immunotherapy candidate in clinical development for neurodegenerative disease."
+    },
+    {
+      "name": "ACI-7104.056",
+      "type": "platform",
+      "description": "Active immunotherapy candidate in clinical development for neurodegenerative disease."
+    },
+    {
+      "name": "ACI-19764",
+      "type": "platform",
+      "description": "Small molecule NLRP3 inhibitor drug program in clinical development."
+    },
+    {
+      "name": "Morphomer Tau",
+      "type": "platform",
+      "description": "Small molecule drug program targeting Tau, retained after September 2025 restructuring."
+    },
+    {
+      "name": "Morphomer-a-syn",
+      "type": "platform",
+      "description": "Small molecule drug program targeting alpha-synuclein, retained after September 2025 restructuring."
+    },
+    {
+      "name": "PI-2620",
+      "type": "platform",
+      "description": "Tau-PET tracer diagnostic candidate in clinical development."
+    },
+    {
+      "name": "ACI-12589",
+      "type": "platform",
+      "description": "Alpha-synuclein PET tracer diagnostic candidate in clinical development."
+    },
+    {
+      "name": "ACI-15916",
+      "type": "platform",
+      "description": "Alpha-synuclein PET tracer diagnostic candidate in clinical development."
+    },
+    {
+      "name": "ACI-19626",
+      "type": "platform",
+      "description": "TDP-43-PET tracer diagnostic candidate in clinical development."
+    },
+    {
+      "name": "Morphomer",
+      "type": "platform",
+      "description": "Proprietary small molecule technology platform used in drug discovery and development."
+    },
+    {
+      "name": "SupraAntigen",
+      "type": "platform",
+      "description": "Proprietary technology platform used in immunotherapy development."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed collaboration partners",
+      "partnership_type": "development",
+      "description": "Company relies on collaboration partners for clinical development of certain product candidates.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ACIU/profile",
+  "origin": {
+    "leaf": "c039d5b83ea0634ed71cefaf1c5a6a05e30420b2f93c4f5336c41947ce63e376",
+    "parent": "09e9320d7363e68e4daa4c66e2aa62cd48f9360afb77bd850c87aad8b7c1a0ab",
+    "timestamp": "2026-07-31T06:15:38.405Z",
+    "source": "profile:0001651625",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c039d5b83ea0634ed71cefaf1c5a6a05e30420b2f93c4f5336c41947ce63e376",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.405Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

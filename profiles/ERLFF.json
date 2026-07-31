@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ERLFF",
+  "name": "Entree Resources Ltd.",
+  "cik": "0001271554",
+  "summary": "Entrée Resources Ltd. is an exploration stage resource company with interests in exploration and advanced properties in Mongolia, Peru, and Australia. Its principal asset is a carried 20% participating interest in the Entrée/Oyu Tolgoi joint venture property in Mongolia, which includes the Hugo North Extension copper-gold deposit and a portion of the Heruga copper-gold-molybdenum deposit, operated by Rio Tinto as part of the broader Oyu Tolgoi project.",
+  "products": [
+    {
+      "name": "Entrée/Oyu Tolgoi JV Property Interest",
+      "type": "service",
+      "description": "20% carried participating interest in Hugo North Extension and Heruga copper-gold-molybdenum deposits in Mongolia's South Gobi region."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Oyu Tolgoi LLC (OTLLC)",
+      "partnership_type": "strategic",
+      "description": "Joint venture partner holding remaining interest in the Entrée/Oyu Tolgoi JV Property; OTLLC is 66% Turquoise Hill Resources and 34% Government of Mongolia.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Rio Tinto",
+      "partnership_type": "strategic",
+      "description": "Project operator developing Lift 1 of the Oyu Tolgoi underground block cave mining operation.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Turquoise Hill Resources Ltd.",
+      "partnership_type": "strategic",
+      "description": "Holds 66% of OTLLC; completed OTFS16 and OTFS20 feasibility studies for the Oyu Tolgoi project.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ERLFF/profile",
+  "origin": {
+    "leaf": "7ffc594c2222b6e14030a34e915a03234cf3fd1e768e518eb774dc00846b68a6",
+    "parent": "5109deace6897a5ef7dcde7a4ba2d2e4fab508adec6195f61bdc8ca0d0b1912d",
+    "timestamp": "2026-07-31T06:15:52.329Z",
+    "source": "profile:0001271554",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7ffc594c2222b6e14030a34e915a03234cf3fd1e768e518eb774dc00846b68a6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.329Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

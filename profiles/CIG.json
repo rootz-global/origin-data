@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CIG",
+  "name": "ENERGY CO OF MINAS GERAIS",
+  "cik": "0001157557",
+  "summary": "Companhia Energética de Minas Gerais (CEMIG) is a Brazilian state-controlled mixed capital energy company headquartered in Belo Horizonte, Minas Gerais. It operates through subsidiaries CEMIG GT (generation and transmission) and CEMIG D (distribution), providing electricity generation via hydroelectric, wind, and solar plants, energy transmission, distribution, and natural gas distribution through subsidiary Gasmig across Minas Gerais and other Brazilian states.",
+  "products": [
+    {
+      "name": "Electricity Generation",
+      "type": "service",
+      "description": "Hydroelectric, wind, and solar power generation across multiple plants in Brazil"
+    },
+    {
+      "name": "Energy Transmission",
+      "type": "service",
+      "description": "High-voltage electricity transmission network operations across Brazilian states"
+    },
+    {
+      "name": "Energy Distribution",
+      "type": "service",
+      "description": "Retail electricity distribution across Minas Gerais via CEMIG D subsidiary"
+    },
+    {
+      "name": "Natural Gas Distribution",
+      "type": "service",
+      "description": "Natural gas distribution in Minas Gerais through subsidiary Gasmig"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Vale S.A.",
+      "partnership_type": "strategic",
+      "description": "Formed Aliança Geração de Energia joint venture combining hydroelectric and wind generation assets",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eletrobras",
+      "partnership_type": "strategic",
+      "description": "Partnership with Eletrobras and Brazilian Federal Government for Minas-Luz Program expanding rural energy access",
+      "start_date": null
+    },
+    {
+      "partner_name": "Light S.A.",
+      "partnership_type": "strategic",
+      "description": "Joint participation in Amazônia Energia S.A. holding stake in Norte Energia S.A. (Belo Monte HPP)",
+      "start_date": null
+    },
+    {
+      "partner_name": "Furnas Centrais Elétricas S.A.",
+      "partnership_type": "strategic",
+      "description": "CEMIG GT won concession for Lot D including plants previously owned by Furnas; sold multiple assets to Furnas",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CIG/profile",
+  "origin": {
+    "leaf": "1cf48b1fd269ab3f31ab11b291d92d3a0676168bc7f9bc2d86edff8969ea7f2a",
+    "parent": "adca0072eeff2fe78e86ce764190aafdd4409accb08d366c98c5f0ec585fcb52",
+    "timestamp": "2026-07-31T06:15:29.887Z",
+    "source": "profile:0001157557",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1cf48b1fd269ab3f31ab11b291d92d3a0676168bc7f9bc2d86edff8969ea7f2a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.887Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

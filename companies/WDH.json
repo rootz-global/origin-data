@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Waterdrop Inc. is a Chinese technology platform operating an online insurance brokerage and medical crowdfunding business. It offers health and life insurance products through its digital platform, acting as an insurance intermediary earning brokerage commissions. It also operates Waterdrop Medical Crowdfunding, a platform enabling individuals to raise funds for medical expenses. The company has expanded operations into Hong Kong and other international markets.",
+  "tags": [
+    "online-insurance-intermediary/brokerage",
+    "medical-crowdfunding",
+    "hong-kong-insurance-market",
+    "international/overseas-insurance-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WDH",
   "origin": {
-    "leaf": "88fb611f22b632332341669250e2f2b4b09c0c87193c50661c1faf63b452fa16",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.301Z",
-    "source": null,
+    "leaf": "e6fdeeea284e1f17a4c0a91d72e75649ca5221f953d25445974e5d5d10c451d2",
+    "parent": "5accfdcbe7bed6eef6c990ab258429fc1d0a16949f0457b07dcaefea9569f7e5",
+    "timestamp": "2026-07-31T06:15:10.204Z",
+    "source": "0001410578-25-000891",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/88fb611f22b632332341669250e2f2b4b09c0c87193c50661c1faf63b452fa16",
+    "verify": "https://origin.rootz.global/api/verify/e6fdeeea284e1f17a4c0a91d72e75649ca5221f953d25445974e5d5d10c451d2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.301Z",
+    "exported_at": "2026-07-31T06:15:10.204Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

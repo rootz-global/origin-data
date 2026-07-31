@@ -1,0 +1,81 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SIM",
+  "name": "GRUPO SIMEC, S.A.B. de C.V.",
+  "cik": "0000887153",
+  "summary": "Grupo Simec, S.A.B. de C.V. is a Mexican steel producer that manufactures and sells steel products, including long products, serving cyclical industries such as construction, energy, metals service centers, appliance, and automotive sectors. The company operates steel plants in Mexico and Brazil, sourcing raw materials including scrap metal and ferroalloys, and sells products domestically and in export markets.",
+  "products": [
+    {
+      "name": "Long steel products",
+      "type": "hardware",
+      "description": "Structural and construction-grade long steel products manufactured at plants in Mexico and Brazil."
+    },
+    {
+      "name": "Steel products for automotive and appliance industries",
+      "type": "hardware",
+      "description": "Steel products supplied to automotive, appliance, and metals service center customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Comisión Federal de Electricidad (CFE)",
+      "partnership_type": "strategic",
+      "description": "Purchases electricity at preferential rates under Qualified User Registry in Mexico.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Petróleos Mexicanos (PEMEX)",
+      "partnership_type": "strategic",
+      "description": "Pays special rates for natural gas used at Mexican facilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Iberdrola",
+      "partnership_type": "strategic",
+      "description": "Pays special rates for natural gas at Mexican facilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Shell",
+      "partnership_type": "strategic",
+      "description": "Pays special rates for natural gas at Mexican facilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Engie",
+      "partnership_type": "strategic",
+      "description": "Pays special rates for natural gas at Mexican facilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eustas",
+      "partnership_type": "strategic",
+      "description": "Pays special rates for natural gas at Mexican facilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ecogas",
+      "partnership_type": "strategic",
+      "description": "Pays special rates for natural gas at Mexican facilities.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SIM/profile",
+  "origin": {
+    "leaf": "f3898ae5eb211ac3bac5bb8dee4de933e98b0b780656ffd9c432f2bf4fdcb91f",
+    "parent": "205520cb5c32835aa5ecfd9435450ebc6f25a76587b73144c6785e9919d5f3c7",
+    "timestamp": "2026-07-31T06:15:30.762Z",
+    "source": "profile:0000887153",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f3898ae5eb211ac3bac5bb8dee4de933e98b0b780656ffd9c432f2bf4fdcb91f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.762Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

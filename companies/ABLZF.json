@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ABB Ltd is a Swiss multinational corporation operating across four reportable segments: Electrification, Motion, Process Automation, and Robotics & Discrete Automation. The company provides industrial technology products and services including electrification solutions, motion control systems, process automation equipment, and robotics. ABB prepares consolidated financial statements under U.S. GAAP and operates in numerous tax jurisdictions globally, with its parent company domiciled in Switzerland.",
+  "tags": [
+    "electrification",
+    "motion-control",
+    "process-automation",
+    "robotics-&-discrete-automation",
+    "u.s.-gaap",
+    "oecd-guidelines"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ABLZF",
   "origin": {
-    "leaf": "623430aaba73d27c19157555e8c29ee9bbdfbb48e78a1a02eeacf2d90a54cd69",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.210Z",
-    "source": null,
+    "leaf": "692342735422eb0d9efe6ad16cd6167e8a69a1fd9246500dd4d02ac6cc5254ce",
+    "parent": "341853ba97703690ac5377e092970debf79c6b1140315a608601d1567c2c2d43",
+    "timestamp": "2026-07-31T06:15:25.483Z",
+    "source": "0001104659-24-026633",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/623430aaba73d27c19157555e8c29ee9bbdfbb48e78a1a02eeacf2d90a54cd69",
+    "verify": "https://origin.rootz.global/api/verify/692342735422eb0d9efe6ad16cd6167e8a69a1fd9246500dd4d02ac6cc5254ce",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.210Z",
+    "exported_at": "2026-07-31T06:15:25.483Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

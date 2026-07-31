@@ -1,0 +1,95 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ELPC",
+  "name": "ENERGY CO OF PARANA",
+  "cik": "0001041792",
+  "summary": "Companhia Paranaense de Energia (Copel) is a Brazilian integrated electric utility operating in generation, transmission, and distribution of electricity. The company operates hydroelectric, thermoelectric, wind, and solar generation plants, maintains extensive transmission concessions across Brazil, and distributes electricity under a concession renewed through 2045. Copel holds direct and partial ownership interests in numerous generation and transmission facilities across multiple Brazilian states.",
+  "products": [
+    {
+      "name": "Hydroelectric Power Generation",
+      "type": "service",
+      "description": "Generation of electricity from hydroelectric plants including HPPs and SHPs under ANEEL concessions."
+    },
+    {
+      "name": "Wind Power Generation",
+      "type": "service",
+      "description": "Generation of electricity from wind plants located across multiple Brazilian states."
+    },
+    {
+      "name": "Electric Power Transmission",
+      "type": "service",
+      "description": "Transmission of electricity via transmission lines and substations under ANEEL concession contracts."
+    },
+    {
+      "name": "Electric Power Distribution",
+      "type": "service",
+      "description": "Distribution of electricity to end customers under concession agreement No. 46/1999 renewed in 2015."
+    },
+    {
+      "name": "Thermoelectric Power Generation",
+      "type": "service",
+      "description": "Generation of electricity from thermoelectric plant Figueira, with concession termination requested in December 2024."
+    },
+    {
+      "name": "Solar Distributed Generation",
+      "type": "service",
+      "description": "Photovoltaic generation through Solar Parana plants operating in distributed generation sector, not subject to CCEE trading."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Dona Francisca Energetica SA (DFESA)",
+      "partnership_type": "strategic",
+      "description": "Partial ownership interest in HPP Dona Francisca with concession expiring September 2037.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Centrais Eletricas do Rio Jordao S.A. - ELEJOR",
+      "partnership_type": "strategic",
+      "description": "Partial ownership in HPP Santa Clara and HPP Fundo generation facilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Foz do Chopim Energetica",
+      "partnership_type": "strategic",
+      "description": "Partial ownership interest in HPP Arturo Andreoli with concession expiring July 2034.",
+      "start_date": null
+    },
+    {
+      "partner_name": "So Miguel do Gostoso I",
+      "partnership_type": "strategic",
+      "description": "Partial ownership in multiple wind power plants (Carnauba, Reduto, Santo Cristo, Sao Joao).",
+      "start_date": null
+    },
+    {
+      "partner_name": "Costa Oeste Transmissora de Energia S.A.",
+      "partnership_type": "strategic",
+      "description": "Partial ownership in Cascavel Oeste Umuarama transmission facility via special purpose company.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Marumbi Transmissora de Energia S.A.",
+      "partnership_type": "strategic",
+      "description": "Partial ownership in Curitiba-Curitiba Leste transmission facility via special purpose company.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ELPC/profile",
+  "origin": {
+    "leaf": "b90b9d1d475432c5a04f81b481df70d5f57306ee582fa3c28dfe6ba57e10f984",
+    "parent": "5058e029f862adbe36f4e5285e89c9658337ff505f51c9897a4c0862a35ddce5",
+    "timestamp": "2026-07-31T06:15:29.739Z",
+    "source": "profile:0001041792",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b90b9d1d475432c5a04f81b481df70d5f57306ee582fa3c28dfe6ba57e10f984",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.739Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

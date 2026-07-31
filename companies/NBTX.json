@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nanobiotix S.A. is a late-stage clinical development company pioneering physics-based therapeutic approaches using proprietary nanotechnology to transform cancer treatment by increasing the efficacy of radiotherapy. Its lead product candidate is JNJ-1900 (NBTXR3), licensed to Janssen (J&J) for global development and commercialization. The company finances operations through European Investment Bank loans, a royalty financing with HCRx, public funding, research tax credits, and milestone payments from licensing agreements.",
+  "tags": [
+    "oncology",
+    "radiotherapy",
+    "biotechnology",
+    "clinical-stage-therapeutics"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NBTX",
   "origin": {
-    "leaf": "97d1c4f0f120bee6f89bdf6303fba6927a25b6044f944d158f119ce5c64d6b03",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.975Z",
-    "source": null,
+    "leaf": "8f7c274688dc7930929e73ebe6e56c7981ab199669b60d7d8ec2ec1dc87b4aff",
+    "parent": "50e32b391c70ac5d4120d30eba114a05012bbdc14c2aef5578bd8e04307b625a",
+    "timestamp": "2026-07-31T06:15:07.705Z",
+    "source": "0001760854-26-000003",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/97d1c4f0f120bee6f89bdf6303fba6927a25b6044f944d158f119ce5c64d6b03",
+    "verify": "https://origin.rootz.global/api/verify/8f7c274688dc7930929e73ebe6e56c7981ab199669b60d7d8ec2ec1dc87b4aff",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.975Z",
+    "exported_at": "2026-07-31T06:15:07.705Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

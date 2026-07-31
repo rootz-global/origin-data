@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PBR",
+  "name": "PETROBRAS - PETROLEO BRASILEIRO SA",
+  "cik": "0001119639",
+  "summary": "Petrobras (Petroleo Brasileiro SA) is a Brazilian integrated energy company engaged in exploration and production of oil and gas, refining, transportation and marketing of petroleum products, and gas and low carbon energies. The company operates across upstream and downstream segments, manages mergers and acquisitions, and is subject to Brazilian energy regulation and material contracts.",
+  "products": [
+    {
+      "name": "Exploration & Production",
+      "type": "service",
+      "description": "Upstream oil and gas exploration and production operations."
+    },
+    {
+      "name": "Refining, Transportation & Marketing",
+      "type": "service",
+      "description": "Refining of crude oil and marketing and transportation of petroleum products."
+    },
+    {
+      "name": "Gas & Low Carbon Energies",
+      "type": "service",
+      "description": "Natural gas and low carbon energy solutions and operations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PBR/profile",
+  "origin": {
+    "leaf": "065baaef0b5d3005c94566e474881cb82fbc923afffb5cc1bf79554cddd0767e",
+    "parent": "3c259a7faac2432f9049fddd9d9203e63074b3b5a53b6cb6b7585b962f6cd382",
+    "timestamp": "2026-07-31T06:15:28.007Z",
+    "source": "profile:0001119639",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/065baaef0b5d3005c94566e474881cb82fbc923afffb5cc1bf79554cddd0767e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.007Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

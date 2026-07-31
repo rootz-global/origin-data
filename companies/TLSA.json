@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Tiziana Life Sciences Ltd is a clinical-stage biopharmaceutical company focused on developing product candidates for oncology and immune diseases with high unmet medical need. The company conducts clinical trials for its therapeutic pipeline and has no approved commercial products. It operates under IFRS accounting standards with USD as its functional currency, reporting net losses across all presented fiscal years.",
+  "tags": [
+    "oncology",
+    "immune-diseases",
+    "ifrs-(international-financial-reporting-standards)",
+    "iasb-standards",
+    "gcp-(good-clinical-practice)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TLSA",
   "origin": {
-    "leaf": "8ab282ea6c7f495cda357b0b5eb3c17e09aa603eba17573f6a9610349721d31c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.050Z",
-    "source": null,
+    "leaf": "da1b9ac97ccd285d6baf5410e49cbd59bdf105643aa23f067b8caf0a05776c43",
+    "parent": "424063ef75476ab44a0e352e47b8d61001bf7012e9f34018308ee3be01b2c96f",
+    "timestamp": "2026-07-31T06:15:14.440Z",
+    "source": "0001213900-25-040218",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8ab282ea6c7f495cda357b0b5eb3c17e09aa603eba17573f6a9610349721d31c",
+    "verify": "https://origin.rootz.global/api/verify/da1b9ac97ccd285d6baf5410e49cbd59bdf105643aa23f067b8caf0a05776c43",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.050Z",
+    "exported_at": "2026-07-31T06:15:14.440Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NEXA",
+  "name": "Nexa Resources S.A.",
+  "cik": "0001713930",
+  "summary": "Nexa Resources S.A. is a Luxembourg-incorporated mining and smelting company operating in Latin America. It produces zinc and other metals through integrated mining and smelting operations. The company conducts mining operations across multiple sites, operates smelting facilities, and manages commercial, logistics, and energy activities. Nexa is listed on the New York Stock Exchange under the ticker NEXA and had 132,438,611 common shares outstanding as of December 31, 2025.",
+  "products": [
+    {
+      "name": "Zinc",
+      "type": "hardware",
+      "description": "Primary metal produced through integrated mining and smelting operations in Latin America."
+    },
+    {
+      "name": "Other metals",
+      "type": "hardware",
+      "description": "Additional metals produced as part of mining and smelting activities alongside zinc."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NEXA/profile",
+  "origin": {
+    "leaf": "2204a641185c721eaa597f533c3138832888c14b80c3a8b4e16e904547b8a13c",
+    "parent": "374541ad7f1887b7409ae986d0797a0282cda80c85a00d1180487f3a32be5107",
+    "timestamp": "2026-07-31T06:15:34.233Z",
+    "source": "profile:0001713930",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2204a641185c721eaa597f533c3138832888c14b80c3a8b4e16e904547b8a13c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.233Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

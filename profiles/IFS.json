@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IFS",
+  "name": "Intercorp Financial Services Inc.",
+  "cik": "0001615903",
+  "summary": "Intercorp Financial Services Inc. (IFS) is a Peruvian financial holding company operating three business segments: banking (Interbank), insurance (Interseguro), and wealth management (Inteligo). Interbank is Peru's second largest consumer lender with 149 financial stores, 1,750 ATMs, and 7,501 correspondent agents. Interseguro is the leading annuities provider in Peru with 30.5% market share. Inteligo provides wealth management services to high-net-worth individuals. IFS also owns Izipay, a payments and acquiring company.",
+  "products": [
+    {
+      "name": "Interbank Consumer Loans",
+      "type": "service",
+      "description": "Retail consumer loans including payroll deduction loans, mortgages, and commercial lending in Peru."
+    },
+    {
+      "name": "Interbank Digital Banking",
+      "type": "platform",
+      "description": "Online banking and mobile applications serving 2.9 million digital customers as of December 2024."
+    },
+    {
+      "name": "Interseguro Annuities",
+      "type": "service",
+      "description": "Annuity products with 30.5% market share by total premiums in Peru as of 2024."
+    },
+    {
+      "name": "Interseguro Retail Insurance",
+      "type": "service",
+      "description": "Credit life, SOAT, car insurance, and credit card protection insurance products distributed via multiple channels."
+    },
+    {
+      "name": "Inteligo Wealth Management",
+      "type": "service",
+      "description": "Banking, financing, brokerage, and mutual fund services for high-net-worth individuals through Inteligo Bank, Inteligo SAB, and Interfondos."
+    },
+    {
+      "name": "Izipay",
+      "type": "platform",
+      "description": "Payments acquirer offering POS devices, e-commerce, digital business management tools, and credit card processing for merchants and SMEs in Peru."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IFS/profile",
+  "origin": {
+    "leaf": "4e6ba322b42e41e1399441cb3587f00a8ea5002d5f927df6dd96e60939ff4741",
+    "parent": "e24611ad16941d45ba52ba980e9289ca7fb0661cdc4efe3e55f31d70f0b0b185",
+    "timestamp": "2026-07-31T06:15:30.411Z",
+    "source": "profile:0001615903",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4e6ba322b42e41e1399441cb3587f00a8ea5002d5f927df6dd96e60939ff4741",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.411Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

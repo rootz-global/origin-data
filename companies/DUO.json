@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Fangdd Network Group Ltd. (DUO) operates an online real estate marketplace in China, connecting real estate agents, property sellers, and buyers. The platform provides real estate listings, agent collaboration tools, and internet-based property transaction services. The company also operates an online small loan lending business through a subsidiary and historically provided real estate-related financial services.",
+  "tags": [
+    "china-real-estate-brokerage",
+    "online-real-estate-marketplace",
+    "real-estate-financial-services",
+    "online-small-loan-lending",
+    "prc-cyber-security-law",
+    "personal-information-protection-law",
+    "prc-data-security-law",
+    "cyber-security-review-measures"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DUO",
   "origin": {
-    "leaf": "6d8ec4611a9c57d053fdf0f9c10ab2d64e6f5ebef7f8267031310570a04fd5fc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.602Z",
-    "source": null,
+    "leaf": "11f7ad2e643329d68e89f6885be0623b784746e2ccdd62a1425dc649a79540e1",
+    "parent": "9cd5cd396749a3881f65b1701fdc5763db2d0335ef9d215d6b5736be2b7fc668",
+    "timestamp": "2026-07-31T06:15:17.947Z",
+    "source": "0001213900-25-034322",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6d8ec4611a9c57d053fdf0f9c10ab2d64e6f5ebef7f8267031310570a04fd5fc",
+    "verify": "https://origin.rootz.global/api/verify/11f7ad2e643329d68e89f6885be0623b784746e2ccdd62a1425dc649a79540e1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.602Z",
+    "exported_at": "2026-07-31T06:15:17.947Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

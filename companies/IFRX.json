@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "InflaRx N.V. is a clinical-stage biopharmaceutical company focused on developing anti-inflammatory therapeutics targeting the complement system. Its lead product candidate is izicopan (formerly INF904), and it has received Emergency Use Authorization in the U.S. and market authorization in Europe for GOHIBIC (vilobelimab) for treatment of severe COVID-19. The company also has IFX002 in its pipeline and is exploring vilobelimab for additional inflammatory indications including ulcerative pyoderma gangrenosum (PG).",
+  "tags": [
+    "inflammatory-diseases",
+    "complement-mediated-disorders",
+    "severe-covid-19",
+    "pyoderma-gangrenosum",
+    "anti-c5a-technology",
+    "anti-c5ar-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IFRX",
   "origin": {
-    "leaf": "7e989a535f555ed31959fdd3a3dacf9b38503da9695e51c087157b7c27c752b9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.425Z",
-    "source": null,
+    "leaf": "5ad4bb60ee9e83fc5861698cad6078def14192a24e1b2ec9ab8a42f5cee9d763",
+    "parent": "bf70f2ebc8b5a0fb71b02d1cf61bd3d125c1241769bbb37d576d7cdf9cba4ba4",
+    "timestamp": "2026-07-31T06:15:16.848Z",
+    "source": "0001213900-26-032065",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7e989a535f555ed31959fdd3a3dacf9b38503da9695e51c087157b7c27c752b9",
+    "verify": "https://origin.rootz.global/api/verify/5ad4bb60ee9e83fc5861698cad6078def14192a24e1b2ec9ab8a42f5cee9d763",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.425Z",
+    "exported_at": "2026-07-31T06:15:16.848Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

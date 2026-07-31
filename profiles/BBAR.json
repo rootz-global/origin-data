@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BBAR",
+  "name": "Banco BBVA Argentina S.A.",
+  "cik": "0000913059",
+  "summary": "Banco BBVA Argentina S.A. (BBVA Argentina) is an Argentine private commercial bank operating within Argentina's regulated financial system. It offers banking and financial services including loans, deposits, and securities-related activities. The bank is supervised by the Central Bank of Argentina and the CNV, and is among the largest private banks by total assets in Argentina.",
+  "products": [
+    {
+      "name": "Commercial Loans",
+      "type": "service",
+      "description": "Credit products offered to private sector customers within Argentina."
+    },
+    {
+      "name": "Deposit Accounts",
+      "type": "service",
+      "description": "Deposit-taking services for retail and corporate customers in Argentina."
+    },
+    {
+      "name": "Securities Services",
+      "type": "service",
+      "description": "Offering and trading of securities and corporate bonds in Argentina, subject to CNV regulation."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BBAR/profile",
+  "origin": {
+    "leaf": "ec825e2d0c67c9fcfaf244b52857c22865adba90c418e4d30ad43c87e4f3f16a",
+    "parent": "e0408900355502a4d2603b85d09cc6a6ed91f32f694eb93f3a6db52cd2874490",
+    "timestamp": "2026-07-31T06:15:31.908Z",
+    "source": "profile:0000913059",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ec825e2d0c67c9fcfaf244b52857c22865adba90c418e4d30ad43c87e4f3f16a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.908Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

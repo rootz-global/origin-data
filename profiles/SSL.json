@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SSL",
+  "name": "SASOL LTD",
+  "cik": "0000314590",
+  "summary": "Sasol Ltd is a South African integrated energy and chemical company that produces fuels, chemicals, and related products. It operates coal mining, natural gas, and synthetic fuels businesses primarily in South Africa and Mozambique, with additional operations in Europe, North America, Asia, and the Middle East. Products include petroleum fuels, ethylene, ethane, and various chemicals derived from coal, natural gas, and crude oil.",
+  "products": [
+    {
+      "name": "Petroleum fuels",
+      "type": "hardware",
+      "description": "Fuel products sold in South Africa, priced with reference to the Basic Fuel Price (BFP) in US dollars converted to rand."
+    },
+    {
+      "name": "Chemicals (ethylene, ethane)",
+      "type": "hardware",
+      "description": "Chemical commodities produced from coal and natural gas operations and sold globally."
+    },
+    {
+      "name": "Coal",
+      "type": "hardware",
+      "description": "Coal mined by Sasol Mining Pty Ltd for use in synthetic fuels and energy production."
+    },
+    {
+      "name": "Natural gas / LNG",
+      "type": "hardware",
+      "description": "Natural gas produced and sourced in Mozambique and other regions for energy and chemical feedstock."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Eskom Holdings SOC Limited",
+      "partnership_type": "strategic",
+      "description": "South African national power utility relevant to Sasol's energy supply and operating environment in South Africa.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Transnet SOC Limited",
+      "partnership_type": "strategic",
+      "description": "State-owned rail, port, terminal and pipeline company relevant to Sasol's logistics and supply chain in South Africa.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SSL/profile",
+  "origin": {
+    "leaf": "a799384172795f0b086d3c808bc902d0ef6e2f6d75bd7eca93b81a4f5a79068d",
+    "parent": "ff022d2c3045c3c8154ef2f7a9cf3b13ab8be8367f7e4a3251a9859cedee61f0",
+    "timestamp": "2026-07-31T06:15:29.790Z",
+    "source": "profile:0000314590",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a799384172795f0b086d3c808bc902d0ef6e2f6d75bd7eca93b81a4f5a79068d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.790Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

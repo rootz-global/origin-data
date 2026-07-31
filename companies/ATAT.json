@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Atour Lifestyle Holdings Ltd (ATAT) is a China-based hospitality company that operates a network of hotels under a manachise business model. The company manages hotels across multiple branded tiers, operating subsidiaries that hold business licenses and special industry licenses for hotel operations. Atour also develops a diversified hotel brand portfolio and engages in overseas securities listings on Nasdaq.",
+  "tags": [
+    "hospitality-industry-in-china",
+    "overseas-capital-markets-(nasdaq)",
+    "cybersecurity-review-measures-(cac)",
+    "csrc-filing-rules",
+    "hfcaa-(holding-foreign-companies-accountable-act)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ATAT",
   "origin": {
-    "leaf": "4c99c788aefc4dfac94fe689eb7727f0e7f4949e91f291a29386451d7d7a21f1",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.632Z",
-    "source": null,
+    "leaf": "1b85b6c7fd08272a866d3f2443eed2e8ef42d5477abd152189f5082c02a7e56f",
+    "parent": "b44a4c4b98f37f61a8f9620218f9a660b5010eb9075c18eba45da6a2ec4438e4",
+    "timestamp": "2026-07-31T06:15:05.857Z",
+    "source": "0001410578-25-000890",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4c99c788aefc4dfac94fe689eb7727f0e7f4949e91f291a29386451d7d7a21f1",
+    "verify": "https://origin.rootz.global/api/verify/1b85b6c7fd08272a866d3f2443eed2e8ef42d5477abd152189f5082c02a7e56f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.632Z",
+    "exported_at": "2026-07-31T06:15:05.857Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

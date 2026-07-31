@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HTCO",
+  "name": "High-Trend International Group",
+  "cik": "0001928948",
+  "summary": "High-Trend International Group (formerly Caravelle International Group) is an international shipping company headquartered in Singapore. It provides shipping services to customers primarily in Asia, including Singapore, Dubai, Korea, Japan, and India. The company also began offering onboard carbon capture (OCC) consulting services in 2025, providing advisory support for full-vessel carbon capture or energy-saving retrofitting projects, though it has decided not to aggressively pursue this opportunity.",
+  "products": [
+    {
+      "name": "International Shipping Services",
+      "type": "service",
+      "description": "Provision of maritime shipping services to customers primarily in Asia including Singapore, Dubai, Korea, Japan, and India."
+    },
+    {
+      "name": "Onboard Carbon Capture (OCC) Consulting Services",
+      "type": "service",
+      "description": "Advisory support for clients with needs for full-vessel carbon capture or energy-saving retrofitting projects, begun in 2025."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Speed Wealthy Ltd.",
+      "partnership_type": "strategic",
+      "description": "Private placement investor owned by co-founder Dong Zhang; purchased 67,985 Class A Ordinary Shares for $4,452,999 in March 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "High-Trend Holdings USA LLC",
+      "partnership_type": "strategic",
+      "description": "Sold 133,828 warrants to the company and received 100,000 Class B Ordinary Shares in exchange under a warrant purchase agreement in March 2025.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HTCO/profile",
+  "origin": {
+    "leaf": "1da11c3ee49d5d9bf15472632b7debba3e5b404005d27037a61ddf0f23e67a03",
+    "parent": "3f78f518e0e9bc7ff0c62b6f9525dcb53948a5965dad1fb820f0076eccf44d84",
+    "timestamp": "2026-07-31T06:15:42.621Z",
+    "source": "profile:0001928948",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1da11c3ee49d5d9bf15472632b7debba3e5b404005d27037a61ddf0f23e67a03",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.621Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

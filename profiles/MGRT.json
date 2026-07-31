@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MGRT",
+  "name": "Mega Fortune Co Ltd",
+  "cik": "0002033377",
+  "summary": "Mega Fortune Co Ltd, through its wholly owned subsidiary QBS System Limited (founded 2011, Hong Kong), operates as an Internet of Things (IoT) solution provider. QBS System delivers IoT Integration Solution Services, IoT Maintenance and Support Services, Business Process Outsourcing (BPO) services, and trading sales across industries including property management, energy management, stock management, GreenTech, and hospitality, primarily targeting enterprises in Hong Kong and the Asia-Pacific region seeking digital transformation.",
+  "products": [
+    {
+      "name": "IoT Integration Solution Services",
+      "type": "service",
+      "description": "End-to-end IoT consulting, development, implementation, analytics, support for enterprise and industrial IoT applications."
+    },
+    {
+      "name": "IoT Maintenance and Support Services",
+      "type": "service",
+      "description": "Ongoing maintenance, ad-hoc technical support, system administration, and license renewal for IoT systems."
+    },
+    {
+      "name": "Business Process Outsourcing (BPO) Services",
+      "type": "service",
+      "description": "End-to-end technology outsourcing to assist enterprises in launching or upscaling IoT projects."
+    },
+    {
+      "name": "Low Carbon Property Management",
+      "type": "platform",
+      "description": "Collects and analyzes data to benchmark and manage carbon footprints for properties."
+    },
+    {
+      "name": "Energy Management",
+      "type": "platform",
+      "description": "Monitors energy consumption to optimize costs and reduce carbon emissions."
+    },
+    {
+      "name": "Stock Management",
+      "type": "platform",
+      "description": "Real-time stock information system for warehouse and retail supply chain operations."
+    },
+    {
+      "name": "GreenTech Management",
+      "type": "platform",
+      "description": "Manages environmentally friendly technology solutions including renewable energy and waste management."
+    },
+    {
+      "name": "Hospitality Industry Management",
+      "type": "service",
+      "description": "IoT solutions to improve efficiency and reduce operating costs in the hospitality industry."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MGRT/profile",
+  "origin": {
+    "leaf": "ef3fe078b8532dff06ce502893ff4d3e3941544ca661c5a2ac6581c2826a5ac8",
+    "parent": "f981f5009fc49589ce08ac660042167ddd45b85ba5cd6ca499bddbb651d9f5c5",
+    "timestamp": "2026-07-31T06:15:41.392Z",
+    "source": "profile:0002033377",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ef3fe078b8532dff06ce502893ff4d3e3941544ca661c5a2ac6581c2826a5ac8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.392Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

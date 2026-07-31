@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "UFG",
+  "name": "Uni-Fuels Holdings Ltd",
+  "cik": "0002021688",
+  "summary": "Uni-Fuels Holdings Ltd is a marine fuel supply company incorporated in 2024 as a holding company, with subsidiary operations since October 2021. The company operates as a marine fuel reseller, sourcing marine fuels from suppliers and arranging physical delivery to customers' vessels at designated ports. It prices sales on a cost-plus markup basis and serves customers primarily in the shipping industry.",
+  "products": [
+    {
+      "name": "Marine Fuel Supply",
+      "type": "service",
+      "description": "Reselling of marine fuels to shipping customers, sourced from suppliers and physically delivered to vessels at designated ports on a cost-plus markup basis."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/UFG/profile",
+  "origin": {
+    "leaf": "67244d10d1109160383f59693c852eb905a5f2b92c6783cb61ef731105478f17",
+    "parent": "a5243c705e1c8611d910c34e03b0eb687ec5c1a3ea377be6339aaf607e13c980",
+    "timestamp": "2026-07-31T06:15:45.023Z",
+    "source": "profile:0002021688",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/67244d10d1109160383f59693c852eb905a5f2b92c6783cb61ef731105478f17",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:45.023Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

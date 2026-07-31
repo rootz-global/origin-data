@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AIXI",
+  "name": "Xiao-I Corp",
+  "cik": "0001935172",
+  "summary": "Xiao-I Corporation is a China-based artificial intelligence company that develops and provides AI-powered products and solutions, including cognitive intelligence platforms. The company serves customers across multiple industries, relying on its proprietary AI technology to deliver software platforms and services. It operates through a VIE structure in China and lists its ADSs on the Nasdaq Global Market under the ticker AIXI.",
+  "products": [
+    {
+      "name": "Cognitive Intelligence Platform",
+      "type": "platform",
+      "description": "AI-powered platform providing cognitive intelligence solutions to enterprise customers across various industries."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AIXI/profile",
+  "origin": {
+    "leaf": "66eff99c6961db9cd97501d9ff38a96db07af89a6d541fe703bd1e8f04193376",
+    "parent": "88cfaa7eb4c827692af040b3eda6eeceb84879c3c007159bcd8dfdd39f551fed",
+    "timestamp": "2026-07-31T06:15:49.666Z",
+    "source": "profile:0001935172",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/66eff99c6961db9cd97501d9ff38a96db07af89a6d541fe703bd1e8f04193376",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.666Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

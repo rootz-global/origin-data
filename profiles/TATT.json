@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TATT",
+  "name": "TAT TECHNOLOGIES LTD",
+  "cik": "0000808439",
+  "summary": "TAT Technologies Ltd is an Israeli aerospace company providing OEM heat transfer solutions and MRO services for aviation components. Its products include heat transfer components (oil coolers, heat exchangers), aviation accessories, landing gear, APU overhaul, jet engine component overhaul and coating, and masking materials. TAT serves commercial airlines, defense customers, and governments in the U.S. and Israel, competing across OEM manufacturing and MRO service segments.",
+  "products": [
+    {
+      "name": "Heat Transfer Solutions",
+      "type": "hardware",
+      "description": "OEM heat exchangers and oil coolers for aircraft applications."
+    },
+    {
+      "name": "Aviation Accessories",
+      "type": "hardware",
+      "description": "Aircraft accessory components manufactured for OEM customers."
+    },
+    {
+      "name": "MRO Services - Heat Transfer Components",
+      "type": "service",
+      "description": "Maintenance, repair and overhaul of aircraft heat transfer components."
+    },
+    {
+      "name": "MRO Services - Landing Gear and APUs",
+      "type": "service",
+      "description": "Overhaul and repair of aviation landing gear and auxiliary power units."
+    },
+    {
+      "name": "Jet Engine Component Overhaul and Coating",
+      "type": "service",
+      "description": "Overhaul and coating services for jet engine components."
+    },
+    {
+      "name": "Masking Materials",
+      "type": "hardware",
+      "description": "Masking materials used in aerospace manufacturing and coating processes."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TATT/profile",
+  "origin": {
+    "leaf": "cd963ba918c0978ad4814f1ca49a6829c0d1db3bbb86e717529327541921c929",
+    "parent": "61899fbc9c58ec672ebafb53208fc9dbbb2360f474a6de571aad06bed084171d",
+    "timestamp": "2026-07-31T06:15:36.118Z",
+    "source": "profile:0000808439",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cd963ba918c0978ad4814f1ca49a6829c0d1db3bbb86e717529327541921c929",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.118Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

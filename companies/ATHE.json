@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Alterity Therapeutics Ltd (ATHE) is an Australian development-stage biopharmaceutical company focused on developing pharmaceutical products for neurological and other diseases. The company conducts clinical trials through third-party research institutions and relies on equity capital raisings to fund operations. Specific product candidates are referenced but not fully named in the excerpt; the company has not yet commercialized any products.",
+  "tags": [
+    "pharmaceutical-development",
+    "neurology",
+    "clinical-stage-biotechnology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ATHE",
   "origin": {
-    "leaf": "c0a52c775bfb2d4db3124a2af15b4dae8c1696332248f4c695a177e228ca8da7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.415Z",
-    "source": null,
+    "leaf": "832148960860c42dbbfec16679cdd4f8558e9162cd470d97d8ce2b9dff866aed",
+    "parent": "15b0d207f4b759dd6cfd0d0c65c8153f3c6388562aaec6bf7613321e98082d2e",
+    "timestamp": "2026-07-31T06:15:16.789Z",
+    "source": "0001213900-25-082027",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c0a52c775bfb2d4db3124a2af15b4dae8c1696332248f4c695a177e228ca8da7",
+    "verify": "https://origin.rootz.global/api/verify/832148960860c42dbbfec16679cdd4f8558e9162cd470d97d8ce2b9dff866aed",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.415Z",
+    "exported_at": "2026-07-31T06:15:16.789Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

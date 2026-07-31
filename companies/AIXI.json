@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Xiao-I Corporation is a China-based artificial intelligence company that develops and provides AI-powered products and solutions, including cognitive intelligence platforms. The company serves customers across multiple industries, relying on its proprietary AI technology to deliver software platforms and services. It operates through a VIE structure in China and lists its ADSs on the Nasdaq Global Market under the ticker AIXI.",
+  "tags": [
+    "artificial-intelligence",
+    "enterprise-software",
+    "china-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AIXI",
   "origin": {
-    "leaf": "cf378613ab0e13fc582f31e051e528d7e50c801d328bdaa2f83d6e4a9d289edf",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.601Z",
-    "source": null,
+    "leaf": "f4ed14e0a38666765efc0542181cc7b5c2738b0696aa962322e4489be884c0b8",
+    "parent": "e0bf137e68bf90065d11bf81cacad1fdfce3e606a5b3aa0f43fb15eeb840b5af",
+    "timestamp": "2026-07-31T06:15:21.803Z",
+    "source": "0001213900-25-044439",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cf378613ab0e13fc582f31e051e528d7e50c801d328bdaa2f83d6e4a9d289edf",
+    "verify": "https://origin.rootz.global/api/verify/f4ed14e0a38666765efc0542181cc7b5c2738b0696aa962322e4489be884c0b8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.601Z",
+    "exported_at": "2026-07-31T06:15:21.803Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

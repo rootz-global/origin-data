@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "CLPS Inc is an IT services company providing technology solutions and services primarily to clients in the banking, financial services, and insurance sectors. The company delivers software testing, IT consulting, and development services, with operations in China and internationally. CLPS focuses on IT outsourcing, leveraging its workforce in China to serve both domestic and global clients.",
+  "tags": [
+    "banking",
+    "financial-services",
+    "insurance",
+    "it-outsourcing",
+    "cyber-security-law-compliance"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CLPS",
   "origin": {
-    "leaf": "a75f19201b235611711990de369bbc6cbcce43b8ca0e8a82da7f183da1f39270",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.782Z",
-    "source": null,
+    "leaf": "b53660664ea769841e8c19697342367860c87e629dde06f437fd55fd86986e34",
+    "parent": "58664b3ba210af2098888458d58aebb8b6c821dbd9f649e24bf5b661941229ed",
+    "timestamp": "2026-07-31T06:15:18.597Z",
+    "source": "0001213900-25-099739",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a75f19201b235611711990de369bbc6cbcce43b8ca0e8a82da7f183da1f39270",
+    "verify": "https://origin.rootz.global/api/verify/b53660664ea769841e8c19697342367860c87e629dde06f437fd55fd86986e34",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.782Z",
+    "exported_at": "2026-07-31T06:15:18.597Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

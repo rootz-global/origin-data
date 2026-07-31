@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LICN",
+  "name": "Lichen International Ltd",
+  "cik": "0001876766",
+  "summary": "Lichen International Limited (formerly Lichen China Limited) is a Cayman Islands holding company whose primary operating entity, Lichen Zixun, conducts business in China. The company provides financial and taxation services including agency bookkeeping, tax-related services, financial advisory, and training services to small and medium-sized enterprises in China, operating through subsidiaries including Bondly XM and Lichen Singapore.",
+  "products": [
+    {
+      "name": "Agency Bookkeeping Services",
+      "type": "service",
+      "description": "Entrusted bookkeeping services provided to enterprises under agency bookkeeping license issued by financial authorities."
+    },
+    {
+      "name": "Tax-Related Services",
+      "type": "service",
+      "description": "Tax advisory and compliance services provided to clients in China."
+    },
+    {
+      "name": "Financial Advisory Services",
+      "type": "service",
+      "description": "Financial consulting and advisory services for small and medium-sized enterprises."
+    },
+    {
+      "name": "Training Services",
+      "type": "service",
+      "description": "Financial and taxation training services offered to clients and professionals."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LICN/profile",
+  "origin": {
+    "leaf": "8e258f226266e80931e401b1cab98638415468c2f7657e976e7050f2492c0d9e",
+    "parent": "6063497614777d02de401d23bcf6a457bbcc4bdc4c7e94fb2663776adfc26f26",
+    "timestamp": "2026-07-31T06:15:41.193Z",
+    "source": "profile:0001876766",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8e258f226266e80931e401b1cab98638415468c2f7657e976e7050f2492c0d9e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.193Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

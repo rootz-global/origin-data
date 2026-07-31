@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Pacific Airport Group (PAC) operates airport concessions in Mexico and Jamaica under long-term government agreements. The company provides aeronautical services (passenger fees, landing fees, aircraft parking, security charges) and non-aeronautical services (commercial space leasing, car parking, advertising, VIP lounges, convenience stores). It manages multiple Mexican airports under Master Development Programs and Jamaican airports under Capital Development Programs, reporting under IFRS in Mexican pesos.",
+  "tags": [
+    "airport-concession-operations-in-mexico",
+    "airport-concession-operations-in-jamaica",
+    "commercial-aviation",
+    "general-aviation",
+    "international-financial-reporting-standards-(ifrs)",
+    "ifric-12-service-concession-arrangements"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PAC",
   "origin": {
-    "leaf": "dd2bf07d9b95ae92b5dd9dd5f58213de677d779c2bd2a91d5e4c369f9031ce26",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.472Z",
-    "source": null,
+    "leaf": "da333d5fe117658d1bb370332087520f330e11656210010d6c6c1bc5cc263fd6",
+    "parent": "c221796099941860a30edc4cd6d77f755641f0b8cf805337be9101179843404f",
+    "timestamp": "2026-07-31T06:15:04.641Z",
+    "source": "0000950170-25-057571",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dd2bf07d9b95ae92b5dd9dd5f58213de677d779c2bd2a91d5e4c369f9031ce26",
+    "verify": "https://origin.rootz.global/api/verify/da333d5fe117658d1bb370332087520f330e11656210010d6c6c1bc5cc263fd6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.472Z",
+    "exported_at": "2026-07-31T06:15:04.641Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

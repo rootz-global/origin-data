@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "IHS Holding Ltd is an independent tower company operating in emerging markets, primarily across Africa and Latin America. The company owns and manages telecommunications tower infrastructure, leasing space on its towers to mobile network operators (MNOs). IHS provides tower co-location services, enabling MNOs to deploy and expand their wireless networks. Revenue is predominantly derived from long-term master lease agreements (MLAs) with major MNOs, typically lasting 5 to 10 years with renewal provisions.",
+  "tags": [
+    "africa",
+    "latin-america",
+    "emerging-markets-telecommunications-infrastructure",
+    "mobile-network-operator-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IHS",
   "origin": {
-    "leaf": "d010da6124c7125c99bc1c6a331f3d704157db791a10d61bc8db884daa7e6bdc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.804Z",
-    "source": null,
+    "leaf": "ad93c797332467c0a827fbc9974042dec57e8536a15c4712ec18186fa507ca0f",
+    "parent": "eb1b0cd92ef85e245a3f27d614e2f9cb880772450d79ed7771637d76ba0a7511",
+    "timestamp": "2026-07-31T06:15:06.563Z",
+    "source": "0001104659-26-028162",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d010da6124c7125c99bc1c6a331f3d704157db791a10d61bc8db884daa7e6bdc",
+    "verify": "https://origin.rootz.global/api/verify/ad93c797332467c0a827fbc9974042dec57e8536a15c4712ec18186fa507ca0f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.804Z",
+    "exported_at": "2026-07-31T06:15:06.563Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Dingdong (Cayman) Ltd operates Dingdong Fresh, a fresh grocery e-commerce platform in mainland China. The company offers a wide range of products including fresh produce, meat, seafood, prepared food, baked goods, dairy, seasonings, beverages, instant food, oils, and snacks. It sources from approximately 1,600 suppliers including local farms, cooperatives, brands, regional distributors, and manufacturers, fulfilling orders through regional processing centers and frontline fulfillment stations.",
+  "tags": [
+    "fresh-grocery-e-commerce",
+    "online-food-retail-in-mainland-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DDL",
   "origin": {
-    "leaf": "67e9d965533e4a78eceaa779a70b6929419386f7716bb3ebe65fe49283b12811",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.345Z",
-    "source": null,
+    "leaf": "fd138fb66a90e8e61e05da154923b5f13e6beacb1054f978835572389196987d",
+    "parent": "32769e5216a4fbd4c53f4fd69b09e5caa02f4e54aefe3e8e844b4d005bcbff7a",
+    "timestamp": "2026-07-31T06:15:10.377Z",
+    "source": "0000950170-25-055994",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/67e9d965533e4a78eceaa779a70b6929419386f7716bb3ebe65fe49283b12811",
+    "verify": "https://origin.rootz.global/api/verify/fd138fb66a90e8e61e05da154923b5f13e6beacb1054f978835572389196987d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.345Z",
+    "exported_at": "2026-07-31T06:15:10.377Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

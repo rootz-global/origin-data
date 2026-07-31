@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZOOZ",
+  "name": "ZOOZ Strategy Ltd.",
+  "cik": "0001992818",
+  "summary": "ZOOZ Strategy Ltd. is an Israeli company that adopted bitcoin as its primary treasury reserve asset in July 2025, using proceeds from a Private Placement to purchase approximately 1,047 bitcoins as of December 31, 2025. The company also operates a Legacy Business focused on EV ultra-fast charging infrastructure and related flywheel technology, which it continues to commercialize while exploring strategic alternatives.",
+  "products": [
+    {
+      "name": "Bitcoin Treasury Reserve",
+      "type": "service",
+      "description": "Primary treasury reserve asset strategy involving accumulation of bitcoin funded through equity issuances and capital raising transactions."
+    },
+    {
+      "name": "EV Ultra-Fast Charging Infrastructure",
+      "type": "hardware",
+      "description": "Electric vehicle ultra-fast charging infrastructure and related technology based on patented flywheel technology."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "BitGo",
+      "partnership_type": "strategic",
+      "description": "U.S.-based institutional-grade custodian holding all of the company's bitcoin holdings.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Coinbase",
+      "partnership_type": "strategic",
+      "description": "Exchange used as a reference for bitcoin market price reporting and potential trade execution.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZOOZ/profile",
+  "origin": {
+    "leaf": "6f3f5da6be1a1ea08f2d6e9445120cbac4c9bb4ef1bb94e1c2cd851eb450b3fe",
+    "parent": "4d6eec51b3d1c61cececb824c53657183ce483f24ed1c02d86d8cc02260a59e7",
+    "timestamp": "2026-07-31T06:15:43.466Z",
+    "source": "profile:0001992818",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6f3f5da6be1a1ea08f2d6e9445120cbac4c9bb4ef1bb94e1c2cd851eb450b3fe",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.466Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

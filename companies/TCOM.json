@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Trip.com Group Ltd is a global online travel company offering hotel accommodations, transportation ticketing, packaged tours, and corporate travel management services. Operating primarily in China and internationally, the company serves customers through its platform collecting payments in multiple currencies. The majority of revenues are denominated in Renminbi, with operations subject to PRC foreign exchange controls and anti-monopoly regulations.",
+  "tags": [
+    "online-travel",
+    "corporate-travel-management",
+    "china-domestic-travel",
+    "international-travel",
+    "big-data-and-algorithms-(referenced-in-anti-monopoly-context)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TCOM",
   "origin": {
-    "leaf": "10854c24fa19297061a857cddb9d86f4464a013a4e43965c60f55bc4eb954985",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.373Z",
-    "source": null,
+    "leaf": "a5b633fcad53fda1f37d976b81aabd22f663fd3655835a523bae195f9bb58609",
+    "parent": "9bdda67f32edb5291d7cfd464c19127df9a32b087c153a3feaa4260c04b54fa7",
+    "timestamp": "2026-07-31T06:15:03.783Z",
+    "source": "0001193125-25-078429",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/10854c24fa19297061a857cddb9d86f4464a013a4e43965c60f55bc4eb954985",
+    "verify": "https://origin.rootz.global/api/verify/a5b633fcad53fda1f37d976b81aabd22f663fd3655835a523bae195f9bb58609",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.373Z",
+    "exported_at": "2026-07-31T06:15:03.783Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

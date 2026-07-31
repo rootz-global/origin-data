@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JMG",
+  "name": "JM Group Ltd",
+  "cik": "0002049717",
+  "summary": "JM Group Ltd is a Hong Kong-based company engaged in supplying raw materials to manufacturers, operating as an intermediary in the manufacturing supply chain. The company makes upfront payments for raw materials on behalf of supplying manufacturers, sells products to brand owners and customers, and utilizes third-party sales agents. It operates exclusively in Hong Kong and is listed on NYSE American.",
+  "products": [
+    {
+      "name": "Raw Material Supply",
+      "type": "service",
+      "description": "Upfront procurement and supply of raw materials to manufacturers on behalf of customers and brand owners."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party sales agent",
+      "partnership_type": "strategic",
+      "description": "A third-party sales agent is used to refer customers and facilitate sales for JM Group.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JMG/profile",
+  "origin": {
+    "leaf": "6f0953a5d7e056c4e59b78580647094966f428fb9c64ce7af0efce90dd375de7",
+    "parent": "ac47ffa6360915c59c0722bf26de5c30002f14778573b99d5fadea0da211b061",
+    "timestamp": "2026-07-31T06:15:40.314Z",
+    "source": "profile:0002049717",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6f0953a5d7e056c4e59b78580647094966f428fb9c64ce7af0efce90dd375de7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.314Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

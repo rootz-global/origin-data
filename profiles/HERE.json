@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HERE",
+  "name": "Here Group Ltd",
+  "cik": "0001932770",
+  "summary": "QuantaSing Group Limited (ticker: HERE) is a pop toy company that creates collectible pop toys, including plush toys and figures, under its HERE brand. The company operates an expanding IP portfolio featuring proprietary IPs such as WAKUKU and ZIYULI, along with certain licensed IPs. Previously, it operated individual online learning services under the brands Qiuniu, Jiangzhen, and Qianchi, offering financial literacy and skills upgrading courses, before terminating its VIE contractual arrangements in 2025.",
+  "products": [
+    {
+      "name": "WAKUKU",
+      "type": "hardware",
+      "description": "Proprietary flagship IP used in collectible pop toys including plush toys and figures under the HERE brand."
+    },
+    {
+      "name": "ZIYULI",
+      "type": "hardware",
+      "description": "Proprietary flagship IP used in collectible pop toys including plush toys and figures under the HERE brand."
+    },
+    {
+      "name": "Qiuniu",
+      "type": "service",
+      "description": "Legacy individual online learning service offering financial literacy and skills upgrading courses, now discontinued."
+    },
+    {
+      "name": "Jiangzhen",
+      "type": "service",
+      "description": "Legacy individual online learning service brand offering recreation and leisure courses, now discontinued."
+    },
+    {
+      "name": "Qianchi",
+      "type": "service",
+      "description": "Legacy individual online learning service brand, now discontinued following VIE termination in 2025."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HERE/profile",
+  "origin": {
+    "leaf": "5872ad5f456ecfd0c24ed307db4fd25432d4a8f4a782812fac1431159aa54d02",
+    "parent": "dea6e2f1bd48760c415b73bdc647e28abf4569ac5a7e0f99da6b999800c9ec62",
+    "timestamp": "2026-07-31T06:15:39.371Z",
+    "source": "profile:0001932770",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5872ad5f456ecfd0c24ed307db4fd25432d4a8f4a782812fac1431159aa54d02",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.371Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,7 +12,7 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
+  "summary": "KHEOBA Ltd (ticker: KHOBF) is a company that files annual reports with the SEC as a foreign private issuer. Based on the provided Item 1 excerpt, insufficient detail is available to describe specific products or services. The filing references fiscal years ended October 31, 2025 and 2024, and mentions Class A Ordinary Shares. No cash dividends were paid during those fiscal years.",
   "tags": [],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -25,17 +25,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KHOBF",
   "origin": {
-    "leaf": "c4d1ca0143047b2454fc881624acc8813170ac81aa0f7022205924d2a80785c2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.926Z",
-    "source": null,
+    "leaf": "d50e84ff3c949e47c40b1cefe1cd2930aee4e5c333830152e4e5e61ce1510b67",
+    "parent": "91e45c9c2b4300cd4e414cbc95e458cc5d2a8d441015820e949b756670b25ca2",
+    "timestamp": "2026-07-31T06:15:23.871Z",
+    "source": "0001683168-26-001358",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c4d1ca0143047b2454fc881624acc8813170ac81aa0f7022205924d2a80785c2",
+    "verify": "https://origin.rootz.global/api/verify/d50e84ff3c949e47c40b1cefe1cd2930aee4e5c333830152e4e5e61ce1510b67",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.926Z",
+    "exported_at": "2026-07-31T06:15:23.871Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

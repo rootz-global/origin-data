@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NBP",
+  "name": "NovaBridge Biosciences",
+  "cik": "0001778016",
+  "summary": "NovaBridge Biosciences (NBP) is a biopharmaceutical company with operations in China engaged in research and development of drug candidates. The company has not yet commenced commercialization of its drug products. It conducts clinical trials within China and is subject to PRC regulations governing scientific data, cybersecurity, and outbound data transfer. Its ADSs are listed on Nasdaq and faced a minimum bid price deficiency notice in March 2025.",
+  "live_api": "https://origin.rootz.global/api/company/NBP/profile",
+  "origin": {
+    "leaf": "ea8635b15fe0de6d9c53012a661d130db76ae184e18908cc6f5c4ec70d13ec1f",
+    "parent": "e575335dfbedf566c5c5a7936d34187732c1d04a504634edb2e45c4796fbc821",
+    "timestamp": "2026-07-31T06:15:38.360Z",
+    "source": "profile:0001778016",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ea8635b15fe0de6d9c53012a661d130db76ae184e18908cc6f5c4ec70d13ec1f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.360Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

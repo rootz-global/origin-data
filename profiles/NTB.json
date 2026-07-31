@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NTB",
+  "name": "Bank of N.T. Butterfield & Son Ltd",
+  "cik": "0001653242",
+  "summary": "Bank of N.T. Butterfield & Son Ltd is a financial services company offering banking and related services. Based on the limited Item 1 content provided, the company operates as a bank providing products and services including deposits, loans, and wealth management. Full business details are referenced in Item 4, sections covering history, business overview, organizational structure, and selected statistical data.",
+  "live_api": "https://origin.rootz.global/api/company/NTB/profile",
+  "origin": {
+    "leaf": "d37e50396d6b906a085e5e3fac59ad20fb01e7655251759014433167c9a09693",
+    "parent": "14e072a0abcd9bf769b52830ceac8833620c371e69e8348615326d1487f0f3e1",
+    "timestamp": "2026-07-31T06:15:33.131Z",
+    "source": "profile:0001653242",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d37e50396d6b906a085e5e3fac59ad20fb01e7655251759014433167c9a09693",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.131Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

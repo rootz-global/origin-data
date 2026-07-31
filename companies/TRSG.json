@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Tungray Technologies Inc is a Cayman Islands-incorporated company with operations primarily in Singapore (~54% of revenue) and mainland China (~46% of revenue). The company manufactures highly engineered, engineer-to-order (ETO) equipment, including products tailored to office equipment original equipment manufacturers (OEMs) such as printer-related supply chains. It serves customers in both the Singapore and PRC markets and is listed on a U.S. exchange under ticker TRSG.",
+  "tags": [
+    "singapore",
+    "mainland-china",
+    "office-equipment-oem-supply-chain"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TRSG",
   "origin": {
-    "leaf": "8e8256825ae2c4ff1da6fc4fb2a4527cc92dc85e2a941b5a9b72beb4b0ed075a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.858Z",
-    "source": null,
+    "leaf": "f2affe5448553454b2643475b113f8778e72bfba407290bbf8ad03525608528d",
+    "parent": "e035d571cb746994d10423e13bd0b96a89e33cd1928e617a80a90effdcecf8a9",
+    "timestamp": "2026-07-31T06:15:18.881Z",
+    "source": "0001096906-25-000785",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8e8256825ae2c4ff1da6fc4fb2a4527cc92dc85e2a941b5a9b72beb4b0ed075a",
+    "verify": "https://origin.rootz.global/api/verify/f2affe5448553454b2643475b113f8778e72bfba407290bbf8ad03525608528d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.858Z",
+    "exported_at": "2026-07-31T06:15:18.881Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,95 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ANGH",
+  "name": "Anghami Inc",
+  "cik": "0001871983",
+  "summary": "Anghami Inc. is a digital entertainment platform operating in the Middle East and North Africa (MENA) region. Founded in 2012, it operates the Anghami app for music streaming (100+ million songs, podcasts) with free ad-supported and premium tiers, and the OSN+ app for video streaming offering 18,000+ hours of premium content including exclusive HBO titles. The company serves 16 MENA countries and partners with 42 telecom companies.",
+  "products": [
+    {
+      "name": "Anghami app",
+      "type": "platform",
+      "description": "Music streaming platform offering free ad-supported and premium subscription tiers with 100+ million Arabic and international songs and podcasts."
+    },
+    {
+      "name": "Anghami Plus",
+      "type": "service",
+      "description": "Premium music subscription service offering individual, family, student, and limited plans with varying pricing and durations."
+    },
+    {
+      "name": "OSN+ app",
+      "type": "platform",
+      "description": "Video streaming platform offering Premium 4K, Standard HD, and Standard with Ads tiers featuring HBO content and regional originals."
+    },
+    {
+      "name": "Amplify",
+      "type": "service",
+      "description": "Paid artist promotion program allowing artists and managers to gain visibility and reach new audiences on the Anghami platform."
+    },
+    {
+      "name": "AI Mix",
+      "type": "software",
+      "description": "AI-driven music mix feature developed in-house for personalized user listening experiences."
+    },
+    {
+      "name": "Radar",
+      "type": "software",
+      "description": "Personalized music discovery feature powered by in-house technology."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Universal Music Group",
+      "partnership_type": "licensing",
+      "description": "Long-standing licensing agreement providing access to UMG's music catalog for Anghami users.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sony Music",
+      "partnership_type": "licensing",
+      "description": "Long-standing licensing agreement providing access to Sony Music's catalog for Anghami users.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Warner Music Group",
+      "partnership_type": "licensing",
+      "description": "Long-standing licensing agreement providing access to WMG's catalog for Anghami users.",
+      "start_date": null
+    },
+    {
+      "partner_name": "OSN Streaming Limited (OSN)",
+      "partnership_type": "strategic",
+      "description": "Acquired various contracts associated with OSN+ digital streaming service from OSN, an affiliate of Panther Media Group Limited, in April 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MBC",
+      "partnership_type": "strategic",
+      "description": "TV partnership used to promote artists' work on Anghami platform through media outlets.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Telecom companies (42 partners)",
+      "partnership_type": "strategic",
+      "description": "Partnerships with 42 telecom companies across the MENA Operating Area to facilitate user acquisition and carrier billing subscriptions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ANGH/profile",
+  "origin": {
+    "leaf": "a1f25c40e348cd3ada405762e8c0ade3c1ae7606c90b40fdc81c9eda1d122f39",
+    "parent": "91ca56a8f6d8d6da2502e42bc70508720e86976b7dce40f73d5cf96fe1d62255",
+    "timestamp": "2026-07-31T06:15:44.384Z",
+    "source": "profile:0001871983",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a1f25c40e348cd3ada405762e8c0ade3c1ae7606c90b40fdc81c9eda1d122f39",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:44.384Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

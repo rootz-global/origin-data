@@ -1,0 +1,63 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JFBR",
+  "name": "Nexera Technologies Ltd",
+  "cik": "0001885408",
+  "summary": "Nexera Technologies Ltd (ticker: JFBR) is an e-commerce company that sells consumer products predominantly on Amazon using the Fulfilled by Amazon (FBA) model. The company uses third-party data, AI tools, and APIs to identify market trends, determine which products to source from contract manufacturers, import, and sell on e-commerce marketplaces. It leverages automation for pricing and marketing on e-commerce platforms.",
+  "products": [
+    {
+      "name": "Consumer Products via Amazon FBA",
+      "type": "platform",
+      "description": "Consumer goods sourced from contract manufacturers and sold exclusively through Amazon using the Fulfilled by Amazon logistics model."
+    },
+    {
+      "name": "Proprietary E-commerce Software",
+      "type": "software",
+      "description": "Internal platform leveraging AI and APIs to automate pricing, marketing purchases, and product listing management on e-commerce marketplaces."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amazon",
+      "partnership_type": "strategic",
+      "description": "Primary sales and fulfillment partner; all products sold and fulfilled through Amazon and the FBA model.",
+      "start_date": null
+    },
+    {
+      "partner_name": "FedEx",
+      "partnership_type": "strategic",
+      "description": "Third-party logistics provider used for product delivery.",
+      "start_date": null
+    },
+    {
+      "partner_name": "UPS",
+      "partnership_type": "strategic",
+      "description": "Third-party logistics provider used for product delivery.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Third-party data provider supplying search engine results used for market trend analysis.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JFBR/profile",
+  "origin": {
+    "leaf": "177b0951a1453ca180bd45801ad851c207e5dcd79e12003f3d1d5fdedbb09212",
+    "parent": "3d1176a7fc4605fd9f69d30f09de38058a84a7fb1527c24f79711f53c97eff12",
+    "timestamp": "2026-07-31T06:15:51.659Z",
+    "source": "profile:0001885408",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/177b0951a1453ca180bd45801ad851c207e5dcd79e12003f3d1d5fdedbb09212",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.659Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

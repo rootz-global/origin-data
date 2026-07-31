@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZH",
+  "name": "Zhihu Inc.",
+  "cik": "0001835724",
+  "summary": "Zhihu Inc. operates a Chinese online content community platform centered on a Q&A format. The company generates revenue through marketing services (34.7% of 2024 revenue), paid membership, and vocational training. It offers tools including Zhihaitu AI for content management, question routing systems, low-quality content filtering, and anti-spamming systems to support content creators, users, and business advertisers.",
+  "products": [
+    {
+      "name": "Zhihu Community Platform",
+      "type": "platform",
+      "description": "Q&A-inspired online content community connecting users, content creators, and merchants."
+    },
+    {
+      "name": "Marketing Services",
+      "type": "service",
+      "description": "Online advertising and commercial content solutions for merchants and brands."
+    },
+    {
+      "name": "Paid Membership",
+      "type": "service",
+      "description": "Subscription-based membership offering exclusive content access to users."
+    },
+    {
+      "name": "Vocational Training",
+      "type": "service",
+      "description": "Educational and career-oriented training services offered to users."
+    },
+    {
+      "name": "Zhihaitu AI",
+      "type": "software",
+      "description": "AI system for content comprehension, operations management, and user experience optimization."
+    },
+    {
+      "name": "Question Routing System",
+      "type": "software",
+      "description": "System for distributing content to relevant users to drive engagement."
+    },
+    {
+      "name": "Low-Quality Content Filtering System",
+      "type": "software",
+      "description": "Automated system to filter low-quality content and maintain community standards."
+    },
+    {
+      "name": "Anti-Spamming System",
+      "type": "software",
+      "description": "System to detect and prevent spam to ensure healthy community culture."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZH/profile",
+  "origin": {
+    "leaf": "748522c064cee5be7e8331b0d14a1e953361f89606247950135894a2e865759d",
+    "parent": "8d58f86d7b469b99e764a93638ca489f79bcf38ccd8744a3e2fe7798a2880e63",
+    "timestamp": "2026-07-31T06:15:38.681Z",
+    "source": "profile:0001835724",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/748522c064cee5be7e8331b0d14a1e953361f89606247950135894a2e865759d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.681Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

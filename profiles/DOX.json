@@ -1,0 +1,76 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DOX",
+  "name": "AMDOCS LTD",
+  "cik": "0001062579",
+  "summary": "Amdocs Ltd provides software and services primarily to communications service providers. Its offerings include billing and revenue management, customer management, network management, and digital commerce solutions. The company also delivers managed services including data center operations, IT infrastructure management, application management, cloud environment management, and systems modernization. Amdocs offers AI-driven solutions through its Amdocs amAIz suite, including GenAI capabilities, predictive analytics, and robotic process automation, serving wireline, wireless, cable, satellite, and internet service providers globally.",
+  "products": [
+    {
+      "name": "Amdocs amAIz",
+      "type": "platform",
+      "description": "AI and GenAI suite integrated into existing products and services for communications service providers."
+    },
+    {
+      "name": "Revenue Management Software",
+      "type": "software",
+      "description": "Billing and revenue management solutions for communications service providers."
+    },
+    {
+      "name": "Customer Management Software",
+      "type": "software",
+      "description": "Customer management and digital commerce software and solutions."
+    },
+    {
+      "name": "Network Management Software",
+      "type": "software",
+      "description": "Network operations and management software for communications companies."
+    },
+    {
+      "name": "Managed Services",
+      "type": "service",
+      "description": "Long-term managed services including data center, IT infrastructure, application management, cloud, and end-to-end IT process management."
+    },
+    {
+      "name": "Predictive Analytics",
+      "type": "software",
+      "description": "Analytics solutions offered as part of AI-related product offerings."
+    },
+    {
+      "name": "Robotic Process Automation",
+      "type": "software",
+      "description": "Automation solutions offered within Amdocs product and service suite."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unspecified GenAI platform providers",
+      "partnership_type": "strategic",
+      "description": "Amdocs entered into partnerships to leverage existing GenAI platforms for its amAIz suite.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unspecified third parties",
+      "partnership_type": "development",
+      "description": "Cooperative relationships with third parties to assist in delivering certain products and services to customers.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DOX/profile",
+  "origin": {
+    "leaf": "2a1aebb075c463ae5f7d728a869941f49a7196531db42f2737bfa95b1b991d89",
+    "parent": "bfbbf3830ec67505c7a87f00d5fc5dbc4540c4fb6143a4119ff90f42a750c40f",
+    "timestamp": "2026-07-31T06:15:29.999Z",
+    "source": "profile:0001062579",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2a1aebb075c463ae5f7d728a869941f49a7196531db42f2737bfa95b1b991d89",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.999Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

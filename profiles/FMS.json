@@ -1,0 +1,77 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FMS",
+  "name": "Fresenius Medical Care AG",
+  "cik": "0001333141",
+  "summary": "Fresenius Medical Care AG is the world's leading provider of products and services for individuals with kidney diseases based on publicly reported revenue. As a vertically integrated MedTech and healthcare service company, it operates 3,601 dialysis centers in over 30 countries, serves approximately 291,902 dialysis patients, and manufactures medical devices, pharmaceuticals, and dialysis products distributed to customers in more than 140 countries across three segments: Care Delivery, Value-Based Care, and Care Enablement.",
+  "products": [
+    {
+      "name": "Hemodialysis Systems",
+      "type": "hardware",
+      "description": "In-center and home hemodialysis machines and related equipment for ESKD patients."
+    },
+    {
+      "name": "Peritoneal Dialysis Products",
+      "type": "hardware",
+      "description": "Products and systems for peritoneal dialysis treatment of kidney failure patients."
+    },
+    {
+      "name": "Dialysis Pharmaceuticals",
+      "type": "service",
+      "description": "Pharmaceuticals and related products used in kidney disease treatment."
+    },
+    {
+      "name": "StageSmart",
+      "type": "platform",
+      "description": "Proprietary informatics platform developed by Cricket Health for tech-enabled kidney care management."
+    },
+    {
+      "name": "Value-Based Care Services",
+      "type": "service",
+      "description": "Kidney care value-based contracting, performance, and patient engagement services via Interwell Health."
+    },
+    {
+      "name": "Care Delivery Services",
+      "type": "service",
+      "description": "Outpatient dialysis treatment services provided through global network of dialysis centers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "InterWell Health LLC",
+      "partnership_type": "strategic",
+      "description": "Combined clinical care models and network of approximately 1,700 nephrologists as part of Interwell Health business combination.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cricket Health, Inc.",
+      "partnership_type": "strategic",
+      "description": "Contributed tech-enabled care model with StageSmart and patient engagement platforms to Interwell Health combination.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fresenius SE",
+      "partnership_type": "strategic",
+      "description": "Former controlling shareholder; purchased production sites in Schweinfurt and St. Wendel from Fresenius SE for 181M EUR effective December 31, 2025.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FMS/profile",
+  "origin": {
+    "leaf": "f7533c9909a72327184cf2453405820094b216c83ec674dacbde7957a2525808",
+    "parent": "3a19c351a294ed7b3c94102322a3285d287811ff1ccaaffe4e413eb929ee602e",
+    "timestamp": "2026-07-31T06:15:29.401Z",
+    "source": "profile:0001333141",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f7533c9909a72327184cf2453405820094b216c83ec674dacbde7957a2525808",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.401Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

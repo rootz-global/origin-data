@@ -7,13 +7,16 @@
   "sic": "5961",
   "sic_description": "Retail-Catalog & Mail-Order Houses",
   "state_of_incorporation": "E9",
-  "headquarters": null,
+  "headquarters": "Shanghai, China",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Baozun Inc. is a China-based brand e-commerce service provider that offers end-to-end e-commerce solutions to brand partners, including IT infrastructure, digital marketing, customer service, and warehousing and fulfillment. The company operates through subsidiaries and a VIE structure (Shanghai Zunyi), which holds an ICP license and provides brand e-commerce services. Substantially all revenues are derived from operations in the PRC.",
+  "tags": [
+    "brand-e-commerce-services-in-china",
+    "online-retail-and-distribution-in-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BZUN",
   "origin": {
-    "leaf": "9092c209537a8e6637ada8c293608ce403710f678da2b568689200066d7a4a31",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.077Z",
-    "source": null,
+    "leaf": "de1ebc6820b508880823377d5519830f92e975f06994697381d8e6fd457cf373",
+    "parent": "2af16729ba4c25c4900c86cd3911a08fb8861afba1ea47fbf80d7b741940cbd8",
+    "timestamp": "2026-07-31T06:15:14.633Z",
+    "source": "0001410578-25-000824",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9092c209537a8e6637ada8c293608ce403710f678da2b568689200066d7a4a31",
+    "verify": "https://origin.rootz.global/api/verify/de1ebc6820b508880823377d5519830f92e975f06994697381d8e6fd457cf373",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.077Z",
+    "exported_at": "2026-07-31T06:15:14.633Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

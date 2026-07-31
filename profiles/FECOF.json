@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FECOF",
+  "name": "FEC Resources Inc.",
+  "cik": "0000849997",
+  "summary": "FEC Resources Inc. is a Canadian holding company primarily engaged in investment in the natural resource sector. It holds a 6.80% equity interest in Forum Energy Limited (FEL), which owns oil and gas rights over an 8,800 sq-km block in the West Philippine Sea. FEC also holds a 35% interest in Metalore Mining Corporation and a 1.08% interest in Lascogon Mining Corporation, a gold exploration project in the Philippines.",
+  "products": [
+    {
+      "name": "SC 72 Recto Bank",
+      "type": "service",
+      "description": "70% participating interest in petroleum license covering 8,800 sq-km in offshore West Palawan, Philippines, containing Sampaguita natural gas discovery."
+    },
+    {
+      "name": "SC 40 North Cebu",
+      "type": "service",
+      "description": "100% operating interest in 340,000-hectare petroleum block in the Visayan Basin, central Philippines, containing Libertad Gas Field."
+    },
+    {
+      "name": "SC 14C-1 Galoc Field",
+      "type": "service",
+      "description": "3.21% interest in producing Galoc Field in offshore Northwest Palawan, Philippines."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Monte Oro Resources & Energy Inc.",
+      "partnership_type": "strategic",
+      "description": "Holds the remaining 30% of SC 72 in joint venture with FEL.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nido Petroleum Philippines Pty Ltd",
+      "partnership_type": "strategic",
+      "description": "Purchased SC 72 long lead items for US$2.9 million under a Sale and Purchase Agreement executed June 10, 2022.",
+      "start_date": null
+    },
+    {
+      "partner_name": "PXP Energy Corporation",
+      "partnership_type": "strategic",
+      "description": "Holds 97.88% controlling interest in FEL; FEC Resources is 78.39% owned by PXP, making both affiliates under PXP control.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FECOF/profile",
+  "origin": {
+    "leaf": "09bef4d2a46b026a5441982f510710194893a2da87afb934cae4e3418067d2eb",
+    "parent": "07065b6a6db0564a2e8015f9fe117dd9b92ed632ea0686c31891578390100116",
+    "timestamp": "2026-07-31T06:15:49.796Z",
+    "source": "profile:0000849997",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/09bef4d2a46b026a5441982f510710194893a2da87afb934cae4e3418067d2eb",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:49.796Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

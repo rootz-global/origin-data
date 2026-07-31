@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CMDB",
+  "name": "Costamare Bulkers Holdings Ltd",
+  "cik": "0002033535",
+  "summary": "Costamare Bulkers Holdings Ltd (CMDB) is a dry bulk shipping company that owns and operates a fleet of dry bulk vessels. The company charters its vessels to customers and operates internationally, calling at ports across multiple regions including South America, Asia, and Europe. It manages vessels under charter agreements and is subject to international maritime regulations including IMO, EU ETS, and MARPOL Annex VI requirements.",
+  "products": [
+    {
+      "name": "Dry Bulk Vessel Operations",
+      "type": "service",
+      "description": "Ownership and chartering of dry bulk vessels for international maritime cargo transport."
+    },
+    {
+      "name": "Vessel Chartering",
+      "type": "service",
+      "description": "Time and voyage charter agreements for dry bulk vessels to third-party customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Affiliated managers and agencies",
+      "partnership_type": "strategic",
+      "description": "Rely on affiliated managers for accounting, billing, vessel scheduling, operations, and information systems management.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CMDB/profile",
+  "origin": {
+    "leaf": "98c8f8d04cf2aab4853c48f491adb710c10b92e66594b1522b613b2da3bdaff4",
+    "parent": "0f436fdd17d0014398b2d48348ad831271d6d6a71f37dc667e5a442ad6f560a5",
+    "timestamp": "2026-07-31T06:15:37.023Z",
+    "source": "profile:0002033535",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/98c8f8d04cf2aab4853c48f491adb710c10b92e66594b1522b613b2da3bdaff4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.023Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RYDE",
+  "name": "Ryde Group Ltd",
+  "cik": "0001971115",
+  "summary": "Ryde Group Ltd is a Singapore-based mobility and quick commerce platform founded in 2014. The company operates a super mobility app offering ride-hailing and quick commerce services, connecting consumers with driver partners. Ryde earns revenue through commissions and fees charged on its platform, while also providing incentives to driver partners and consumers to drive adoption and growth.",
+  "products": [
+    {
+      "name": "Ryde Super Mobility App",
+      "type": "platform",
+      "description": "A mobile platform connecting consumers with driver partners for ride-hailing and quick commerce services in Singapore."
+    },
+    {
+      "name": "Mobility Services",
+      "type": "service",
+      "description": "Ride-hailing services offered through the Ryde platform connecting drivers and consumers."
+    },
+    {
+      "name": "Quick Commerce Services",
+      "type": "service",
+      "description": "Quick commerce offerings available through the Ryde platform for consumers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Land Transport Authority of Singapore",
+      "partnership_type": "strategic",
+      "description": "Ryde relies on the Land Transport Authority of Singapore for the validity of certain licenses.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Financial institutions and third-party payment processors",
+      "partnership_type": "strategic",
+      "description": "Ryde relies on partnerships with financial institutions and third parties for payment processing infrastructure.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RYDE/profile",
+  "origin": {
+    "leaf": "5608421e6d9d2f9179d164a9c5bcc518a11fa5fe254830cbc80bdca261cf7b14",
+    "parent": "ba30c008327b4feaca0bd168768e58f168d263d368e05a598e2feba663038132",
+    "timestamp": "2026-07-31T06:15:42.489Z",
+    "source": "profile:0001971115",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5608421e6d9d2f9179d164a9c5bcc518a11fa5fe254830cbc80bdca261cf7b14",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.489Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

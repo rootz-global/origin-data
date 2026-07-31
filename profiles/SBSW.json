@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SBSW",
+  "name": "Sibanye Stillwater Ltd",
+  "cik": "0001786909",
+  "summary": "Sibanye Stillwater Limited is a South Africa-based precious metals mining company operating gold and platinum group metals (PGM) mines across Southern Africa and the Americas. The company mines, processes, and refines gold, platinum, palladium, and rhodium. It also has battery metals development projects in Europe, including a lithium project (Keliber) in Finland, and PGM operations including Stillwater, East Boulder, Marikana, Rustenburg, Kroondal, Kloof, and Driefontein.",
+  "products": [
+    {
+      "name": "Gold",
+      "type": "hardware",
+      "description": "Mined and processed gold from South African operations including Kloof and Driefontein mines."
+    },
+    {
+      "name": "Platinum Group Metals (PGMs)",
+      "type": "hardware",
+      "description": "Platinum, palladium, and rhodium mined from Stillwater, East Boulder, Marikana, Rustenburg, and Kroondal operations."
+    },
+    {
+      "name": "Lithium (Keliber)",
+      "type": "hardware",
+      "description": "Battery-grade lithium under development through the Keliber project in Europe."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SBSW/profile",
+  "origin": {
+    "leaf": "eef4d54c5ffa71615b3bbbeeb9ace3512b3cf80270be8dee13d068e57556ae1b",
+    "parent": "24c673700328bfb394bfe1a285f16ac8a3e75c1e8ef203ff0f3f160c47b25ea9",
+    "timestamp": "2026-07-31T06:15:29.735Z",
+    "source": "profile:0001786909",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/eef4d54c5ffa71615b3bbbeeb9ace3512b3cf80270be8dee13d068e57556ae1b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.735Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

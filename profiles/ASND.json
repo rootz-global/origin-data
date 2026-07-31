@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ASND",
+  "name": "Ascendis Pharma A/S",
+  "cik": "0001612042",
+  "summary": "Ascendis Pharma A/S is a biopharmaceutical company applying its proprietary TransCon technology platform to develop and commercialize therapies in endocrinology rare disease and oncology. Its approved products include SKYTROFA (lonapegsomatropin) for growth hormone deficiency in pediatric and adult patients, and YORVIPATH (palopegteriparatide) for hypoparathyroidism in adults. The company operates in the U.S. and EU and has additional pipeline candidates including TransCon CNP and oncology candidates.",
+  "products": [
+    {
+      "name": "SKYTROFA (lonapegsomatropin-tcgd)",
+      "type": "platform",
+      "description": "Once-weekly subcutaneous injection for growth hormone deficiency in pediatric patients (FDA-approved 2021) and adults (FDA-approved July 2025); EC-approved for children and adolescents ages 3-18."
+    },
+    {
+      "name": "YORVIPATH (palopegteriparatide)",
+      "type": "platform",
+      "description": "Replacement therapy for adults with chronic hypoparathyroidism; FDA-approved August 2024 and EC-approved November 2023."
+    },
+    {
+      "name": "TransCon CNP",
+      "type": "platform",
+      "description": "Product candidate in development; specific indication not detailed in the excerpt."
+    },
+    {
+      "name": "TransCon Technology Platform",
+      "type": "platform",
+      "description": "Proprietary technology used to create new and potentially best-in-class therapies across endocrinology, rare disease, and oncology."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ASND/profile",
+  "origin": {
+    "leaf": "4141c46da10c0bd5a36978a74f7d6ce62b299f07bfae0aca17f25011fba07b6a",
+    "parent": "e92cfd755f6770353e700295d81144fe70fb641f6c7fd423483f88ad2b95b137",
+    "timestamp": "2026-07-31T06:15:29.348Z",
+    "source": "profile:0001612042",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4141c46da10c0bd5a36978a74f7d6ce62b299f07bfae0aca17f25011fba07b6a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.348Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

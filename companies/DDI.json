@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "DoubleDown Interactive Co., Ltd. is a social casino game developer and publisher offering free-to-play games, primarily DoubleDown Casino, distributed through Apple, Facebook, Google, and Amazon platforms. Players purchase virtual chips for in-game use. The company licenses intellectual property from IGT and DUG, generating revenue through virtual currency transactions on third-party platforms and company-owned web storefronts.",
+  "tags": [
+    "social-casino-gaming",
+    "mobile-gaming",
+    "online-free-to-play-games",
+    "adobe-flash",
+    "eu-digital-services-act",
+    "uk-online-safety-act",
+    "eu-digital-markets-act",
+    "eu-artificial-intelligence-act"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DDI",
   "origin": {
-    "leaf": "4d3156a27837f42c0283ab5a0ba27999e1ea30f4916e9fbd5e7edcb731418bc9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.467Z",
-    "source": null,
+    "leaf": "b4eb099745c011876baec1074c5afb3943842c4f9cd53ebcce7859f2ef5197c2",
+    "parent": "48cc2d606439a373daba05ccffadb96c8569932b16af08d5b96ff763ce2b4404",
+    "timestamp": "2026-07-31T06:15:11.171Z",
+    "source": "0001628280-26-022395",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4d3156a27837f42c0283ab5a0ba27999e1ea30f4916e9fbd5e7edcb731418bc9",
+    "verify": "https://origin.rootz.global/api/verify/b4eb099745c011876baec1074c5afb3943842c4f9cd53ebcce7859f2ef5197c2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.467Z",
+    "exported_at": "2026-07-31T06:15:11.171Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

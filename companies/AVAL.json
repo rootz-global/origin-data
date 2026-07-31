@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Grupo Aval Acciones Y Valores S.A. is a Colombian financial holding company that operates through subsidiaries providing banking, pension and severance fund management, and financial services. The company also holds stakes in utilities, energy, gas transportation, and toll road concessions. It operates primarily in Colombia and other Latin American markets, offering retail and commercial banking products and asset management services.",
+  "tags": [
+    "banking-and-financial-services",
+    "pension-and-severance-fund-management",
+    "utilities-and-energy",
+    "gas-transportation",
+    "toll-road-concessions",
+    "latin-american-emerging-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AVAL",
   "origin": {
-    "leaf": "418320c090af299857b7868a182cae42a20277988fd9247c6c32b1df2f699281",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.623Z",
-    "source": null,
+    "leaf": "d2b4a6e5abea7b95a61e2ab13aaad0266ae693419bf732c5fc2a89c15eaeb5e2",
+    "parent": "a150686070560f5831bcf9f36b7281afd0b5422a1b9f4ed8ec91b651995bf016",
+    "timestamp": "2026-07-31T06:15:05.830Z",
+    "source": "0001558370-25-005663",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/418320c090af299857b7868a182cae42a20277988fd9247c6c32b1df2f699281",
+    "verify": "https://origin.rootz.global/api/verify/d2b4a6e5abea7b95a61e2ab13aaad0266ae693419bf732c5fc2a89c15eaeb5e2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.623Z",
+    "exported_at": "2026-07-31T06:15:05.830Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

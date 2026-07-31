@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Teekay Tankers Ltd. (TNK) is an international tanker company engaged in the ocean transportation of crude oil and refined petroleum products. The company owns and operates a fleet of oil tankers, serving oil majors, oil traders, and other customers. Vessels operate in the spot market and on time charters, with some participating in revenue sharing agreements.",
+  "tags": [
+    "international-crude-oil-tanker-market",
+    "refined-petroleum-products-tanker-market",
+    "spot-tanker-market",
+    "time-charter-tanker-market",
+    "international-ship-and-port-facility-security-code-(isps)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TNK",
   "origin": {
-    "leaf": "b906b6f1f2cccee2b1f15b3e427a06a148d709db2ec3c01007ce3d1dcc492b3e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.826Z",
-    "source": null,
+    "leaf": "a47ae55659be7c9a285d1c5f0a13c17a3b09f65f0379a04ce0d56024ec521904",
+    "parent": "7375e6a067b33e7a8743dbd1ae187672d415e1613fe8fa5dc06b411c3947a333",
+    "timestamp": "2026-07-31T06:15:06.730Z",
+    "source": "0001419945-26-000007",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b906b6f1f2cccee2b1f15b3e427a06a148d709db2ec3c01007ce3d1dcc492b3e",
+    "verify": "https://origin.rootz.global/api/verify/a47ae55659be7c9a285d1c5f0a13c17a3b09f65f0379a04ce0d56024ec521904",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.826Z",
+    "exported_at": "2026-07-31T06:15:06.730Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

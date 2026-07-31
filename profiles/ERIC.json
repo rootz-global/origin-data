@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ERIC",
+  "name": "ERICSSON LM TELEPHONE CO",
+  "cik": "0000717826",
+  "summary": "Telefonaktiebolaget LM Ericsson (Ericsson) is a leading provider of mobile connectivity solutions to communications service providers, enterprises, and the public sector. Its portfolio spans Networks, Cloud Software and Services, and Enterprise segments, including Global Communications Platform, Wireless Wide Area Networks, and private 5G networks. The company delivers high-performing, programmable, energy-efficient networks and enterprise solutions, with roots dating to 1876 when Lars Magnus Ericsson opened a workshop in Stockholm.",
+  "products": [
+    {
+      "name": "Networks",
+      "type": "hardware",
+      "description": "Mobile network infrastructure delivering high-performing, programmable and energy-efficient connectivity solutions."
+    },
+    {
+      "name": "Cloud Software and Services",
+      "type": "software",
+      "description": "Cloud-based software and managed services for communications service providers."
+    },
+    {
+      "name": "Global Communications Platform",
+      "type": "platform",
+      "description": "Enterprise communications platform enabling advanced network capabilities for application developers."
+    },
+    {
+      "name": "Wireless Wide Area Networks (WWAN)",
+      "type": "hardware",
+      "description": "Wireless wide area network solutions for enterprise customers."
+    },
+    {
+      "name": "Private 5G Networks",
+      "type": "service",
+      "description": "Private 5G network solutions for enterprises and public sector customers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ERIC/profile",
+  "origin": {
+    "leaf": "ddebb6548b3fcbc360fced64458444667dbaacba4e8f2950d34ec1066528b2e3",
+    "parent": "a73a4c0e0a18f2063cda40e43785489e5dfd7e57f333258c9e2632600767d39d",
+    "timestamp": "2026-07-31T06:15:28.488Z",
+    "source": "profile:0000717826",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ddebb6548b3fcbc360fced64458444667dbaacba4e8f2950d34ec1066528b2e3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.488Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

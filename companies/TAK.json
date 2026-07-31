@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Takeda Pharmaceutical Co Ltd is a global biopharmaceutical company focused on discovering, developing, and commercializing pharmaceutical products. Its portfolio includes treatments across gastroenterology, rare diseases, plasma-derived therapies, oncology, neuroscience, and vaccines. Key products include ENTYVIO, VYVANSE, and TAK-003 (dengue vaccine). The company operates research and development programs both in-house and through third-party collaborations, with products marketed across multiple international markets.",
+  "tags": [
+    "gastroenterology",
+    "rare-diseases",
+    "plasma-derived-therapies",
+    "oncology",
+    "neuroscience",
+    "vaccines"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TAK",
   "origin": {
-    "leaf": "87a06febe2ff99b83e56dc82306fe11ab8eadf07a439ad9c7f16c740845fbc0d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.339Z",
-    "source": null,
+    "leaf": "6ad8af555f1b3eb5bf6d306c971079b9786508f7158fd4c518593a30933297a3",
+    "parent": "e4d14849974c6dc78883cfe449ee6b933d906c64dbdbad411f5814efd80fd09a",
+    "timestamp": "2026-07-31T06:15:03.350Z",
+    "source": "0001395064-25-000095",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/87a06febe2ff99b83e56dc82306fe11ab8eadf07a439ad9c7f16c740845fbc0d",
+    "verify": "https://origin.rootz.global/api/verify/6ad8af555f1b3eb5bf6d306c971079b9786508f7158fd4c518593a30933297a3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.339Z",
+    "exported_at": "2026-07-31T06:15:03.350Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

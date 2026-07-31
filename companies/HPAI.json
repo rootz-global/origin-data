@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Helport AI Ltd is a British Virgin Islands-incorporated company that develops and sells AI-powered software solutions for contact center operations. Its primary product, AI Assist, is deployed through its Singapore operating subsidiary and serves customers predominantly located in the PRC. The company has expanded operations to the Philippines and Indonesia, and began generating revenue from customers outside China in fiscal year 2024.",
+  "tags": [
+    "contact-center-operations",
+    "china-market",
+    "global-expansion-markets",
+    "cybersecurity-review-measures-(prc,-effective-february-15,-2022)",
+    "prc-securities-law-article-177",
+    "prc-civil-procedures-law"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HPAI",
   "origin": {
-    "leaf": "4a5da85949d643e8528ade915f278dadf47dcd44a036db78d77f8a49292579e6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.480Z",
-    "source": null,
+    "leaf": "9ddc5b1c30c46ec1b4c9afa47afc3f68c09b7185642c28fe072dae1504225151",
+    "parent": "fc5eb9a4a94d53ef5e31944139ca416953781a985edb15d90128b6274395666b",
+    "timestamp": "2026-07-31T06:15:17.348Z",
+    "source": "0001213900-25-111531",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4a5da85949d643e8528ade915f278dadf47dcd44a036db78d77f8a49292579e6",
+    "verify": "https://origin.rootz.global/api/verify/9ddc5b1c30c46ec1b4c9afa47afc3f68c09b7185642c28fe072dae1504225151",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.480Z",
+    "exported_at": "2026-07-31T06:15:17.348Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

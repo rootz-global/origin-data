@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0531",
-  "summary": null,
-  "tags": [],
+  "summary": "Kola Mining Corp. (filed under Hannan Metals Ltd. CIK) is a mining company. The provided filing excerpt is a Sarbanes-Oxley certification (Exhibit 12.1) signed by Igor Kovarsky, President and CEO, dated December 12, 2008, and does not contain substantive business description information about the company's specific mining operations, products, or services.",
+  "tags": [
+    "mining"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HANNF",
   "origin": {
-    "leaf": "b9a58928dedd0aae44130dd3cf14e193ddf96c69221b75d04ab879d34d1c9b2a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.463Z",
-    "source": null,
+    "leaf": "44c77cf4b41e6cc41f2d47d3aa9ed5f08d01372926a5965fbe3752baaec0b129",
+    "parent": "65ba20f21d6268f22ba29b4a323d0db71e307163f388b016bf0825974cd500df",
+    "timestamp": "2026-07-31T06:15:17.194Z",
+    "source": "0000949353-08-000491",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b9a58928dedd0aae44130dd3cf14e193ddf96c69221b75d04ab879d34d1c9b2a",
+    "verify": "https://origin.rootz.global/api/verify/44c77cf4b41e6cc41f2d47d3aa9ed5f08d01372926a5965fbe3752baaec0b129",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.463Z",
+    "exported_at": "2026-07-31T06:15:17.194Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

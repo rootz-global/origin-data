@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Tuniu Corp is a Cayman Islands-incorporated online leisure travel company operating in China through VIE contractual arrangements with Nanjing Tuniu. The company provides travel-related services and operates an online platform, holding ICP licenses and registered trademarks through its consolidated affiliated entities. Its business is conducted via Beijing Tuniu, its wholly owned PRC subsidiary, and Nanjing Tuniu, its variable interest entity.",
+  "tags": [
+    "online-leisure-travel",
+    "value-added-telecommunications-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TOUR",
   "origin": {
-    "leaf": "b1746a9c8b51123db2e1edb0acba777a855a42bd0792cedc7eeebcd3e5fc963a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.252Z",
-    "source": null,
+    "leaf": "fef3b1bc9c4970db225b78d52c2255d6562e76a9335f105a6aaa7e6bb1b82b0b",
+    "parent": "8383ff288e46581823ae8c96f45ace6dafc24374456f6f15e30b2b721f2b5bfc",
+    "timestamp": "2026-07-31T06:15:15.815Z",
+    "source": "0001410578-25-000777",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b1746a9c8b51123db2e1edb0acba777a855a42bd0792cedc7eeebcd3e5fc963a",
+    "verify": "https://origin.rootz.global/api/verify/fef3b1bc9c4970db225b78d52c2255d6562e76a9335f105a6aaa7e6bb1b82b0b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.252Z",
+    "exported_at": "2026-07-31T06:15:15.815Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

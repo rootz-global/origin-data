@@ -1,0 +1,87 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KMDA",
+  "name": "KAMADA LTD",
+  "cik": "0001567529",
+  "summary": "Kamada Ltd is an Israel-based plasma-derived protein therapeutics company. It develops, manufactures, and commercializes specialty biopharmaceutical products including KEDRAB (Human Rabies Immune Globulin), GLASSIA (intravenous AAT), CYTOGAM (CMV-IGIV), WINRHO SDF, HEPAGAM B, and VARIZIG. Products are distributed in the U.S. and approximately 30 international markets. The company also operates a Distribution segment in Israel and collects plasma through U.S. plasma collection operations.",
+  "products": [
+    {
+      "name": "KEDRAB",
+      "type": "hardware",
+      "description": "Human Rabies Immune Globulin (HRIG) distributed in the U.S. market via Kedrion"
+    },
+    {
+      "name": "GLASSIA",
+      "type": "hardware",
+      "description": "Intravenous alpha-1 antitrypsin (AAT) product; also licensed to Takeda for U.S. and Canada sales"
+    },
+    {
+      "name": "CYTOGAM",
+      "type": "hardware",
+      "description": "Cytomegalovirus Immune Globulin Intravenous (Human) (CMV-IGIV) sold in the U.S. market"
+    },
+    {
+      "name": "WINRHO SDF",
+      "type": "hardware",
+      "description": "Plasma-derived therapeutic distributed in the U.S. and international markets"
+    },
+    {
+      "name": "HEPAGAM B",
+      "type": "hardware",
+      "description": "Plasma-derived therapeutic distributed in the U.S. and international markets"
+    },
+    {
+      "name": "VARIZIG",
+      "type": "hardware",
+      "description": "Plasma-derived therapeutic distributed in the U.S. and international markets"
+    },
+    {
+      "name": "KAMRAB",
+      "type": "hardware",
+      "description": "Rabies immune globulin manufactured at Kamada's Beit Kama facility"
+    },
+    {
+      "name": "Anti-snake venom products",
+      "type": "hardware",
+      "description": "Manufactured at Kamada's Beit Kama facility"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Takeda",
+      "partnership_type": "licensing",
+      "description": "Takeda licenses GLASSIA for U.S. and Canada sales; Kamada receives 12% royalty through August 2025, then 6% until 2040, minimum $5M annually 2022-2040",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kedrion",
+      "partnership_type": "strategic",
+      "description": "Kedrion handles U.S. sales of KEDRAB on behalf of Kamada",
+      "start_date": null
+    },
+    {
+      "partner_name": "Emergent",
+      "partnership_type": "OEM",
+      "description": "Contract manufacturer for WINRHO SDF, VARIZIG and HEPAGAM B under a contract manufacturing agreement",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KMDA/profile",
+  "origin": {
+    "leaf": "80574dc9363c61fb6aea31c2535e5a92c72ad7d8c904cd2c565979413375e290",
+    "parent": "a30d8e6da22fedf76efdb418f8131b80d0fb97759994915d5e7de86ffc13fa71",
+    "timestamp": "2026-07-31T06:15:36.238Z",
+    "source": "profile:0001567529",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/80574dc9363c61fb6aea31c2535e5a92c72ad7d8c904cd2c565979413375e290",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.238Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

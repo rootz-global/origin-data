@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Oddity Tech Ltd is a technology-driven consumer company operating in the beauty and wellness sectors. It markets products under its brands directly to consumers online, leveraging data, algorithms, and technology to personalize recommendations. The company partners with content creators and social media platforms to drive customer acquisition and retention, offering products including a 'Try Before You Buy' model for consumer engagement.",
+  "tags": [
+    "beauty",
+    "wellness",
+    "direct-to-consumer-e-commerce"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ODD",
   "origin": {
-    "leaf": "bc3dcb0210439d0d6213910c6b71fb288111afa79449e366cef9c906facbc800",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.199Z",
-    "source": null,
+    "leaf": "f52ded16490b5105109c857980c48710a21a8a5a5e755617038b5062ad1a8899",
+    "parent": "f5700aca4f19dce8c29ddc21461889fbe6b8809dcd6ec1bd82301341a3dc7f22",
+    "timestamp": "2026-07-31T06:15:09.675Z",
+    "source": "0001104659-26-029490",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bc3dcb0210439d0d6213910c6b71fb288111afa79449e366cef9c906facbc800",
+    "verify": "https://origin.rootz.global/api/verify/f52ded16490b5105109c857980c48710a21a8a5a5e755617038b5062ad1a8899",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.199Z",
+    "exported_at": "2026-07-31T06:15:09.675Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

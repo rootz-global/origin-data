@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BCH",
+  "name": "BANK OF CHILE",
+  "cik": "0001161125",
+  "summary": "Bank of Chile (Banco de Chile) is a Chilean commercial bank providing a broad range of financial products and services including retail and corporate banking, loans, credit cards, overdraft facilities, leasing, interest rate and cross-currency swaps, and off-balance sheet credit commitments. The bank operates under Chilean GAAP and Basel III capital requirements, supervised by the CMF, and serves individual consumers, businesses, and institutional clients throughout Chile.",
+  "products": [
+    {
+      "name": "Retail Loans",
+      "type": "service",
+      "description": "Credit products extended to individual consumers in Chile."
+    },
+    {
+      "name": "Corporate Loans",
+      "type": "service",
+      "description": "Credit facilities provided to business clients."
+    },
+    {
+      "name": "Credit Cards",
+      "type": "service",
+      "description": "Consumer and business credit card products with associated credit lines."
+    },
+    {
+      "name": "Overdraft Facilities",
+      "type": "service",
+      "description": "Short-term overdraft credit lines for customers."
+    },
+    {
+      "name": "Leasing Contracts",
+      "type": "service",
+      "description": "Subscribed leasing contracts totaling Ch$171,828 million as of December 31, 2024."
+    },
+    {
+      "name": "Interest Rate and Cross-Currency Swaps",
+      "type": "service",
+      "description": "Derivative instruments used to hedge foreign investment portfolio, recorded at fair market value."
+    },
+    {
+      "name": "Loan Commitments",
+      "type": "service",
+      "description": "Off-balance sheet commitments to extend credit totaling Ch$11,125,300 million as of December 31, 2024."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BCH/profile",
+  "origin": {
+    "leaf": "08fd4d58894cfd66317c5d47d37988d3577d5f16cc30d8479273bdf1c2e32396",
+    "parent": "658f3f55cfc80bd1dcf41192114b87f65ee4e20934939720c758c10c87ef3228",
+    "timestamp": "2026-07-31T06:15:29.118Z",
+    "source": "profile:0001161125",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/08fd4d58894cfd66317c5d47d37988d3577d5f16cc30d8479273bdf1c2e32396",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.118Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

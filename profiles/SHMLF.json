@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SHMLF",
+  "name": "SHL TELEMEDICINE LTD",
+  "cik": "0001166834",
+  "summary": "SHL Telemedicine Ltd provides telemedicine and telehealth services, offering remote cardiac and medical monitoring solutions to private pay consumers and through business customers including health plans, employers, and government agencies. The company operates the Mediton Group in Israel, which provides healthcare services. SHL develops and markets medical devices used by subscribers alongside software platforms for telemedicine service delivery across multiple international markets.",
+  "products": [
+    {
+      "name": "Telemedicine Services",
+      "type": "service",
+      "description": "Remote telehealth monitoring and medical consultation services delivered to private pay consumers and business clients including health plans and employers."
+    },
+    {
+      "name": "Medical Devices for Subscribers",
+      "type": "hardware",
+      "description": "Medical devices used by private pay subscribers and the Mediton Group for healthcare service delivery, registered in Israel's AMR register."
+    },
+    {
+      "name": "Telehealth Software Platform",
+      "type": "platform",
+      "description": "Proprietary software platform supporting telemedicine service delivery, protected by patents, trademarks, and trade secrets."
+    },
+    {
+      "name": "Mediton Group Healthcare Services",
+      "type": "service",
+      "description": "Healthcare services provided by the Mediton Group subsidiary in Israel, subject to Israeli medical and telemedicine regulations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SHMLF/profile",
+  "origin": {
+    "leaf": "1a82ed97e2e947e84eff883569a75492e563dcbb01f329cea94a7c57375bd91b",
+    "parent": "aa146ff7c5a8b41d60fc656685af546aaa42c8251e41e7ac4def0e4e3bbf5374",
+    "timestamp": "2026-07-31T06:15:53.839Z",
+    "source": "profile:0001166834",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1a82ed97e2e947e84eff883569a75492e563dcbb01f329cea94a7c57375bd91b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.839Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

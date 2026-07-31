@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Borr Drilling Ltd is an offshore drilling company focused on the jack-up rig segment of the offshore drilling industry. The company owns and operates jack-up drilling rigs, providing contract drilling services to oil and gas companies. Borr operates through joint ventures, including operations in Mexico, and manages a fleet of jack-up rigs under fixed-term contracts with dayrate-based revenue.",
+  "tags": [
+    "offshore-drilling",
+    "shallow-water-drilling",
+    "oil-and-gas-exploration-and-production",
+    "jack-up-rig-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BORR",
   "origin": {
-    "leaf": "2d426881cb5c38d22750c1c344b5d6500bb67b1393ec6dd0c8ddda854439d5a5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.920Z",
-    "source": null,
+    "leaf": "c2c8b76e7652c85a3f08811a4dd8362bfe083614ccf51074854dc0d0d4062cf5",
+    "parent": "4ba51aae1d661c823fb1667f330cffd2f23a1b7b83b676efce4a24c7acc42368",
+    "timestamp": "2026-07-31T06:15:07.306Z",
+    "source": "0001628280-26-021450",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2d426881cb5c38d22750c1c344b5d6500bb67b1393ec6dd0c8ddda854439d5a5",
+    "verify": "https://origin.rootz.global/api/verify/c2c8b76e7652c85a3f08811a4dd8362bfe083614ccf51074854dc0d0d4062cf5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.920Z",
+    "exported_at": "2026-07-31T06:15:07.306Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

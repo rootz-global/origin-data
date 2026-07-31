@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Millicom International Cellular SA (ticker: TIGO) is a telecommunications company that provides mobile and fixed-line services including voice, data, and broadband. The company operates primarily in Latin America and Africa, offering services under the Tigo brand. Its offerings include mobile telephony, mobile financial services, cable television, and internet services to consumers and businesses.",
+  "tags": [
+    "latin-america",
+    "africa",
+    "mobile-telecommunications",
+    "fixed-broadband",
+    "mobile-financial-services",
+    "cable-television"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TIGO",
   "origin": {
-    "leaf": "320361400182697d14a593ab857003e7df091adbef4ec4b3bd246b2193c11204",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.470Z",
-    "source": null,
+    "leaf": "427205b05c1b08255b0be6c15d590764ff88ed3fd6faee5dc5ee5c416d42e149",
+    "parent": "609aaa3c17125a9575007cd849a7c1f76c080df3b52c64e9a1807d7b9df51e37",
+    "timestamp": "2026-07-31T06:15:04.629Z",
+    "source": "0001628280-26-020831",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/320361400182697d14a593ab857003e7df091adbef4ec4b3bd246b2193c11204",
+    "verify": "https://origin.rootz.global/api/verify/427205b05c1b08255b0be6c15d590764ff88ed3fd6faee5dc5ee5c416d42e149",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.470Z",
+    "exported_at": "2026-07-31T06:15:04.629Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

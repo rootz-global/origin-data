@@ -1,0 +1,69 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GROY",
+  "name": "Gold Royalty Corp.",
+  "cik": "0001834026",
+  "summary": "Gold Royalty Corp. (GROY) is a royalty and streaming company focused on gold and other precious metals. It acquires royalty, streaming, and similar interests on mineral properties, generating revenue primarily from gold royalty interests on producing properties. Key revenue-generating assets include interests in the Canadian Malartic Mine, Borborema Mine, Cot Gold Mine, Cozamin Mine, and Vare Mine. The company does not operate mines directly but holds passive financial interests in properties operated by third parties.",
+  "products": [
+    {
+      "name": "Gold Royalty Interests",
+      "type": "service",
+      "description": "Passive royalty interests on gold-producing and development-stage mining properties generating revenue based on production."
+    },
+    {
+      "name": "Streaming Interests",
+      "type": "service",
+      "description": "Streaming agreements on mineral properties providing rights to purchase metals at predetermined prices."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Canadian Malartic Mine operator",
+      "partnership_type": "strategic",
+      "description": "Royalty interest representing approximately 38.6% of total assets as at December 31, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Borborema Mine operator",
+      "partnership_type": "strategic",
+      "description": "Royalty interest contributing 23.3% of revenue for year ended December 31, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cot Gold Mine operator",
+      "partnership_type": "strategic",
+      "description": "Royalty interest contributing 27.1% of revenue for year ended December 31, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cozamin Mine operator",
+      "partnership_type": "strategic",
+      "description": "Royalty interest contributing 8.6% of revenue for year ended December 31, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Vare Mine operator",
+      "partnership_type": "strategic",
+      "description": "Royalty interest contributing 20.7% of revenue for year ended December 31, 2025.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GROY/profile",
+  "origin": {
+    "leaf": "6a2bf1829630494beb0761fb61e8b6faeebe9bfc1ef6e35cb4311ca8d2d5c98f",
+    "parent": "4e7bf749c0c066cb496d9550ab8229b0680083fd6d43ed70f9dfc87e1b9f83fa",
+    "timestamp": "2026-07-31T06:15:35.038Z",
+    "source": "profile:0001834026",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6a2bf1829630494beb0761fb61e8b6faeebe9bfc1ef6e35cb4311ca8d2d5c98f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.038Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

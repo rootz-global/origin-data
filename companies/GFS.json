@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "GLOBALFOUNDRIES Inc. (GFS) is a semiconductor contract manufacturer (foundry) that fabricates integrated circuits for customers who design chips but do not own their own fabs. The company operates fabrication facilities and provides wafer manufacturing services across multiple process technology nodes. GFS serves customers in various end markets including communications, automotive, and consumer electronics, competing in the global foundry segment of the semiconductor industry.",
+  "tags": [
+    "semiconductor-foundry",
+    "communications",
+    "automotive",
+    "consumer-electronics",
+    "government-and-defense",
+    "artificial-intelligence-(ai)",
+    "machine-learning-(ml)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GFS",
   "origin": {
-    "leaf": "7b4c84593f7f81df56f201075beb52d5c466aed856fcf140e6d60a6611bcaa53",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.397Z",
-    "source": null,
+    "leaf": "194c2ecb4bcc5f9183f1c719f5e3cb1a64fdda3efbc241c36aa401e49bebda67",
+    "parent": "65d87ae139e1c92ace26d765554bfbb1ae18027133fb243cbcf3a3cc3a496cf7",
+    "timestamp": "2026-07-31T06:15:04.045Z",
+    "source": "0001709048-26-000022",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7b4c84593f7f81df56f201075beb52d5c466aed856fcf140e6d60a6611bcaa53",
+    "verify": "https://origin.rootz.global/api/verify/194c2ecb4bcc5f9183f1c719f5e3cb1a64fdda3efbc241c36aa401e49bebda67",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.397Z",
+    "exported_at": "2026-07-31T06:15:04.045Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

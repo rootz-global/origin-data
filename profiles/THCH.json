@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "THCH",
+  "name": "TH International Ltd",
+  "cik": "0001877333",
+  "summary": "TH International Limited (THIL) is a Cayman Islands holding company that operates Tim Hortons coffee and food service restaurants in mainland China through its PRC subsidiaries. The company offers coffee, tea, baked goods, and other food and beverage products under the Tim Hortons brand. THIL conducts its China operations through entities including Tim Hortons China and Tim Hortons (Shanghai) Food and Beverage Management Co., Ltd.",
+  "products": [
+    {
+      "name": "Tim Hortons Coffee",
+      "type": "service",
+      "description": "Coffee beverages sold through Tim Hortons branded restaurants in mainland China."
+    },
+    {
+      "name": "Tim Hortons Food & Beverage",
+      "type": "service",
+      "description": "Baked goods and other food and beverage items sold at Tim Hortons China locations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Tim Hortons",
+      "partnership_type": "licensing",
+      "description": "THIL operates Tim Hortons branded restaurants in mainland China under a licensed brand arrangement.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/THCH/profile",
+  "origin": {
+    "leaf": "4c51c3ae883d8924cfdc84b3427190e1e6952cb2fe5fda26deecf20aba92a05f",
+    "parent": "018f21fec89bf4f4e337d33c0eedf3b6986ad596021e4c82c4e69c1a4d72fab1",
+    "timestamp": "2026-07-31T06:15:42.518Z",
+    "source": "profile:0001877333",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4c51c3ae883d8924cfdc84b3427190e1e6952cb2fe5fda26deecf20aba92a05f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.518Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

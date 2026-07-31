@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Belite Bio, Inc. is a clinical-stage biopharmaceutical company focused on developing therapeutics for retinal diseases and other disorders. Its lead product candidate, tinlarebant (LBS-008), is being evaluated for autosomal recessive Stargardt disease (STGD1) and atrophic age-related macular degeneration (Geographic Atrophy). The company is also considering tinlarebant for nonalcoholic steatohepatitis. Belite Bio has no approved products and generates no product revenue.",
+  "tags": [
+    "retinal-diseases",
+    "ophthalmology",
+    "stargardt-disease-(stgd1)",
+    "atrophic-age-related-macular-degeneration-(geographic-atrophy)",
+    "nonalcoholic-steatohepatitis"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BLTE",
   "origin": {
-    "leaf": "bbed93a0114c19b9a833f5842f72f0ce07d664a0fe95afe0601ab2ebb7b60e33",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.580Z",
-    "source": null,
+    "leaf": "9b9f6b6ab8706e210fcb9aed8f2a7b3972942783c52029ae330e714493139227",
+    "parent": "9492369ac6a1415c2a8831b4ebe744ee8121adc4f632475d6bef6110f9aafc56",
+    "timestamp": "2026-07-31T06:15:05.616Z",
+    "source": "0001104659-26-037374",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bbed93a0114c19b9a833f5842f72f0ce07d664a0fe95afe0601ab2ebb7b60e33",
+    "verify": "https://origin.rootz.global/api/verify/9b9f6b6ab8706e210fcb9aed8f2a7b3972942783c52029ae330e714493139227",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.580Z",
+    "exported_at": "2026-07-31T06:15:05.616Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

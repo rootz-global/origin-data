@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nordic American Tankers Limited (NAT) is a Bermuda-incorporated company specializing in the operation of Suezmax tankers. The company operates its fleet globally, primarily on spot charters, transporting crude oil and oil products. NAT focuses exclusively on the Suezmax tanker segment and pursues a strategy differentiated from other publicly listed tanker companies.",
+  "tags": [
+    "international-crude-oil-shipping",
+    "suezmax-tanker-charter-market",
+    "spot-charter-market",
+    "oil-products-transportation",
+    "eu-emission-trading-scheme-(ets)",
+    "ballast-water-management-regulations",
+    "low-sulfur-fuel-consumption-regulations",
+    "co2-emissions-reduction-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NAT",
   "origin": {
-    "leaf": "419d3dc75dbe6223e039f18e85d0585d5357ac5382acb054b7daad266a1ef0ee",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.037Z",
-    "source": null,
+    "leaf": "38983cf7431b0336bfb7191545faaf508f0070fadc5439b84fd18c76fc20e8af",
+    "parent": "5bcf3876fc59cb557d887593feeb01b42745a10f6e7b1ece1209d2888e03edfc",
+    "timestamp": "2026-07-31T06:15:08.351Z",
+    "source": "0001140361-25-016316",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/419d3dc75dbe6223e039f18e85d0585d5357ac5382acb054b7daad266a1ef0ee",
+    "verify": "https://origin.rootz.global/api/verify/38983cf7431b0336bfb7191545faaf508f0070fadc5439b84fd18c76fc20e8af",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.037Z",
+    "exported_at": "2026-07-31T06:15:08.351Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

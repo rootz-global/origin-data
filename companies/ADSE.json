@@ -12,12 +12,20 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ads-Tec Energy Public Ltd Co develops and manufactures battery-buffered EV high-power charging systems and battery energy storage systems for commercial, industrial, and residential markets. Products include EV chargers for passenger and fleet applications, commercial and industrial battery storage systems, and residential photovoltaic coupling solutions. The company operates across three revenue streams: Charging, Commercial and Industrial, and Residential, primarily in Europe.",
+  "tags": [
+    "ev-high-power-charging",
+    "commercial-and-industrial-battery-energy-storage",
+    "residential-energy-storage",
+    "fleet-ev-charging",
+    "operator-and-service",
+    "lithium-ion-battery-technology",
+    "lithium-iron-phosphate-(lfp)-battery-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": null,
+    "employees": 302,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ADSE",
   "origin": {
-    "leaf": "f9e24b1b5b99c23e5bd5112ce5c98d59cbadfbe647c04482952d4e410fb24fb4",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.243Z",
-    "source": null,
+    "leaf": "2cf44669ce72aee4722334e231734a200a0b41d4352ef8be8b2d547a4108e12f",
+    "parent": "290e113199b1bf004ebda0d59980858659cd587ed1e9f1e192a4c695b197af4f",
+    "timestamp": "2026-07-31T06:15:09.934Z",
+    "source": "0001213900-25-041631",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f9e24b1b5b99c23e5bd5112ce5c98d59cbadfbe647c04482952d4e410fb24fb4",
+    "verify": "https://origin.rootz.global/api/verify/2cf44669ce72aee4722334e231734a200a0b41d4352ef8be8b2d547a4108e12f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.243Z",
+    "exported_at": "2026-07-31T06:15:09.934Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

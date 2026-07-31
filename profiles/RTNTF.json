@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RTNTF",
+  "name": "RIO TINTO LTD",
+  "cik": "0000887028",
+  "summary": "Rio Tinto is a global mining company operating through three main product groups: Aluminium & Lithium, Copper, and Iron Ore. The company mines, processes, and sells commodities including iron ore, aluminium, copper, and lithium. It operates as a dual-listed company structure comprising Rio Tinto plc (incorporated in England and Wales) and Rio Tinto Limited (incorporated in Victoria, Australia), with principal offices in London and Melbourne.",
+  "products": [
+    {
+      "name": "Iron Ore",
+      "type": "hardware",
+      "description": "Mined and processed iron ore sold as a primary commodity product."
+    },
+    {
+      "name": "Aluminium",
+      "type": "hardware",
+      "description": "Aluminium produced and sold as a primary commodity product."
+    },
+    {
+      "name": "Copper",
+      "type": "hardware",
+      "description": "Copper mined and processed as a primary commodity product."
+    },
+    {
+      "name": "Lithium",
+      "type": "hardware",
+      "description": "Lithium produced and sold, grouped with the Aluminium segment."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RTNTF/profile",
+  "origin": {
+    "leaf": "c2888c029d8eaeaba29f4cc0692016723acd52c4013e8c47777a22a33ac67200",
+    "parent": "2f93dd8b22670c6165cbcde3bbc7ffd975fe71cb41421d3955c3e02aabd2a9ba",
+    "timestamp": "2026-07-31T06:15:27.914Z",
+    "source": "profile:0000887028",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c2888c029d8eaeaba29f4cc0692016723acd52c4013e8c47777a22a33ac67200",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.914Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

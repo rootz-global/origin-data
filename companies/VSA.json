@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "VisionSys AI Inc (VSA) appears to be a China-based company operating in the education sector, specifically running learning centers in mainland China. The company previously used a variable interest entity (VIE) structure and has been transferring learning center operations to wholly owned subsidiaries. The filing primarily addresses PRC regulatory compliance obligations related to overseas securities listings, foreign exchange, and M&A rules rather than detailing specific AI or technology products.",
+  "tags": [
+    "education-and-learning-centers-in-mainland-china",
+    "online-education-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VSA",
   "origin": {
-    "leaf": "d4adc12db503486323ba791765d7f2897bd89dd0b87e956a9e942a778efaeabe",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.680Z",
-    "source": null,
+    "leaf": "728499bfe35f2832a06d5e10d75be57b597f3423dd96f68487677f9a4d4e1fd5",
+    "parent": "96ea141dce94fc391c045dca16f9f05f17c66d94cc728791e449a3b2561103b1",
+    "timestamp": "2026-07-31T06:15:22.337Z",
+    "source": "0001410578-25-001300",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d4adc12db503486323ba791765d7f2897bd89dd0b87e956a9e942a778efaeabe",
+    "verify": "https://origin.rootz.global/api/verify/728499bfe35f2832a06d5e10d75be57b597f3423dd96f68487677f9a4d4e1fd5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.680Z",
+    "exported_at": "2026-07-31T06:15:22.337Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

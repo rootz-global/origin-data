@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HMR",
+  "name": "Heidmar Maritime Holdings Corp.",
+  "cik": "0002029471",
+  "summary": "Heidmar Maritime Holdings Corp. is a maritime company operating in the tanker and dry bulk shipping industry. The company manages vessel pools for tanker and dry bulk carriers, providing commercial management and chartering services. Heidmar operates as a pool manager, coordinating fleets of vessels for charterers and pool partners in the international seaborne shipping market.",
+  "products": [
+    {
+      "name": "Tanker Pool Management",
+      "type": "service",
+      "description": "Commercial management and chartering services for tanker vessels operated through pool arrangements."
+    },
+    {
+      "name": "Dry Bulk Pool Management",
+      "type": "service",
+      "description": "Commercial management and chartering services for dry bulk vessels operated through pool arrangements."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HMR/profile",
+  "origin": {
+    "leaf": "c68ebd18bcab8f6f224b95521fab87e608478346435dbe272fcfdcddc87bf1e7",
+    "parent": "b9e3fafeca779410c876c1d4c21e874da81f4a845b871a74bb0e80f054de9457",
+    "timestamp": "2026-07-31T06:15:43.435Z",
+    "source": "profile:0002029471",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c68ebd18bcab8f6f224b95521fab87e608478346435dbe272fcfdcddc87bf1e7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.435Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

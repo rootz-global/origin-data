@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LZM",
+  "name": "Lifezone Metals Ltd",
+  "cik": "0001958217",
+  "summary": "Lifezone Metals Ltd is an early-stage metals extraction and refining company focused on developing the Kabanga Nickel Project in Tanzania, which targets nickel, cobalt, and copper production. The company owns proprietary Hydromet Technology for metals processing and recycling, including a PGM recycling project with Glencore. Lifezone now owns 100% of Kabanga Nickel Limited following its acquisition of BHP's equity interest.",
+  "products": [
+    {
+      "name": "Hydromet Technology",
+      "type": "platform",
+      "description": "Proprietary hydrometallurgical technology for metals extraction and processing, licensed to third parties and used in recycling projects."
+    },
+    {
+      "name": "Kabanga Nickel Project",
+      "type": "service",
+      "description": "Large-scale metals extraction and refining project in Tanzania targeting nickel, cobalt, and copper production."
+    },
+    {
+      "name": "PGM Recycling Project",
+      "type": "service",
+      "description": "Platinum group metals recycling project developed in partnership with Glencore."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Glencore",
+      "partnership_type": "development",
+      "description": "Joint PGM recycling project utilizing Lifezone's Hydromet Technology.",
+      "start_date": null
+    },
+    {
+      "partner_name": "BHP",
+      "partnership_type": "strategic",
+      "description": "Lifezone acquired BHP's equity interest in Kabanga Nickel Limited, resulting in 100% ownership by Lifezone.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LZM/profile",
+  "origin": {
+    "leaf": "217dc4396d407d1fd201f2ec9b540c85bf104e6120437c6e99e66a661f58e873",
+    "parent": "a2ddab221c55831a48beee66736d0496888d09d612eb96f33d8510d36d996ce7",
+    "timestamp": "2026-07-31T06:15:38.198Z",
+    "source": "profile:0001958217",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/217dc4396d407d1fd201f2ec9b540c85bf104e6120437c6e99e66a661f58e873",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.198Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

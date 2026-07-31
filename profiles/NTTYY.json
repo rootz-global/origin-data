@@ -1,0 +1,82 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NTTYY",
+  "name": "NIPPON TELEGRAPH & TELEPHONE CORP",
+  "cik": "0000769594",
+  "summary": "Nippon Telegraph and Telephone Corporation (NTT) is a Japanese telecommunications holding company operating through subsidiaries including NTT East, NTT West, NTT Communications, NTT DOCOMO, and NTT DATA. The NTT Group provides fixed-line telephone services, mobile communications, internet services, data communications, and IT solutions across Japan and internationally. The company also has real estate, finance, and facilities management operations through subsidiaries NTT Urban Development, NTT Finance, and NTT FACILITIES.",
+  "products": [
+    {
+      "name": "Fixed-line telephone services",
+      "type": "service",
+      "description": "Local and long-distance telephone services provided through NTT East and NTT West across Japan."
+    },
+    {
+      "name": "Mobile communications",
+      "type": "service",
+      "description": "Mobile phone and data services provided through NTT DOCOMO subsidiary."
+    },
+    {
+      "name": "Data communications and IT solutions",
+      "type": "service",
+      "description": "Enterprise IT and data communication services provided through NTT DATA and NTT Communications."
+    },
+    {
+      "name": "Internet services",
+      "type": "service",
+      "description": "Internet access and related services provided through NTT Plala and other subsidiaries."
+    },
+    {
+      "name": "Real estate services",
+      "type": "service",
+      "description": "Real estate development and management through NTT Urban Development Corporation."
+    },
+    {
+      "name": "Finance services",
+      "type": "service",
+      "description": "Financial services provided through NTT Finance Corporation."
+    },
+    {
+      "name": "Facilities management",
+      "type": "service",
+      "description": "Facilities management services provided through NTT FACILITIES, INC."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Philippine Long Distance Telephone Company (PLDT Inc.)",
+      "partnership_type": "strategic",
+      "description": "NTT Group holds an investment in PLDT Inc. accounted for using the equity method.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dimension Data Holdings plc",
+      "partnership_type": "strategic",
+      "description": "Dimension Data is a subsidiary of NTT Group providing IT services internationally.",
+      "start_date": null
+    },
+    {
+      "partner_name": "JPMorgan Chase Bank, N.A.",
+      "partnership_type": "strategic",
+      "description": "Acts as depositary for NTT's American Depositary Receipts (ADRs) program.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NTTYY/profile",
+  "origin": {
+    "leaf": "cfa533912fc7bf7bf4c9ef08948250acfec21c8459263ef10560c7f2c34f25a8",
+    "parent": "30b86c7516d1056b96104b97672b5781f7d5b8f0a1944be20458e601a8272847",
+    "timestamp": "2026-07-31T06:15:51.985Z",
+    "source": "profile:0000769594",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cfa533912fc7bf7bf4c9ef08948250acfec21c8459263ef10560c7f2c34f25a8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.985Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

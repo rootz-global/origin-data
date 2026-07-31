@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sol-Gel Technologies Ltd. (SLGL) is a pharmaceutical company focused on developing and commercializing topical dermatological products. The company has received FDA approval for two products, Twyneo and Epsolay, and is pursuing additional product candidates including treatments for orphan diseases such as Gorlin syndrome. Sol-Gel also partners with other companies for clinical development and commercialization of its pipeline.",
+  "tags": [
+    "dermatology",
+    "orphan-diseases-(e.g.,-gorlin-syndrome)",
+    "pharmaceutical/biotechnology",
+    "gcp-(good-clinical-practices)",
+    "fda-regulations",
+    "irb-(institutional-review-board)-approval-requirements",
+    "nda-(new-drug-application)-submission-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SLGL",
   "origin": {
-    "leaf": "da443bbf264e89cf5ecb628ea7b987c2db3080416f56bd37763c725a784b8021",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.775Z",
-    "source": null,
+    "leaf": "167ad6e277f122d10505618aa2553d60d99f2efd1a163e1b63850fbe92925672",
+    "parent": "fa8445dc0123bf6006fbb023c754926abc3235d895630133133e7fb4214dc7e1",
+    "timestamp": "2026-07-31T06:15:12.404Z",
+    "source": "0001178913-26-001552",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/da443bbf264e89cf5ecb628ea7b987c2db3080416f56bd37763c725a784b8021",
+    "verify": "https://origin.rootz.global/api/verify/167ad6e277f122d10505618aa2553d60d99f2efd1a163e1b63850fbe92925672",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.775Z",
+    "exported_at": "2026-07-31T06:15:12.404Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

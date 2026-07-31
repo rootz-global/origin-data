@@ -8,12 +8,15 @@
   "sic_description": "Services-Management Consulting Services",
   "state_of_incorporation": "D8",
   "headquarters": null,
-  "founded": null,
+  "founded": "2021",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "SuperX AI Technology Limited (formerly Junee Limited) is a BVI-incorporated holding company. Through its wholly-owned subsidiary OPS HK, it provides interior design and fit-out services in Hong Kong. In June 2025, the company rebranded and shifted its principal business focus to artificial intelligence (AI) data center solutions. Most subsidiaries are currently investment holding companies with no operations.",
+  "tags": [
+    "interior-design-and-fit-out-services",
+    "artificial-intelligence-data-center-solutions"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SUPX",
   "origin": {
-    "leaf": "0072280af7dcb23366638517ab1a2ffff91be5d93feb33e6f165b2ec69965ab2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.571Z",
-    "source": null,
+    "leaf": "b47497b1de5848dafec4514a577070d3f00320e0e1417a18167f0bfbda66bd1f",
+    "parent": "ccaa8da563c56e86e090e34c9c4fc677d0d7705373858b57235d3875d0b49a86",
+    "timestamp": "2026-07-31T06:15:11.603Z",
+    "source": "0001213900-25-104687",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0072280af7dcb23366638517ab1a2ffff91be5d93feb33e6f165b2ec69965ab2",
+    "verify": "https://origin.rootz.global/api/verify/b47497b1de5848dafec4514a577070d3f00320e0e1417a18167f0bfbda66bd1f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.571Z",
+    "exported_at": "2026-07-31T06:15:11.603Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

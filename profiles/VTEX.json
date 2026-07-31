@@ -1,0 +1,83 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VTEX",
+  "name": "VTEX",
+  "cik": "0001793663",
+  "summary": "VTEX is a SaaS commerce platform providing B2B, B2C, and marketplace solutions for enterprise brands, distributors, and retailers. Its platform includes Commerce, Order Management System (OMS), Marketplace, and Retail Media solutions. VTEX serves approximately 2,200 customers with 3,100 active online stores across 44 countries, processing US$20.5 billion in GMV in 2025. The company offers an API-first, multi-tenant platform with low-code development tools (VTEX IO) and supports omnichannel, direct-to-consumer, and conversational commerce strategies.",
+  "products": [
+    {
+      "name": "VTEX Commerce Platform",
+      "type": "platform",
+      "description": "Core SaaS commerce platform supporting B2B, B2C, and marketplace operations for enterprise retailers and brands."
+    },
+    {
+      "name": "VTEX OMS",
+      "type": "software",
+      "description": "Order Management System for integrating and managing orders across multiple channels and fulfillment providers."
+    },
+    {
+      "name": "VTEX Marketplace",
+      "type": "platform",
+      "description": "Native marketplace solution enabling enterprises to sell third-party vendor products and manage seller networks."
+    },
+    {
+      "name": "VTEX IO",
+      "type": "platform",
+      "description": "Low-code development platform allowing customers to build proprietary technology integrated with VTEX's out-of-the-box functionality."
+    },
+    {
+      "name": "Retail Media",
+      "type": "service",
+      "description": "Retail media advertising solutions for brands, expanded through the acquisition of Newtail in 2025."
+    },
+    {
+      "name": "Weni by VTEX",
+      "type": "platform",
+      "description": "Conversational commerce platform offered as a VTEX platform adjacency product."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "System Integrators (SIs) and ISVs",
+      "partnership_type": "strategic",
+      "description": "Over 1,200 SIs and ISVs embedded within VTEX ecosystem to deliver commerce implementation and technology solutions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Logistics companies",
+      "partnership_type": "strategic",
+      "description": "90 logistics companies integrated within the VTEX platform to support fulfillment channel integrations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Payments solutions providers",
+      "partnership_type": "strategic",
+      "description": "200 payments solutions partners integrated within the VTEX platform ecosystem.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Marketplaces",
+      "partnership_type": "strategic",
+      "description": "500 marketplaces connected within VTEX's Collaborative Commerce ecosystem.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VTEX/profile",
+  "origin": {
+    "leaf": "33e0bcbc0ce54a2fea2af4307b9f627b88f4ac21db5e4febb3262592b6a4293e",
+    "parent": "9ee2b6fee8f5ffcf84a085c21d6e0298529e55f2b4b2488960384a222dd2647b",
+    "timestamp": "2026-07-31T06:15:35.412Z",
+    "source": "profile:0001793663",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/33e0bcbc0ce54a2fea2af4307b9f627b88f4ac21db5e4febb3262592b6a4293e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.412Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

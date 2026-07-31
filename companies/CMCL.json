@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Caledonia Mining Corp Plc is a gold mining company primarily operating the Blanket Mine in Zimbabwe through its subsidiary Blanket Mine (1983) (Private) Limited. The company acquires, finances, explores, develops mineral infrastructure, and operates mines. Gold production is refined through Fidelity Printers and Refiners Limited and exported to international refiners including Al Etihad Gold FZCO and Stonex Financial Limited.",
+  "tags": [
+    "gold-mining",
+    "mineral-exploration-and-development",
+    "zimbabwe-mining-sector",
+    "london-bullion-market-association-(lbma)-pricing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CMCL",
   "origin": {
-    "leaf": "ec89e15c4e9b86d712a11d6b7f7ffe02b4dec7bbf600b2db9bb57f7d04e8220d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.451Z",
-    "source": null,
+    "leaf": "87333e9f053205a6c9136b68b53c26061251d57aae2c13361fc0c61f5f2425f0",
+    "parent": "8705b075a7d2ecea9347fe7014bdf955a66161ed8ee920ed0362ecaefb38897f",
+    "timestamp": "2026-07-31T06:15:11.064Z",
+    "source": "0001171843-25-003266",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ec89e15c4e9b86d712a11d6b7f7ffe02b4dec7bbf600b2db9bb57f7d04e8220d",
+    "verify": "https://origin.rootz.global/api/verify/87333e9f053205a6c9136b68b53c26061251d57aae2c13361fc0c61f5f2425f0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.451Z",
+    "exported_at": "2026-07-31T06:15:11.064Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

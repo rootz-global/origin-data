@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ASR",
+  "name": "SOUTHEAST AIRPORT GROUP",
+  "cik": "0001123452",
+  "summary": "Southeast Airport Group (ASUR) operates airports in Mexico under 50-year concessions granted in 1998 by the Mexican government. The company manages multiple Mexican airports, including Mérida International Airport, providing aeronautical and non-aeronautical airport services. ASUR operates under regulated maximum rates set by the Ministry of Infrastructure, Communications and Transportation, with rates subject to periodic inflation adjustments and annual efficiency adjustment factors.",
+  "products": [
+    {
+      "name": "Airport Operations",
+      "type": "service",
+      "description": "Management and operation of Mexican airports under 50-year government concessions granted in 1998."
+    },
+    {
+      "name": "Aeronautical Services",
+      "type": "service",
+      "description": "Regulated airport services including landing, takeoff, and related aeronautical services subject to maximum rate regulation."
+    },
+    {
+      "name": "Non-Aeronautical Services",
+      "type": "service",
+      "description": "Commercial and non-aeronautical revenue-generating services provided at Mexican airports."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ASR/profile",
+  "origin": {
+    "leaf": "68f1ecf029296eef38064afa1d956bd1133d60dfb77148e29a640fc809aaab6b",
+    "parent": "bae20c5f64672254aee0f5acb72cbadcb77c09f8c799436b8e1c722353353db4",
+    "timestamp": "2026-07-31T06:15:29.585Z",
+    "source": "profile:0001123452",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/68f1ecf029296eef38064afa1d956bd1133d60dfb77148e29a640fc809aaab6b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.585Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

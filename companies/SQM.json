@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "SQM (Sociedad Química y Minera de Chile) is a Chilean mining and chemical company that extracts and produces lithium, potassium nitrate, iodine, and other specialty chemicals and fertilizers primarily from the Salar de Atacama in northern Chile. Its products serve markets including electric vehicle batteries, agriculture, and industrial applications. SQM holds leasehold rights over mineral resources in the Salar de Atacama through subsidiary SQM Salar SpA under agreements with Corfo expiring December 31, 2030.",
+  "tags": [
+    "electric-vehicles-and-lithium-based-batteries",
+    "agriculture-and-fertilizers",
+    "industrial-chemicals",
+    "emerging-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SQM",
   "origin": {
-    "leaf": "7bc282770c4ff3f743c5d5e7eb32ccc54545915e1c8ca710a01babfbcf2ab014",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.401Z",
-    "source": null,
+    "leaf": "d2958bf62b70faf2e2fa46917ef60e4d6874776d5c9e4c98563861211daf6659",
+    "parent": "812742b7151131bbe32bcdac8861bb9fe65f318c2e2a058116823ce8de96da7b",
+    "timestamp": "2026-07-31T06:15:04.108Z",
+    "source": "0000909037-25-000020",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7bc282770c4ff3f743c5d5e7eb32ccc54545915e1c8ca710a01babfbcf2ab014",
+    "verify": "https://origin.rootz.global/api/verify/d2958bf62b70faf2e2fa46917ef60e4d6874776d5c9e4c98563861211daf6659",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.401Z",
+    "exported_at": "2026-07-31T06:15:04.108Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

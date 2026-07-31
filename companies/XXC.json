@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Xinxu Copper Industry Technology Ltd (XXC) is an offshore holding company incorporated overseas that conducts substantially all of its operations through its PRC-based operating subsidiaries, primarily Anhui Xinxu, which operates in the copper industry. The company completed its initial public offering and lists on Nasdaq. No specific copper products or services are described in the provided filing excerpt.",
+  "tags": [
+    "copper-industry",
+    "prc-domestic-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/XXC",
   "origin": {
-    "leaf": "f5ca844ccd514d2282a4aa014e210a503c71e2dbb78855f50d9698b5de951793",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.038Z",
-    "source": null,
+    "leaf": "0af33677d41f1c44f03ab6f274e99d291935ac2165bea95caf7b54734bbebf75",
+    "parent": "be6c4a14a88ad67085d146a6af64df01a1c8020f88a0d4f1d316a38df8cff044",
+    "timestamp": "2026-07-31T06:15:24.593Z",
+    "source": "0001213900-25-111691",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f5ca844ccd514d2282a4aa014e210a503c71e2dbb78855f50d9698b5de951793",
+    "verify": "https://origin.rootz.global/api/verify/0af33677d41f1c44f03ab6f274e99d291935ac2165bea95caf7b54734bbebf75",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.038Z",
+    "exported_at": "2026-07-31T06:15:24.593Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

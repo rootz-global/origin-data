@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "DHT Holdings, Inc. is an international crude oil tanker company operating a fleet of Very Large Crude Carriers (VLCCs). The company charters its vessels on spot market and time charter arrangements to transport crude oil globally. As of the filing, 12 vessels operate in the spot market. DHT is incorporated in the Marshall Islands with principal executive offices in Bermuda.",
+  "tags": [
+    "international-crude-oil-shipping",
+    "spot-market-tanker-chartering",
+    "time-charter-tanker-markets",
+    "global-seaborne-crude-oil-transport"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DHT",
   "origin": {
-    "leaf": "4eb6efdd8024e85f7ec7c904886bb9c9b1dd6555f264cea08a206e17b45d6d65",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.782Z",
-    "source": null,
+    "leaf": "13b381dbc37e67ae858795ab4a02d8cf7e9967a1f917ba6bf00b58f4af9a7e5b",
+    "parent": "c67554aa679bf79e4f392c23c861f114af8143af8b7835fc957c2665b99da2ba",
+    "timestamp": "2026-07-31T06:15:06.464Z",
+    "source": "0001140361-26-010407",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4eb6efdd8024e85f7ec7c904886bb9c9b1dd6555f264cea08a206e17b45d6d65",
+    "verify": "https://origin.rootz.global/api/verify/13b381dbc37e67ae858795ab4a02d8cf7e9967a1f917ba6bf00b58f4af9a7e5b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.782Z",
+    "exported_at": "2026-07-31T06:15:06.464Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

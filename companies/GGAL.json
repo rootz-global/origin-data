@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Grupo Financiero Galicia SA is an Argentine financial holding company operating through subsidiaries including Banco Galicia and Naranja X. It provides banking services, credit cards (Visa, Mastercard, American Express), insurance activities, and financial instruments. Key products include credit cards managing over 15 million cards, deposit accounts, loans, securities, and insurance products across Argentina.",
+  "tags": [
+    "argentine-retail-banking",
+    "credit-card-services",
+    "insurance",
+    "financial-instruments-and-securities",
+    "corporate-banking"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GGAL",
   "origin": {
-    "leaf": "d9e7c2f2877fccb06c1c2cf2e694f32effa3d709ae8ccb062f8c7e32b7dba636",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.542Z",
-    "source": null,
+    "leaf": "cd0c313dda7df55ef01d2a4646560ca7731867b4fd98e34e48d6eef23410bba9",
+    "parent": "f9d192c15fb88095c0cf938237f902bcb903bd989ecfc39781aa26e306d0b7e0",
+    "timestamp": "2026-07-31T06:15:05.328Z",
+    "source": "0001114700-25-000049",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d9e7c2f2877fccb06c1c2cf2e694f32effa3d709ae8ccb062f8c7e32b7dba636",
+    "verify": "https://origin.rootz.global/api/verify/cd0c313dda7df55ef01d2a4646560ca7731867b4fd98e34e48d6eef23410bba9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.542Z",
+    "exported_at": "2026-07-31T06:15:05.328Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

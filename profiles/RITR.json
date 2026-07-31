@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RITR",
+  "name": "Reitar Logtech Holdings Ltd",
+  "cik": "0001951229",
+  "summary": "Reitar Logtech Holdings Ltd is a Hong Kong-based logistics technology company providing supply chain and cold storage logistics services. The company operates by entering into service agreements with cold storage facility providers, obtaining rights to use their facilities to serve customers with frozen and chilled meat, poultry, and other perishable food products, leveraging a technology platform to deliver logistics solutions.",
+  "products": [
+    {
+      "name": "Cold Storage Logistics Services",
+      "type": "service",
+      "description": "Logistics services utilizing contracted cold storage facilities for frozen/chilled meat, poultry, and perishable food products."
+    },
+    {
+      "name": "Logistics Technology Platform",
+      "type": "platform",
+      "description": "Proprietary technology platform supporting supply chain and logistics services for customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Cold storage facility service providers (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Service agreements granting Reitar the right to use cold storage facilities operated by licensed third-party providers.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RITR/profile",
+  "origin": {
+    "leaf": "5a59046e9836ba5190bf3b1c116435df81146112b8f570c7e62a53de23e14f07",
+    "parent": "ab8283e2dc1d0841180a4fbb36391cee13d1febfaba79f9f06b6c66f3c49a993",
+    "timestamp": "2026-07-31T06:15:44.557Z",
+    "source": "profile:0001951229",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5a59046e9836ba5190bf3b1c116435df81146112b8f570c7e62a53de23e14f07",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:44.557Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

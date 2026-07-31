@@ -8,12 +8,15 @@
   "sic_description": "Pharmaceutical Preparations",
   "state_of_incorporation": "L3",
   "headquarters": null,
-  "founded": null,
+  "founded": "2017",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NeuroSense Therapeutics Ltd. is a clinical-stage drug development company focused on developing treatments for neurodegenerative diseases. Its lead product candidate, PrimeC, is being developed for the treatment of ALS (amyotrophic lateral sclerosis). The company was incorporated in February 2017, has not yet commercialized any products, and has incurred significant net losses, including $11.1 million and $10.2 million for the years ended December 31, 2025 and 2024, respectively.",
+  "tags": [
+    "neurodegenerative-diseases",
+    "als-(amyotrophic-lateral-sclerosis)-therapeutics"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NRSN",
   "origin": {
-    "leaf": "4ce9d3dfc2050710a0421ce10cdabebc20fa2bb46d78010672665488a72458c5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.798Z",
-    "source": null,
+    "leaf": "c9259d2b8834de81f375e2465e43eea3f2e6268f0b378e9ae437a896371e37be",
+    "parent": "6ec091db092438d3d46f053e2974cf1630f55e0ade4c61138fe13f04dbbe646c",
+    "timestamp": "2026-07-31T06:15:18.649Z",
+    "source": "0001213900-26-036970",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4ce9d3dfc2050710a0421ce10cdabebc20fa2bb46d78010672665488a72458c5",
+    "verify": "https://origin.rootz.global/api/verify/c9259d2b8834de81f375e2465e43eea3f2e6268f0b378e9ae437a896371e37be",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.798Z",
+    "exported_at": "2026-07-31T06:15:18.649Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

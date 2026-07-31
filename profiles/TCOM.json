@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TCOM",
+  "name": "Trip.com Group Ltd",
+  "cik": "0001269238",
+  "summary": "Trip.com Group Ltd is a global online travel company offering hotel accommodations, transportation ticketing, packaged tours, and corporate travel management services. Operating primarily in China and internationally, the company serves customers through its platform collecting payments in multiple currencies. The majority of revenues are denominated in Renminbi, with operations subject to PRC foreign exchange controls and anti-monopoly regulations.",
+  "products": [
+    {
+      "name": "Hotel Booking",
+      "type": "platform",
+      "description": "Online hotel accommodation reservation services for domestic and international travelers."
+    },
+    {
+      "name": "Transportation Ticketing",
+      "type": "platform",
+      "description": "Booking platform for flights, trains, and other transportation tickets."
+    },
+    {
+      "name": "Packaged Tours",
+      "type": "service",
+      "description": "Pre-packaged travel tour products offered to customers globally."
+    },
+    {
+      "name": "Corporate Travel Management",
+      "type": "service",
+      "description": "Travel management solutions designed for corporate clients."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TCOM/profile",
+  "origin": {
+    "leaf": "4c4b83474899cfcd2c9f2f939c3723ecad2b74099f48c6aeb0f43808ae6a9d87",
+    "parent": "3cf88f21a15f4d07a8fee72c74bf747caa99d6beb60be6423d1bc48c8aa11a58",
+    "timestamp": "2026-07-31T06:15:28.610Z",
+    "source": "profile:0001269238",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4c4b83474899cfcd2c9f2f939c3723ecad2b74099f48c6aeb0f43808ae6a9d87",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.610Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

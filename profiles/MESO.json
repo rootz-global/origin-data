@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MESO",
+  "name": "MESOBLAST LTD",
+  "cik": "0001345099",
+  "summary": "Mesoblast Limited is an Australian biotechnology company specializing in allogeneic cellular medicines for inflammatory diseases. Its first FDA-approved product, Ryoncil (remestemcel-L), treats steroid-refractory acute graft-versus-host disease (SR-aGVHD) in pediatric patients aged 2 months and older in the United States, launched in March 2025. Additional pipeline candidates include MPC-150-IM for chronic heart failure, MPC-06-ID for chronic low back pain, and MPC-300-IV for inflammatory conditions.",
+  "products": [
+    {
+      "name": "Ryoncil (remestemcel-L)",
+      "type": "service",
+      "description": "FDA-approved allogeneic cellular medicine for steroid-refractory acute graft-versus-host disease in pediatric patients aged 2 months and older; launched in the US in March 2025."
+    },
+    {
+      "name": "MPC-150-IM",
+      "type": "service",
+      "description": "Pipeline cellular medicine product candidate for Class II-IV Chronic Heart Failure."
+    },
+    {
+      "name": "MPC-06-ID",
+      "type": "service",
+      "description": "Pipeline cellular medicine product candidate for Chronic Low Back Pain."
+    },
+    {
+      "name": "MPC-300-IV",
+      "type": "service",
+      "description": "Pipeline cellular medicine product candidate for inflammatory conditions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Oaktree Capital Management, L.P.",
+      "partnership_type": "strategic",
+      "description": "Five-year senior secured debt facility entered November 2021; outstanding balance $44.3 million as of June 30, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NovaQuest Capital Management, L.L.C.",
+      "partnership_type": "strategic",
+      "description": "Eight-year non-dilutive term credit facility entered June 2018, $30 million drawn, repayable from net sales of Ryoncil in pediatric SR-aGVHD.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MESO/profile",
+  "origin": {
+    "leaf": "9b8b99d41f321baa0782179c5874a72e9bf5a060e3f5e6015806be7e85604f45",
+    "parent": "d7b086bba681c65742c2265ab42ae5598b8368ef4c8899ffa3ab9d142a665899",
+    "timestamp": "2026-07-31T06:15:33.244Z",
+    "source": "profile:0001345099",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9b8b99d41f321baa0782179c5874a72e9bf5a060e3f5e6015806be7e85604f45",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.244Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

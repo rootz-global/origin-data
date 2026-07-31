@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HMC",
+  "name": "HONDA MOTOR CO LTD",
+  "cik": "0000715153",
+  "summary": "Honda Motor Co., Ltd. is a global manufacturer of motorcycles, automobiles, power products, and related financial services. The company operates manufacturing and sales operations worldwide, offering products ranging from passenger vehicles and motorcycles to power equipment. Honda is pursuing electrification, autonomous driving, connected technologies, fuel cell vehicles, and carbon neutrality as key strategic priorities.",
+  "products": [
+    {
+      "name": "Motorcycles",
+      "type": "hardware",
+      "description": "Two-wheeled motor vehicles sold globally across various market segments."
+    },
+    {
+      "name": "Automobiles",
+      "type": "hardware",
+      "description": "Passenger and commercial vehicles including EVs and FCEVs sold worldwide."
+    },
+    {
+      "name": "Power Products",
+      "type": "hardware",
+      "description": "Power equipment products sold globally as part of Honda's diversified business."
+    },
+    {
+      "name": "Financial Services",
+      "type": "service",
+      "description": "Financing and leasing plans offered to customers to support product sales."
+    },
+    {
+      "name": "Advanced Driver-Assistance Systems",
+      "type": "software",
+      "description": "Automated driving and ADAS technologies incorporating AI and digital services."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unspecified alliance and joint venture partners",
+      "partnership_type": "strategic",
+      "description": "Honda engages in alliances and joint ventures for synergy, efficiency, and market entry requirements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HMC/profile",
+  "origin": {
+    "leaf": "2535bf4b4d26a93318f0596c4fcd29eff6125dc4ba9bbee3a25ec53a2e7f1b8e",
+    "parent": "b3f564877544e5ba43c39972352177a3e6f8521ec5cf6d1a2ce2005c9d73d8a1",
+    "timestamp": "2026-07-31T06:15:28.631Z",
+    "source": "profile:0000715153",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2535bf4b4d26a93318f0596c4fcd29eff6125dc4ba9bbee3a25ec53a2e7f1b8e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.631Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

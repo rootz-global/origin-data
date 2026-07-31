@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ODD",
+  "name": "Oddity Tech Ltd",
+  "cik": "0001907085",
+  "summary": "Oddity Tech Ltd is a technology-driven consumer company operating in the beauty and wellness sectors. It markets products under its brands directly to consumers online, leveraging data, algorithms, and technology to personalize recommendations. The company partners with content creators and social media platforms to drive customer acquisition and retention, offering products including a 'Try Before You Buy' model for consumer engagement.",
+  "products": [
+    {
+      "name": "Beauty and Wellness Products",
+      "type": "service",
+      "description": "Consumer beauty and wellness products sold directly online, featuring a Try Before You Buy model and technology-driven personalization."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Content Creators / Social Media Influencers",
+      "partnership_type": "strategic",
+      "description": "Partners with content creators to raise brand awareness and engage customers via social media platforms.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ODD/profile",
+  "origin": {
+    "leaf": "91258e78a112ac1b837945132f6129da42e7c1b77de0e04c97b9ae1e29e277bd",
+    "parent": "9d08df36e87b6c3e68a8d7411fcc3fc9941d6031605d0825c3d69d72ba66b4ff",
+    "timestamp": "2026-07-31T06:15:35.148Z",
+    "source": "profile:0001907085",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/91258e78a112ac1b837945132f6129da42e7c1b77de0e04c97b9ae1e29e277bd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.148Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

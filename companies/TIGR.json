@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "UP Fintech Holding Ltd (Tiger Brokers) operates an online brokerage platform offering trading in U.S. and Hong Kong cash equities, margin financing, ESOP services, asset management, and wealth management. It serves individual and institutional customers through its Tiger Trade app and TradeUP Securities subsidiary. The company self-clears a majority of U.S. and Hong Kong trades and generates revenue from commissions, margin financing interest, and financing service fees.",
+  "tags": [
+    "online-brokerage",
+    "margin-financing",
+    "institutional-brokerage",
+    "wealth-management",
+    "asset-management",
+    "esop-administration",
+    "depositary-trust-clearing-corporation-(dtcc)-settlement",
+    "application-programming-interface-(api)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TIGR",
   "origin": {
-    "leaf": "0d4bbec4dd253cd31b5ae279e68c8f668041f790a4897fcb1d82c2c97a74d15a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.073Z",
-    "source": null,
+    "leaf": "f272c12c3d7ce2dc1fcb0f1e6459bf3ec36692eabb03bc845eebe75191137509",
+    "parent": "db082b5d4da0db2b06169418ea5398fa4afd7fc2bf71392b0ea1cb1aaafe1974",
+    "timestamp": "2026-07-31T06:15:08.880Z",
+    "source": "0000950170-25-056953",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0d4bbec4dd253cd31b5ae279e68c8f668041f790a4897fcb1d82c2c97a74d15a",
+    "verify": "https://origin.rootz.global/api/verify/f272c12c3d7ce2dc1fcb0f1e6459bf3ec36692eabb03bc845eebe75191137509",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.073Z",
+    "exported_at": "2026-07-31T06:15:08.882Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

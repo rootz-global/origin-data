@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Woodside Energy Group Ltd is an Australian oil and gas company engaged in the exploration, development, production, and marketing of hydrocarbons. The company operates LNG facilities, oil fields, and gas assets, and is also pursuing lower-carbon products and services. Woodside manages joint ventures and operates across multiple international jurisdictions, with products including LNG, oil, and natural gas.",
+  "tags": [
+    "oil-and-gas-exploration-and-production",
+    "lng-markets",
+    "lower-carbon-energy",
+    "international-energy-markets",
+    "iso-31000-(risk-management)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WDS",
   "origin": {
-    "leaf": "2be91c3f398c14791d063dced9ca462a0492da691fbbd857f0f87033322b05df",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.350Z",
-    "source": null,
+    "leaf": "246b45572b85c5f6ecf97ce01955d85704b48192f94f2982d964ac0bde889fd5",
+    "parent": "7b65c6a256d9bd681419bb588fa363d30aa879cb7954492e56010bdc60e1e6bc",
+    "timestamp": "2026-07-31T06:15:03.457Z",
+    "source": "0001628280-26-010858",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2be91c3f398c14791d063dced9ca462a0492da691fbbd857f0f87033322b05df",
+    "verify": "https://origin.rootz.global/api/verify/246b45572b85c5f6ecf97ce01955d85704b48192f94f2982d964ac0bde889fd5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.350Z",
+    "exported_at": "2026-07-31T06:15:03.457Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

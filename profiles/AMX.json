@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AMX",
+  "name": "AMERICA MOVIL SAB DE CV/",
+  "cik": "0001129137",
+  "summary": "América Móvil, S.A.B. de C.V. is a Mexican telecommunications company providing wireless, fixed-line, broadband, and Pay TV services across 23 countries in Latin America, the United States, the Caribbean, and Central and Eastern Europe. Founded in 2000 as a spin-off from Telmex, it is the leading telecom provider in Latin America by RGUs, with its largest operations in Mexico and Brazil.",
+  "products": [
+    {
+      "name": "Wireless Services",
+      "type": "service",
+      "description": "Mobile telecommunications services offered across 23 countries in Latin America, Caribbean, and Europe."
+    },
+    {
+      "name": "Fixed-Line Services",
+      "type": "service",
+      "description": "Fixed-line telephone services, ranking first in Latin America by RGUs."
+    },
+    {
+      "name": "Broadband Services",
+      "type": "service",
+      "description": "Internet broadband services, ranking first in Latin America by RGUs."
+    },
+    {
+      "name": "Pay TV Services",
+      "type": "service",
+      "description": "Pay television services offered across Latin America, ranking first by RGUs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Liberty Latin America, Ltd. (LLA)",
+      "partnership_type": "strategic",
+      "description": "Combined Claro Chile with LLA's VTR operation to create Claro Chile, SpA in October 2022; LLA retained 9% ownership as of October 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AMX/profile",
+  "origin": {
+    "leaf": "368c86a059d4a11ce17a6b5ca24a541cdf84ac2c6c683f69803ca8245241fa07",
+    "parent": "2c7fcde5f9d08b5bf7d9303eccab3b0369c4bad9bf18fc8f927f1464d1c22fc7",
+    "timestamp": "2026-07-31T06:15:28.189Z",
+    "source": "profile:0001129137",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/368c86a059d4a11ce17a6b5ca24a541cdf84ac2c6c683f69803ca8245241fa07",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.189Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

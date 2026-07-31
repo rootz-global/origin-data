@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Integra Resources Corp. is a mineral exploration and development company focused on gold and silver properties, primarily the DeLamar Project, a historical mine that has been in closure for approximately 15 years. The company has no operating revenue or commercial production. It funds operations through equity sales and debt facilities, including a Convertible Facility with Beedie Capital and a royalty agreement with Wheaton Cayman.",
+  "tags": [
+    "gold-exploration-and-development",
+    "silver-exploration-and-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ITRG",
   "origin": {
-    "leaf": "ed50fb290c906d49c1cd52a2fccb304b8d45b254d925bf3cff4883f612fcfc38",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.351Z",
-    "source": null,
+    "leaf": "929acb45eab47dfaaf95d1ff2bc4dac25780ce950e7e8bf103a77d461f004bcc",
+    "parent": "572fa6bc0e7765db63198f4e6b76a2693746e9c48d40f8126b037e3a09169489",
+    "timestamp": "2026-07-31T06:15:10.399Z",
+    "source": "0001062993-24-007323",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ed50fb290c906d49c1cd52a2fccb304b8d45b254d925bf3cff4883f612fcfc38",
+    "verify": "https://origin.rootz.global/api/verify/929acb45eab47dfaaf95d1ff2bc4dac25780ce950e7e8bf103a77d461f004bcc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.351Z",
+    "exported_at": "2026-07-31T06:15:10.399Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

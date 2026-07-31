@@ -1,0 +1,87 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IPHA",
+  "name": "Innate Pharma SA",
+  "cik": "0001598599",
+  "summary": "Innate Pharma SA is a global, clinical-stage oncology-focused biotech company developing a portfolio of product candidates targeting immuno-oncology. Its pipeline includes monalizumab, lacutamab, IPH5201, IPH5301, IPH6401/SAR514, IPH6501, and IPH4502, focused on checkpoint inhibitors, tumor-targeting antibodies, and antibodies affecting the tumor microenvironment. The company co-develops assets with AstraZeneca and Sanofi, aiming to activate innate and adaptive immune systems against cancerous cells.",
+  "products": [
+    {
+      "name": "monalizumab",
+      "type": "platform",
+      "description": "Checkpoint inhibitor co-developed with AstraZeneca, evaluated in Phase 1, 2, and 3 trials in combination with durvalumab and other therapies."
+    },
+    {
+      "name": "lacutamab",
+      "type": "platform",
+      "description": "Clinical-stage antibody investigated in Phase 2 studies for CTCL and PTCL, including combination with GEMOX chemotherapy."
+    },
+    {
+      "name": "IPH5201",
+      "type": "platform",
+      "description": "Clinical-stage antibody investigated in Phase 2 study in combination with durvalumab and chemotherapy, co-developed with AstraZeneca."
+    },
+    {
+      "name": "IPH5301",
+      "type": "platform",
+      "description": "Clinical-stage antibody investigated in Phase 1 study in combination with paclitaxel and trastuzumab, sponsored by Institut Paoli-Calmettes."
+    },
+    {
+      "name": "IPH6401/SAR514",
+      "type": "platform",
+      "description": "Co-developed with Sanofi; Phase 1/2 study in multiple myeloma being terminated early, refocused on autoimmune indications."
+    },
+    {
+      "name": "IPH6501",
+      "type": "platform",
+      "description": "First-in-human Phase 1/2 study in B-Cell non-Hodgkin lymphoma."
+    },
+    {
+      "name": "IPH4502",
+      "type": "platform",
+      "description": "First-in-human Phase 1 study in patients with advanced solid tumors expressing Nectin-4."
+    },
+    {
+      "name": "Lumoxiti",
+      "type": "platform",
+      "description": "Previously commercialized product; commercial experience ended in December 2020."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "AstraZeneca",
+      "partnership_type": "development",
+      "description": "Co-development agreement for monalizumab and IPH5201 covering advanced development, clinical studies, and potential future registration and marketing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sanofi",
+      "partnership_type": "development",
+      "description": "Partnership for research and development of IPH6401/SAR514, IPH62, and another program in solid tumors.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Institut Paoli-Calmettes",
+      "partnership_type": "development",
+      "description": "Sponsors Phase 1 clinical study of IPH5301 in combination with paclitaxel and trastuzumab.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IPHA/profile",
+  "origin": {
+    "leaf": "29cc7d35bf66e8317f861c27e27b9e030e3722bd5f26ec9b93e89497d7a24a1f",
+    "parent": "f96e88b6130ea0042f89ef2754fa0b68eef34050545a6eccd3639faa2c224de4",
+    "timestamp": "2026-07-31T06:15:40.483Z",
+    "source": "profile:0001598599",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/29cc7d35bf66e8317f861c27e27b9e030e3722bd5f26ec9b93e89497d7a24a1f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.483Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

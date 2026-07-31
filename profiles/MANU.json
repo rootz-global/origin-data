@@ -1,0 +1,85 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MANU",
+  "name": "Manchester United plc",
+  "cik": "0001549107",
+  "summary": "Manchester United plc is a professional football club competing in England's Premier League and European competitions including the Champions League and Europa League. The company generates revenue through four streams: Sponsorship, Retail/merchandising/apparel/product licensing, Broadcasting, and Matchday ticket sales. It also operates a womens first team, youth academy, and MUTV media channel distributed via linear and digital platforms.",
+  "products": [
+    {
+      "name": "MUTV",
+      "type": "platform",
+      "description": "Manchester United's own media channel distributed through linear and digital platforms."
+    },
+    {
+      "name": "Retail & Merchandising",
+      "type": "service",
+      "description": "Sale of branded products including apparel and licensed merchandise."
+    },
+    {
+      "name": "Matchday Hospitality",
+      "type": "service",
+      "description": "Ticket sales and concessions for home matches."
+    },
+    {
+      "name": "Sponsorship Packages",
+      "type": "service",
+      "description": "Commercial agreements with global, regional and supplier sponsors across multiple industries."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Premier League",
+      "partnership_type": "licensing",
+      "description": "Collective media rights negotiation for domestic broadcasting revenue.",
+      "start_date": null
+    },
+    {
+      "partner_name": "UEFA",
+      "partnership_type": "strategic",
+      "description": "Participation in Champions League, Europa League, and Conference League competitions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "UEFA Club Competitions SA (UCC SA)",
+      "partnership_type": "strategic",
+      "description": "Advisory board on strategic business matters for UEFA club competitions; half board appointed by ECA.",
+      "start_date": null
+    },
+    {
+      "partner_name": "European Club Association (ECA)",
+      "partnership_type": "strategic",
+      "description": "Founder member; works with football governing bodies to protect and promote clubs' interests at European level.",
+      "start_date": null
+    },
+    {
+      "partner_name": "The FA",
+      "partnership_type": "licensing",
+      "description": "Collective negotiation of FA Cup media rights.",
+      "start_date": null
+    },
+    {
+      "partner_name": "EFL",
+      "partnership_type": "licensing",
+      "description": "Collective negotiation of EFL Cup media rights.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MANU/profile",
+  "origin": {
+    "leaf": "2696d6470f1105b2b646823321c847ef8819a9a574108d8d789a00818f014995",
+    "parent": "98a316fb31a6234393072e513c17343ed97aa3ae4b7d0b6e30d54797f6eb2cdc",
+    "timestamp": "2026-07-31T06:15:32.711Z",
+    "source": "profile:0001549107",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2696d6470f1105b2b646823321c847ef8819a9a574108d8d789a00818f014995",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.711Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

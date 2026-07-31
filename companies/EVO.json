@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Evotec SE is a drug discovery and development company that provides fully integrated, next-generation technology platforms to discover best- and first-in-class medicines for difficult-to-treat diseases. The company offers contract research, development, and manufacturing services including through Just Evotec Biologics, which focuses on antibodies, next-generation biologics, and biosimilars using an end-to-end continuous manufacturing platform. Evotec collaborates with pharmaceutical and biotech partners across the full early research and preclinical development value chain.",
+  "tags": [
+    "drug-discovery-and-development",
+    "contract-research-organization-(cro)-services",
+    "contract-development-and-manufacturing-organization-(cdmo)-services",
+    "biotechnology",
+    "pharmaceutical",
+    "fda-site-inspection-and-approval-requirements-for-us-manufacturing-sites"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EVO",
   "origin": {
-    "leaf": "4b8e4780f75e545234e4a7302df5d328b3800f3defaff96940022fc4989ec0a0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.149Z",
-    "source": null,
+    "leaf": "9771fee11ef7426504db9bcb1cd7d41b8af3011022c703abc4b518e981de4bf5",
+    "parent": "58c9ec82e2688964b30c93bb42687a38f9fd0c8408da5ce8b7e9f1162fe3f22a",
+    "timestamp": "2026-07-31T06:15:09.426Z",
+    "source": "0001104659-25-035638",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4b8e4780f75e545234e4a7302df5d328b3800f3defaff96940022fc4989ec0a0",
+    "verify": "https://origin.rootz.global/api/verify/9771fee11ef7426504db9bcb1cd7d41b8af3011022c703abc4b518e981de4bf5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.150Z",
+    "exported_at": "2026-07-31T06:15:09.426Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

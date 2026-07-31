@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FIHL",
+  "name": "Fidelis Insurance Holdings Ltd",
+  "cik": "0001636639",
+  "summary": "Fidelis Insurance Holdings Ltd is a Bermuda-based specialty (re)insurance group operating in the Bermuda, London, and European markets. The company underwrites a range of insurance and reinsurance products focused on low-frequency, high-severity events, including property catastrophe, political risk, terrorism, cyber, and other specialty lines. It accesses retrocessional protection through traditional reinsurance contracts and catastrophe bond structures, and utilizes strategic underwriting partners including TFP.",
+  "products": [
+    {
+      "name": "Property Catastrophe Reinsurance",
+      "type": "service",
+      "description": "Reinsurance coverage for natural catastrophe events such as hurricanes, earthquakes, floods, and wildfires."
+    },
+    {
+      "name": "Political Risk Insurance",
+      "type": "service",
+      "description": "Coverage for losses arising from political events including war, sanctions, and geopolitical disruptions."
+    },
+    {
+      "name": "Terrorism Insurance",
+      "type": "service",
+      "description": "Specialty insurance coverage for human-instigated catastrophic events including terrorism."
+    },
+    {
+      "name": "Cyber Insurance",
+      "type": "service",
+      "description": "Coverage for losses arising from cyber-attack events."
+    },
+    {
+      "name": "Catastrophe Bonds",
+      "type": "service",
+      "description": "Multi-year collateralized retrocessional coverage accessed via capital markets through catastrophe bond structures."
+    },
+    {
+      "name": "Government-Sponsored Enterprise Credit-Risk Transfer",
+      "type": "service",
+      "description": "Specialty transactions providing credit risk transfer related to residential mortgage-backed exposures."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "TFP",
+      "partnership_type": "strategic",
+      "description": "Strategic underwriting partner that writes business on behalf of Fidelis within agreed underwriting parameters and risk tolerances.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FIHL/profile",
+  "origin": {
+    "leaf": "857a360674ab80530557716106d39a889538d11a99d0676e3adcf5f11f7461e9",
+    "parent": "87f81841d1cbc1db4b48dae1504f935bb9bb3984d5d57ee098c99324249a6bbe",
+    "timestamp": "2026-07-31T06:15:33.606Z",
+    "source": "profile:0001636639",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/857a360674ab80530557716106d39a889538d11a99d0676e3adcf5f11f7461e9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.606Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

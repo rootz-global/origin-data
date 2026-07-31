@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CRNT",
+  "name": "CERAGON NETWORKS LTD",
+  "cik": "0001119769",
+  "summary": "Ceragon Networks Ltd is a global provider of wireless transport solutions, delivering high-capacity wireless backhaul and fronthaul equipment and services to mobile operators and other service providers. The company offers point-to-point microwave and millimeter-wave radio systems, managed services, software-based services (SaaS), and solutions for wireless communication network design, supporting network transitions from 4G to 5G technologies across emerging and developed markets worldwide.",
+  "products": [
+    {
+      "name": "Microwave Radio Systems",
+      "type": "hardware",
+      "description": "Point-to-point microwave wireless transport equipment for mobile operator backhaul and fronthaul."
+    },
+    {
+      "name": "Millimeter-Wave Radio Systems",
+      "type": "hardware",
+      "description": "High-capacity millimeter-wave wireless transport solutions for dense network deployments."
+    },
+    {
+      "name": "Managed Services",
+      "type": "service",
+      "description": "End-to-end management and operation services for wireless communication networks."
+    },
+    {
+      "name": "Software-Based Services (SaaS)",
+      "type": "software",
+      "description": "Cloud-based software services for wireless network management and operations."
+    },
+    {
+      "name": "Wireless Network Design Solutions",
+      "type": "service",
+      "description": "Solutions for the design and planning of wireless communication networks."
+    },
+    {
+      "name": "Private Networks Solutions",
+      "type": "platform",
+      "description": "Wireless transport solutions targeting the private networks market segment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "End 2 End Technologies LLC (E2E)",
+      "partnership_type": "strategic",
+      "description": "Acquisition/transaction completed with E2E; revenues and cash flow from E2E business integrated into Ceragon operations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CRNT/profile",
+  "origin": {
+    "leaf": "f4175e6ec12a45bd8d64e4bb2113eaf8f596d4db071e638738fc6077e5ca8cf7",
+    "parent": "2cc1c35c20b4f642283132fa1b1b0d6f763337dc67427b9c3f804955d3381817",
+    "timestamp": "2026-07-31T06:15:39.353Z",
+    "source": "profile:0001119769",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f4175e6ec12a45bd8d64e4bb2113eaf8f596d4db071e638738fc6077e5ca8cf7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.353Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

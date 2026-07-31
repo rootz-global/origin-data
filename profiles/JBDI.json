@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JBDI",
+  "name": "JBDI Holdings Ltd",
+  "cik": "0001964314",
+  "summary": "JBDI Holdings Ltd is a Singapore-based company primarily engaged in the sale of reconditioned and new industrial containers, including plastic drums, metal drums, intermediate bulk containers (IBCs), plastic carboys, and open-top drums. The company serves customers in the solvent, chemical, petroleum, and edible oil industries. Over 80% of revenue is derived from Singapore customers, with container sales comprising over 70% of total revenue.",
+  "products": [
+    {
+      "name": "Reconditioned Containers",
+      "type": "hardware",
+      "description": "Used industrial containers revitalized by removing residues, cleaning, repainting, and repairing for resale."
+    },
+    {
+      "name": "New Containers",
+      "type": "hardware",
+      "description": "New industrial containers including IBCs, plastic drums, metal drums, open-top drums, and plastic carboys."
+    },
+    {
+      "name": "Container Reconditioning Services",
+      "type": "service",
+      "description": "Reconditioning services involving cleaning, repainting, and restoring used industrial containers."
+    },
+    {
+      "name": "Water Treatment Services",
+      "type": "service",
+      "description": "Specialized water treatment processes provided as part of operational services."
+    },
+    {
+      "name": "Industrial Waste Disposal",
+      "type": "service",
+      "description": "Disposal of industrial wastes as part of container and reconditioning operations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JBDI/profile",
+  "origin": {
+    "leaf": "b549afd6946b7eccaa3ce6a706aa1b5f44699ae1a4fdc2bad037e9230d87dda7",
+    "parent": "7e1a7b4013013be203acd47646ef1e3f0af64e888da412e1decca8e047300a38",
+    "timestamp": "2026-07-31T06:15:47.071Z",
+    "source": "profile:0001964314",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b549afd6946b7eccaa3ce6a706aa1b5f44699ae1a4fdc2bad037e9230d87dda7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.071Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

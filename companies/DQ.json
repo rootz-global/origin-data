@@ -7,13 +7,16 @@
   "sic": "3674",
   "sic_description": "Semiconductors & Related Devices",
   "state_of_incorporation": "E9",
-  "headquarters": null,
+  "headquarters": "Xinjiang, China",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Daqo New Energy Corp. is a Cayman Islands-incorporated holding company that manufactures and sells high-purity polysilicon in China through its PRC subsidiaries. Polysilicon is a key raw material used in the solar photovoltaic industry for the production of solar cells and modules. The company operates manufacturing facilities in Xinjiang, China, and sells primarily to solar wafer manufacturers.",
+  "tags": [
+    "solar-photovoltaic-industry",
+    "renewable-energy"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DQ",
   "origin": {
-    "leaf": "177a38532927a2736732fe8795254762b903bb7280dd7b8c36bf42eccd50eb30",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.993Z",
-    "source": null,
+    "leaf": "c668d5b226dc6ab79349bbb825abc68f567e5135945f1e95aa2ed32f31a07544",
+    "parent": "07302ce7b6befbe3558714a73ec15d1fbfca1f1e28fa426ef4accc17dfbdfd75",
+    "timestamp": "2026-07-31T06:15:07.851Z",
+    "source": "0001410578-25-000968",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/177a38532927a2736732fe8795254762b903bb7280dd7b8c36bf42eccd50eb30",
+    "verify": "https://origin.rootz.global/api/verify/c668d5b226dc6ab79349bbb825abc68f567e5135945f1e95aa2ed32f31a07544",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.993Z",
+    "exported_at": "2026-07-31T06:15:07.851Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

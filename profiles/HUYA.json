@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HUYA",
+  "name": "HUYA Inc.",
+  "cik": "0001728190",
+  "summary": "HUYA Inc. is a live streaming platform in mainland China focused on game live streaming and e-sports content. The company operates an open platform where broadcasters stream gameplay, e-sports tournaments, and game events. HUYA generates revenue primarily through virtual item sales, with revenue shared among the platform, broadcasters, and talent agencies. The company is undergoing a strategic transformation to expand its presence in the game industry and offer more game-related services.",
+  "products": [
+    {
+      "name": "HUYA Live Streaming Platform",
+      "type": "platform",
+      "description": "An open live streaming platform focused on game live streaming, e-sports tournaments, and game events in mainland China."
+    },
+    {
+      "name": "Virtual Items/Virtual Gifts",
+      "type": "service",
+      "description": "Virtual gifting system allowing users to purchase and send virtual items to broadcasters during live streams."
+    },
+    {
+      "name": "Video Clip Service",
+      "type": "platform",
+      "description": "Allows broadcasters and users to upload recorded or edited video clips; platform also creates highlight clips from popular broadcaster streams."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Talent agencies (platinum tier)",
+      "partnership_type": "strategic",
+      "description": "HUYA cooperates with talent agencies to manage, organize, and recruit broadcasters and shares revenues from virtual item sales.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HUYA/profile",
+  "origin": {
+    "leaf": "3272686e4baae6668fd76c5de0a3f0eaa6570e2d233340b1a8180c8e4ee8dbdd",
+    "parent": "cc93c616ecd08b22e07db7a9ddb072cecf38a61727bbe778071063439e5003e9",
+    "timestamp": "2026-07-31T06:15:35.214Z",
+    "source": "profile:0001728190",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3272686e4baae6668fd76c5de0a3f0eaa6570e2d233340b1a8180c8e4ee8dbdd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.214Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

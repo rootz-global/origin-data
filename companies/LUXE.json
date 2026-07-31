@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "LuxExperience B.V. (LUXE) operates an online multi-brand luxury retail platform selling personal goods including fashion, beauty, and accessories from coveted luxury brands. The company curates merchandise from brand partners, sells through its e-commerce sites, and markets via performance-based advertising, social media influencers, and affiliate networks. It competes globally against other online luxury retailers, marketplaces, mono-brand retailers, department stores, and off-price retailers.",
+  "tags": [
+    "online-luxury-retail",
+    "luxury-fashion-and-beauty",
+    "e-commerce"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LUXE",
   "origin": {
-    "leaf": "0710170a5d77e7c705e3679445594665c84371b4ec82a7fbca83fa7b96bc701f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.079Z",
-    "source": null,
+    "leaf": "cb834467c709786f126da3bb46f13cfc8a0e229efe160aa75e273195c42fe8a3",
+    "parent": "255e738e459393fa01784e45493f8b524a327b8cc60a67d98e24b3abc06086d7",
+    "timestamp": "2026-07-31T06:15:08.920Z",
+    "source": "0001104659-25-104454",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0710170a5d77e7c705e3679445594665c84371b4ec82a7fbca83fa7b96bc701f",
+    "verify": "https://origin.rootz.global/api/verify/cb834467c709786f126da3bb46f13cfc8a0e229efe160aa75e273195c42fe8a3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.079Z",
+    "exported_at": "2026-07-31T06:15:08.920Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

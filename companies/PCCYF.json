@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "PetroChina Co Ltd is a major Chinese oil and gas company controlled by CNPC, which is owned by SASAC on behalf of the Chinese government. The company operates across upstream oil and gas exploration and production, downstream refining and refined oil products, and natural gas transmission and sales. It imports oil, gas, equipment and materials, and conducts international business including overseas direct investments.",
+  "tags": [
+    "upstream-oil-and-gas-exploration-and-production",
+    "downstream-refining-and-refined-oil-products",
+    "natural-gas-transmission-and-sales",
+    "international-oil-and-gas-business"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PCCYF",
   "origin": {
-    "leaf": "ef91803f4e37292477ebb469216ddd3427dad7304b56ffa176b57ac475b88110",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.208Z",
-    "source": null,
+    "leaf": "18bcc9003aa6d7083b83275b831f5a10842b2335bfa06e035f7a75dca5b2f6fb",
+    "parent": "765c2328daa209720ccd1ccdb0cc7f38092bb4e9d29e4564001d5a2c98c8f950",
+    "timestamp": "2026-07-31T06:15:25.466Z",
+    "source": "0001193125-23-124228",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ef91803f4e37292477ebb469216ddd3427dad7304b56ffa176b57ac475b88110",
+    "verify": "https://origin.rootz.global/api/verify/18bcc9003aa6d7083b83275b831f5a10842b2335bfa06e035f7a75dca5b2f6fb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.208Z",
+    "exported_at": "2026-07-31T06:15:25.466Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ALVO",
+  "name": "Alvotech",
+  "cik": "0001898416",
+  "summary": "Alvotech is a commercial-stage biotechnology company focused on developing and manufacturing biosimilar medicines. Its approved products include AVT02 (adalimumab biosimilar) and AVT04 (ustekinumab biosimilar), with marketing authorizations in over 30 countries. Pipeline candidates include AVT03, AVT05, and AVT06, which received marketing authorization in Japan, the UK, and EEA. The company finances operations through equity, debt, product sales, and milestone payments from licensing and development agreements.",
+  "products": [
+    {
+      "name": "AVT02",
+      "type": "platform",
+      "description": "Adalimumab biosimilar approved in over 30 countries including the US, EEA, Canada, and UK."
+    },
+    {
+      "name": "AVT04",
+      "type": "platform",
+      "description": "Ustekinumab biosimilar approved in over 30 countries including the US, EEA, Canada, UK, and Japan."
+    },
+    {
+      "name": "AVT03",
+      "type": "platform",
+      "description": "Biosimilar candidate that received marketing authorization in Japan, UK, and EEA; BLA resubmitted to FDA."
+    },
+    {
+      "name": "AVT05",
+      "type": "platform",
+      "description": "Biosimilar candidate that received marketing authorization in Japan, UK, and EEA; BLA resubmitted to FDA."
+    },
+    {
+      "name": "AVT06",
+      "type": "platform",
+      "description": "Biosimilar candidate that received marketing authorization in Japan, UK, and EEA; BLA resubmitted to FDA."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed collaboration partners",
+      "partnership_type": "strategic",
+      "description": "Partners responsible for commercialization of biosimilars in certain major markets including the US, EEA, Canada, UK, and Japan.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ALVO/profile",
+  "origin": {
+    "leaf": "08ffbfc747de0844832efd44113e87b1be9142ce130a78d6ae4f2321b380f89d",
+    "parent": "05f11a5dc70abaf59e21d0690e9ff392894f3c16c743c153bcc2315f7853e5bf",
+    "timestamp": "2026-07-31T06:15:34.679Z",
+    "source": "profile:0001898416",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/08ffbfc747de0844832efd44113e87b1be9142ce130a78d6ae4f2321b380f89d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.679Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

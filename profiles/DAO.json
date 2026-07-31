@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DAO",
+  "name": "Youdao, Inc.",
+  "cik": "0001781753",
+  "summary": "Youdao, Inc. is a Chinese technology company offering learning products and services, including online courses, AI-powered educational tools, and smart devices. Its products include the Youdao Dictionary, Youdao Translation, smart learning hardware (e.g., dictation pens, smart pens), and an online education platform. The company also sells inventory-based products and leverages generative AI in its services, operating primarily in China under the NetEase corporate family.",
+  "products": [
+    {
+      "name": "Youdao Dictionary",
+      "type": "software",
+      "description": "AI-powered dictionary and translation application for language learning."
+    },
+    {
+      "name": "Youdao Translation",
+      "type": "software",
+      "description": "Translation tool leveraging AI technologies for users."
+    },
+    {
+      "name": "Smart Learning Hardware (Dictation Pens, Smart Pens)",
+      "type": "hardware",
+      "description": "Physical educational devices designed to assist students with learning."
+    },
+    {
+      "name": "Online Courses",
+      "type": "platform",
+      "description": "Live and recorded online educational courses across various subjects."
+    },
+    {
+      "name": "Proprietary Quiz Banks",
+      "type": "service",
+      "description": "In-house developed quiz content for educational purposes."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "NetEase",
+      "partnership_type": "strategic",
+      "description": "Youdao operates under the NetEase corporate family; NetEase's market position and brand affect Youdao's business.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DAO/profile",
+  "origin": {
+    "leaf": "f5b35a34545b52dac702e938c8c070496c11e6f5c33ac870c4987aadc40a6cb8",
+    "parent": "c416bee15bbbfdfae1b98d8e519da1465de89f89f9d6a1ec472ce516cf6c0fd6",
+    "timestamp": "2026-07-31T06:15:34.546Z",
+    "source": "profile:0001781753",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f5b35a34545b52dac702e938c8c070496c11e6f5c33ac870c4987aadc40a6cb8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.546Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

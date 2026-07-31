@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NRSN",
+  "name": "NeuroSense Therapeutics Ltd.",
+  "cik": "0001875091",
+  "summary": "NeuroSense Therapeutics Ltd. is a clinical-stage drug development company focused on developing treatments for neurodegenerative diseases. Its lead product candidate, PrimeC, is being developed for the treatment of ALS (amyotrophic lateral sclerosis). The company was incorporated in February 2017, has not yet commercialized any products, and has incurred significant net losses, including $11.1 million and $10.2 million for the years ended December 31, 2025 and 2024, respectively.",
+  "products": [
+    {
+      "name": "PrimeC",
+      "type": "platform",
+      "description": "Lead product candidate in clinical development for the treatment of ALS (amyotrophic lateral sclerosis), pending regulatory approval."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NRSN/profile",
+  "origin": {
+    "leaf": "235ab5dc81c828b28a87fe7b31bec0ca86232f98822bf68db2c2640891eb4349",
+    "parent": "c53a742234b779bce45d5634ccd5437d8ef2dcb5f1f32b063f169812e4b25fd8",
+    "timestamp": "2026-07-31T06:15:45.130Z",
+    "source": "profile:0001875091",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/235ab5dc81c828b28a87fe7b31bec0ca86232f98822bf68db2c2640891eb4349",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:45.130Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

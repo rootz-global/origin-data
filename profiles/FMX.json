@@ -1,0 +1,70 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FMX",
+  "name": "MEXICAN ECONOMIC DEVELOPMENT INC",
+  "cik": "0001061736",
+  "summary": "FEMSA (Fomento Económico Mexicano, S.A.B. de C.V.) is a leading Mexican company operating in beverages through Coca-Cola FEMSA, the world's largest Coca-Cola franchise bottler by sales volume, and in retail through OXXO small-format stores in Mexico, Latin America and the U.S., Valora foodvenience chains in Europe, OXXO Gas fuel stations, and pharmacy/health services locations. It also operates Spin, a digital financial services division.",
+  "products": [
+    {
+      "name": "Coca-Cola FEMSA",
+      "type": "service",
+      "description": "Largest Coca-Cola franchise bottler in the world by sales volume, operating in Mexico and Latin America."
+    },
+    {
+      "name": "OXXO",
+      "type": "service",
+      "description": "Small-format convenience store chain operating in Mexico, Latin America, and the U.S."
+    },
+    {
+      "name": "Valora",
+      "type": "service",
+      "description": "Small-format retail and foodvenience chain operating in Europe."
+    },
+    {
+      "name": "OXXO Gas",
+      "type": "service",
+      "description": "Chain of retail fuel service stations operating in Mexico."
+    },
+    {
+      "name": "Health Division",
+      "type": "service",
+      "description": "Pharmacy services locations and related health operations."
+    },
+    {
+      "name": "Spin",
+      "type": "platform",
+      "description": "Digital financial services division providing innovative solutions for consumers and businesses, formerly known as Digital@FEMSA."
+    },
+    {
+      "name": "OXXO Pay",
+      "type": "platform",
+      "description": "Digital solution allowing businesses to accept cash payments at OXXO stores for online products and services."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Coca-Cola Company",
+      "partnership_type": "licensing",
+      "description": "Franchise bottler agreement allowing Coca-Cola FEMSA to produce and distribute Coca-Cola trademark products.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FMX/profile",
+  "origin": {
+    "leaf": "d6f008b6b71628ce7014a98a7a0310ece3bc9b62e5a17c0de2d9bd5e66f68652",
+    "parent": "6ab2984846803e371b83cd19e992818c444dd3b122a4b6d6a62f536691221337",
+    "timestamp": "2026-07-31T06:15:28.480Z",
+    "source": "profile:0001061736",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d6f008b6b71628ce7014a98a7a0310ece3bc9b62e5a17c0de2d9bd5e66f68652",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.480Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

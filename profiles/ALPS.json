@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ALPS",
+  "name": "Alps Group Inc",
+  "cik": "0002025774",
+  "summary": "Alps Group Inc is a Cayman Islands-incorporated holding company formed on May 14, 2024, to complete a business combination with Globalink and Alps Global Holding Berhad. Following the combination, the company conducts all business through its subsidiaries, which were previously operated under Alps Life Sciences Inc and Alps Global Holding Berhad. The company is headquartered in Kuala Lumpur, Malaysia, and focuses on life sciences operations.",
+  "partnerships": [
+    {
+      "partner_name": "Hunter Taubman Fischer & Li LLC",
+      "partnership_type": "strategic",
+      "description": "Served as U.S. securities counsel for Globalink in connection with the Business Combination.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ogier",
+      "partnership_type": "strategic",
+      "description": "Represented Globalink, Merger Sub, Pubco, and Alps Holdco on Cayman Islands law matters.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Darryl, Edward & Co.",
+      "partnership_type": "strategic",
+      "description": "Represented Alps Global Holding Berhad on Malaysian law matters and serves as ongoing Malaysian legal counsel.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ALPS/profile",
+  "origin": {
+    "leaf": "6d4867b0a94a33823e57771a400dc21291b26134ec04b21963a232a9e3a1b86a",
+    "parent": "2db92ab0b10f2dfa38a0162703113fd70e72d0dba3f008f05e94c5e971bdb337",
+    "timestamp": "2026-07-31T06:15:39.584Z",
+    "source": "profile:0002025774",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6d4867b0a94a33823e57771a400dc21291b26134ec04b21963a232a9e3a1b86a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.584Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

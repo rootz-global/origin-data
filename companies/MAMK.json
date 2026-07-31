@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
-  "tags": [],
+  "summary": "MaxsMaking Inc. (MAMK) is a PRC-based company operating through subsidiaries in China, including Zhumadian Haoyi, which leases a plant for manufacturing and presentation of products. The filing focuses primarily on regulatory, tax, and currency risks associated with operating in China. Specific products or services are not described in the provided section of the 10-K filing.",
+  "tags": [
+    "china-(prc)-manufacturing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MAMK",
   "origin": {
-    "leaf": "c44e9dfc1037ee32e793bf86bd4bd78669598ae730f3f437f2b640eb5bccc561",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.861Z",
-    "source": null,
+    "leaf": "779c5c33f32b633ec2a3203e92fc5ed9814b8b1e437c4f8dc27839679e9dd436",
+    "parent": "63e98812747fb1cd4c41a315c8dc78f253884831145e30c6b57ba811021cbedb",
+    "timestamp": "2026-07-31T06:15:12.950Z",
+    "source": "0001213900-26-023316",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c44e9dfc1037ee32e793bf86bd4bd78669598ae730f3f437f2b640eb5bccc561",
+    "verify": "https://origin.rootz.global/api/verify/779c5c33f32b633ec2a3203e92fc5ed9814b8b1e437c4f8dc27839679e9dd436",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.861Z",
+    "exported_at": "2026-07-31T06:15:12.950Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BORR",
+  "name": "Borr Drilling Ltd",
+  "cik": "0001715497",
+  "summary": "Borr Drilling Ltd is an offshore drilling company focused on the jack-up rig segment of the offshore drilling industry. The company owns and operates jack-up drilling rigs, providing contract drilling services to oil and gas companies. Borr operates through joint ventures, including operations in Mexico, and manages a fleet of jack-up rigs under fixed-term contracts with dayrate-based revenue.",
+  "products": [
+    {
+      "name": "Jack-up Drilling Rigs",
+      "type": "service",
+      "description": "Shallow-water mobile offshore drilling units contracted to oil and gas companies at fixed dayrates."
+    },
+    {
+      "name": "Contract Drilling Services",
+      "type": "service",
+      "description": "Drilling services provided under fixed-term contracts to oil and gas exploration and production customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed joint venture partners in Mexico",
+      "partnership_type": "strategic",
+      "description": "Joint ventures in Mexico for drilling operations, with cash call obligations and customer payment dependencies.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BORR/profile",
+  "origin": {
+    "leaf": "e29591086466648b23fcfc6d8227723241879d29d283d3507765e70cc5fbe0da",
+    "parent": "d58fd893e662360e5e8771f31ad157b2ab4aaaac3ff1725998ab54dbe0caea96",
+    "timestamp": "2026-07-31T06:15:33.387Z",
+    "source": "profile:0001715497",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e29591086466648b23fcfc6d8227723241879d29d283d3507765e70cc5fbe0da",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.387Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

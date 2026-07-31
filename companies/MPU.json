@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Mega Matrix Inc (MPU) is a video streaming company focused on short video dramas, offering subscription-based and advertising-supported content through mobile applications distributed via Apple App Store and Google Play. The company previously operated in aircraft management services, NFT gaming, StaaS, and solo-staking, all of which have ceased. It monetizes through subscriber fees and advertising revenue.",
+  "tags": [
+    "video-streaming",
+    "short-form-video-content",
+    "digital-advertising",
+    "mobile-entertainment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MPU",
   "origin": {
-    "leaf": "caeeee4f0e07f54e6faeb2185849e8c52cdcb675ddf3405f54cf225b886ee2c4",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.498Z",
-    "source": null,
+    "leaf": "9c35788bfa43fea4afeeeac5820c1cc71536f527996862c209067d101dde5c1b",
+    "parent": "ae7b5ec7919d327dfc0bbec637588bf46b8177e229b789b9e7741cbde1aa40b3",
+    "timestamp": "2026-07-31T06:15:17.416Z",
+    "source": "0001013762-25-003608",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/caeeee4f0e07f54e6faeb2185849e8c52cdcb675ddf3405f54cf225b886ee2c4",
+    "verify": "https://origin.rootz.global/api/verify/9c35788bfa43fea4afeeeac5820c1cc71536f527996862c209067d101dde5c1b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.498Z",
+    "exported_at": "2026-07-31T06:15:17.416Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

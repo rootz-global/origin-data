@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GTMAY",
+  "name": "GRUPO TMM SAB",
+  "cik": "0001163560",
+  "summary": "Grupo TMM SAB is a Mexican transportation and logistics holding company operating in maritime, ports and terminals, and logistics industries. It operates five offshore vessels on time charter to PEMEX (Mexico's national oil company), as well as a chemical tanker, a tanker, and a liquefied petroleum gas tanker chartered to third parties. The company also operates ports, terminals, and warehousing businesses primarily in Mexico.",
+  "products": [
+    {
+      "name": "Offshore Vessel Time Charter",
+      "type": "service",
+      "description": "Five offshore vessels operated on time charter to PEMEX for oil and gas support operations."
+    },
+    {
+      "name": "Chemical Tanker Operations",
+      "type": "service",
+      "description": "Chemical tanker chartered to third parties for parcel tanker operations."
+    },
+    {
+      "name": "LPG Tanker Operations",
+      "type": "service",
+      "description": "Liquefied petroleum gas tanker chartered to third parties."
+    },
+    {
+      "name": "Ports and Terminals",
+      "type": "service",
+      "description": "Port and terminal operations in Mexico."
+    },
+    {
+      "name": "Logistics and Warehousing",
+      "type": "service",
+      "description": "Logistics and warehousing services as part of the company's transportation business."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Petróleos Mexicanos (PEMEX)",
+      "partnership_type": "strategic",
+      "description": "Time charter arrangements for five offshore vessels operated on behalf of Mexico's national oil company.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GTMAY/profile",
+  "origin": {
+    "leaf": "a73b7c46ee361c53a5b88c2dc6b2cf9f9591ffb78f300e2da6e1fc29392c4567",
+    "parent": "3c4a8109002cba8308f5fc2736ce536ba176a21b7d31508baceee39af51d15b5",
+    "timestamp": "2026-07-31T06:15:52.552Z",
+    "source": "profile:0001163560",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a73b7c46ee361c53a5b88c2dc6b2cf9f9591ffb78f300e2da6e1fc29392c4567",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:52.552Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

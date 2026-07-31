@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Controladora Vuela Compania de Aviacion, S.A.B. de C.V. (Volaris) is a Mexican ultra-low-cost airline operating under the ticker VLRS. The company provides passenger air travel services and seeks to generate non-passenger revenues. It operates new service routes and customer savings programs, competing in the airline industry with a focus on keeping costs low and serving customer travel demand.",
+  "tags": [
+    "commercial-aviation",
+    "ultra-low-cost-airline-segment",
+    "mexican-air-travel-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VLRS",
   "origin": {
-    "leaf": "a81e6897508049a4fe79fd1508ada85ae62571f86d603041cccfad74d5ddda39",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.171Z",
-    "source": null,
+    "leaf": "6d729c442dea37c5d3947e595af9aa27da4a974db70a957878e1e19ee8dfeeb6",
+    "parent": "71308cf5728b629242ad892052e2afb56ec8a30762fde3a245f1232b1d3fd7c0",
+    "timestamp": "2026-07-31T06:15:09.536Z",
+    "source": "0001292814-25-001765",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a81e6897508049a4fe79fd1508ada85ae62571f86d603041cccfad74d5ddda39",
+    "verify": "https://origin.rootz.global/api/verify/6d729c442dea37c5d3947e595af9aa27da4a974db70a957878e1e19ee8dfeeb6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.171Z",
+    "exported_at": "2026-07-31T06:15:09.536Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

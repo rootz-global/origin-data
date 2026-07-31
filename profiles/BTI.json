@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BTI",
+  "name": "British American Tobacco p.l.c.",
+  "cik": "0001303523",
+  "summary": "British American Tobacco p.l.c. (BAT) is a multinational tobacco and nicotine products company operating globally. Its portfolio includes traditional combustible cigarettes as well as New Categories products such as Vuse (vapor/e-cigarettes), Velo (modern oral nicotine pouches), and other reduced-risk nicotine products. The company operates through regional structures and distributes products across numerous international markets, with U.S. operations conducted through its subsidiary Reynolds American.",
+  "products": [
+    {
+      "name": "Vuse",
+      "type": "hardware",
+      "description": "Vapor/e-cigarette product line including Vuse Ultra, part of BAT's New Categories portfolio"
+    },
+    {
+      "name": "Velo",
+      "type": "hardware",
+      "description": "Modern oral nicotine pouch product, including Velo Plus, distributed across multiple markets"
+    },
+    {
+      "name": "Combustible cigarettes",
+      "type": "hardware",
+      "description": "Traditional tobacco cigarettes sold across global markets under various brand names"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BTI/profile",
+  "origin": {
+    "leaf": "a071f8c648c4cd4f67576403ed1799914901409fc4485d2d7c9cd11c690bc665",
+    "parent": "092c854e8b48e473310b0e3379efab90ca043ec841cf374d0a9beb8ba8fb4fa1",
+    "timestamp": "2026-07-31T06:15:28.025Z",
+    "source": "profile:0001303523",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a071f8c648c4cd4f67576403ed1799914901409fc4485d2d7c9cd11c690bc665",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.025Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

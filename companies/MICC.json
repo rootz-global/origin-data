@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Magnum Ice Cream Co N.V. (TMICC) is a consumer goods company specializing in ice cream products. The company reported revenue of approximately 7,910 million euros in 2025. It operates globally with presence in multiple markets including hyperinflationary economies. The company was spun off or separated from Unilever, incurring significant separation-related costs of 302 million euros in 2025.",
+  "tags": [
+    "ice-cream-consumer-goods",
+    "hyperinflationary-economies",
+    "global-retail-markets",
+    "ifrs",
+    "ias-29"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MICC",
   "origin": {
-    "leaf": "8151dd4221837ecc478fe408c5c50ac001d9800f44782a7d7dcd28e222c4cf2a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.514Z",
-    "source": null,
+    "leaf": "20f92006df1b1953a81fbc7c02d945f1a5796fb92e0fe7b273e50f47e0af2837",
+    "parent": "b937399a781abdf8accaad0de80f2b70481a3c55df5f89278caeb26292d4367a",
+    "timestamp": "2026-07-31T06:15:05.044Z",
+    "source": "0001104659-26-029805",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8151dd4221837ecc478fe408c5c50ac001d9800f44782a7d7dcd28e222c4cf2a",
+    "verify": "https://origin.rootz.global/api/verify/20f92006df1b1953a81fbc7c02d945f1a5796fb92e0fe7b273e50f47e0af2837",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.514Z",
+    "exported_at": "2026-07-31T06:15:05.044Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

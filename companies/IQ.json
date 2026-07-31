@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "iQIYI, Inc. is a Chinese online entertainment video service platform that offers professionally produced content, internet movies, drama series, interactive videos, short-form videos, micro-videos, video blogs, livestreaming, sports content, and online games. The platform serves both subscribers and advertisers, generating revenue through membership subscriptions and advertising. iQIYI also operates comics and content distribution businesses, subject to extensive PRC regulatory oversight.",
+  "tags": [
+    "online-entertainment-and-video-streaming",
+    "digital-advertising",
+    "online-gaming",
+    "digital-comics",
+    "livestreaming"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IQ",
   "origin": {
-    "leaf": "8a9125e56d8bd6591de159e96d6403b574e1002e11675d2a7f4703c82f6389c3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.021Z",
-    "source": null,
+    "leaf": "50cb9b2d00afecc0c982764523edce2add844572f0b2a4d69c7911b097f30cc5",
+    "parent": "8fb701fe59af7de66a947556050f206f3d149f98e0fc382326837df8c16811f0",
+    "timestamp": "2026-07-31T06:15:08.188Z",
+    "source": "0001193125-26-107079",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8a9125e56d8bd6591de159e96d6403b574e1002e11675d2a7f4703c82f6389c3",
+    "verify": "https://origin.rootz.global/api/verify/50cb9b2d00afecc0c982764523edce2add844572f0b2a4d69c7911b097f30cc5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.021Z",
+    "exported_at": "2026-07-31T06:15:08.188Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

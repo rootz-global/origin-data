@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "GH Research PLC is a clinical-stage biopharmaceutical company focused on developing mebufotenin-based therapies. Its lead product candidates, GH001 and GH002, are investigational mebufotenin therapies targeting psychiatric conditions. GH001 uses a proprietary aerosol delivery device. The company has no approved products or revenue and conducts clinical trials primarily in Europe, with plans to expand to the United States.",
+  "tags": [
+    "psychiatric-disorders",
+    "clinical-stage-biopharmaceuticals",
+    "controlled-substance-therapeutics",
+    "fda-regulatory-requirements",
+    "ema-regulatory-requirements",
+    "dea-controlled-substance-scheduling",
+    "un-international-drug-control-treaties"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GHRS",
   "origin": {
-    "leaf": "c9963fffcf79825b043100a6f94235dcdb16712f8eea678e25056c1825ebd969",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.160Z",
-    "source": null,
+    "leaf": "94abce7be1c49b1f60cfedf0e3ed7e675e03456a8e2eb9e0d525e50f68010610",
+    "parent": "da24bb34ed1ea0dbb7678a9ebd916c573aebfec71ffd9d9d5630fd32cd48e629",
+    "timestamp": "2026-07-31T06:15:09.487Z",
+    "source": "0001140361-26-007986",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c9963fffcf79825b043100a6f94235dcdb16712f8eea678e25056c1825ebd969",
+    "verify": "https://origin.rootz.global/api/verify/94abce7be1c49b1f60cfedf0e3ed7e675e03456a8e2eb9e0d525e50f68010610",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.160Z",
+    "exported_at": "2026-07-31T06:15:09.487Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "XHG",
+  "name": "XChange TEC.INC",
+  "cik": "0001769256",
+  "summary": "XChange TEC.INC (formerly FLJ Group Limited) is a Cayman Islands holding company operating through subsidiaries and variable interest entities in China. Following its acquisition of Alpha Mind in December 2023, the company operates an insurance agency and insurance technology business in the PRC through Alpha Mind's subsidiary Jiachuang Yingan (Beijing) Information & Technology Co., Ltd. and consolidated VIEs Huaming Insurance Agency Co., Ltd. and Huaming Yunbao (Tianjin) Technology Co., Ltd.",
+  "products": [
+    {
+      "name": "Insurance Agency Services",
+      "type": "service",
+      "description": "Insurance agency business operated through Huaming Insurance Agency Co., Ltd. in the PRC."
+    },
+    {
+      "name": "Insurance Technology Platform",
+      "type": "platform",
+      "description": "Insurance technology business operated through Alpha Mind and its VIEs in the PRC."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/XHG/profile",
+  "origin": {
+    "leaf": "9894815e89d6f9cfe21f3a64fbd520eabd3ff21f8795de11d7cc53ec8542d3a7",
+    "parent": "8f72c750ab4e42d78b402e937f14f66db2a1286e1bee7813a26726b76efbdf5c",
+    "timestamp": "2026-07-31T06:15:43.726Z",
+    "source": "profile:0001769256",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9894815e89d6f9cfe21f3a64fbd520eabd3ff21f8795de11d7cc53ec8542d3a7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.726Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

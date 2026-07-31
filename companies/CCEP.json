@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Coca-Cola Europacific Partners plc (CCEP) is a consumer goods company and one of the world's largest Coca-Cola bottlers. The company produces, sells, and distributes a portfolio of Coca-Cola branded beverages and other soft drinks. CCEP operates across multiple territories and is publicly listed, filing with the SEC as a foreign private issuer on Form 20-F.",
+  "tags": [
+    "consumer-beverages",
+    "soft-drinks-distribution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CCEP",
   "origin": {
-    "leaf": "4ec2a1e69a434dc9ab1df75323b108c546dff2381c75bde46f7704e6d4b26e53",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.356Z",
-    "source": null,
+    "leaf": "4975e3e078e4133e8fadd23c11bc58bf5c03f4f56b2048b5e2b0a3c1faeaf794",
+    "parent": "04b7fdcb0bb78fd6b8d0bbeade706cd6f3e3303adc210dd17475e7e890c168bc",
+    "timestamp": "2026-07-31T06:15:03.529Z",
+    "source": "0001650107-26-000029",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4ec2a1e69a434dc9ab1df75323b108c546dff2381c75bde46f7704e6d4b26e53",
+    "verify": "https://origin.rootz.global/api/verify/4975e3e078e4133e8fadd23c11bc58bf5c03f4f56b2048b5e2b0a3c1faeaf794",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.356Z",
+    "exported_at": "2026-07-31T06:15:03.529Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

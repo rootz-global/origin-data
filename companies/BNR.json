@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Burning Rock Biotech Ltd is a China-based company conducting business primarily in China, subject to PRC laws on data security, cybersecurity, and foreign investment regulations. The filing's Item 1 section focuses heavily on regulatory and compliance disclosures related to PRC cybersecurity, data security, and overseas listing regulations, with limited specific product or service descriptions provided in the truncated text.",
+  "tags": [
+    "china-oncology/biotech-market",
+    "scientific-research-and-technical-services",
+    "grade-iii-information-security-protection-filing",
+    "prc-cybersecurity-law",
+    "prc-data-security-law",
+    "measures-for-cybersecurity-review"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BNR",
   "origin": {
-    "leaf": "5fe885fe3e93d38c33b8ae3f4598fafa10f8dc3d0f5347b8df7018d3f4f85ab5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.958Z",
-    "source": null,
+    "leaf": "0581ef98110d5fc774109f134b8cec89b672cb4b424b6aa93af3b9d1b9ef1e63",
+    "parent": "48eccab9248100ea88530093f0f41ad67ebffeac6d952b63ece7446f6a22c768",
+    "timestamp": "2026-07-31T06:15:13.626Z",
+    "source": "0001193125-25-101753",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5fe885fe3e93d38c33b8ae3f4598fafa10f8dc3d0f5347b8df7018d3f4f85ab5",
+    "verify": "https://origin.rootz.global/api/verify/0581ef98110d5fc774109f134b8cec89b672cb4b424b6aa93af3b9d1b9ef1e63",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.958Z",
+    "exported_at": "2026-07-31T06:15:13.626Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

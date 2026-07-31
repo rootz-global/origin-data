@@ -1,0 +1,85 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ESEA",
+  "name": "EUROSEAS LTD.",
+  "cik": "0001341170",
+  "summary": "Euroseas Ltd. is a Marshall Islands-based containership owner and operator. The company operates a fleet of containerships employed primarily on time charter contracts. Euroseas transports containerized cargo and has been expanding its fleet through newbuilding contracts at Hyundai Mipo Dockyard in South Korea and Jiangsu Yangzi Xinfu Shipbuilding in China, with vessels ranging from approximately 1,800 to 2,800 TEU capacity.",
+  "products": [
+    {
+      "name": "Time Charter Services",
+      "type": "service",
+      "description": "Leasing containerships to charterers under time charter contracts for containerized cargo transport."
+    },
+    {
+      "name": "Voyage Charter Services",
+      "type": "service",
+      "description": "Spot market vessel employment for specific voyages transporting specified cargo at agreed freight rates."
+    },
+    {
+      "name": "2,800 TEU Containerships",
+      "type": "hardware",
+      "description": "Eco-design fuel efficient containerships built at Hyundai Mipo Dockyard, South Korea."
+    },
+    {
+      "name": "1,800 TEU Feeder Containerships",
+      "type": "hardware",
+      "description": "Eco-design fuel efficient feeder containerships built at Hyundai Mipo Dockyard, South Korea."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Hyundai Mipo Dockyard Co.",
+      "partnership_type": "development",
+      "description": "Contracted construction of multiple eco-design containerships of 1,800 and 2,800 TEU capacity in South Korea.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Jiangsu Yangzi Xinfu Shipbuilding Co., Ltd.",
+      "partnership_type": "development",
+      "description": "Contracted construction of two 2,800 TEU eco-design containerships scheduled for delivery in Q4 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Eurochart",
+      "partnership_type": "strategic",
+      "description": "Affiliated company (linked to CEO) receiving 1.25% commission on all chartering arrangements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "First Citizens Bank",
+      "partnership_type": "strategic",
+      "description": "Provided $22.0 million loan to finance part of construction cost of M/V Leonidas Z.",
+      "start_date": null
+    },
+    {
+      "partner_name": "National Bank of Fujairah PJSC",
+      "partnership_type": "strategic",
+      "description": "Provided $45.0 million loan to finance part of construction cost of M/V Monica and M/V Stephania K.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Piraeus Bank S.A.",
+      "partnership_type": "strategic",
+      "description": "Provided $20.4 million loan to finance part of construction cost of M/V Pepi Star.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ESEA/profile",
+  "origin": {
+    "leaf": "75a8ad0cb6aed41dfab3d89ebb966a16b4f7c241b113d3a33da363a75842c5ad",
+    "parent": "c00d44958c4ffbfc6f449e00401568043aebba00d9573cbe1b4d323f9938337d",
+    "timestamp": "2026-07-31T06:15:36.277Z",
+    "source": "profile:0001341170",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/75a8ad0cb6aed41dfab3d89ebb966a16b4f7c241b113d3a33da363a75842c5ad",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.277Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

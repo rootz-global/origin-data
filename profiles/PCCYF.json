@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PCCYF",
+  "name": "PETROCHINA CO LTD",
+  "cik": "0001108329",
+  "summary": "PetroChina Co Ltd is a major Chinese oil and gas company controlled by CNPC, which is owned by SASAC on behalf of the Chinese government. The company operates across upstream oil and gas exploration and production, downstream refining and refined oil products, and natural gas transmission and sales. It imports oil, gas, equipment and materials, and conducts international business including overseas direct investments.",
+  "products": [
+    {
+      "name": "Crude Oil",
+      "type": "service",
+      "description": "Exploration and production of crude oil with prices adjusted based on international trading prices."
+    },
+    {
+      "name": "Refined Oil Products",
+      "type": "service",
+      "description": "Refining and sale of refined petroleum products under PRC government pricing mechanism."
+    },
+    {
+      "name": "Natural Gas",
+      "type": "service",
+      "description": "Production, transmission, and sale of natural gas with settlement prices negotiated within government-permitted ranges."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CNPC",
+      "partnership_type": "strategic",
+      "description": "Controlling shareholder providing construction, technical, production, materials supply, social, and financial services.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PCCYF/profile",
+  "origin": {
+    "leaf": "0e172d1ecdb99d2fc0d50d8241cf10e26ecc7e2739778e34572ee44245652387",
+    "parent": "110abc6de8847ff84ac521bbd5ec3ec6fe0236160d6d4f55e9e48dc1af08d702",
+    "timestamp": "2026-07-31T06:15:51.909Z",
+    "source": "profile:0001108329",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0e172d1ecdb99d2fc0d50d8241cf10e26ecc7e2739778e34572ee44245652387",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.909Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PAC",
+  "name": "Pacific Airport Group",
+  "cik": "0001347557",
+  "summary": "Pacific Airport Group (PAC) operates airport concessions in Mexico and Jamaica under long-term government agreements. The company provides aeronautical services (passenger fees, landing fees, aircraft parking, security charges) and non-aeronautical services (commercial space leasing, car parking, advertising, VIP lounges, convenience stores). It manages multiple Mexican airports under Master Development Programs and Jamaican airports under Capital Development Programs, reporting under IFRS in Mexican pesos.",
+  "products": [
+    {
+      "name": "Aeronautical Services",
+      "type": "service",
+      "description": "Passenger departure fees, aircraft landing and parking fees, security charges, and other regulated airport revenue sources."
+    },
+    {
+      "name": "Non-Aeronautical Services",
+      "type": "service",
+      "description": "Commercial space leasing, car parking, advertising, VIP lounges, and convenience stores at airports."
+    },
+    {
+      "name": "Improvements to Concession Assets",
+      "type": "service",
+      "description": "Capital improvement works at airports under Master Development Programs (Mexico) and Capital Development Programs (Jamaica)."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Aeropuertos Mexicanos del Pacfico, S.A.P.I. de C.V. (AMP)",
+      "partnership_type": "strategic",
+      "description": "AMP holds Series BB shares and receives a technical assistance fee from PAC under a technical assistance agreement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Airports Authority of Jamaica (AAJ)",
+      "partnership_type": "strategic",
+      "description": "AAJ governs concession agreements for Jamaican airports; amended concession terms signed July 26, 2024 addressing COVID-19 impacts.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PAC/profile",
+  "origin": {
+    "leaf": "0db77c4ac510c7ab30d6c9b4e982b609c043d96520987c8d56fa2916214e6986",
+    "parent": "970df398e63f3c417294c7c461fe58a56a90c0549a31bfc46473e49295605719",
+    "timestamp": "2026-07-31T06:15:29.443Z",
+    "source": "profile:0001347557",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0db77c4ac510c7ab30d6c9b4e982b609c043d96520987c8d56fa2916214e6986",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.443Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

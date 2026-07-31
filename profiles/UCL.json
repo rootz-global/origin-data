@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "UCL",
+  "name": "uCloudlink Group Inc.",
+  "cik": "0001775898",
+  "summary": "uCloudlink Group Inc. is a company operating in mainland China with certain businesses undergoing reorganization following a restructuring completed in 2022, which terminated contractual arrangements with former variable interest entities (VIEs). The company operates mobile apps, websites, and servers, and processes user personal information. Specific products and services are not detailed in the provided excerpt, which focuses primarily on regulatory and legal risk disclosures related to PRC government oversight.",
+  "live_api": "https://origin.rootz.global/api/company/UCL/profile",
+  "origin": {
+    "leaf": "62bfc20dcc6c54db304ac6684289a0ebcc86259c8c85ba8496f9134ff8d5f822",
+    "parent": "6185a55432269a04b6fea2b7103c36bb71f42c74013970a0c5089175f0f49ae6",
+    "timestamp": "2026-07-31T06:15:43.202Z",
+    "source": "profile:0001775898",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/62bfc20dcc6c54db304ac6684289a0ebcc86259c8c85ba8496f9134ff8d5f822",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.202Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

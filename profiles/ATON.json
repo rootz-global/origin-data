@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ATON",
+  "name": "AlphaTON Capital Corp",
+  "cik": "0001095435",
+  "summary": "The provided text is a Sarbanes-Oxley Section 302 certification exhibit from Portage Biotech Inc.'s Annual Report on Form 20-F for the fiscal year ended March 31, 2025, signed by CEO Alexander Pickett. It does not contain a business description. No specific products, services, or operational details about the company's activities are disclosed in this section.",
+  "live_api": "https://origin.rootz.global/api/company/ATON/profile",
+  "origin": {
+    "leaf": "e1d9d8dc93115020a7fe62d96d712f08aa241cfe0a1969e3f41acfbd98146e03",
+    "parent": "63fa34060030a1e3ac29b22fc5b76caccf30d4ba458860305debeab7dc9a2dca",
+    "timestamp": "2026-07-31T06:15:47.833Z",
+    "source": "profile:0001095435",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e1d9d8dc93115020a7fe62d96d712f08aa241cfe0a1969e3f41acfbd98146e03",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.833Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

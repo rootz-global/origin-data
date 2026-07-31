@@ -1,0 +1,92 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RZLV",
+  "name": "REZOLVE AI PLC",
+  "cik": "0001920294",
+  "summary": "Rezolve AI plc (NASDAQ: RZLV) is an enterprise AI commerce platform providing agentic commerce infrastructure. Its flagship product, Brain Commerce, powered by proprietary LLM 'brainpowa,' offers Conversational AI, Discovery AI, and Data Intelligence. Its Brain Checkout suite handles payments and fulfillment. The platform processed 113.9 billion+ API calls in 2025, reaching 66.1 million consumer devices, serving clients including Adidas, H&M, ASOS, Sephora, Standard Chartered, and Commerzbank.",
+  "products": [
+    {
+      "name": "Brain Commerce",
+      "type": "platform",
+      "description": "AI-driven discovery and guided-selling layer including Conversational AI, Discovery AI, and Data Intelligence & Enablement."
+    },
+    {
+      "name": "Brain Checkout",
+      "type": "platform",
+      "description": "Execution and fulfillment layer covering Purchase Suite and Click & Collect for converting intent into completed transactions."
+    },
+    {
+      "name": "Conversational AI",
+      "type": "software",
+      "description": "Digital sales associate that understands intent, guides decisions, and increases conversion and AOV."
+    },
+    {
+      "name": "Discovery AI",
+      "type": "software",
+      "description": "Interprets intent across text, image, and behavior to connect shoppers to products faster."
+    },
+    {
+      "name": "Data Intelligence & Enablement",
+      "type": "software",
+      "description": "Cleans, enriches, and activates product and behavioral data for discovery and personalization."
+    },
+    {
+      "name": "Purchase Suite",
+      "type": "software",
+      "description": "Removes friction from cart to payment enabling conversational, instant, and AI-initiated transactions."
+    },
+    {
+      "name": "Click & Collect",
+      "type": "software",
+      "description": "Uses arrival intelligence and predictive timing to streamline pickups and reduce wait times."
+    },
+    {
+      "name": "brainpowa",
+      "type": "software",
+      "description": "Proprietary large language model (LLM) powering Brain Commerce with a Zero-Hallucination guarantee for product catalogue retrieval."
+    },
+    {
+      "name": "SmartPay",
+      "type": "service",
+      "description": "Stablecoin-enabled settlement rail integrated via Tether partnership enabling zero-fee global transactions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Leverages Azure AI Services; platform available on Microsoft Azure Marketplace with 99.9%+ uptime.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Integrates Google Vertex AI Search with Commerce for enhanced search, discovery, and real-time retail targeting.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tether",
+      "partnership_type": "strategic",
+      "description": "Integration of SmartPay to enable stablecoin-based settlement rails for zero-fee global merchant transactions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RZLV/profile",
+  "origin": {
+    "leaf": "abcffa761289c22061c1fc6eff1e84c660a8c57435ac86fbc3447c4db07b37c8",
+    "parent": "6ee1da7f3e0bb696d16ad2ebb8b00b9ca661b25cabc786d204769ad3b72250a9",
+    "timestamp": "2026-07-31T06:15:34.745Z",
+    "source": "profile:0001920294",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/abcffa761289c22061c1fc6eff1e84c660a8c57435ac86fbc3447c4db07b37c8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.745Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

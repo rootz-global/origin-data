@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GSL",
+  "name": "Global Ship Lease, Inc.",
+  "cik": "0001430725",
+  "summary": "Global Ship Lease, Inc. is a containership leasing company that owns and charters out containerships to leading liner companies under time charters. As of December 31, 2025, the company operated a fleet of 71 vessels with an average age weighted by TEU capacity of 17.9 years. The company generates all revenues in U.S. dollars through time charter arrangements with major container shipping operators.",
+  "products": [
+    {
+      "name": "Time Charter Services",
+      "type": "service",
+      "description": "Long-term time charter leasing of containerships to major liner companies, with charterers bearing fuel costs."
+    },
+    {
+      "name": "Containership Fleet",
+      "type": "hardware",
+      "description": "Fleet of 71 containerships ranging from 2,207 TEU to 9,019 TEU, including ECO-upgraded vessels."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GSL/profile",
+  "origin": {
+    "leaf": "ede3f99bf5de2557700ba69faad34cec8003c08083b927fe593573a6c2be82c2",
+    "parent": "3dccffbe09605b8f7e51e73f6ca548e322c691ced6c5f3b7d6c06cc73155104e",
+    "timestamp": "2026-07-31T06:15:34.312Z",
+    "source": "profile:0001430725",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ede3f99bf5de2557700ba69faad34cec8003c08083b927fe593573a6c2be82c2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.312Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

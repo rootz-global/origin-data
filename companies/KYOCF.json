@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Kyocera Corporation is a Japanese multinational that manufactures and sells a broad range of products including fine ceramics components, semiconductor packages, electronic components, solar energy systems, cutting tools, medical and dental products, communications equipment, and information equipment. The company operates through consolidated subsidiaries across multiple industrial and consumer segments globally.",
+  "tags": [
+    "electronics",
+    "semiconductors",
+    "solar-energy",
+    "medical-and-dental",
+    "industrial-tools",
+    "telecommunications",
+    "information-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KYOCF",
   "origin": {
-    "leaf": "038d0e27f3880ec272c097e617685639346ebbd765243b41f7387cabea90de22",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.233Z",
-    "source": null,
+    "leaf": "02fcfe8af56bc9392d3af1a7ad2ea55b087edcbe72d3dcbef9eff70201839696",
+    "parent": "0e589b9909a6ef1524f79195166c00ce1562be1c37a6db777f47e94bc3c3ea1a",
+    "timestamp": "2026-07-31T06:15:25.627Z",
+    "source": "0001193125-18-204611",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/038d0e27f3880ec272c097e617685639346ebbd765243b41f7387cabea90de22",
+    "verify": "https://origin.rootz.global/api/verify/02fcfe8af56bc9392d3af1a7ad2ea55b087edcbe72d3dcbef9eff70201839696",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.233Z",
+    "exported_at": "2026-07-31T06:15:25.627Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

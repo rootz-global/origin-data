@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Wellchange Holdings Co Ltd (WCT) is a Cayman Islands holding company that conducts all operations in Hong Kong through its sole operating subsidiary, Wching HK. The company provides SaaS ERP software solution services and a platform, primarily targeting SME customers. It generates customers through search engines and social networking sites and focuses on cloud-based enterprise resource planning software services for small and medium-sized enterprises in Hong Kong.",
+  "tags": [
+    "small-and-medium-sized-enterprises-(smes)",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WCT",
   "origin": {
-    "leaf": "521389101d678cf704f67dd133fac26447ef82a4edf07ed80969af98ef7edd3f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.243Z",
-    "source": null,
+    "leaf": "1e3358677297bcb315d92fdc6f5ad5004d0cfc9ee36d6d35cbdcd65383fbdfa1",
+    "parent": "41276badc3b4fce5ba908991fde55d4fd78cc626281f14542308edad64096dbe",
+    "timestamp": "2026-07-31T06:15:20.307Z",
+    "source": "0001213900-25-044576",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/521389101d678cf704f67dd133fac26447ef82a4edf07ed80969af98ef7edd3f",
+    "verify": "https://origin.rootz.global/api/verify/1e3358677297bcb315d92fdc6f5ad5004d0cfc9ee36d6d35cbdcd65383fbdfa1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.243Z",
+    "exported_at": "2026-07-31T06:15:20.307Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

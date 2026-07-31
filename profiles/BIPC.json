@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BIPC",
+  "name": "Brookfield Infrastructure Corp",
+  "cik": "0001788348",
+  "summary": "Brookfield Infrastructure Corporation (BIPC) is a global infrastructure company that owns and operates a diversified portfolio of infrastructure assets across utilities, transport, midstream, and data sectors. It holds interests in businesses such as gas pipelines, regulated distribution networks, rail, toll roads, and data infrastructure. BIPC operates as part of the broader Brookfield Infrastructure group, managed by Brookfield Asset Management.",
+  "products": [
+    {
+      "name": "Gas Transportation Agreements (GTAs)",
+      "type": "service",
+      "description": "Inflation-adjusted gas transportation agreements operated through infrastructure assets including NTS pipeline."
+    },
+    {
+      "name": "Regulated Distribution Networks",
+      "type": "service",
+      "description": "Utility infrastructure services including regulated gas and electricity distribution networks."
+    },
+    {
+      "name": "Exchangeable Shares",
+      "type": "platform",
+      "description": "Class A exchangeable subordinate voting shares providing economic equivalence to Brookfield Infrastructure Partners units."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brookfield Asset Management (BAM)",
+      "partnership_type": "strategic",
+      "description": "BAM provides management services to BIPC through the Master Services Agreement via Service Providers.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Brookfield Infrastructure Partners L.P.",
+      "partnership_type": "strategic",
+      "description": "BIPC operates as part of the broader Brookfield Infrastructure group alongside the partnership.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Oaktree Capital Group",
+      "partnership_type": "strategic",
+      "description": "Oaktree is referenced as an affiliate within the Brookfield network of related entities.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BIPC/profile",
+  "origin": {
+    "leaf": "871d8771be247c836d14886f7739e7a2a94532dd0fecfa4c5365943dfdc344e5",
+    "parent": "46a4e862fe0db475a8b0381c5308bc9a4bffeff4aec3adc3a29ead4cf3b392b2",
+    "timestamp": "2026-07-31T06:15:30.769Z",
+    "source": "profile:0001788348",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/871d8771be247c836d14886f7739e7a2a94532dd0fecfa4c5365943dfdc344e5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.769Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

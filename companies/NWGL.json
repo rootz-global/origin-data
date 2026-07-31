@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "CL Workshop Group Ltd is a vertically-integrated forestry company headquartered in Macau with over 15 years of experience. It owns concession rights covering approximately 615,333 hectares of forest in Peru and operates two wood processing facilities there. Products include logs, decking, flooring, sawn timber, essential oils, and carbon credits, sold across Europe, South Asia, South America, North America, and China.",
+  "tags": [
+    "europe",
+    "south-asia",
+    "south-america",
+    "north-america",
+    "china",
+    "fsc-forest-management-certification",
+    "fsc-chain-of-custody-(coc)-certification"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NWGL",
   "origin": {
-    "leaf": "f437776ff041be23ee66c3ae7598fc146a527550a82e9da358e704d7b6e04b75",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.000Z",
-    "source": null,
+    "leaf": "4a9b0d47af12b0fc50be823fa4d4caefed1bb2aa40ceb896b04ae926aa7bfc15",
+    "parent": "8505f4e3103bd2ed1279fc86c0ee474ca929006ea461bbeb8e4dd96c20d47124",
+    "timestamp": "2026-07-31T06:15:19.531Z",
+    "source": "0001641172-25-008047",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f437776ff041be23ee66c3ae7598fc146a527550a82e9da358e704d7b6e04b75",
+    "verify": "https://origin.rootz.global/api/verify/4a9b0d47af12b0fc50be823fa4d4caefed1bb2aa40ceb896b04ae926aa7bfc15",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.000Z",
+    "exported_at": "2026-07-31T06:15:19.531Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

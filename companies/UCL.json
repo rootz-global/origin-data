@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "uCloudlink Group Inc. is a company operating in mainland China with certain businesses undergoing reorganization following a restructuring completed in 2022, which terminated contractual arrangements with former variable interest entities (VIEs). The company operates mobile apps, websites, and servers, and processes user personal information. Specific products and services are not detailed in the provided excerpt, which focuses primarily on regulatory and legal risk disclosures related to PRC government oversight.",
+  "tags": [
+    "mainland-china",
+    "europe"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UCL",
   "origin": {
-    "leaf": "67946a017a56ffbc271bc274e480fde0bb6f065717bd5050594b5a3cc989cb6c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.506Z",
-    "source": null,
+    "leaf": "dc729c47be7c0a18e812bb66f566af67d07f9bb55ebcb4222fb820b13cfe51e4",
+    "parent": "6625631d6be050b28c349b44676f69c7d786eb74728a91f2adb8238b2d6abbea",
+    "timestamp": "2026-07-31T06:15:17.450Z",
+    "source": "0001213900-26-035481",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/67946a017a56ffbc271bc274e480fde0bb6f065717bd5050594b5a3cc989cb6c",
+    "verify": "https://origin.rootz.global/api/verify/dc729c47be7c0a18e812bb66f566af67d07f9bb55ebcb4222fb820b13cfe51e4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.506Z",
+    "exported_at": "2026-07-31T06:15:17.450Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

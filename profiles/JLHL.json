@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JLHL",
+  "name": "Julong Holding Ltd",
+  "cik": "0002007846",
+  "summary": "Julong Holding Ltd (JLHL) is a company incorporated and operating under PRC jurisdiction that completed its initial public offering and listing on the Nasdaq Stock Market in June 2025. The provided filing excerpt focuses primarily on regulatory compliance matters related to CSRC filings, cybersecurity, data security, and personal information protection under PRC law. Specific products or core business activities are not described in the provided text.",
+  "live_api": "https://origin.rootz.global/api/company/JLHL/profile",
+  "origin": {
+    "leaf": "5f2c993b29e4252d04643ac2788016697c11a2ca114f9b8b0cf5a70db3a15107",
+    "parent": "20ac541f28f40e363025edfe94ebe6ab558083bc9530b6b2130c41f52a24c1b3",
+    "timestamp": "2026-07-31T06:15:40.430Z",
+    "source": "profile:0002007846",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5f2c993b29e4252d04643ac2788016697c11a2ca114f9b8b0cf5a70db3a15107",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.430Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

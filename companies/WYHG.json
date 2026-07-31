@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Wing Yip Food Holdings Group Ltd is a food company operating through PRC subsidiaries in mainland China's food industry. The filing does not detail specific products or services in the excerpted section, focusing primarily on regulatory risks related to doing business in mainland China, PCAOB audit inspection requirements, and compliance with U.S. securities laws affecting China-based issuers listed on U.S. exchanges.",
+  "tags": [
+    "food-industry-in-mainland-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WYHG",
   "origin": {
-    "leaf": "eae3da7bfb95d2bbbdd13c4c12d6d6946357b98d9df6111535fedf28b0ce8b16",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.856Z",
-    "source": null,
+    "leaf": "e14b8d33519c35ed4a7101cdfc6b14d92f0201ae2c377ae363fb273fbc95f9f9",
+    "parent": "9dab350a6c94d0e3e26d2f0ecdde1bf13c5d318644cd03948003d9b3e59fe6a6",
+    "timestamp": "2026-07-31T06:15:18.873Z",
+    "source": "0001213900-25-037724",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/eae3da7bfb95d2bbbdd13c4c12d6d6946357b98d9df6111535fedf28b0ce8b16",
+    "verify": "https://origin.rootz.global/api/verify/e14b8d33519c35ed4a7101cdfc6b14d92f0201ae2c377ae363fb273fbc95f9f9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.856Z",
+    "exported_at": "2026-07-31T06:15:18.873Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

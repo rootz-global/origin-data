@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZIM",
+  "name": "ZIM Integrated Shipping Services Ltd.",
+  "cik": "0001654126",
+  "summary": "ZIM Integrated Shipping Services Ltd. is an Israeli-incorporated global container shipping company providing containerized cargo transportation services across international trade routes. The company charters most of its fleet rather than owning vessels outright and operates without significant ownership of port terminals. ZIM is subject to a Special State Share held by Israel and has entered into a merger agreement with Hapag-Lloyd AG valued at $35.00 per ordinary share.",
+  "products": [
+    {
+      "name": "Containerized Shipping Services",
+      "type": "service",
+      "description": "International ocean freight transportation of containerized cargo across global trade routes."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Hapag-Lloyd AG",
+      "partnership_type": "strategic",
+      "description": "Merger agreement signed February 16, 2026, under which Hapag-Lloyd AG will acquire ZIM at $35.00 per ordinary share.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZIM/profile",
+  "origin": {
+    "leaf": "d863475dc32f1db4d30a54822445bd5089170e334f3e0f870dc3e4c137ccdc89",
+    "parent": "d665908a00db4d4554baf9252c7cd67ebd7f32bc5de88db0e482d7c5ab4160e3",
+    "timestamp": "2026-07-31T06:15:32.392Z",
+    "source": "profile:0001654126",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d863475dc32f1db4d30a54822445bd5089170e334f3e0f870dc3e4c137ccdc89",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.392Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

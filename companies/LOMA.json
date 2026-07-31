@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Loma Negra Compania Industrial Argentina Sociedad Anonima is an Argentine industrial company primarily operating in Argentina. The company is subject to Argentine macroeconomic, regulatory, and political conditions. Based on the filing context, it operates in the cement and construction materials sector, serving customers across Argentina. Its assets, liabilities, and revenues are significantly exposed to Argentine peso and U.S. dollar exchange rate fluctuations.",
+  "tags": [
+    "argentina-construction-materials-market",
+    "argentine-domestic-industrial-sector"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LOMA",
   "origin": {
-    "leaf": "439900480543d515d6cf7cbdcc4c756490a089db12ba6ed4330f0c71676c1b38",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.013Z",
-    "source": null,
+    "leaf": "439839b67e15502969007039d703535ed9f0f0835ff3d3006b65f05f048881f7",
+    "parent": "e01e3ff760cd18e5f3223a6349c3e429a3b13c3e6f690899f470986f4ec9692b",
+    "timestamp": "2026-07-31T06:15:08.001Z",
+    "source": "0001711375-25-000032",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/439900480543d515d6cf7cbdcc4c756490a089db12ba6ed4330f0c71676c1b38",
+    "verify": "https://origin.rootz.global/api/verify/439839b67e15502969007039d703535ed9f0f0835ff3d3006b65f05f048881f7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.013Z",
+    "exported_at": "2026-07-31T06:15:08.001Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

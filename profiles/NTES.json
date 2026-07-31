@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NTES",
+  "name": "NetEase, Inc.",
+  "cik": "0001110646",
+  "summary": "NetEase, Inc. is a Chinese internet technology company founded in 1997. It operates online games (including PC-client MMORPGs and mobile games), music streaming via NetEase Cloud Music, intelligent learning and advertising solutions through Youdao, e-commerce via Yanxuan, and internet content services including web-based email and online platforms. The company operates primarily in China through subsidiaries and VIEs due to foreign investment restrictions.",
+  "products": [
+    {
+      "name": "Westward Journey Online",
+      "type": "platform",
+      "description": "In-house developed PC-client MMORPG game series, first launched in 2001."
+    },
+    {
+      "name": "Fantasy Westward Journey",
+      "type": "platform",
+      "description": "Popular original online game series launched in 2004, with mobile version launched in 2013."
+    },
+    {
+      "name": "NetEase Cloud Music",
+      "type": "platform",
+      "description": "Music streaming platform launched in 2013, listed on Hong Kong Stock Exchange in 2021."
+    },
+    {
+      "name": "Youdao",
+      "type": "service",
+      "description": "Intelligent learning and advertising solutions provider founded in 2006, listed on NYSE in 2019."
+    },
+    {
+      "name": "Yanxuan",
+      "type": "platform",
+      "description": "E-commerce business launched in 2016."
+    },
+    {
+      "name": "163.com",
+      "type": "platform",
+      "description": "NetEase website offering free web-based email and internet content services, launched in 1998."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NTES/profile",
+  "origin": {
+    "leaf": "021830e3d6813937f8b25cb5e4a06a5ede446213f97198c1af98d60920dd8aaa",
+    "parent": "a678fc77aa90071d119a4d6be3645b24ddae6c2dc81ae6528d3fc6b3241f26b1",
+    "timestamp": "2026-07-31T06:15:28.221Z",
+    "source": "profile:0001110646",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/021830e3d6813937f8b25cb5e4a06a5ede446213f97198c1af98d60920dd8aaa",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.221Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

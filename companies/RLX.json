@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "RLX Technology Inc. is a China-based company operating as a Cayman Islands exempted holding company with consolidated variable interest entities (VIEs) in China. The company conducts business through its PRC subsidiaries and consolidated VIE structure. Revenues from China operations are denominated in Renminbi. The company also has international operations generating revenues in U.S. dollars or local currencies. Specific products or services are not detailed in this excerpt.",
+  "tags": [
+    "china",
+    "international-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RLX",
   "origin": {
-    "leaf": "7313e66ed81f1f1a227f39394e179dc6eb91bab859725c1f080792405852e092",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.798Z",
-    "source": null,
+    "leaf": "feeda9aae74068e25c54594328deacf49925a0ee3bb032ee1e682c317c9b0c01",
+    "parent": "0efbf18e6908d6290264b1191419654d2fe84dd6553c9c2494921a2b8d0b8251",
+    "timestamp": "2026-07-31T06:15:06.526Z",
+    "source": "0001410578-25-000790",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7313e66ed81f1f1a227f39394e179dc6eb91bab859725c1f080792405852e092",
+    "verify": "https://origin.rootz.global/api/verify/feeda9aae74068e25c54594328deacf49925a0ee3bb032ee1e682c317c9b0c01",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.798Z",
+    "exported_at": "2026-07-31T06:15:06.526Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

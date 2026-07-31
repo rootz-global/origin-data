@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ambev S.A. is a Brazilian beverage company operating across Latin America. It produces, distributes, and sells beer, draft beer, carbonated soft drinks, other non-alcoholic beverages, malt, and food products. Ambev operates in multiple markets including Brazil, Latin America South, Latin America North, and Canada. It is majority-controlled by Anheuser-Busch InBev (ABI) and markets brands across beer and beyond beer categories.",
+  "tags": [
+    "beer",
+    "carbonated-soft-drinks",
+    "non-alcoholic-beverages",
+    "beyond-beer",
+    "latin-america",
+    "canada",
+    "brazil",
+    "ifrs-(international-financial-reporting-standards)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ABEV",
   "origin": {
-    "leaf": "e576afe556fe3909503ad74b7c785d8e181da5c4f6d02189d81b2ca5dd7afd53",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.350Z",
-    "source": null,
+    "leaf": "ea3bc244d4ad90c5416c8d9c76743caa9ce97e9eda6d058c632b1344b8e01285",
+    "parent": "c591bb9a560f67f10f786ff78e6d794b049e972579d16d23fa6185f73369f318",
+    "timestamp": "2026-07-31T06:15:03.455Z",
+    "source": "0001292814-26-000640",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e576afe556fe3909503ad74b7c785d8e181da5c4f6d02189d81b2ca5dd7afd53",
+    "verify": "https://origin.rootz.global/api/verify/ea3bc244d4ad90c5416c8d9c76743caa9ce97e9eda6d058c632b1344b8e01285",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.350Z",
+    "exported_at": "2026-07-31T06:15:03.455Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

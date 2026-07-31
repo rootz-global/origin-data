@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "AIFU Inc. is a China-based insurance intermediary that distributes life and property & casualty insurance products through a network of registered sales agents and claims adjustors. The company operates digital platforms including FA APP, RONS DOP, and RONS Guanjia to support agents and customers. For 2024, top insurance partners included Sinatay, Ping An, Greatwall, Aeon, and Rui. As of December 31, 2024, AIFU had 58,398 registered sales agents and 2,677 claims adjustors.",
+  "tags": [
+    "life-insurance-distribution",
+    "property-and-casualty-insurance-distribution",
+    "insurance-intermediary-services",
+    "china-insurance-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AIFU",
   "origin": {
-    "leaf": "af7a827f1502883a03bc8ce866e92d4802c83b3fedd04399f0947558f6bc00fb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.004Z",
-    "source": null,
+    "leaf": "9fc1b53e2c488c410d067191064c14ff71671efeb15d3281847165e06ecb28ff",
+    "parent": "d96880f0e6ff7051d68c0782923ae9689974c0acf058145cc05f4549e73e7e43",
+    "timestamp": "2026-07-31T06:15:14.064Z",
+    "source": "0001213900-25-035604",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/af7a827f1502883a03bc8ce866e92d4802c83b3fedd04399f0947558f6bc00fb",
+    "verify": "https://origin.rootz.global/api/verify/9fc1b53e2c488c410d067191064c14ff71671efeb15d3281847165e06ecb28ff",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.004Z",
+    "exported_at": "2026-07-31T06:15:14.064Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Millennium Group International Holdings Limited is a China-based company that provides packaging solutions and related services. The company operates through PRC subsidiaries with functional currency in Renminbi. Its revenues were $25.3 million in fiscal year 2025, down from $38.5 million in 2024 and $45.6 million in 2023. The filing focuses heavily on financial disclosures and regulatory risks related to PRC operations and overseas listings.",
+  "tags": [
+    "packaging-solutions",
+    "china-domestic-market",
+    "asc-topic-830-foreign-currency-matters"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MGIH",
   "origin": {
-    "leaf": "8142a10e46d7956ce7d8397127417d9046a9ec647a3e9376ae8d623b4076fba6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.971Z",
-    "source": null,
+    "leaf": "9aef349a0c3a791c47738109e8d5ac1bd2b77c54d68d12057c2f464229ebe6fa",
+    "parent": "7de600ea983516bef98e9cc4def6d9b0821317684f2bf20360d85ca9be7ee6de",
+    "timestamp": "2026-07-31T06:15:19.416Z",
+    "source": "0001213900-25-103120",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8142a10e46d7956ce7d8397127417d9046a9ec647a3e9376ae8d623b4076fba6",
+    "verify": "https://origin.rootz.global/api/verify/9aef349a0c3a791c47738109e8d5ac1bd2b77c54d68d12057c2f464229ebe6fa",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.971Z",
+    "exported_at": "2026-07-31T06:15:19.416Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

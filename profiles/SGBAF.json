@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SGBAF",
+  "name": "SES S.A.",
+  "cik": "0001347408",
+  "summary": "SES S.A. is a satellite operator that provides satellite-based communications services using a fleet of geostationary orbit (GEO) and medium earth orbit (MEO) satellites. The company offers capacity and connectivity services to customers across various sectors. SES relies on a limited number of satellite manufacturers and launch service providers to build and deploy its satellites, which have design lives of approximately 15 years for GEO and 12 years for MEO satellites.",
+  "products": [
+    {
+      "name": "GEO Satellite Services",
+      "type": "service",
+      "description": "Geostationary orbit satellite capacity and connectivity services with design lives of approximately 15 years."
+    },
+    {
+      "name": "MEO Satellite Services",
+      "type": "service",
+      "description": "Medium earth orbit satellite capacity and connectivity services with design lives of approximately 12 years."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SGBAF/profile",
+  "origin": {
+    "leaf": "cf8e20ca6571822cd8958928afc8b247514e8492396682453327a040926722ab",
+    "parent": "9550d14f2e9cac2417e30d5936f90e44fc21c2179f6d92818082228739e735a4",
+    "timestamp": "2026-07-31T06:15:53.865Z",
+    "source": "profile:0001347408",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cf8e20ca6571822cd8958928afc8b247514e8492396682453327a040926722ab",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.865Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Seanergy Maritime Holdings Corp. is a Marshall Islands-incorporated shipping company that owns and operates a fleet of vessels engaged in the transportation of dry bulk cargo. The company charters its vessels under time charters and voyage charters, generating income from shipping services. Vessels are managed through a technical manager that provides technical, support, and administrative services in exchange for management fees.",
+  "tags": [
+    "dry-bulk-shipping",
+    "international-maritime-transport",
+    "chinese-shipping-and-port-markets",
+    "eu-general-data-protection-regulation-(gdpr)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SHIP",
   "origin": {
-    "leaf": "655713d3e3de3d93eaef5161ac3ce9e4e8b2fe637d9d687ac0bc3b17649a5ef3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.755Z",
-    "source": null,
+    "leaf": "5537cb892dbca66b26b0d768951fce1350540d6a70296f01083871c8b6ca7385",
+    "parent": "9da85ece40dc2dbefd5cd882e5d26969b2d84692171664a2d4d9a87275d4fd47",
+    "timestamp": "2026-07-31T06:15:12.302Z",
+    "source": "0001140361-26-012374",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/655713d3e3de3d93eaef5161ac3ce9e4e8b2fe637d9d687ac0bc3b17649a5ef3",
+    "verify": "https://origin.rootz.global/api/verify/5537cb892dbca66b26b0d768951fce1350540d6a70296f01083871c8b6ca7385",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.755Z",
+    "exported_at": "2026-07-31T06:15:12.302Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

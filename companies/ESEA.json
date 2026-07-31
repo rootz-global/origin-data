@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Euroseas Ltd. is a Marshall Islands-based containership owner and operator. The company operates a fleet of containerships employed primarily on time charter contracts. Euroseas transports containerized cargo and has been expanding its fleet through newbuilding contracts at Hyundai Mipo Dockyard in South Korea and Jiangsu Yangzi Xinfu Shipbuilding in China, with vessels ranging from approximately 1,800 to 2,800 TEU capacity.",
+  "tags": [
+    "containerized-cargo-shipping",
+    "time-charter-market",
+    "spot-charter-market",
+    "feeder-containership-market",
+    "sofr-(secured-overnight-financing-rate)-for-loan-interest-calculations",
+    "eco-design-fuel-efficient-vessel-construction"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ESEA",
   "origin": {
-    "leaf": "2ac37a580e788997ca85fa09863d169cb8e7127b8f6be959e813d915f3a33f3f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.419Z",
-    "source": null,
+    "leaf": "68dfc4fcc39ed4cf643cc3538afd106a351462f08516a5097a8811f8b2b8be23",
+    "parent": "2538f3cc2cbf4c699a7516c933a161874ce29ea252e8552edc7721c865a0eb9b",
+    "timestamp": "2026-07-31T06:15:10.904Z",
+    "source": "0001171843-25-003243",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2ac37a580e788997ca85fa09863d169cb8e7127b8f6be959e813d915f3a33f3f",
+    "verify": "https://origin.rootz.global/api/verify/68dfc4fcc39ed4cf643cc3538afd106a351462f08516a5097a8811f8b2b8be23",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.420Z",
+    "exported_at": "2026-07-31T06:15:10.904Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

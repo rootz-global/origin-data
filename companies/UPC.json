@@ -7,13 +7,16 @@
   "sic": "2834",
   "sic_description": "Pharmaceutical Preparations",
   "state_of_incorporation": "F4",
-  "headquarters": null,
+  "headquarters": "Jiangxi, China (operating entities)",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Universe Pharmaceuticals INC is a Cayman Islands holding company that conducts pharmaceutical operations in China through its indirect wholly owned subsidiary Jiangxi Universe Pharmaceuticals Co., Ltd. and its subsidiaries. The company does not conduct operations at the holding company level. Its PRC operating entities are domiciled in China and conduct all business operations there. The company is listed on the Nasdaq Stock Market since March 2021.",
+  "tags": [
+    "pharmaceuticals",
+    "china-healthcare-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UPC",
   "origin": {
-    "leaf": "a8dabdcc6aa88f7aee453b63f36f27a60ed4431d254b79267aaba2c8b66ff001",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.607Z",
-    "source": null,
+    "leaf": "319984af0654711df86cadc7815a3b48b8cd13e620804614876a58b8fbb64da9",
+    "parent": "03c1a9d687e6081670365fb28c6040b8e16ac56b2c92bfc61dff8938f6d10547",
+    "timestamp": "2026-07-31T06:15:21.840Z",
+    "source": "0001213900-26-009000",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a8dabdcc6aa88f7aee453b63f36f27a60ed4431d254b79267aaba2c8b66ff001",
+    "verify": "https://origin.rootz.global/api/verify/319984af0654711df86cadc7815a3b48b8cd13e620804614876a58b8fbb64da9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.607Z",
+    "exported_at": "2026-07-31T06:15:21.840Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

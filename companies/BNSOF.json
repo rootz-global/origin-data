@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Bonso Electronics International Inc. is a company with manufacturing operations in China and Hong Kong that designs and produces electronic products. The company derives approximately 56% of its sales from customers in the United States. The filing focuses heavily on regulatory and geopolitical risk disclosures related to its China-based operations rather than detailed product descriptions in this section.",
+  "tags": [
+    "united-states",
+    "china",
+    "international-markets",
+    "pcaob-audit-inspection-standards",
+    "hfcaa-compliance-requirements"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BNSOF",
   "origin": {
-    "leaf": "f2d131e29ba1779ae7a000e2ccb24d2392701b0af8d8a88387fe6721b4551727",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.366Z",
-    "source": null,
+    "leaf": "ff7551c7e89996597dbacdc426ecb59b1a57935e5bb1736f6c3cbf6b46afe784",
+    "parent": "e26f36bdc58c691ef6779b24b5fd3621c1dd26fa7e62eaef497dceb3911de2cf",
+    "timestamp": "2026-07-31T06:15:26.370Z",
+    "source": "0001079973-22-000991",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f2d131e29ba1779ae7a000e2ccb24d2392701b0af8d8a88387fe6721b4551727",
+    "verify": "https://origin.rootz.global/api/verify/ff7551c7e89996597dbacdc426ecb59b1a57935e5bb1736f6c3cbf6b46afe784",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.366Z",
+    "exported_at": "2026-07-31T06:15:26.370Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

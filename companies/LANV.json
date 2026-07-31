@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Lanvin Group Holdings Ltd is a luxury fashion conglomerate operating multiple luxury brands. The company sells apparel, accessories, and footwear through directly operated stores (DOSs), wholesale channels, and e-commerce platforms. It competes in the personal luxury goods industry globally, targeting consumers seeking high-end fashion products across various distribution channels including digital platforms and physical retail locations in prestigious city locations worldwide.",
+  "tags": [
+    "personal-luxury-goods",
+    "luxury-fashion-apparel",
+    "luxury-accessories",
+    "luxury-footwear",
+    "e-commerce-retail"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LANV",
   "origin": {
-    "leaf": "74b580629c8fa19043c9e0dd97a7573e648d2e0ebd9cb0679b3617ab8369c5b6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.874Z",
-    "source": null,
+    "leaf": "dfc2caedd24eeae7666f5424203644cdd92ad0190be9fa7f71e45b9bf00a9bbd",
+    "parent": "3afa178df340b1c59c3b5ef0bddedb53d25787a7b549f9fade578b72a1d1dd93",
+    "timestamp": "2026-07-31T06:15:13.024Z",
+    "source": "0001410578-25-001024",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/74b580629c8fa19043c9e0dd97a7573e648d2e0ebd9cb0679b3617ab8369c5b6",
+    "verify": "https://origin.rootz.global/api/verify/dfc2caedd24eeae7666f5424203644cdd92ad0190be9fa7f71e45b9bf00a9bbd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.874Z",
+    "exported_at": "2026-07-31T06:15:13.024Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

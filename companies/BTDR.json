@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Bitdeer Technologies Group is a technology company specializing in cryptocurrency mining, offering self-mining operations, hash rate sharing, and hosting services. The company develops and sells ASIC mining rigs under the SEALMINER brand, operates mining datacenters globally, and is expanding into HPC and AI cloud services. Bitdeer also has an ASIC chip design business relying on third-party foundry partners for manufacturing.",
+  "tags": [
+    "cryptocurrency-mining",
+    "bitcoin-mining-hardware-(asic)",
+    "mining-datacenter-hosting",
+    "high-performance-computing-(hpc)",
+    "ai-cloud-services",
+    "blockchain-technology",
+    "bitcoin-proof-of-work-mining",
+    "asic-chip-design"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BTDR",
   "origin": {
-    "leaf": "9d3c015b82a2d3c2386e3991a63edcbd69310f71f469ad54ef87ba80de95ade6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.870Z",
-    "source": null,
+    "leaf": "b893ffbd55b50a15a036f36622150beb57f04de1f2cac3eeefb10dbf0e948522",
+    "parent": "f629258bd0fd143dfac0aa1931787beb3cfe14b36466cffba9af973483f4e4dd",
+    "timestamp": "2026-07-31T06:15:07.057Z",
+    "source": "0001140361-25-014766",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9d3c015b82a2d3c2386e3991a63edcbd69310f71f469ad54ef87ba80de95ade6",
+    "verify": "https://origin.rootz.global/api/verify/b893ffbd55b50a15a036f36622150beb57f04de1f2cac3eeefb10dbf0e948522",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.870Z",
+    "exported_at": "2026-07-31T06:15:07.057Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

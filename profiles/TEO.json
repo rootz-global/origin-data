@@ -1,0 +1,71 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TEO",
+  "name": "TELECOM ARGENTINA SA",
+  "cik": "0000932470",
+  "summary": "Telecom Argentina S.A. is an Argentine telecommunications company providing mobile, internet, cable television, and fintech services in Argentina, Paraguay, Uruguay, Chile, and the United States. The company offers 4G and 5G mobile services, broadband internet, subscription television, and financial technology services. It operates through subsidiaries including Núcleo S.A.E. in Paraguay and Adesol S.A. in Uruguay, and completed the acquisition of Telefónica Móviles Argentina S.A. in February 2025.",
+  "products": [
+    {
+      "name": "4G Mobile Services",
+      "type": "service",
+      "description": "Fourth-generation mobile service using LTE technology for wireless connectivity."
+    },
+    {
+      "name": "5G Mobile Services",
+      "type": "service",
+      "description": "Fifth-generation mobile telecommunications service delivering high speed, massive capacity, and ultra-low latency."
+    },
+    {
+      "name": "Internet Access Services",
+      "type": "service",
+      "description": "Broadband internet connectivity provided to residential and business customers."
+    },
+    {
+      "name": "Subscription Television Services",
+      "type": "service",
+      "description": "Cable and satellite subscription television services offered in Argentina and Uruguay."
+    },
+    {
+      "name": "Fintech Services",
+      "type": "platform",
+      "description": "Financial technology services offered through Micro Fintech Holding LLC and related entities."
+    },
+    {
+      "name": "Cybersecurity Services",
+      "type": "service",
+      "description": "Cybersecurity services as part of the company's telecommunications and technology offerings."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Banco Macro S.A.",
+      "partnership_type": "strategic",
+      "description": "In January 2026, Banco Macro S.A. subscribed for shares representing 50% of Micro Sistemas S.A.",
+      "start_date": null
+    },
+    {
+      "partner_name": "JP Morgan",
+      "partnership_type": "strategic",
+      "description": "JP Morgan issues American Depositary Shares (ADS) listed on the NYSE, each representing rights to five Class B Shares.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TEO/profile",
+  "origin": {
+    "leaf": "c550bc90a47f4f6a52fc21d1e92e91754b7a31eb4f48bab7779c4b80ddd65fcd",
+    "parent": "4caff4905e649a35073d6e1281a9b93c66718b14d814cd8603212948fff5821f",
+    "timestamp": "2026-07-31T06:15:30.716Z",
+    "source": "profile:0000932470",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c550bc90a47f4f6a52fc21d1e92e91754b7a31eb4f48bab7779c4b80ddd65fcd",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.716Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

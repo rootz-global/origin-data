@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RSKD",
+  "name": "RISKIFIED LTD.",
+  "cik": "0001851112",
+  "summary": "Riskified Ltd. is an ecommerce fraud prevention company that uses AI Technologies—including machine learning models and automated decision-making—to help online merchants approve more legitimate transactions while blocking fraudulent ones. Its core product operates on a chargeback guarantee model, reviewing transactions and taking on liability for approved orders. Riskified serves merchants across multiple verticals and geographies, processing gross merchandise value (GMV) and charging based on a cost-to-GMV (CTB) ratio.",
+  "products": [
+    {
+      "name": "Chargeback Guarantee",
+      "type": "service",
+      "description": "Fraud prevention service where Riskified reviews ecommerce transactions and guarantees approved orders against chargebacks."
+    },
+    {
+      "name": "AI Technologies",
+      "type": "platform",
+      "description": "Artificial intelligence, machine learning models, and automated decision-making tools used for fraud detection and transaction review."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Apple Pay",
+      "partnership_type": "strategic",
+      "description": "Riskified supports review and guarantee of transactions completed via Apple Pay.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google Pay",
+      "partnership_type": "strategic",
+      "description": "Riskified supports review and guarantee of transactions completed via Google Pay.",
+      "start_date": null
+    },
+    {
+      "partner_name": "PayPal",
+      "partnership_type": "strategic",
+      "description": "Riskified supports review and guarantee of transactions completed via PayPal.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RSKD/profile",
+  "origin": {
+    "leaf": "831bca9eead8d70486a9e9b96d007f2b5dafaf27e80848742cc7438f60d1c2a1",
+    "parent": "e8c68eeed6cc88834a90762c8af44d0e3611e2a629e94b20a1296eb3d176bfa8",
+    "timestamp": "2026-07-31T06:15:35.652Z",
+    "source": "profile:0001851112",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/831bca9eead8d70486a9e9b96d007f2b5dafaf27e80848742cc7438f60d1c2a1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.652Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Globus Maritime Ltd is an international dry bulk shipping company that owns and operates dry bulk vessels to transport dry bulk cargoes by sea. The company charters its vessels on short-term time charters or on the spot market. It operates in the international seaborne transportation industry, focusing on dry bulk products including energy resources, commodities, and semi-finished and finished consumer and industrial products.",
+  "tags": [
+    "international-dry-bulk-shipping",
+    "seaborne-transportation",
+    "asia-pacific-region",
+    "china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GLBS",
   "origin": {
-    "leaf": "004355acf66e2e3fe54716258947c0f47cc1558fe6c28731cb13386a29b419dd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.529Z",
-    "source": null,
+    "leaf": "ce0062a12a2f94a928b2b92b65666d7e0dddf8b538b5f04246e1b0617729af2f",
+    "parent": "50fef7efaee1aba5e384a81556d78428acf00698ea819d0600cc787de2c76966",
+    "timestamp": "2026-07-31T06:15:17.666Z",
+    "source": "0001104659-26-028476",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/004355acf66e2e3fe54716258947c0f47cc1558fe6c28731cb13386a29b419dd",
+    "verify": "https://origin.rootz.global/api/verify/ce0062a12a2f94a928b2b92b65666d7e0dddf8b538b5f04246e1b0617729af2f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.529Z",
+    "exported_at": "2026-07-31T06:15:17.666Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

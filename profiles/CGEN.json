@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CGEN",
+  "name": "COMPUGEN LTD",
+  "cik": "0001119774",
+  "summary": "Compugen Ltd. is a clinical-stage therapeutic discovery and development company using Unigen, its AI/ML-powered computational discovery platform, to identify novel drug targets and develop cancer immunotherapy therapeutics. Its pipeline includes COM701 (anti-PVRIG antibody), COM902 (anti-TIGIT antibody), rilvegostomig (PD-1/TIGIT bispecific, licensed to AstraZeneca), and GS-0321/COM503 (IL-18BP blocker, licensed to Gilead), all targeting solid tumors.",
+  "products": [
+    {
+      "name": "COM701",
+      "type": "platform",
+      "description": "Potential first-in-class humanized anti-PVRIG antibody for cancer immunotherapy, currently in blinded randomized ovarian cancer platform trial (MAIA-ovarian)."
+    },
+    {
+      "name": "COM902",
+      "type": "platform",
+      "description": "Potential best-in-class fully human anti-TIGIT antibody with non-active Fc tail; Phase 1 completed, no new trials planned."
+    },
+    {
+      "name": "Rilvegostomig",
+      "type": "platform",
+      "description": "PD-1/TIGIT bispecific antibody with TIGIT component derived from COM902, licensed to AstraZeneca, in multiple Phase 1/2/3 trials."
+    },
+    {
+      "name": "GS-0321 (COM503)",
+      "type": "platform",
+      "description": "Potential first-in-class high affinity antibody blocking IL-18BP/IL-18 interaction, licensed to Gilead, in Phase 1 clinical trial."
+    },
+    {
+      "name": "Unigen",
+      "type": "platform",
+      "description": "AI/ML-powered computational discovery platform used to identify novel drug targets and inform drug development."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "AstraZeneca",
+      "partnership_type": "licensing",
+      "description": "Exclusive license for rilvegostomig (PD-1/TIGIT bispecific derived from COM902); AstraZeneca conducting multiple Phase 1/2/3 trials.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Gilead",
+      "partnership_type": "licensing",
+      "description": "GS-0321 (COM503) licensed to Gilead; Compugen conducting Phase 1 trial evaluating monotherapy and combination with zimberelimab.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Bristol Myers Squibb",
+      "partnership_type": "development",
+      "description": "BMS-986207 (anti-TIGIT) evaluated in combination with COM701 and nivolumab in Phase 1 clinical expansion cohorts.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CGEN/profile",
+  "origin": {
+    "leaf": "9d9dc0e97c88a18e1fc552ccaec36bf447ed511cb8e7c0b6ed9ec78da61fc238",
+    "parent": "5fa57589e7f2bd7ff5050674cc7c3d4409e8cef0a878e04750e95ef89f1ce08b",
+    "timestamp": "2026-07-31T06:15:39.292Z",
+    "source": "profile:0001119774",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9d9dc0e97c88a18e1fc552ccaec36bf447ed511cb8e7c0b6ed9ec78da61fc238",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.292Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

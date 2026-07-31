@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Super Group (SGHC) Ltd is an online sports betting and casino gaming company operating internationally. It offers online sports wagering and casino gaming products through its platforms, utilizing third-party technology providers for casino content, sportsbook technology, sports data, payment processing, and identity verification. The company relies on strategic relationships with land-based casinos, sports teams, event planners, local licensing partners, and advertisers to market and offer its products across multiple jurisdictions.",
+  "tags": [
+    "online-sports-betting",
+    "online-casino-gaming",
+    "international-gaming-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SGHC",
   "origin": {
-    "leaf": "a1ec158d8c8e43c0a406353fe064d3d47cc12a162bcd69d9f7fbcbb4d2b810bf",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.611Z",
-    "source": null,
+    "leaf": "e74f0521522dfeeec05c1258945a788ccd874c781fb12cabdf8bc7b518c2f86e",
+    "parent": "d2423921c9f11abb670c4fbf1b4e24d25c41ae18ca29e8c89c6462359a164d0a",
+    "timestamp": "2026-07-31T06:15:05.776Z",
+    "source": "0001628280-25-016393",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a1ec158d8c8e43c0a406353fe064d3d47cc12a162bcd69d9f7fbcbb4d2b810bf",
+    "verify": "https://origin.rootz.global/api/verify/e74f0521522dfeeec05c1258945a788ccd874c781fb12cabdf8bc7b518c2f86e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.611Z",
+    "exported_at": "2026-07-31T06:15:05.776Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

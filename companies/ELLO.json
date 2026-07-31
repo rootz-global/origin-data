@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ellomay Capital Ltd. is an Israeli-based renewable energy company that develops, constructs, and operates solar, pumped storage, and waste-to-energy (WtE) plants across Europe and Israel. Key assets include the Talasol Solar Plant, WtE plants in the Netherlands, a 156 MW pumped storage project at Manara Cliff in Israel, and holdings in Dorad Energy Ltd. and Ellomay Luzon Energy Infrastructures Ltd.",
+  "tags": [
+    "renewable-energy-(solar)",
+    "pumped-storage-/-energy-storage",
+    "waste-to-energy",
+    "electricity-generation-(israel)",
+    "european-renewable-energy-markets",
+    "ifrs-accounting-standards-(iasb)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ELLO",
   "origin": {
-    "leaf": "61e9db91cf3e17056b11095c46ddd550ee16f9e802478417c1d7ca1de3f61dc5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.605Z",
-    "source": null,
+    "leaf": "d86f5d79a6464c78e23860af3ada2b6ef6ca7d16a9da9604ec9012647b79661c",
+    "parent": "9c877645ac1b4ee7bbea5b77e297991ad13c9137f08bcef922e2881a53220110",
+    "timestamp": "2026-07-31T06:15:11.685Z",
+    "source": "0001213900-25-037643",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/61e9db91cf3e17056b11095c46ddd550ee16f9e802478417c1d7ca1de3f61dc5",
+    "verify": "https://origin.rootz.global/api/verify/d86f5d79a6464c78e23860af3ada2b6ef6ca7d16a9da9604ec9012647b79661c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.605Z",
+    "exported_at": "2026-07-31T06:15:11.685Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

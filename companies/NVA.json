@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Nova Minerals Ltd (NVA) is an exploration-stage mining company focused on the Estelle Project in Alaska. The company is exploring for gold, antimony, and other critical minerals. It has completed an Initial Assessment and is working toward a Feasibility Study for its gold assets, with a first gold pour targeted for 2027. No commercial production currently exists.",
+  "tags": [
+    "gold-mining-and-exploration",
+    "antimony-and-critical-minerals-exploration",
+    "precious-metals-production",
+    "ifrs-(international-financial-reporting-standards)",
+    "jorc-code",
+    "sec-s-k-1300"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NVA",
   "origin": {
-    "leaf": "2ea48e6106cef0bbdc47163df2fb2a1564a336a7464042df3902b3add853ff75",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.796Z",
-    "source": null,
+    "leaf": "2f39aa0312ecdb4800859cc2b4be7be6315a50f15eb6beb9148ec65590e7b64d",
+    "parent": "1a9fff8311d72687ea42b7fdde5ecb7ca33969cf2b7f999e9e3bf88b1cbe4c0d",
+    "timestamp": "2026-07-31T06:15:12.597Z",
+    "source": "0001493152-25-014226",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2ea48e6106cef0bbdc47163df2fb2a1564a336a7464042df3902b3add853ff75",
+    "verify": "https://origin.rootz.global/api/verify/2f39aa0312ecdb4800859cc2b4be7be6315a50f15eb6beb9148ec65590e7b64d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.796Z",
+    "exported_at": "2026-07-31T06:15:12.597Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

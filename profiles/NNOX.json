@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NNOX",
+  "name": "Nano-X Imaging Ltd.",
+  "cik": "0001795251",
+  "summary": "Nano-X Imaging Ltd. is an initial launch-stage medical imaging company developing the Nanox System, which includes the Nanox.ARC (a multi-source 3D digital tomosynthesis system) and Nanox.CLOUD software platform. The company also provides teleradiology services and AI-based imaging solutions through subsidiaries Nanox AI (formerly Zebra Medical Vision) and USARAD. It pursues three business models: a Subscription (MSaaS) Model, a CapEx Model, and a Licensing for OEM Model.",
+  "products": [
+    {
+      "name": "Nanox.ARC",
+      "type": "hardware",
+      "description": "Multi-source 3D digital tomosynthesis system with FDA clearance for certain specified uses."
+    },
+    {
+      "name": "Nanox.ARC-X",
+      "type": "hardware",
+      "description": "Next-generation X-ray system under development by Nano-X."
+    },
+    {
+      "name": "Nanox.CLOUD",
+      "type": "platform",
+      "description": "Cloud-based software platform accompanying the Nanox.ARC for imaging data management and AI solutions."
+    },
+    {
+      "name": "Teleradiology Services",
+      "type": "service",
+      "description": "Remote radiology reading services provided through USARAD subsidiary."
+    },
+    {
+      "name": "AI Solutions",
+      "type": "software",
+      "description": "AI-based medical imaging analysis solutions provided through Nanox AI (formerly Zebra Medical Vision)."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Dagesh P.K. Ltd.",
+      "partnership_type": "OEM",
+      "description": "Contracted to manufacture initial Nanox.ARC units in Israel on a purchase order basis.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NNOX/profile",
+  "origin": {
+    "leaf": "ce9bf248c3d62fa7cad35faf901478c270882a29113234650244d59e027bbf6d",
+    "parent": "3d759c3b4cbf090f3f7109ea278ee00d995c1963c935ae14032cc0b3f863496c",
+    "timestamp": "2026-07-31T06:15:39.734Z",
+    "source": "profile:0001795251",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ce9bf248c3d62fa7cad35faf901478c270882a29113234650244d59e027bbf6d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.734Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

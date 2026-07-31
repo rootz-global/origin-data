@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": null,
-  "tags": [],
+  "summary": "MindWalk Holdings Corp. (HYFT) is an AI-driven biopharmaceutical discovery and development company focused on creating safer and more efficacious novel therapeutic antibodies. The company, operating through subsidiary IPA, aims to out-license early-stage drug candidates prior to clinical trials rather than seeking regulatory approval. It is also developing an AI-driven software platform called LENS ai, intended to generate subscription, partnership, licensing, and royalty revenues.",
+  "tags": [
+    "ai-driven-biopharmaceutical-discovery",
+    "therapeutic-antibody-development",
+    "drug-out-licensing-and-collaboration"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HYFT",
   "origin": {
-    "leaf": "dc7e3ebd813a0f37c0a344fd55c3a12e09c11ff0030869d58d4425a1aee9448f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.507Z",
-    "source": null,
+    "leaf": "0e30749cc543638fa5c2fe3637e9ef3ee8c32ad4def640a28bfeb46147189a34",
+    "parent": "8cd1615b8d67cdf6185dd3015ab8e212ebca459aa7ac909cc6134c96a258c7b4",
+    "timestamp": "2026-07-31T06:15:17.451Z",
+    "source": "0000950170-25-099392",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dc7e3ebd813a0f37c0a344fd55c3a12e09c11ff0030869d58d4425a1aee9448f",
+    "verify": "https://origin.rootz.global/api/verify/0e30749cc543638fa5c2fe3637e9ef3ee8c32ad4def640a28bfeb46147189a34",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.507Z",
+    "exported_at": "2026-07-31T06:15:17.452Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

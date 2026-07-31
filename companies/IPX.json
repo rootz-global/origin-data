@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "IPERIONX Ltd is an Australian-listed company (Nasdaq: IPX) focused on producing titanium metal products and extracting critical minerals including titanium, rare earth elements, and zircon. The company operates a Titanium Processing Facility (TPF) and has received federal funding for equipment and real property acquisition. It targets U.S. and global markets for titanium and critical mineral supply chains.",
+  "tags": [
+    "titanium-metal-production",
+    "critical-minerals-extraction",
+    "rare-earth-elements",
+    "zircon-minerals",
+    "sarbanes-oxley-act-section-404",
+    "u.s.-federal-mine-safety-and-health-act"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IPX",
   "origin": {
-    "leaf": "79a05dc35dbda8ba40de4a27d2de0168d54f8adeff45e39228a8908e456b2684",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.130Z",
-    "source": null,
+    "leaf": "0259b5688a3479074e068f7a03786a89058eb82ae2f40570ee748f6871249639",
+    "parent": "5fba8b130366b904508accd86475dfd79a0ae3bc174112b890dbd95804bed742",
+    "timestamp": "2026-07-31T06:15:09.285Z",
+    "source": "0001898601-25-000013",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/79a05dc35dbda8ba40de4a27d2de0168d54f8adeff45e39228a8908e456b2684",
+    "verify": "https://origin.rootz.global/api/verify/0259b5688a3479074e068f7a03786a89058eb82ae2f40570ee748f6871249639",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.130Z",
+    "exported_at": "2026-07-31T06:15:09.285Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

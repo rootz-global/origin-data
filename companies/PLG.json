@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0831",
-  "summary": null,
-  "tags": [],
+  "summary": "Platinum Group Metals Ltd is a mineral exploration and development company focused on the Waterberg Project, a palladium, platinum, gold, and rhodium deposit in South Africa. The company holds interests through subsidiaries PTM RSA and Waterberg JV Co., and also holds an interest in Mnombo. It has no operating revenues and is in the exploration and development stage.",
+  "tags": [
+    "platinum-group-metals-mining",
+    "mineral-exploration-and-development",
+    "south-african-mining"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PLG",
   "origin": {
-    "leaf": "4aabff50bdf1c41ced921fe7e891627cc43fb8131aed073821fd30ce7bec6db9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.863Z",
-    "source": null,
+    "leaf": "87428615d06de7588f51dcfc0deadbcd95c7c733fa0c81b3c3a3320105cb4092",
+    "parent": "007cc45a836b4d796aed2f6a792fc1a97f2b3da90dd998685df79552cffdf9e3",
+    "timestamp": "2026-07-31T06:15:12.964Z",
+    "source": "0001062993-21-011621",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4aabff50bdf1c41ced921fe7e891627cc43fb8131aed073821fd30ce7bec6db9",
+    "verify": "https://origin.rootz.global/api/verify/87428615d06de7588f51dcfc0deadbcd95c7c733fa0c81b3c3a3320105cb4092",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.863Z",
+    "exported_at": "2026-07-31T06:15:12.964Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

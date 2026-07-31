@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BEP",
+  "name": "Brookfield Renewable Partners L.P.",
+  "cik": "0001533232",
+  "summary": "Brookfield Renewable Partners L.P. (BEP) is a publicly traded limited partnership that owns and operates a diversified portfolio of renewable power generating facilities, including hydroelectric, wind, solar, and other sustainable energy assets. The company generates revenue primarily from electricity production and sells power under long-term contracts and in wholesale energy markets across multiple countries and currencies.",
+  "products": [
+    {
+      "name": "Hydroelectric Power Generation",
+      "type": "service",
+      "description": "Generation of electricity from water flows at hydroelectric facilities across multiple watersheds."
+    },
+    {
+      "name": "Wind Energy Generation",
+      "type": "service",
+      "description": "Electricity generation from wind farms dependent on wind conditions at various sites."
+    },
+    {
+      "name": "Solar Energy Generation",
+      "type": "service",
+      "description": "Electricity generation from solar facilities based on irradiance and weather conditions."
+    },
+    {
+      "name": "Sustainable Solutions",
+      "type": "service",
+      "description": "Investments and operations in sustainable energy solutions beyond traditional renewable power generation."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brookfield",
+      "partnership_type": "strategic",
+      "description": "Brookfield provides management services under the BEP Master Services Agreement and holds an ownership position in BEP.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BEP/profile",
+  "origin": {
+    "leaf": "b9496856a7f6ea675bd1cd06bcd05d9481ad5f0256b366cac71cbded6e6308a0",
+    "parent": "8f7e3d58ffc1571865508238d8df1189187dbeb4611a35a5e16bb8e3ec9df336",
+    "timestamp": "2026-07-31T06:15:28.986Z",
+    "source": "profile:0001533232",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b9496856a7f6ea675bd1cd06bcd05d9481ad5f0256b366cac71cbded6e6308a0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.986Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

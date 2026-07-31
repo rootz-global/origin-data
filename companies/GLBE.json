@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Global-E Online Ltd. is a technology platform company enabling cross-border e-commerce for merchants. It operates as a merchant of record, facilitating international online sales by handling localization, payments, duties, taxes, and shipping logistics. The company processes GMV through its platforms, with revenues of $962.2 million and GMV of $6,569 million for the year ended December 31, 2025. It also offers Shopify-adapted platforms under a partnership agreement with Shopify.",
+  "tags": [
+    "cross-border-e-commerce",
+    "direct-to-consumer-(d2c)-international-retail",
+    "global-online-retail-merchants",
+    "artificial-intelligence",
+    "machine-learning"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GLBE",
   "origin": {
-    "leaf": "6cd87bf02da20e4e9811589390879d7549a1ccdcd55bae59c2b2c99db1698dd6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.625Z",
-    "source": null,
+    "leaf": "5f92b0ea1e0aa194b8d77adff93a11c9621635353d7f1e6b2f6e7c59f9e0a17c",
+    "parent": "1ef7eac22399cc04fabf6972ab5facfb905c2cea3cfb9cd77d57b48391b8a078",
+    "timestamp": "2026-07-31T06:15:05.836Z",
+    "source": "0001178913-26-001772",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6cd87bf02da20e4e9811589390879d7549a1ccdcd55bae59c2b2c99db1698dd6",
+    "verify": "https://origin.rootz.global/api/verify/5f92b0ea1e0aa194b8d77adff93a11c9621635353d7f1e6b2f6e7c59f9e0a17c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.625Z",
+    "exported_at": "2026-07-31T06:15:05.836Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

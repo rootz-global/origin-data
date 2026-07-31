@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ALC",
+  "name": "ALCON INC",
+  "cik": "0001167379",
+  "summary": "Alcon Inc. is a global eye care company that researches, develops, manufactures, distributes, and sells ophthalmic products across two segments: Surgical and Vision Care. Surgical products include implantables, consumables, and equipment for cataract, vitreoretinal, refractive laser, and glaucoma surgeries. Vision Care products include daily disposable, reusable, and color-enhancing contact lenses, cell therapies, and ocular health products for dry eye, allergies, glaucoma, and contact lens care. In 2025, net sales totaled $10.3 billion, with operations in 56 countries.",
+  "products": [
+    {
+      "name": "Surgical Implantables",
+      "type": "hardware",
+      "description": "Implantable devices used in cataract, vitreoretinal, refractive laser, and glaucoma surgeries."
+    },
+    {
+      "name": "Surgical Consumables",
+      "type": "hardware",
+      "description": "Single-use consumable products supporting ophthalmic surgical procedures."
+    },
+    {
+      "name": "Surgical Equipment",
+      "type": "hardware",
+      "description": "Surgical equipment and systems for ophthalmic procedures including technical and clinical support."
+    },
+    {
+      "name": "Daily Disposable Contact Lenses",
+      "type": "hardware",
+      "description": "Single-use daily contact lenses for vision correction sold under the Vision Care segment."
+    },
+    {
+      "name": "Reusable Contact Lenses",
+      "type": "hardware",
+      "description": "Extended-wear reusable contact lenses for vision correction."
+    },
+    {
+      "name": "Color-Enhancing Contact Lenses",
+      "type": "hardware",
+      "description": "Contact lenses designed to enhance or change eye color."
+    },
+    {
+      "name": "Ocular Health Products",
+      "type": "hardware",
+      "description": "Portfolio including dry eye treatments, ocular allergy products, glaucoma drops, contact lens care, ocular vitamins, and redness relievers."
+    },
+    {
+      "name": "Cell Therapies",
+      "type": "service",
+      "description": "Cell-based therapies developed to treat ocular diseases, part of Vision Care segment."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ALC/profile",
+  "origin": {
+    "leaf": "89d600d0b9f3f5f2a99ae4db348c8bd4ef72c1108e6e99477dc12db455afc644",
+    "parent": "5ea9307ad9b9b5f7e1413cc75510b8c227fddae6102e31ea9b11353b540498de",
+    "timestamp": "2026-07-31T06:15:28.497Z",
+    "source": "profile:0001167379",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/89d600d0b9f3f5f2a99ae4db348c8bd4ef72c1108e6e99477dc12db455afc644",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.497Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

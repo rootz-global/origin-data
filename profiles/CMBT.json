@@ -1,0 +1,81 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CMBT",
+  "name": "CMB.TECH NV",
+  "cik": "0001604481",
+  "summary": "CMB.TECH NV is a Belgian shipping company operating a diversified fleet including crude oil tankers, chemical tankers, bulk carriers, container vessels, offshore support vessels (Commissioning Service Operation Vessels and Crew Transfer Vessels), and tugboats. The company is also developing hydrogen and ammonia engine and fuel technology for maritime and shore-based applications, pursuing energy transition projects globally.",
+  "products": [
+    {
+      "name": "Crude Oil Tankers",
+      "type": "service",
+      "description": "Seaborne transportation of crude oil under charter arrangements."
+    },
+    {
+      "name": "Chemical Tankers",
+      "type": "service",
+      "description": "Seaborne transportation of chemical products under charter arrangements."
+    },
+    {
+      "name": "Bulk Carriers",
+      "type": "service",
+      "description": "Seaborne transportation of dry bulk commodities."
+    },
+    {
+      "name": "Container Vessels",
+      "type": "service",
+      "description": "Seaborne transportation of containerized cargo."
+    },
+    {
+      "name": "Commissioning Service Operation Vessels (CSOV)",
+      "type": "service",
+      "description": "Offshore support vessels serving the renewable energy sector, particularly offshore wind projects."
+    },
+    {
+      "name": "Crew Transfer Vessels (CTV)",
+      "type": "service",
+      "description": "Vessels for transferring crew to offshore installations, including wind farms."
+    },
+    {
+      "name": "Tugboats",
+      "type": "service",
+      "description": "Harbor and marine towing services."
+    },
+    {
+      "name": "Hydrogen and Ammonia Engine and Fuel Technology",
+      "type": "hardware",
+      "description": "Development of alternative propulsion technology using hydrogen and ammonia for maritime and onshore applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Computershare Trust Company N.A.",
+      "partnership_type": "strategic",
+      "description": "U.S. transfer agent and registrar maintaining the U.S. component of CMB.TECH's share register.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Euroclear Belgium",
+      "partnership_type": "strategic",
+      "description": "Belgian agent maintaining the Belgian component of CMB.TECH's share register for Euronext Brussels trading.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CMBT/profile",
+  "origin": {
+    "leaf": "12e1bde037bdb9ab7d9ff604cb6c93b92684de08af4ea4ccf34de0573ee18149",
+    "parent": "3bb4cac535768d9a9a39ea0c6016b1803dc3237ad361e47d1c07e49e80177017",
+    "timestamp": "2026-07-31T06:15:31.462Z",
+    "source": "profile:0001604481",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/12e1bde037bdb9ab7d9ff604cb6c93b92684de08af4ea4ccf34de0573ee18149",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.462Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

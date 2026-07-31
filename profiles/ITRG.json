@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ITRG",
+  "name": "Integra Resources Corp.",
+  "cik": "0001722387",
+  "summary": "Integra Resources Corp. is a mineral exploration and development company focused on gold and silver properties, primarily the DeLamar Project, a historical mine that has been in closure for approximately 15 years. The company has no operating revenue or commercial production. It funds operations through equity sales and debt facilities, including a Convertible Facility with Beedie Capital and a royalty agreement with Wheaton Cayman.",
+  "products": [
+    {
+      "name": "DeLamar Project",
+      "type": "service",
+      "description": "Gold and silver mineral exploration and development property, a historical mine site with ongoing reclamation obligations and no current commercial production."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Beedie Capital",
+      "partnership_type": "strategic",
+      "description": "Convertible Facility providing debt financing to Integra, subject to covenants including cash maintenance and budget approvals.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Wheaton Cayman",
+      "partnership_type": "strategic",
+      "description": "Wheaton Royalty Agreement under which Wheaton Cayman pays installments to Integra subject to satisfaction of certain conditions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ITRG/profile",
+  "origin": {
+    "leaf": "239424a7e39dd4a9861560f6d1aaa10b4931e6a80225d5af257ebe4eb67201ea",
+    "parent": "d9d8854f0641883ce2e00fc168c709f5395d4d85ee2dd82e5d9ae25b599896c2",
+    "timestamp": "2026-07-31T06:15:36.063Z",
+    "source": "profile:0001722387",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/239424a7e39dd4a9861560f6d1aaa10b4931e6a80225d5af257ebe4eb67201ea",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.063Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

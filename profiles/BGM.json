@@ -1,0 +1,77 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BGM",
+  "name": "BGM Group Ltd.",
+  "cik": "0001779578",
+  "summary": "BGM Group Ltd. is a Cayman Islands holding company that conducts operations through its VIE, Gansu Qilianshan Pharmaceutical Co., Ltd., and its subsidiaries in China. The company produces pharmaceuticals, Traditional Chinese Medicine derivatives, APIs, heparin sodium preparations, oxytetracycline tablets, licorice extracts, organic fertilizers, and food products such as sausage casings. Products serve pharmaceutical, agricultural, and food industries primarily in the PRC.",
+  "products": [
+    {
+      "name": "Heparin Sodium Preparation",
+      "type": "hardware",
+      "description": "Primary ingredient for medications treating cardiovascular, cerebrovascular diseases, and hemodialysis."
+    },
+    {
+      "name": "Qilian Shan Oxytetracycline APIs",
+      "type": "hardware",
+      "description": "Active ingredient for manufacturing oxytetracycline-based medications for animals and humans."
+    },
+    {
+      "name": "Qilian Shan Oxytetracycline Tablets",
+      "type": "hardware",
+      "description": "Tablets to prevent and treat diseases in chickens, turkeys, cattle, swine, and humans."
+    },
+    {
+      "name": "Qilian Shan Licorice Extract",
+      "type": "hardware",
+      "description": "Primary ingredient for pharmaceutical companies to manufacture traditional licorice tablets."
+    },
+    {
+      "name": "Qilian Shan Licorice Liquid Extract",
+      "type": "hardware",
+      "description": "Primary ingredient for producing compound licorice oral solutions."
+    },
+    {
+      "name": "Gan Di Xin",
+      "type": "hardware",
+      "description": "Innovative antitussive and expectorant medicine made from raw licorice materials."
+    },
+    {
+      "name": "Ahan Antibacterial Paste",
+      "type": "hardware",
+      "description": "Disinfection paste from 11 traditional Chinese herbal ingredients for chronic skin diseases."
+    },
+    {
+      "name": "Xiongguan Organic Fertilizer",
+      "type": "hardware",
+      "description": "Fertilizer designed to improve crop yield, soil chemical properties, and reduce soil compaction."
+    },
+    {
+      "name": "Xiongguan Organic-Inorganic Compound Fertilizer",
+      "type": "hardware",
+      "description": "Fertilizer made from organic materials and chemical fertilizer to increase plant growth."
+    },
+    {
+      "name": "Zhu Xiaochang Sausage Casings",
+      "type": "hardware",
+      "description": "All-natural food product used for culinary purposes."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BGM/profile",
+  "origin": {
+    "leaf": "3189c01a8749a9d85ea419640ad4b3c2e0e7eb5739d4b7751497ee0649823c73",
+    "parent": "2d6468cb2ae18578c65da43519edd9866ad982a388d613121de1113fb345a13a",
+    "timestamp": "2026-07-31T06:15:42.738Z",
+    "source": "profile:0001779578",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3189c01a8749a9d85ea419640ad4b3c2e0e7eb5739d4b7751497ee0649823c73",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.738Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

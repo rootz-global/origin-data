@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ultrapar Holdings Inc is a Brazilian conglomerate operating in fuel distribution (Ipiranga), liquefied petroleum gas distribution (Ultragaz), and logistics infrastructure. The company distributes fuels and lubricants through a network of service stations, distributes LPG to residential and commercial customers, and has invested in Hidrovias, one of Latin America's largest integrated logistics service providers, with strategic focus on mobility, energy, and agribusiness logistics.",
+  "tags": [
+    "fuel-distribution",
+    "lpg-distribution",
+    "logistics-infrastructure",
+    "agribusiness-logistics",
+    "brazilian-energy-sector",
+    "gri-standards",
+    "sasb-indicators-for-oil-and-gas-sector-(refining-and-marketing)",
+    "tcfd-aligned-climate-disclosure"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UGP",
   "origin": {
-    "leaf": "440c1c982905d9b263ea5333e17ed6e15b9b2059635c23f05575e7a0d987705c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.593Z",
-    "source": null,
+    "leaf": "2b09c1fbb4c8d4f59ca7231c30578c6fa66a5c693c43146cba8bc244a4f50a56",
+    "parent": "cea4c3eb4498fb3e4f749ab26e35e5143c4196b6a4ce3f8aa7fc8b07c378c2e0",
+    "timestamp": "2026-07-31T06:15:05.693Z",
+    "source": "0001554855-25-000381",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/440c1c982905d9b263ea5333e17ed6e15b9b2059635c23f05575e7a0d987705c",
+    "verify": "https://origin.rootz.global/api/verify/2b09c1fbb4c8d4f59ca7231c30578c6fa66a5c693c43146cba8bc244a4f50a56",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.593Z",
+    "exported_at": "2026-07-31T06:15:05.693Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

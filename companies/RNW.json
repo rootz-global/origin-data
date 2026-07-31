@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "ReNew Energy Global plc is a renewable energy company primarily operating in India, generating electricity through wind, solar, and hydro power projects. In the year ended March 31, 2025, wind power accounted for 45% and solar power 37% of total revenue. The company also conducts in-house EPC operations, module/cell manufacturing, and transmission projects, with power sold under long-term Power Purchase Agreements (PPAs) to utility-scale offtakers.",
+  "tags": [
+    "utility-scale-renewable-energy-generation",
+    "indian-electricity-market",
+    "solar-pv-module-manufacturing",
+    "renewable-energy-epc-services",
+    "electricity-transmission"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RNW",
   "origin": {
-    "leaf": "7199d0906689258445905bbdba1362b33e3ae83690966b39de6016dba7af7d5b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.939Z",
-    "source": null,
+    "leaf": "8a87e1c64a0a62686802b312fcfcf9218e5093e98b3551aa4c8fa1abb6efcb23",
+    "parent": "604affaba2c3f81b00f5e284e21b115e8e73697658d7e9fa010ea8cf23ae9bb0",
+    "timestamp": "2026-07-31T06:15:07.408Z",
+    "source": "0000950170-25-099896",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7199d0906689258445905bbdba1362b33e3ae83690966b39de6016dba7af7d5b",
+    "verify": "https://origin.rootz.global/api/verify/8a87e1c64a0a62686802b312fcfcf9218e5093e98b3551aa4c8fa1abb6efcb23",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.939Z",
+    "exported_at": "2026-07-31T06:15:07.409Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

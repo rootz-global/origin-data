@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HBNB",
+  "name": "Hotel101 Global Holdings Corp.",
+  "cik": "0002054507",
+  "summary": "Hotel101 Global Holdings Corp. (HBNB) is a Cayman Islands exempted company formed to effectuate a Business Combination with Hotel101 Global. Upon closing, HBNB became the parent of Hotel101 Global, which develops and operates Hotel101-branded hotel properties. The company has projects in development including Hotel101-Madrid and up to 10 projects planned for Saudi Arabia through a joint venture with a member of Saudi Arabia's Horizon Group.",
+  "products": [
+    {
+      "name": "Hotel101",
+      "type": "service",
+      "description": "Branded hotel properties developed and operated under the Hotel101 name, with projects in multiple countries."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Horizon Group (Saudi Arabia)",
+      "partnership_type": "strategic",
+      "description": "Joint venture agreement to develop up to 10 Hotel101 projects in the Kingdom of Saudi Arabia, signed May 28, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MATCH Hospitality AG",
+      "partnership_type": "strategic",
+      "description": "10-year partnership for Hotel101-Madrid to serve as Official Hotel partner for the Formula 1 Spanish Grand Prix starting 2026.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HBNB/profile",
+  "origin": {
+    "leaf": "fe3686ee82bd628162fdf31d3de3ffd13f2bc6a30bbe09dfbf9c82c2af2abaaf",
+    "parent": "0ff863ed0a3c54f2046205549456d67646d278c044e6d9ef35c9408e9ad3e321",
+    "timestamp": "2026-07-31T06:15:33.333Z",
+    "source": "profile:0002054507",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fe3686ee82bd628162fdf31d3de3ffd13f2bc6a30bbe09dfbf9c82c2af2abaaf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.333Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Fiverr International Ltd. operates an online marketplace connecting buyers with freelancers offering a wide range of digital services. The platform enables freelancers to list and sell services ('Gigs') across categories including creative, technical, and professional work. Fiverr also offers AI-driven capabilities, product enhancements, and marketplace efficiency tools. The company generates revenue through marketplace take rates and fees for additional services, serving a global user base with a focus on expanding into complex, high-skilled service offerings.",
+  "tags": [
+    "freelance-services-marketplace",
+    "contingent-workforce-and-staffing",
+    "online-talent-acquisition",
+    "international-freelance-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FVRR",
   "origin": {
-    "leaf": "d09c6f5484ea6bddfa020931804da329d2591d432cb50c2fab6a6cd12a641cdd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.543Z",
-    "source": null,
+    "leaf": "9bed9d949067a3d11291dcf1801a1d554206897e7a9ab1b0b91d47f6f09ab3d6",
+    "parent": "070b63ad690535d39cb2c13b57f932bbb29268055309f34b6625e02438eeb15f",
+    "timestamp": "2026-07-31T06:15:11.502Z",
+    "source": "0001178913-26-000858",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d09c6f5484ea6bddfa020931804da329d2591d432cb50c2fab6a6cd12a641cdd",
+    "verify": "https://origin.rootz.global/api/verify/9bed9d949067a3d11291dcf1801a1d554206897e7a9ab1b0b91d47f6f09ab3d6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.543Z",
+    "exported_at": "2026-07-31T06:15:11.502Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

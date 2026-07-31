@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BAK",
+  "name": "BRASKEM SA",
+  "cik": "0001071438",
+  "summary": "Braskem S.A. is a Brazilian petrochemical company that produces and sells polyethylene, polypropylene, PVC, and other petrochemical and chemical products. The company operates in Brazil, Mexico, the United States, Europe, and other global markets. It sources key raw materials including naphtha, ethane, ethanol, and propylene, with Petrobras as its primary raw material supplier in Brazil and Pemex supplying ethane in Mexico.",
+  "products": [
+    {
+      "name": "Polyethylene",
+      "type": "hardware",
+      "description": "Petrochemical polymer product sold in Brazil, Latin America, and global markets."
+    },
+    {
+      "name": "Polypropylene",
+      "type": "hardware",
+      "description": "Petrochemical polymer product sold in Brazil, Latin America, and global markets."
+    },
+    {
+      "name": "PVC",
+      "type": "hardware",
+      "description": "Polyvinyl chloride chemical product sold in domestic and international markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Petrobras",
+      "partnership_type": "strategic",
+      "description": "Primary supplier of naphtha, ethane, propane, light refinery hydrocarbon, propylene, and logistics services in Brazil.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Pemex",
+      "partnership_type": "strategic",
+      "description": "Supplier of ethane feedstock for Braskem's operations in Mexico.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Novonor",
+      "partnership_type": "strategic",
+      "description": "Controlling shareholder of Braskem; shares owned by NSP Inv. are secured for benefit of Novonor Group creditors.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BAK/profile",
+  "origin": {
+    "leaf": "bea6b98f569dc6b3504a3c9718ae975eba61be6395d286cd704e90712523d4eb",
+    "parent": "556245c135d55eb4d0b992fbef10ddc1c41247936940f958bfdb327ac8593e4a",
+    "timestamp": "2026-07-31T06:15:34.078Z",
+    "source": "profile:0001071438",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bea6b98f569dc6b3504a3c9718ae975eba61be6395d286cd704e90712523d4eb",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.078Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NGG",
+  "name": "NATIONAL GRID PLC",
+  "cik": "0001004315",
+  "summary": "National Grid plc is a UK-incorporated energy utility company operating electricity transmission and distribution infrastructure in the UK and northeastern United States. Its business units include UK Electricity Transmission, UK Electricity Distribution, New England, New York, and National Grid Ventures. The company owns and operates high-voltage electricity networks, connecting power generation to homes and businesses, and recently disposed of its UK Electricity System Operator (ESO) and UK Gas Transmission businesses.",
+  "products": [
+    {
+      "name": "UK Electricity Transmission (UK ET)",
+      "type": "service",
+      "description": "High-voltage electricity transmission network in Great Britain connecting generation to distribution networks."
+    },
+    {
+      "name": "UK Electricity Distribution (UK ED)",
+      "type": "service",
+      "description": "Electricity distribution network in the UK delivering power to homes and businesses."
+    },
+    {
+      "name": "New England Electricity",
+      "type": "service",
+      "description": "Electricity transmission and distribution operations in New England, USA."
+    },
+    {
+      "name": "New York Electricity",
+      "type": "service",
+      "description": "Electricity transmission and distribution operations in New York State, USA."
+    },
+    {
+      "name": "National Grid Ventures (NGV)",
+      "type": "service",
+      "description": "Portfolio of competitive energy businesses including interconnectors and other energy infrastructure ventures."
+    },
+    {
+      "name": "UK Electricity System Operator (ESO)",
+      "type": "service",
+      "description": "Operated the UK electricity system; disposed of during the reporting period."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NGG/profile",
+  "origin": {
+    "leaf": "3d7c5e99193ab00aa0920a29ccb2ad47fd8289372bc9daa7e2951d989375c08e",
+    "parent": "b89bb7b5ba394c34df0b2ab11c37b994fa4230baeb6a806962de377c86322912",
+    "timestamp": "2026-07-31T06:15:28.166Z",
+    "source": "profile:0001004315",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3d7c5e99193ab00aa0920a29ccb2ad47fd8289372bc9daa7e2951d989375c08e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.166Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

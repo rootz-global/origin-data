@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Uxin Ltd is a China-based used car platform that operates inspection, reconditioning, and retail centers for used vehicles. The company establishes subsidiaries in cities such as Hefei, Zhengzhou, and Wuhan to conduct automobile intelligent remanufacturing operations. Uxin partners with local government-affiliated entities to fund and develop regional operations, offering used car sales and related services to consumers in China.",
+  "tags": [
+    "used-car-retail-market-in-china",
+    "automobile-remanufacturing-and-reconditioning"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UXIN",
   "origin": {
-    "leaf": "37dab51db5789f37e962f3cd5482e6ce91d15e2197a0e6ab61cc2b96b8aeafcc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.276Z",
-    "source": null,
+    "leaf": "bf26d9e6e395229f3bbb0f26db1330dcc68a9dd82f7e5132c19ce12268993375",
+    "parent": "3abdeca2a51b3a47c8239a827cf4310a9fa09a903942d5e2f208dc4a6cc56cf5",
+    "timestamp": "2026-07-31T06:15:10.104Z",
+    "source": "0001641172-25-006780",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/37dab51db5789f37e962f3cd5482e6ce91d15e2197a0e6ab61cc2b96b8aeafcc",
+    "verify": "https://origin.rootz.global/api/verify/bf26d9e6e395229f3bbb0f26db1330dcc68a9dd82f7e5132c19ce12268993375",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.276Z",
+    "exported_at": "2026-07-31T06:15:10.104Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

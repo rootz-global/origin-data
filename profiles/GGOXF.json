@@ -1,0 +1,96 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GGOXF",
+  "name": "Galleon Gold Corp.",
+  "cik": "0000877019",
+  "summary": "Pure Nickel Inc. (formerly Nevada Star Resource Corp.) is a Canadian mineral exploration and development company focused on acquiring and exploring properties for nickel, PGEs, copper, gold, silver, and associated base and precious metals. Operations are conducted in Canada and the United States through the parent corporation and wholly-owned subsidiary Nevada Star Resource Corp. (U.S.). The company also pursues joint venture and option agreements on its mineral properties.",
+  "products": [
+    {
+      "name": "MAN Alaska Property",
+      "type": "service",
+      "description": "Nickel/PGE mineral exploration property in Alaska held through MAN Alaska LLC, 70% owned by Pure Nickel."
+    },
+    {
+      "name": "William Lake Property",
+      "type": "service",
+      "description": "Nickel exploration property in the Thompson Nickel Belt, Manitoba, 100% owned."
+    },
+    {
+      "name": "Rainbow Property",
+      "type": "service",
+      "description": "Mineral exploration property in Nunavut, expanded to 19,850 hectares in 2010."
+    },
+    {
+      "name": "HPM/Forgues Property",
+      "type": "service",
+      "description": "Quebec mining claims held in 50-50 joint venture with Manicouagan Minerals Inc."
+    },
+    {
+      "name": "Fond du Lac Property",
+      "type": "service",
+      "description": "Saskatchewan mineral exploration property, 100% acquired from Red Dragon Resources Corp. in 2007."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "ITOCHU Corporation",
+      "partnership_type": "strategic",
+      "description": "Option agreement granting ITOCHU up to 75% interest in MAN Alaska property; ITOCHU vested 30% interest in 2010.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Crowflight Minerals Ltd.",
+      "partnership_type": "development",
+      "description": "50/50 joint venture to explore the past-producing Manibridge Mine area in Manitoba.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Manicouagan Minerals Inc.",
+      "partnership_type": "development",
+      "description": "Option agreement allowing Manicouagan to earn up to 70% in HPM/Forgues Quebec property; earned 50% interest.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Rockcliff Resources Inc.",
+      "partnership_type": "development",
+      "description": "Option agreement for Rockcliff to earn up to 70% interest in Tower VMS property in Manitoba.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Minergy Ltd.",
+      "partnership_type": "development",
+      "description": "Option to earn up to 70% interest in Nuvilik and POV Quebec properties; terminated July 2010.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Xstrata",
+      "partnership_type": "strategic",
+      "description": "Sold property portfolio to Pure Nickel for $15.25M cash plus warrants; retained NSR royalty, off-take rights, and back-in right.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Soquem Inc.",
+      "partnership_type": "development",
+      "description": "Joint venture partner on East Hudson Bay property in Quebec, relinquished May 2008.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GGOXF/profile",
+  "origin": {
+    "leaf": "b4f965ee8fff80108bc3f57ddfec38880ef047808c2802bf656a70ad6c4685fb",
+    "parent": "2555c8a49406d30729af400b9649549c268551f6911391bc7c07df39d2a8438d",
+    "timestamp": "2026-07-31T06:15:41.196Z",
+    "source": "profile:0000877019",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b4f965ee8fff80108bc3f57ddfec38880ef047808c2802bf656a70ad6c4685fb",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.196Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

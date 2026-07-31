@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Kandi Technologies Group, Inc. is a British Virgin Islands holding company that conducts operations through its subsidiaries, with primary operations in China through PRC subsidiaries. The company operates in the electric vehicle and related technology space. Investors acquire interests in the BVI holding company rather than direct equity in operating companies. The company's China-based subsidiaries conduct the actual business operations.",
+  "tags": [
+    "electric-vehicles",
+    "china-automotive-market",
+    "u.s.-listed-securities-market",
+    "cybersecurity-review-measures-(prc)",
+    "pcaob-audit-inspection-standards",
+    "holding-foreign-companies-accountable-act-(hfcaa)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KNDI",
   "origin": {
-    "leaf": "8c576000b3257e2f591b59639bb45d6bb9c19c66c9a867a51714073a2adf2627",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.364Z",
-    "source": null,
+    "leaf": "6378c7be25298101f71907ead4ff2b10657adf3c1609f6df9811d7b929aa64be",
+    "parent": "866e20b5c6c842e7cc00fe43f8b48ec9c0bc89246e4eff6eaddd592f233a025e",
+    "timestamp": "2026-07-31T06:15:16.465Z",
+    "source": "0001213900-25-036190",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8c576000b3257e2f591b59639bb45d6bb9c19c66c9a867a51714073a2adf2627",
+    "verify": "https://origin.rootz.global/api/verify/6378c7be25298101f71907ead4ff2b10657adf3c1609f6df9811d7b929aa64be",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.364Z",
+    "exported_at": "2026-07-31T06:15:16.465Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

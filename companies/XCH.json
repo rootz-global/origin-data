@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "XCHG Ltd (XCH) is a China-based company operating through PRC subsidiaries including X-Charge Technology and Beijing Echarge Technology Co., Ltd. The company is involved in electric vehicle charging infrastructure, holding import/export customs registrations related to charging equipment. It is listed on Nasdaq and completed CSRC filing procedures for its initial public offering in December 2023.",
+  "tags": [
+    "electric-vehicle-charging-infrastructure",
+    "china-domestic-market",
+    "international/export-markets",
+    "cybersecurity-review-measures-(prc)",
+    "csrc-filing-rules-(overseas-listing-trial-measures)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/XCH",
   "origin": {
-    "leaf": "4ed96bc9d69837d4c59b468af3232e1aa768f2333ee44aa35ebfc9db39ebfbcc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.414Z",
-    "source": null,
+    "leaf": "6895a93bc29071d31ae37e928d21e545f7709e3217a4f83c7d5cb17d2d5e0798",
+    "parent": "8813c498ecb654effe4c85db5fec19833d0982017804c14889dc669aeeb7d4b3",
+    "timestamp": "2026-07-31T06:15:16.779Z",
+    "source": "0000950170-25-056976",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4ed96bc9d69837d4c59b468af3232e1aa768f2333ee44aa35ebfc9db39ebfbcc",
+    "verify": "https://origin.rootz.global/api/verify/6895a93bc29071d31ae37e928d21e545f7709e3217a4f83c7d5cb17d2d5e0798",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.414Z",
+    "exported_at": "2026-07-31T06:15:16.779Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

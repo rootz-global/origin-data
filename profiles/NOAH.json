@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NOAH",
+  "name": "NOAH HOLDINGS LTD",
+  "cik": "0001499543",
+  "summary": "Noah Holdings Ltd is a wealth and asset management company operating primarily in mainland China and internationally. It provides wealth management services including distribution of financial products (private equity, fixed income, mutual funds, insurance), and asset management services through its subsidiaries and consolidated affiliated entities, including Noah Investment and affiliated funds.",
+  "products": [
+    {
+      "name": "Wealth Management Services",
+      "type": "service",
+      "description": "Distribution of financial products including private equity, fixed income, mutual funds, and insurance to clients."
+    },
+    {
+      "name": "Asset Management Services",
+      "type": "service",
+      "description": "Fund management and general partner services for equity investment funds and investee companies in mainland China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NOAH/profile",
+  "origin": {
+    "leaf": "e7feb91f6051c58aa6e6ab49cde2c9effd369c09d15ff70878ccdca9caa3bcf2",
+    "parent": "72ce9dd6710e36fd59cac8736a8366cfc66a1fd7c0dbc9ef11ca4946196c0d43",
+    "timestamp": "2026-07-31T06:15:35.430Z",
+    "source": "profile:0001499543",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e7feb91f6051c58aa6e6ab49cde2c9effd369c09d15ff70878ccdca9caa3bcf2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.430Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

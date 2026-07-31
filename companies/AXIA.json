@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Centrais Elétricas Brasileiras S.A. (Eletrobras) is a Brazilian electric power company engaged in electricity generation, transmission, and distribution across Brazil. The company operates hydroelectric plants, nuclear facilities, and transmission infrastructure. Following its 2022 privatization, Eletrobras reduced its Special Purpose Entities (SPEs) from 178 to 63 and focuses on expanding transmission auction participations and generation asset investments. Its ADSs trade on the NYSE under ticker EBR.",
+  "tags": [
+    "electric-power-generation",
+    "electric-power-transmission",
+    "electric-power-distribution",
+    "brazilian-regulated-energy-market",
+    "brazilian-free-energy-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AXIA",
   "origin": {
-    "leaf": "2e509de92381f9c29668674e8f16845b1b4140add9389aa18aea507173adbea5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.395Z",
-    "source": null,
+    "leaf": "b75caae9155a9821261c79f7cd959379222024ec6c8cc05a8a565b9af904ea28",
+    "parent": "8e41db6158c9428c954e3fd5aaf4ea59085579a8558d579bdfef451ece81b575",
+    "timestamp": "2026-07-31T06:15:04.010Z",
+    "source": "0001410578-25-000792",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2e509de92381f9c29668674e8f16845b1b4140add9389aa18aea507173adbea5",
+    "verify": "https://origin.rootz.global/api/verify/b75caae9155a9821261c79f7cd959379222024ec6c8cc05a8a565b9af904ea28",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.395Z",
+    "exported_at": "2026-07-31T06:15:04.010Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

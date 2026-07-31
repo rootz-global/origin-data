@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EVO",
+  "name": "Evotec SE",
+  "cik": "0001412558",
+  "summary": "Evotec SE is a drug discovery and development company that provides fully integrated, next-generation technology platforms to discover best- and first-in-class medicines for difficult-to-treat diseases. The company offers contract research, development, and manufacturing services including through Just Evotec Biologics, which focuses on antibodies, next-generation biologics, and biosimilars using an end-to-end continuous manufacturing platform. Evotec collaborates with pharmaceutical and biotech partners across the full early research and preclinical development value chain.",
+  "products": [
+    {
+      "name": "Just Evotec Biologics",
+      "type": "service",
+      "description": "End-to-end continuous manufacturing platform for antibodies, next-generation biologics, and biosimilars targeting CDMO clients."
+    },
+    {
+      "name": "Drug Discovery Technology Platforms",
+      "type": "platform",
+      "description": "Fully integrated next-generation platforms designed to improve drug quality, accelerate discovery, and reduce attrition costs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed key customers",
+      "partnership_type": "strategic",
+      "description": "In 2024, 38.3% of revenue came from three customers; 109 customer alliances each generated over 1 million.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EVO/profile",
+  "origin": {
+    "leaf": "2a0943d688b866cc13ec4cb932f694e878968fe3f6e6b1fe505e20de3d67cb1f",
+    "parent": "0f287aa61440062451a688600e604e0c8dc02e8fe5f62e74adcefb94780d3208",
+    "timestamp": "2026-07-31T06:15:34.949Z",
+    "source": "profile:0001412558",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2a0943d688b866cc13ec4cb932f694e878968fe3f6e6b1fe505e20de3d67cb1f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.949Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

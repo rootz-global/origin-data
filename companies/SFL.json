@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "SFL Corporation Ltd. is a Bermuda-incorporated shipping and offshore company that owns and operates a diversified fleet engaged in transporting crude oil and oil products, dry bulk cargoes, containerized cargoes, and rolling cargo (car carriers), as well as offshore drilling and related activities. The company charters its vessels to customers under various charter arrangements and generates revenue from these charter hire agreements across multiple global shipping markets.",
+  "tags": [
+    "crude-oil-and-oil-product-shipping",
+    "dry-bulk-shipping",
+    "container-shipping",
+    "car-carrier-/-roll-on-roll-off-shipping",
+    "offshore-drilling",
+    "ballast-water-management-regulations",
+    "low-sulfur-fuel-consumption-regulations",
+    "co2-emissions-reduction-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SFL",
   "origin": {
-    "leaf": "f4c0a7b5cce9e1bdc8442f32ba22e6fbed6d8933fc980cd10bae577cf52bedc3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.991Z",
-    "source": null,
+    "leaf": "2a44f199e81c470c39c93ea2a83c76e6983ad7ca83199ec93be3fd28c5dd36b4",
+    "parent": "423e9433bef4a3500db4f44cecad8c587f25db9f3dbe2a7b8800d92a13b67bb3",
+    "timestamp": "2026-07-31T06:15:07.838Z",
+    "source": "0001289877-26-000008",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f4c0a7b5cce9e1bdc8442f32ba22e6fbed6d8933fc980cd10bae577cf52bedc3",
+    "verify": "https://origin.rootz.global/api/verify/2a44f199e81c470c39c93ea2a83c76e6983ad7ca83199ec93be3fd28c5dd36b4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.991Z",
+    "exported_at": "2026-07-31T06:15:07.838Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

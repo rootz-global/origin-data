@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CMRE",
+  "name": "Costamare Inc.",
+  "cik": "0001503584",
+  "summary": "Costamare Inc. is an international owner and operator of containerships, chartering vessels to major global liner companies including Maersk, MSC, Evergreen, Hapag Lloyd, ZIM, and COSCO. As of February 24, 2026, the company operated a fleet of 79 containerships with approximately 551,000 TEU aggregate capacity, including 10 vessels under construction. The company also holds a controlling interest in Neptune, a maritime sale and leaseback financing business.",
+  "products": [
+    {
+      "name": "Containership Time Charters",
+      "type": "service",
+      "description": "Long-term fixed-rate time charters of containerships to major global liner companies worldwide."
+    },
+    {
+      "name": "Neptune Sale and Leaseback",
+      "type": "service",
+      "description": "Maritime sale and leaseback financing platform acquiring and bareboat chartering vessels across dry bulk, tanker, offshore, and container sectors."
+    },
+    {
+      "name": "Dry Bulk Operations (CBI)",
+      "type": "service",
+      "description": "Dry bulk vessel chartering platform spun off as Costamare Bulkers in May 2025, involving charter-in/out and contracts of affreightment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "York Capital Management Global Advisors LLC",
+      "partnership_type": "strategic",
+      "description": "Framework Deed joint venture to invest in newbuild and secondhand container vessels; terminated December 31, 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Neptune",
+      "partnership_type": "strategic",
+      "description": "Costamare holds controlling interest (75% voting rights, 39% ordinary shares, 78.1% preferred shares) in Neptune leasing business.",
+      "start_date": null
+    },
+    {
+      "partner_name": "V.Ships Greece",
+      "partnership_type": "strategic",
+      "description": "Third-party vessel management subcontractor used by Costamare Shipping for fleet operational management.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CMRE/profile",
+  "origin": {
+    "leaf": "977bb805ef4b0bb57bc12bfc772482c678042079cad1e90873705d1dae651f1d",
+    "parent": "443198ac3f8005691ec416916ca11523c27b469ae179ae4544a28e729414a956",
+    "timestamp": "2026-07-31T06:15:33.229Z",
+    "source": "profile:0001503584",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/977bb805ef4b0bb57bc12bfc772482c678042079cad1e90873705d1dae651f1d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.229Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

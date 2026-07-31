@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "VIQ Solutions Inc. is a technology company transitioning its software product offerings from license sales to a SaaS model. The company provides digital content capture, transcription, and management solutions, serving customers through software products that integrate with enterprise workflows and mobile operating systems. VIQ pursues growth through acquisitions and sells solutions to new and existing customers across multiple markets.",
+  "tags": [
+    "enterprise-software",
+    "digital-content-capture-and-transcription",
+    "mobile-application-solutions"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VQSSF",
   "origin": {
-    "leaf": "6355f0855c715adc457f16fa5e499117c1dbe9c4d88902e3df00604109e2988e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.386Z",
-    "source": null,
+    "leaf": "30dccd4244cf37481b9dae60ae9670d222d93938ee23de59d96f457f48182770",
+    "parent": "8df2b4bfcceb7ac178b6cbd6ebb4acda450954082802b651241bfc4c035bc346",
+    "timestamp": "2026-07-31T06:15:26.463Z",
+    "source": "0001410578-23-000602",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6355f0855c715adc457f16fa5e499117c1dbe9c4d88902e3df00604109e2988e",
+    "verify": "https://origin.rootz.global/api/verify/30dccd4244cf37481b9dae60ae9670d222d93938ee23de59d96f457f48182770",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.386Z",
+    "exported_at": "2026-07-31T06:15:26.463Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

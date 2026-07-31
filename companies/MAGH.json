@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": null,
-  "tags": [],
+  "summary": "Magnitude International Ltd is a Singapore-based integrated one-stop electrical installation services provider. The company performs electrical installation works for public housing and addition and alteration (A&A) works for public facilities. It operates through competitive tendering, serving customers in Singapore's construction sector, and holds BCA registrations including Grade L5 under the ME05 (electrical engineering) workhead.",
+  "tags": [
+    "public-housing-construction",
+    "public-facilities-construction",
+    "singapore-construction-and-electrical-engineering-sector",
+    "bca-grade-l5-me05-(electrical-engineering)",
+    "bca-grade-l1-me01-(air-conditioning,-refrigeration-and-ventilation-works)",
+    "bca-grade-l1-me04-(communication-and-security-systems)",
+    "bca-grade-l1-me06-(fire-prevention-and-protection-systems)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MAGH",
   "origin": {
-    "leaf": "8d34acca9c76edb1edae3df547669a428bb3e6caf891078b6fcca86fb497b2a7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.850Z",
-    "source": null,
+    "leaf": "9a520069f183393a39f378fde27f30b420dbbcad872512ba237cbd323d0e8f33",
+    "parent": "e9ea848aa530fe6206479aa0d7e7ed7a402836c63a7d8bcc7c69fb39276f2a69",
+    "timestamp": "2026-07-31T06:15:12.887Z",
+    "source": "0001493152-25-013424",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8d34acca9c76edb1edae3df547669a428bb3e6caf891078b6fcca86fb497b2a7",
+    "verify": "https://origin.rootz.global/api/verify/9a520069f183393a39f378fde27f30b420dbbcad872512ba237cbd323d0e8f33",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.850Z",
+    "exported_at": "2026-07-31T06:15:12.887Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

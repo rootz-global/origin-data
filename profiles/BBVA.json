@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BBVA",
+  "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+  "cik": "0000842180",
+  "summary": "BBVA (Banco Bilbao Vizcaya Argentaria) is a multinational banking group offering loans, deposits, and intermediation of financial products such as sovereign and corporate debt. It operates across Spain, Mexico, Turkey, Argentina, Colombia, Peru, and other markets, providing retail and commercial banking, insurance, and reinsurance services to individuals and corporations.",
+  "products": [
+    {
+      "name": "Loans",
+      "type": "service",
+      "description": "Credit products offered to retail and corporate customers across multiple geographies."
+    },
+    {
+      "name": "Deposits",
+      "type": "service",
+      "description": "Savings and deposit products for retail and corporate clients."
+    },
+    {
+      "name": "Sovereign and Corporate Debt Intermediation",
+      "type": "service",
+      "description": "Intermediation of fixed income financial products including sovereign and corporate debt."
+    },
+    {
+      "name": "Insurance and Reinsurance Contracts",
+      "type": "service",
+      "description": "Insurance and reinsurance products generating premium income, reported separately on the income statement."
+    },
+    {
+      "name": "ALCO Portfolio",
+      "type": "service",
+      "description": "Asset and liability management portfolio, specifically noted as contributing higher income in Spain."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BBVA/profile",
+  "origin": {
+    "leaf": "a0fc80a558b0bbd6b39af9922dc3f2498de6323c455e064b411c5b9a8ae1d989",
+    "parent": "194d1c129b2a74e440990577f89f22a05d4c7e95835bc4fbffb6c3d512b71d94",
+    "timestamp": "2026-07-31T06:15:28.051Z",
+    "source": "profile:0000842180",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a0fc80a558b0bbd6b39af9922dc3f2498de6323c455e064b411c5b9a8ae1d989",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.051Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

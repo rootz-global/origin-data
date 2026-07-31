@@ -1,0 +1,86 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TKC",
+  "name": "TURKCELL ILETISIM HIZMETLERI A S",
+  "cik": "0001071321",
+  "summary": "Turkcell Iletisim Hizmetleri A.S. is a Turkish telecommunications company providing mobile and fixed broadband services in Turkey and internationally. It offers postpaid and prepaid mobile services, fiber broadband, ADSL, cable, IPTV, and digital services. The company also operates financial services through its Techfin segment, including Paycell Europe, and insurance through Turkcell Dijital Sigorta. As of December 31, 2024, it served approximately 45.2 million total group subscribers.",
+  "products": [
+    {
+      "name": "Mobile Postpaid Services",
+      "type": "service",
+      "description": "Postpaid mobile subscription services with 29.1 million subscribers in Turkey as of end of 2024."
+    },
+    {
+      "name": "Mobile Prepaid Services",
+      "type": "service",
+      "description": "Prepaid mobile subscription services with 9.2 million subscribers in Turkey as of end of 2024."
+    },
+    {
+      "name": "Turkcell Fiber",
+      "type": "service",
+      "description": "Residential fiber broadband service with 2,454.5 thousand subscribers as of end of 2024."
+    },
+    {
+      "name": "Superbox",
+      "type": "hardware",
+      "description": "Mobile broadband device with 680.3 thousand subscribers as of end of 2024."
+    },
+    {
+      "name": "IPTV",
+      "type": "service",
+      "description": "Internet Protocol television service with 1,462.8 thousand subscribers as of end of 2024."
+    },
+    {
+      "name": "Paycell Europe",
+      "type": "platform",
+      "description": "Financial technology platform reported under the Techfin segment, formerly known as Turkcell Europe."
+    },
+    {
+      "name": "Turkcell Dijital Sigorta",
+      "type": "service",
+      "description": "Digital insurance service reported under the Techfin segment."
+    },
+    {
+      "name": "Dijital Egitim",
+      "type": "platform",
+      "description": "Digital education platform incorporated in 2022, reported under the Turkcell Turkey segment."
+    },
+    {
+      "name": "Resell Fixed Broadband",
+      "type": "service",
+      "description": "Resold fixed broadband service with 779.0 thousand subscribers as of end of 2024."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "AFAD (Ministry of Interior Disaster and Emergency Management Presidency)",
+      "partnership_type": "strategic",
+      "description": "Turkcell channeled donations and aid for Southeastern Turkey earthquake victims through AFAD.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Turkish Red Crescent (Kizilay)",
+      "partnership_type": "strategic",
+      "description": "Turkcell provided donations and aid for earthquake victims through the Turkish Red Crescent.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TKC/profile",
+  "origin": {
+    "leaf": "e2b7fb6dc35c7b84da95ae8322e15ffa5aa49df9c4d8208fc2805387633793d8",
+    "parent": "2fa05164ec027fb3f56a51542b900a04a4dabd3063e01b00b14331c3dba7c97b",
+    "timestamp": "2026-07-31T06:15:30.627Z",
+    "source": "profile:0001071321",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e2b7fb6dc35c7b84da95ae8322e15ffa5aa49df9c4d8208fc2805387633793d8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.627Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

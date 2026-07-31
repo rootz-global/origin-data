@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "HUTCHMED (China) Ltd is a biopharmaceutical company focused on oncology and immunology. It develops, manufactures, and commercializes cancer and immunological drugs, including approved products Elunate, Fruzaqla, Sulanda, Orpathys, and Tazverik. The company operates primarily in China through HUTCHMED Limited and pursues global partnerships with AstraZeneca, Eli Lilly, Takeda, ImageneBio, and Miragene. It also holds interests in a pharmaceutical distribution business and equity investments in Shanghai Hutchison Pharmaceuticals.",
+  "tags": [
+    "oncology",
+    "immunology",
+    "china-pharmaceutical-market",
+    "global-pharmaceutical-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HCM",
   "origin": {
-    "leaf": "f5506b9d735d80b9843c679873321c1d1f60da4e9f7033d468f55e700f466815",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.813Z",
-    "source": null,
+    "leaf": "4adbe77b1ad11d87cae41bed159bfba8609397d5978bc8d0a52887654c31208a",
+    "parent": "cf7182c1ac975bde41f5e11f38cc9e4fd781df3cdd6075045e7c0df9e1dd0585",
+    "timestamp": "2026-07-31T06:15:06.612Z",
+    "source": "0001104659-26-023822",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f5506b9d735d80b9843c679873321c1d1f60da4e9f7033d468f55e700f466815",
+    "verify": "https://origin.rootz.global/api/verify/4adbe77b1ad11d87cae41bed159bfba8609397d5978bc8d0a52887654c31208a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.813Z",
+    "exported_at": "2026-07-31T06:15:06.612Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

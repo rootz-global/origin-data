@@ -8,12 +8,16 @@
   "sic_description": "Surgical & Medical Instruments & Apparatus",
   "state_of_incorporation": "L3",
   "headquarters": null,
-  "founded": null,
+  "founded": "2016",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Alpha Tau Medical Ltd. is a medical device company developing Alpha DaRT (Diffusing Alpha-emitters Radiation Therapy) technology, a novel radiation therapy approach for treating solid tumors. The company is conducting clinical trials for multiple cancer types including skin, oral, pancreatic, prostate, lung, liver, and brain cancers. Alpha Tau has not yet generated any revenue and has no products authorized for commercial sale in the United States.",
+  "tags": [
+    "oncology",
+    "radiation-therapy",
+    "medical-devices"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DRTS",
   "origin": {
-    "leaf": "561afe9ded7c6e577095dc4b2d1d65272fbad7b2c2d952a8083a0a94cc3fad57",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.286Z",
-    "source": null,
+    "leaf": "5588759b3d6af786a454c8902fcfbe832a3ef241c4a12e36e11149a8198c8d18",
+    "parent": "dfe5ae988478776e6af27ee0f3ef7ae1aeac7bb7f7bf85450b351d684d5ea86d",
+    "timestamp": "2026-07-31T06:15:10.152Z",
+    "source": "0001213900-26-025174",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/561afe9ded7c6e577095dc4b2d1d65272fbad7b2c2d952a8083a0a94cc3fad57",
+    "verify": "https://origin.rootz.global/api/verify/5588759b3d6af786a454c8902fcfbe832a3ef241c4a12e36e11149a8198c8d18",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.286Z",
+    "exported_at": "2026-07-31T06:15:10.152Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

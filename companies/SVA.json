@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sinovac Biotech Ltd is a China-based biopharmaceutical company that develops, manufactures, and commercializes vaccines. The company operates primarily through its Mainland China Subsidiaries and is subject to extensive PRC regulatory oversight. Sinovac is listed on a U.S. exchange and files as a foreign private issuer on Form 20-F. Its auditor is Grant Thornton Zhitong Certified Public Accountants LLP.",
+  "tags": [
+    "mainland-china-vaccine-market",
+    "biopharmaceutical/immunization-market",
+    "prc-accounting-standards",
+    "pcaob-audit-inspection-standards",
+    "cybersecurity-review-measures-(cac)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SVA",
   "origin": {
-    "leaf": "74727007a1dc31e407f4da27a7c577f5518df24a97ab76dd49d823fbb5aef09b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.269Z",
-    "source": null,
+    "leaf": "18d57fb421ec6607afb4c414688656cc18f622c60b1b4c951886e05d15dfe787",
+    "parent": "be4d830ee6b42038addc9ff817d7584e79e6c876a5ef789bae768cdd101bf7df",
+    "timestamp": "2026-07-31T06:15:10.073Z",
+    "source": "0000950170-24-049936",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/74727007a1dc31e407f4da27a7c577f5518df24a97ab76dd49d823fbb5aef09b",
+    "verify": "https://origin.rootz.global/api/verify/18d57fb421ec6607afb4c414688656cc18f622c60b1b4c951886e05d15dfe787",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.269Z",
+    "exported_at": "2026-07-31T06:15:10.073Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Pyxis Tankers Inc. is an international shipping company operating a fleet of product tankers and dry-bulk carriers. The company charters its vessels to customers in the refined petroleum products and dry-bulk commodity sectors. It employs third-party managers including International Tanker Management (ITM), Pyxis Maritime Corp., and Konkar Shipping Agencies to operate its business.",
+  "tags": [
+    "product-tanker-shipping",
+    "dry-bulk-shipping",
+    "international-seaborne-trade"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PXS",
   "origin": {
-    "leaf": "43b7fd29a530b0b04e5baca77b4a561e959c4160696e0f6a8ee4e42455d5a619",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.580Z",
-    "source": null,
+    "leaf": "2b1928be8eb28b0c43b815a8b1b9c556bd7f6eebf0c0ef7c6315dd960d307205",
+    "parent": "3f06928f1a35621cde40121dbaf680aada9308447e19c1ed025bf5b2f36c840c",
+    "timestamp": "2026-07-31T06:15:17.863Z",
+    "source": "0001493152-26-014641",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/43b7fd29a530b0b04e5baca77b4a561e959c4160696e0f6a8ee4e42455d5a619",
+    "verify": "https://origin.rootz.global/api/verify/2b1928be8eb28b0c43b815a8b1b9c556bd7f6eebf0c0ef7c6315dd960d307205",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.580Z",
+    "exported_at": "2026-07-31T06:15:17.863Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

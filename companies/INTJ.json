@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Intelligent Group Ltd (INTJ) is a British Virgin Islands holding company conducting substantially all operations through Hong Kong subsidiaries IJL and ITL, with a small portion via Shenzhen Huiyue Technology Limited in mainland China. The company provides services primarily in Hong Kong, with some PRC-based clients. Specific products and services are not described in the provided filing excerpt.",
+  "tags": [
+    "hong-kong",
+    "mainland-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/INTJ",
   "origin": {
-    "leaf": "2f2b3cd057d4efd9a51554017f48dbbb941ccac883d9ac4db87fa1f010467783",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.988Z",
-    "source": null,
+    "leaf": "95b845c776f8b945fe41dd9d62f15c352eb7cb83a30a0217d4fbfe226ee1ad7d",
+    "parent": "1ca67ef0cef24b0b620a517945fce5ea75adf12580696cc23bd771b7114c9491",
+    "timestamp": "2026-07-31T06:15:19.485Z",
+    "source": "0001213900-26-037404",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2f2b3cd057d4efd9a51554017f48dbbb941ccac883d9ac4db87fa1f010467783",
+    "verify": "https://origin.rootz.global/api/verify/95b845c776f8b945fe41dd9d62f15c352eb7cb83a30a0217d4fbfe226ee1ad7d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.988Z",
+    "exported_at": "2026-07-31T06:15:19.485Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

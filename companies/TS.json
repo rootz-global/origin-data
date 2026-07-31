@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Tenaris S.A. is a global manufacturer and supplier of steel pipes and related services for the energy industry, including oil and gas exploration and production. The company produces tubular products used in drilling, completion, and pipeline operations. Tenaris serves oil and gas companies, engineering firms, and other industrial customers worldwide through an integrated network of manufacturing facilities and service centers.",
+  "tags": [
+    "oil-and-gas-exploration-and-production",
+    "energy-industry"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TS",
   "origin": {
-    "leaf": "8866d855a22431b8a7cfdde1710549e7204a0cc12c3ec365cd3f030564add915",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.381Z",
-    "source": null,
+    "leaf": "845921e8370443f50d4898dc5facd6573cbd38568fed9c766172de84be793304",
+    "parent": "a23b939a5c0cad5e8768632db0dd1cff52dec9cd7a2bc18c16fca28910fb7105",
+    "timestamp": "2026-07-31T06:15:03.876Z",
+    "source": "0001554855-26-000490",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8866d855a22431b8a7cfdde1710549e7204a0cc12c3ec365cd3f030564add915",
+    "verify": "https://origin.rootz.global/api/verify/845921e8370443f50d4898dc5facd6573cbd38568fed9c766172de84be793304",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.381Z",
+    "exported_at": "2026-07-31T06:15:03.876Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

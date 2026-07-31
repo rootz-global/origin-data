@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Youdao, Inc. is a Chinese technology company offering learning products and services, including online courses, AI-powered educational tools, and smart devices. Its products include the Youdao Dictionary, Youdao Translation, smart learning hardware (e.g., dictation pens, smart pens), and an online education platform. The company also sells inventory-based products and leverages generative AI in its services, operating primarily in China under the NetEase corporate family.",
+  "tags": [
+    "online-education",
+    "ai-powered-learning-tools",
+    "smart-educational-hardware",
+    "language-learning",
+    "k-12-education",
+    "california-ai-transparency-act",
+    "colorado-artificial-intelligence-act",
+    "eu-artificial-intelligence-act-(eu-ai-act)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DAO",
   "origin": {
-    "leaf": "da86d88d4cbb3af718885e6d50de5c3b2d1210264e00f22263482d747381650e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.052Z",
-    "source": null,
+    "leaf": "52b663dac81cf6d5cbf0a115e508bf346a4fc18af0c774d7c19e0fa05ae51334",
+    "parent": "e97e9df07586887e145857dc9ca7239c0801734436fa0b172fb6d1a7e4e7db5b",
+    "timestamp": "2026-07-31T06:15:08.648Z",
+    "source": "0001193125-25-080651",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/da86d88d4cbb3af718885e6d50de5c3b2d1210264e00f22263482d747381650e",
+    "verify": "https://origin.rootz.global/api/verify/52b663dac81cf6d5cbf0a115e508bf346a4fc18af0c774d7c19e0fa05ae51334",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.052Z",
+    "exported_at": "2026-07-31T06:15:08.648Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

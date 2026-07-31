@@ -1,0 +1,69 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CMCL",
+  "name": "Caledonia Mining Corp Plc",
+  "cik": "0000766011",
+  "summary": "Caledonia Mining Corp Plc is a gold mining company primarily operating the Blanket Mine in Zimbabwe through its subsidiary Blanket Mine (1983) (Private) Limited. The company acquires, finances, explores, develops mineral infrastructure, and operates mines. Gold production is refined through Fidelity Printers and Refiners Limited and exported to international refiners including Al Etihad Gold FZCO and Stonex Financial Limited.",
+  "products": [
+    {
+      "name": "Gold",
+      "type": "service",
+      "description": "Gold mined at Blanket Mine, refined to 99.5% purity and sold on international markets via refiners."
+    },
+    {
+      "name": "Solar Power",
+      "type": "hardware",
+      "description": "12.2MWac solar plant constructed to supply electricity to Blanket Mine operations, sold to CrossBoundary Energy Holdings."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Al Etihad Gold FZCO",
+      "partnership_type": "strategic",
+      "description": "Accredited Dubai Good Delivery refinery that refines and sells Caledonia's exported gold.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Stonex Financial Limited",
+      "partnership_type": "strategic",
+      "description": "Partner that refines exported gold and makes payment to Caledonia's USD bank account in Zimbabwe.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fidelity Printers and Refiners Limited",
+      "partnership_type": "strategic",
+      "description": "Zimbabwean refiner that refines gold to 99.5% purity; purchases 25% of Blanket's gold production.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CrossBoundary Energy Holdings",
+      "partnership_type": "strategic",
+      "description": "Purchased Caledonia's 12.2MWac solar plant; primary electricity output sold back to Blanket Mine.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Intensive Energy Users Group (IEUG)",
+      "partnership_type": "strategic",
+      "description": "Power supply agreement signed April 2023 to obtain power outside Zimbabwe at a lower tariff for Blanket Mine.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CMCL/profile",
+  "origin": {
+    "leaf": "2dbe4869619f4de4bc451746f928cc7f2c2776cf306c936ac85eea75867fdf65",
+    "parent": "7e14fe94cd0e0888c2b30caab18feb5ce67d038280fe164c7bf51372b319cf5e",
+    "timestamp": "2026-07-31T06:15:36.436Z",
+    "source": "profile:0000766011",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2dbe4869619f4de4bc451746f928cc7f2c2776cf306c936ac85eea75867fdf65",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.436Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

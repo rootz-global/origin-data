@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Xunlei Ltd is a China-based internet technology company primarily offering acceleration services through its Xunlei Accelerator platform, which had approximately 47.9 million monthly unique visitors in December 2024. The company provides subscription-based premium services including Green Channel, cloud computing services, cloud storage via Xunlei Cloud Drive, and previously offered blockchain-related digital collections. Xunlei also operates a distributed computing network and provides content downloading and transmission services to subscribers.",
+  "tags": [
+    "internet-acceleration-services",
+    "cloud-computing",
+    "cloud-storage",
+    "subscription-based-digital-services",
+    "blockchain-information-services",
+    "5g-technology",
+    "blockchain-technology",
+    "nft-(non-fungible-token)-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/XNET",
   "origin": {
-    "leaf": "bea20726636d05833c14d705c342888441816ea45f517502f75d3f663bb96b4e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.561Z",
-    "source": null,
+    "leaf": "ce48d6df40c56c0ebf56a8662cb5810f11d7390441338b62417b9413093fb5c1",
+    "parent": "23ee07c6126a5fa85ec692c41cec005d7957069cfbab13e8f635af7e17a48481",
+    "timestamp": "2026-07-31T06:15:11.574Z",
+    "source": "0001410578-25-000871",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bea20726636d05833c14d705c342888441816ea45f517502f75d3f663bb96b4e",
+    "verify": "https://origin.rootz.global/api/verify/ce48d6df40c56c0ebf56a8662cb5810f11d7390441338b62417b9413093fb5c1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.561Z",
+    "exported_at": "2026-07-31T06:15:11.574Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

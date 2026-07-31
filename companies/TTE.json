@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "TotalEnergies SE is a global integrated energy company engaged in the exploration, production, refining, distribution, and marketing of oil, natural gas, and low-carbon energies. The company operates across upstream oil and gas production, liquefied natural gas (LNG), refining and chemicals, and renewable energy segments, serving customers worldwide through its diversified energy portfolio.",
+  "tags": [
+    "oil-and-gas-exploration-and-production",
+    "liquefied-natural-gas-(lng)",
+    "petroleum-refining-and-distribution",
+    "renewable-and-low-carbon-energy",
+    "chemicals"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TTE",
   "origin": {
-    "leaf": "e9486b08759044eab02939ab5689979421d0878f864b954d32fd49efd95b0e6b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.290Z",
-    "source": null,
+    "leaf": "2f3ebee728e38ab9a270dbafa4845f4c198160b979eda690b96c82b438c5c7a1",
+    "parent": "9230cc51e5943ec771eb9d3ea9cce39a2495e6a7edddd7d59c0bd6db9d505c41",
+    "timestamp": "2026-07-31T06:15:02.489Z",
+    "source": "0001104659-26-035876",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e9486b08759044eab02939ab5689979421d0878f864b954d32fd49efd95b0e6b",
+    "verify": "https://origin.rootz.global/api/verify/2f3ebee728e38ab9a270dbafa4845f4c198160b979eda690b96c82b438c5c7a1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.290Z",
+    "exported_at": "2026-07-31T06:15:02.489Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

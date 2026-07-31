@@ -1,0 +1,170 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SSYS",
+  "name": "STRATASYS LTD.",
+  "cik": "0001517396",
+  "summary": "Stratasys Ltd. is a global provider of additive manufacturing (3D printing) systems, consumables, and services. The company offers polymer-based 3D printing technologies including FDM, PolyJet, SAF, P3, and stereolithography platforms. Key products include the F3300, F900, J850, J55, H350, Origin One, and Neo systems. Stratasys also provides software solutions via GrabCAD and operates Stratasys Direct Manufacturing services, serving dental, automotive, aerospace, and consumer goods markets.",
+  "products": [
+    {
+      "name": "F3300",
+      "type": "hardware",
+      "description": "FDM-based 3D printer for industrial manufacturing applications"
+    },
+    {
+      "name": "F900",
+      "type": "hardware",
+      "description": "High-end FDM 3D printing system for production use"
+    },
+    {
+      "name": "F370",
+      "type": "hardware",
+      "description": "FDM 3D printer in the F123 Series lineup"
+    },
+    {
+      "name": "F770",
+      "type": "hardware",
+      "description": "FDM 3D printer designed for large-format printing"
+    },
+    {
+      "name": "Fortus 450mc",
+      "type": "hardware",
+      "description": "Industrial FDM 3D printing system"
+    },
+    {
+      "name": "J850",
+      "type": "hardware",
+      "description": "PolyJet multi-material 3D printer from the J8 Series"
+    },
+    {
+      "name": "J55",
+      "type": "hardware",
+      "description": "PolyJet full-color 3D printer"
+    },
+    {
+      "name": "J35",
+      "type": "hardware",
+      "description": "PolyJet 3D printer for office and professional use"
+    },
+    {
+      "name": "Origin One",
+      "type": "hardware",
+      "description": "P3 Programmable PhotoPolymerization resin-based 3D printer for production"
+    },
+    {
+      "name": "H350",
+      "type": "hardware",
+      "description": "SAF powder-based 3D printer for high-volume production parts"
+    },
+    {
+      "name": "Neo800",
+      "type": "hardware",
+      "description": "Large-format industrial stereolithography 3D printer"
+    },
+    {
+      "name": "Neo450",
+      "type": "hardware",
+      "description": "Industrial stereolithography 3D printer"
+    },
+    {
+      "name": "GrabCAD Print",
+      "type": "software",
+      "description": "3D printing preparation and job management software platform"
+    },
+    {
+      "name": "GrabCAD Print Pro",
+      "type": "software",
+      "description": "Advanced version of GrabCAD Print with enhanced features"
+    },
+    {
+      "name": "GrabCAD Shop",
+      "type": "software",
+      "description": "Work order management software for 3D printing operations"
+    },
+    {
+      "name": "GrabCAD Streamline Pro",
+      "type": "software",
+      "description": "Workflow software for managing additive manufacturing processes"
+    },
+    {
+      "name": "OpenAM",
+      "type": "software",
+      "description": "Open software platform for advanced 3D printing customization"
+    },
+    {
+      "name": "Stratasys Direct Manufacturing",
+      "type": "service",
+      "description": "Additive manufacturing services business providing on-demand parts"
+    },
+    {
+      "name": "iAM Marketplace",
+      "type": "platform",
+      "description": "Marketplace platform for additive manufacturing solutions"
+    },
+    {
+      "name": "DentaJet",
+      "type": "hardware",
+      "description": "PolyJet-based 3D printing solution for dental applications"
+    },
+    {
+      "name": "MediJet",
+      "type": "hardware",
+      "description": "PolyJet-based 3D printing solution for medical applications"
+    },
+    {
+      "name": "Digital Anatomy",
+      "type": "hardware",
+      "description": "3D printing system for anatomical model creation"
+    },
+    {
+      "name": "TrueDent",
+      "type": "hardware",
+      "description": "3D printing solution for dental applications"
+    },
+    {
+      "name": "PowderEase",
+      "type": "hardware",
+      "description": "Powder handling and post-processing system for SAF printing"
+    },
+    {
+      "name": "ReLife",
+      "type": "service",
+      "description": "Service or solution related to SAF powder recycling/management"
+    },
+    {
+      "name": "Addigy",
+      "type": "platform",
+      "description": "Platform related to additive manufacturing materials or workflow"
+    },
+    {
+      "name": "AccelerateAM",
+      "type": "platform",
+      "description": "Program or platform to accelerate additive manufacturing adoption"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Covestro",
+      "partnership_type": "strategic",
+      "description": "Stratasys acquired Covestro's additive manufacturing materials business to expand advanced materials capabilities",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SSYS/profile",
+  "origin": {
+    "leaf": "fd1947f27602e3eb46414f77e9c42e6c1b1161131938eadd9de88625651ef24b",
+    "parent": "697434550ca4eb3b518751d1108cac71d8012b7eed95dcb2cd362680aec501c8",
+    "timestamp": "2026-07-31T06:15:35.506Z",
+    "source": "profile:0001517396",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fd1947f27602e3eb46414f77e9c42e6c1b1161131938eadd9de88625651ef24b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.506Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

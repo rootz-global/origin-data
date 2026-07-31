@@ -1,0 +1,82 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FGCO",
+  "name": "Financial Gravity Companies, Inc.",
+  "cik": "0001377167",
+  "summary": "Financial Gravity Companies, Inc. is a financial services holding company headquartered in Austin, Texas, that supports investment advisors and tax professionals through a turnkey family office model. Its subsidiaries include Tax Master Network (TMN) for tax planning subscriptions and software, Financial Gravity Family Office Services (FGFOS) as a registered investment advisor, Financial Gravity Asset Management (FGAM) for wealth management, Financial Gravity Enhanced Markets (FGEM) as an insurance marketing organization, and Forta Financial Group as a broker-dealer and registered investment advisor.",
+  "products": [
+    {
+      "name": "Tax Master Network (TMN)",
+      "type": "platform",
+      "description": "Monthly subscription service providing tax planning systems, coaching, and marketing tools for CPAs and Enrolled Agents."
+    },
+    {
+      "name": "Tax Ninja",
+      "type": "software",
+      "description": "SAAS application using non-technical language to introduce clients to tax-saving concepts and strategies."
+    },
+    {
+      "name": "Tax Operating System",
+      "type": "software",
+      "description": "SAAS application that automates implementation of tax planning strategies for tax professionals."
+    },
+    {
+      "name": "Tax Blueprint",
+      "type": "service",
+      "description": "Individualized review and assessment of client tax situations resulting in a custom tax savings implementation guide."
+    },
+    {
+      "name": "Certified Tax Master",
+      "type": "service",
+      "description": "Designation program including client acquisition and retention systems for tax professionals."
+    },
+    {
+      "name": "Financial Advisor Technical Education (FATE)",
+      "type": "service",
+      "description": "Program helping tax planners manage client tax exposure in investment portfolios and enter the investment advisory business."
+    },
+    {
+      "name": "Fueled Program",
+      "type": "service",
+      "description": "Monthly personal development education program included in TMN membership."
+    },
+    {
+      "name": "Tax Beat",
+      "type": "service",
+      "description": "Weekly client newsletter provided as part of TMN membership."
+    },
+    {
+      "name": "Financial Gravity Family Office Services (FGFOS)",
+      "type": "service",
+      "description": "Registered investment advisor offering investment management advice through independent investment advisors."
+    },
+    {
+      "name": "Financial Gravity Asset Management (FGAM)",
+      "type": "service",
+      "description": "Registered investment advisor providing money management, financial planning, and wealth management services."
+    },
+    {
+      "name": "Financial Gravity Enhanced Markets (FGEM)",
+      "type": "service",
+      "description": "Insurance marketing organization providing insurance products and services to agents and agencies."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FGCO/profile",
+  "origin": {
+    "leaf": "ef22ff93ba626804a7fc18a7ee32559986b5d69643730ef5b9d97e682f5ea8ee",
+    "parent": "439bf3292ea42fe666a8c586f6b1445868ab70b6ae52afcec4e703d3e3cef7dd",
+    "timestamp": "2026-07-31T06:15:53.091Z",
+    "source": "profile:0001377167",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ef22ff93ba626804a7fc18a7ee32559986b5d69643730ef5b9d97e682f5ea8ee",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.091Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

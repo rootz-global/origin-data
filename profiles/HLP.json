@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HLP",
+  "name": "Hongli Group Inc.",
+  "cik": "0001855557",
+  "summary": "Hongli Group Inc. is a Cayman Islands holding company that, through contractual arrangements (VIE structure) with Hongli Shandong, operates a cold roll formed steel profile manufacturing business in mainland China. The company consolidates Hongli Shandong's operations via a series of contractual agreements established in April 2021. It is listed on a U.S. exchange under ticker HLP and does not directly own equity in its PRC operating entities.",
+  "products": [
+    {
+      "name": "Cold Roll Formed Steel Profiles",
+      "type": "hardware",
+      "description": "Manufactured steel profiles produced through cold roll forming processes in mainland China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HLP/profile",
+  "origin": {
+    "leaf": "07fd364186f0812c6ebb79fe70cb773a5ddd8c06ea12d9beb17ece748c8125e9",
+    "parent": "5c4fffa854549ca922d1cbdfbb83b577211086c7ba8247b9f0e0f9e29e6a6f61",
+    "timestamp": "2026-07-31T06:15:42.585Z",
+    "source": "profile:0001855557",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/07fd364186f0812c6ebb79fe70cb773a5ddd8c06ea12d9beb17ece748c8125e9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.585Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

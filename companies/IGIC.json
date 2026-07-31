@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "International General Insurance Holdings Ltd. (IGIC) is a specialty insurance and reinsurance company operating in highly competitive global markets. The company underwrites a range of insurance and reinsurance products across multiple lines, including treaty reinsurance and liability lines. It sources business through brokers and operates in various international markets, including high-risk environments, with investments primarily in fixed maturity securities.",
+  "tags": [
+    "specialty-insurance",
+    "reinsurance",
+    "international-and-high-risk-markets",
+    "natural-catastrophe-insurance",
+    "liability-lines"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IGIC",
   "origin": {
-    "leaf": "52ccf7ff3f5b211165a5b0bd1c0097113c1897833e98a9dd87aea5087e4e8c0d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.095Z",
-    "source": null,
+    "leaf": "a83d3018f26e20fc65d3639d90096a9ae84a48b1c1370a258a548eb70f35ffb4",
+    "parent": "bb28430677aec513607ba6f66fddd6363f3e153100e5d3cb3ba27d2b83943f8e",
+    "timestamp": "2026-07-31T06:15:09.029Z",
+    "source": "0001794338-25-000022",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/52ccf7ff3f5b211165a5b0bd1c0097113c1897833e98a9dd87aea5087e4e8c0d",
+    "verify": "https://origin.rootz.global/api/verify/a83d3018f26e20fc65d3639d90096a9ae84a48b1c1370a258a548eb70f35ffb4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.095Z",
+    "exported_at": "2026-07-31T06:15:09.029Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

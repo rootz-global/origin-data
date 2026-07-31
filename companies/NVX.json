@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NOVONIX Ltd is an Australian company focused on battery materials, technology, and services for the lithium-ion battery industry. The company develops and commercializes battery materials and equipment, with operations including battery testing equipment and synthetic graphite anode materials. NOVONIX lists ordinary shares on the ASX and ADSs on Nasdaq, having previously traded on the OTCQX Best Market until December 2023.",
+  "tags": [
+    "battery-materials",
+    "battery-technology",
+    "battery-testing-services",
+    "lithium-ion-battery-industry"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NVX",
   "origin": {
-    "leaf": "35b061e5e63bb08e4fa8bcb32c13a3df7b531ad1691cafedc69b5a184e0b74cc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.008Z",
-    "source": null,
+    "leaf": "56dc6be2217bb9f516293e361de982f7486f6d6d15a2d0d5b46afe9a1598abe6",
+    "parent": "70b8f18c693da30872bdb90a1c0487d672995aad0ab9266afd39232d3de03c30",
+    "timestamp": "2026-07-31T06:15:14.083Z",
+    "source": "0001193125-26-072814",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/35b061e5e63bb08e4fa8bcb32c13a3df7b531ad1691cafedc69b5a184e0b74cc",
+    "verify": "https://origin.rootz.global/api/verify/56dc6be2217bb9f516293e361de982f7486f6d6d15a2d0d5b46afe9a1598abe6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.008Z",
+    "exported_at": "2026-07-31T06:15:14.083Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

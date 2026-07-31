@@ -1,0 +1,70 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DDI",
+  "name": "DoubleDown Interactive Co., Ltd.",
+  "cik": "0001799567",
+  "summary": "DoubleDown Interactive Co., Ltd. is a social casino game developer and publisher offering free-to-play games, primarily DoubleDown Casino, distributed through Apple, Facebook, Google, and Amazon platforms. Players purchase virtual chips for in-game use. The company licenses intellectual property from IGT and DUG, generating revenue through virtual currency transactions on third-party platforms and company-owned web storefronts.",
+  "products": [
+    {
+      "name": "DoubleDown Casino",
+      "type": "software",
+      "description": "Free-to-play social casino game where players purchase virtual chips, distributed via Apple, Facebook, Google, and Amazon platforms."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "IGT",
+      "partnership_type": "licensing",
+      "description": "Game Development, Distribution and Services Agreement since June 2017 granting rights to develop and distribute IGT game titles and related intellectual property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "DUG",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for content and intellectual property incorporated into DoubleDown's games.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Apple",
+      "partnership_type": "strategic",
+      "description": "Third-party platform provider for game distribution and revenue collection via Apple App Store.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Facebook",
+      "partnership_type": "strategic",
+      "description": "Third-party platform provider for game distribution and revenue collection.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google",
+      "partnership_type": "strategic",
+      "description": "Third-party platform provider for game distribution and revenue collection via Google Play Store.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Amazon",
+      "partnership_type": "strategic",
+      "description": "Third-party platform provider for game distribution and revenue collection via Amazon Appstore.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DDI/profile",
+  "origin": {
+    "leaf": "a6dd6f81a83b60ff906967652284553886b0fa613ca2be3b5a96dba1066f2b61",
+    "parent": "094069d82badfe94c53173f0d4cda0f2a809067bbd9b173be715023b1d001411",
+    "timestamp": "2026-07-31T06:15:36.537Z",
+    "source": "profile:0001799567",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a6dd6f81a83b60ff906967652284553886b0fa613ca2be3b5a96dba1066f2b61",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.537Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

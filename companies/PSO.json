@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Pearson PLC is a global education company providing learning products and services. Its offerings include educational content, assessments, and digital learning platforms across various segments. The company serves students, educators, and institutions worldwide, with operations spanning multiple markets. Pearson focuses on delivering learning outcomes through both traditional and digital channels, including courseware, testing services, and professional qualifications.",
+  "tags": [
+    "education",
+    "professional-qualifications-and-assessments"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PSO",
   "origin": {
-    "leaf": "621054e9ddb5ccec6ce8640de437f9c986c39e017ee8399e0061612b3096435a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.532Z",
-    "source": null,
+    "leaf": "cf55735439a63524d7cb5dbf211cd3aec5bf3b14152b2a2520bfe1cf81ac6b79",
+    "parent": "a596f51c5cfdd9da6ac2d1f5a3e77e7ebcced3873ea72348395c620923d666da",
+    "timestamp": "2026-07-31T06:15:05.242Z",
+    "source": "0001193125-26-104945",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/621054e9ddb5ccec6ce8640de437f9c986c39e017ee8399e0061612b3096435a",
+    "verify": "https://origin.rootz.global/api/verify/cf55735439a63524d7cb5dbf211cd3aec5bf3b14152b2a2520bfe1cf81ac6b79",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.532Z",
+    "exported_at": "2026-07-31T06:15:05.242Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

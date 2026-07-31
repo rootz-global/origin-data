@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ENLT",
+  "name": "Enlight Renewable Energy Ltd.",
+  "cik": "0001922641",
+  "summary": "Enlight Renewable Energy Ltd. is an Israeli-incorporated renewable energy company that develops, constructs, and operates solar, wind, and energy storage projects across multiple geographies including Israel, the United States (through subsidiary Clenera), and central and eastern Europe. The company sells electricity via power purchase agreements (PPAs), energy storage agreements (ESAs), and merchant market arrangements, and is expanding into data center development and direct-to-customer electricity sales.",
+  "products": [
+    {
+      "name": "Solar Generation Projects",
+      "type": "service",
+      "description": "Utility-scale solar energy generation projects sold via PPAs or merchant market arrangements."
+    },
+    {
+      "name": "Wind Generation Projects",
+      "type": "service",
+      "description": "Utility-scale wind energy generation projects with offtake through PPAs or merchant models."
+    },
+    {
+      "name": "Battery Energy Storage Systems",
+      "type": "hardware",
+      "description": "Grid-scale energy storage projects paired with generation assets, sold via ESAs or similar agreements."
+    },
+    {
+      "name": "Data Center Development",
+      "type": "service",
+      "description": "Expansion into data center development as a new line of business alongside renewable energy operations."
+    },
+    {
+      "name": "Direct-to-Customer Electricity Sales",
+      "type": "service",
+      "description": "Sale of electricity directly to end customers outside traditional utility or PPA structures."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Clenera Holdings, LLC",
+      "partnership_type": "strategic",
+      "description": "Enlight acquired a 90.1% equity interest in Clenera, a Delaware LLC operating in the U.S. renewable energy market.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ENLT/profile",
+  "origin": {
+    "leaf": "5f0adb13e16d550c19a1a3f823f7557737e907080d1b7116844dd45891527c96",
+    "parent": "1612eafe19187c40198d0ab93c256fb01700aedfd84a1f10bfa6ef960bd96751",
+    "timestamp": "2026-07-31T06:15:29.667Z",
+    "source": "profile:0001922641",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5f0adb13e16d550c19a1a3f823f7557737e907080d1b7116844dd45891527c96",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.667Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

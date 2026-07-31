@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Stevanato Group S.p.A. is an Italian company that manufactures highly complex containment and injection products for biologic drugs and vaccines, primarily serving the life sciences sector. The company provides glass and polymer-based drug containment systems, including vials used in vaccination programs. It operates globally with manufacturing facilities subject to strict quality control standards.",
+  "tags": [
+    "life-sciences",
+    "biologic-drugs",
+    "vaccines",
+    "healthcare"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/STVN",
   "origin": {
-    "leaf": "c819e377fc86b2edfc11d606df0453677bf3d3bde5837fdee9a9b816e1c368da",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.713Z",
-    "source": null,
+    "leaf": "3501a86b79883d9bc94e563830325da33018ab6494c361ec20062f858e366e24",
+    "parent": "98da3d4a8116d2e7a69ae85e629d547e9d0ad6f4511769e9d4c11adb2bd54d67",
+    "timestamp": "2026-07-31T06:15:06.163Z",
+    "source": "0001193125-26-091540",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c819e377fc86b2edfc11d606df0453677bf3d3bde5837fdee9a9b816e1c368da",
+    "verify": "https://origin.rootz.global/api/verify/3501a86b79883d9bc94e563830325da33018ab6494c361ec20062f858e366e24",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.713Z",
+    "exported_at": "2026-07-31T06:15:06.163Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

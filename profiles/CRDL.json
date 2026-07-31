@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CRDL",
+  "name": "Cardiol Therapeutics Inc.",
+  "cik": "0001702123",
+  "summary": "Cardiol Therapeutics Inc. is a clinical-stage biotechnology company focused on developing cannabidiol-based therapeutics for cardiovascular diseases. Its key product candidates target acute myocarditis and recurrent pericarditis, with a subcutaneous product candidate in early development. The company has no approved products and no revenue, relying on equity financing to fund ongoing Phase II clinical trials.",
+  "products": [
+    {
+      "name": "Cannabidiol formulation for acute myocarditis",
+      "type": "service",
+      "description": "Pharmaceutical cannabidiol product candidate in Phase II clinical trial for acute myocarditis."
+    },
+    {
+      "name": "Cannabidiol formulation for recurrent pericarditis",
+      "type": "service",
+      "description": "Pharmaceutical cannabidiol product candidate in Phase II open-label pilot study for recurrent pericarditis."
+    },
+    {
+      "name": "Subcutaneous product candidate",
+      "type": "service",
+      "description": "Early-stage subcutaneous cannabidiol product candidate for cardiovascular indications, in preclinical/early development."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CRDL/profile",
+  "origin": {
+    "leaf": "ab5e33fd1cc57b60517fefca535f04de07947d7490e00bc061363a08c0b85594",
+    "parent": "4c1bfd9cdf1d1252a569d8e40e23aa15f412f73a5d6b87c6eb4c97121034603b",
+    "timestamp": "2026-07-31T06:15:39.998Z",
+    "source": "profile:0001702123",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ab5e33fd1cc57b60517fefca535f04de07947d7490e00bc061363a08c0b85594",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.000Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

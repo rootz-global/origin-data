@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GFR",
+  "name": "Greenfire Resources Ltd.",
+  "cik": "0001966287",
+  "summary": "Greenfire Resources Ltd. is a Canadian oil sands company that produces bitumen using Steam-Assisted Gravity Drainage (SAGD) technology. The company operates two assets: the Demo Asset and the Expansion Asset, producing diluted and non-diluted bitumen. It markets all bitumen production through a Petroleum Marketer and is focused on debottlenecking production to grow output.",
+  "products": [
+    {
+      "name": "Diluted Bitumen",
+      "type": "service",
+      "description": "Bitumen blended with diluent for pipeline transport, produced via SAGD operations from the Demo and Expansion Assets."
+    },
+    {
+      "name": "Non-Diluted Bitumen",
+      "type": "service",
+      "description": "Raw bitumen produced from oil sands via SAGD technology without blending."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Petroleum Marketer (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Exclusive marketer of all of Greenfire's bitumen production; sole source of the company's revenue.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GFR/profile",
+  "origin": {
+    "leaf": "acef5a8a269213c4e0e60a77cbe8f4bd13fcbe166cfcdf11f7c06666a0c746e7",
+    "parent": "4ade9f1e5d68fb5d61300a21e35597940d4f66a657463f14dec24ff40424f1f2",
+    "timestamp": "2026-07-31T06:15:35.101Z",
+    "source": "profile:0001966287",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/acef5a8a269213c4e0e60a77cbe8f4bd13fcbe166cfcdf11f7c06666a0c746e7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.102Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

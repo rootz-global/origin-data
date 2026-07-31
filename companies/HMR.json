@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Heidmar Maritime Holdings Corp. is a maritime company operating in the tanker and dry bulk shipping industry. The company manages vessel pools for tanker and dry bulk carriers, providing commercial management and chartering services. Heidmar operates as a pool manager, coordinating fleets of vessels for charterers and pool partners in the international seaborne shipping market.",
+  "tags": [
+    "tanker-shipping",
+    "dry-bulk-shipping",
+    "international-seaborne-shipping",
+    "crude-oil-transportation",
+    "international-maritime-organization-(imo)-regulations",
+    "section-404(a)-of-the-sarbanes-oxley-act",
+    "nasdaq-listing-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HMR",
   "origin": {
-    "leaf": "8c0cf08e1dae77f3d40b449b5ef21dc7ac1d7d07362b8b911e6095e94a107b98",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.535Z",
-    "source": null,
+    "leaf": "9fed466fe9fd4fe466cb5b8f4e5ac66bdbf7b4b90a7b9130e87df9fbf12d50c5",
+    "parent": "46e5b8df21dbe3e946ec1e1a0054eeef3b51932c7c2467182a499f9e93f32a3d",
+    "timestamp": "2026-07-31T06:15:17.688Z",
+    "source": "0000950170-25-072593",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8c0cf08e1dae77f3d40b449b5ef21dc7ac1d7d07362b8b911e6095e94a107b98",
+    "verify": "https://origin.rootz.global/api/verify/9fed466fe9fd4fe466cb5b8f4e5ac66bdbf7b4b90a7b9130e87df9fbf12d50c5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.535Z",
+    "exported_at": "2026-07-31T06:15:17.688Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

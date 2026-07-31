@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PONY",
+  "name": "Pony AI Inc.",
+  "cik": "0001969302",
+  "summary": "Pony AI Inc. is an autonomous driving technology company operating robotaxi and robotruck fleets. The company develops autonomous driving solutions, investing heavily in R&D with expenses of $240.2 million in 2024. It operates in China and the United States, partnering with OEM manufacturers to integrate its autonomous driving technology into vehicles for commercial robotaxi and robotruck services.",
+  "products": [
+    {
+      "name": "Robotaxi Fleet",
+      "type": "service",
+      "description": "Autonomous ride-hailing service using self-driving vehicles equipped with Pony AI's autonomous driving technology."
+    },
+    {
+      "name": "Robotruck Fleet",
+      "type": "service",
+      "description": "Autonomous trucking service using self-driving trucks equipped with Pony AI's autonomous driving technology."
+    },
+    {
+      "name": "Autonomous Driving Solutions",
+      "type": "software",
+      "description": "Core autonomous driving technology integrated into OEM partner vehicles for commercial deployment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "OEM partners (unnamed)",
+      "partnership_type": "OEM",
+      "description": "Partnerships with vehicle manufacturers to integrate Pony AI's autonomous driving technology into their vehicles.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PONY/profile",
+  "origin": {
+    "leaf": "11c8c51b9e08c0374c61c4753a6ac29524b4b1ac1876107436506e08fde0a3ef",
+    "parent": "cafd399b1c26a2ea5c6e503321568f736a62687a4a018f96e84e48ac080a9f32",
+    "timestamp": "2026-07-31T06:15:31.132Z",
+    "source": "profile:0001969302",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/11c8c51b9e08c0374c61c4753a6ac29524b4b1ac1876107436506e08fde0a3ef",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.132Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

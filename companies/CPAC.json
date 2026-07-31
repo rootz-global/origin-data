@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Cementos Pacasmayo SAA is a Peruvian cement producer primarily serving the northern region of Peru. The company manufactures and sells cement and related construction products, including concrete and precast materials. It operates production facilities and maintains a distribution network in northern Peru, serving customers in the self-construction segment as well as private and public construction projects.",
+  "tags": [
+    "self-construction-segment",
+    "private-construction",
+    "public-infrastructure-and-construction",
+    "northern-region-of-peru"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CPAC",
   "origin": {
-    "leaf": "0f1290fa948441a0f0f7eee0328ba684ef60a8b69f7774d6d741ccbe5f09bafa",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.155Z",
-    "source": null,
+    "leaf": "589968e772666aca3d98fcaa2563614ce71fab370d7194e41f5e190e65f3a78a",
+    "parent": "fad8fe3adcbfc9532760a19f878f01949a5959b08fb599615c40be0e7cc45571",
+    "timestamp": "2026-07-31T06:15:09.458Z",
+    "source": "0001213900-25-036914",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0f1290fa948441a0f0f7eee0328ba684ef60a8b69f7774d6d741ccbe5f09bafa",
+    "verify": "https://origin.rootz.global/api/verify/589968e772666aca3d98fcaa2563614ce71fab370d7194e41f5e190e65f3a78a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.155Z",
+    "exported_at": "2026-07-31T06:15:09.458Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

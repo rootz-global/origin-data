@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "XPENG INC. (XPEV) is a China-based smart electric vehicle (EV) company that designs, develops, manufactures, and sells Smart EVs. Its product lineup includes the P7i, G9, G6, X9, MONA M03, and P7+ models. The company operates primarily through PRC subsidiaries and uses a VIE structure for certain regulated businesses. XPENG also engages in IoV (Internet of Vehicles) and autonomous driving technology development.",
+  "tags": [
+    "smart-electric-vehicles",
+    "internet-of-vehicles-(iov)",
+    "autonomous-driving-technology",
+    "china-automotive-market",
+    "miit-vehicle-manufacturers-and-products-announcement",
+    "prc-cybersecurity-and-data-security-regulations",
+    "pcaob-audit-inspection-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/XPEV",
   "origin": {
-    "leaf": "c48016ce9e5bb8c4309d08a1607596bcdc831edc5abe2552574bc68112c1fa11",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.438Z",
-    "source": null,
+    "leaf": "55bf536f4a4bb40974c71fb80a3c5f63ae7b87e75899dea3810871d92381268a",
+    "parent": "daf11115081ed462645ae94202a631e4f2a10fd725b7f7e287b5b80cc084592c",
+    "timestamp": "2026-07-31T06:15:04.343Z",
+    "source": "0001193125-25-082001",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c48016ce9e5bb8c4309d08a1607596bcdc831edc5abe2552574bc68112c1fa11",
+    "verify": "https://origin.rootz.global/api/verify/55bf536f4a4bb40974c71fb80a3c5f63ae7b87e75899dea3810871d92381268a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.438Z",
+    "exported_at": "2026-07-31T06:15:04.343Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

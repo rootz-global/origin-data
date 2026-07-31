@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Flex LNG Ltd. is a Bermuda-incorporated company engaged in the transportation of liquefied natural gas (LNG) via a fleet of LNG carriers. The company derives substantially all revenues from the LNG carrier segment through time charter contracts. Its vessels operate worldwide, and the company is listed on stock exchanges with ordinary shares traded publicly.",
+  "tags": [
+    "lng-shipping",
+    "lng-carrier-charter-market",
+    "global-seaborne-energy-transportation",
+    "eu-emission-trading-scheme-(eu-ets)",
+    "fueleu-maritime-regulation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FLNG",
   "origin": {
-    "leaf": "6b9b3c7e551e62ec4ccffdd368c331cd99d725ae31441290ae3321aa7d5dac45",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.953Z",
-    "source": null,
+    "leaf": "eab7b93313cee87c60abff2a69dc90e75fa44974ff40512fd794554bc5137c9d",
+    "parent": "28849c68ee7b57a63bea955b07da554e66c8673e634f0afbd05684d777746b11",
+    "timestamp": "2026-07-31T06:15:07.518Z",
+    "source": "0001628280-26-012574",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6b9b3c7e551e62ec4ccffdd368c331cd99d725ae31441290ae3321aa7d5dac45",
+    "verify": "https://origin.rootz.global/api/verify/eab7b93313cee87c60abff2a69dc90e75fa44974ff40512fd794554bc5137c9d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.953Z",
+    "exported_at": "2026-07-31T06:15:07.518Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

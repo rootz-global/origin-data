@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0531",
-  "summary": null,
-  "tags": [],
+  "summary": "New Oriental Education & Technology Group Inc. is a China-based private education company offering a diverse range of educational programs, services, and products to students of all ages across China. Its offerings include non-Academic after-school tutoring, intelligent learning systems and devices providing digital educational resources, and various other educational services. The company operates schools and learning centers nationwide and markets under the New Oriental brand.",
+  "tags": [
+    "k-12-private-education-in-china",
+    "after-school-tutoring-services",
+    "digital-educational-technology",
+    "non-academic-supplemental-education"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EDU",
   "origin": {
-    "leaf": "4f7c6d77cac3184d632825c273ab8bdd5b1a5f7e572efeb2ee7411f49548227e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.510Z",
-    "source": null,
+    "leaf": "54ee67827066b441fa0c18b3d92786cedf9ea67ee850e3362e9572a2c50fc6a8",
+    "parent": "0457309276b1c27c752957d84dfd409eb9a648653979f9375bbe64baab50c03d",
+    "timestamp": "2026-07-31T06:15:05.024Z",
+    "source": "0001193125-25-216394",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4f7c6d77cac3184d632825c273ab8bdd5b1a5f7e572efeb2ee7411f49548227e",
+    "verify": "https://origin.rootz.global/api/verify/54ee67827066b441fa0c18b3d92786cedf9ea67ee850e3362e9572a2c50fc6a8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.510Z",
+    "exported_at": "2026-07-31T06:15:05.024Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

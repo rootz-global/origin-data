@@ -8,12 +8,16 @@
   "sic_description": "Motor Vehicle Parts & Accessories",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2014",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Micropolis AI Robotics (MCRP) is a UAE-based robotics and AI company incorporated as a holding company in February 2023, with subsidiary operations dating to 2014. The company develops customized robotics solutions, primarily through B2B collaborations. It is pre-revenue, with commercial production of robotics expected by Q2 2025. Key partners include Dubai Police. The company develops major robotic components in-house.",
+  "tags": [
+    "b2b-robotics",
+    "ai-technology",
+    "public-safety-/-law-enforcement"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MCRP",
   "origin": {
-    "leaf": "05f34f052e86539cf7c9040a4af47eee77080d744625bc81b917c3c24b36d649",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.256Z",
-    "source": null,
+    "leaf": "e6ef6e70eb69ff221c2a3a3421d3a574486617b268fba1e254fd645ffe1c34ab",
+    "parent": "0e2d31c544197062422e2099bf76364da2733dc6fd8da9a11f1660d7245b65a3",
+    "timestamp": "2026-07-31T06:15:15.835Z",
+    "source": "0001213900-25-040772",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/05f34f052e86539cf7c9040a4af47eee77080d744625bc81b917c3c24b36d649",
+    "verify": "https://origin.rootz.global/api/verify/e6ef6e70eb69ff221c2a3a3421d3a574486617b268fba1e254fd645ffe1c34ab",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.256Z",
+    "exported_at": "2026-07-31T06:15:15.835Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Rich Sparkle Holdings Ltd (ANPA) is a BVI-incorporated holding company that conducts operations in Hong Kong through its wholly-owned Hong Kong subsidiary, ANPA (HK). The company operates exclusively in Hong Kong as a special administrative region of the PRC. The filing does not specify the particular products or services offered by the operating subsidiary beyond its Hong Kong-based business operations.",
+  "tags": [
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ANPA",
   "origin": {
-    "leaf": "3d92efdf70468f86a94f45beb95267171e3a3d0895d7814e88ea96cc24cd0943",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.191Z",
-    "source": null,
+    "leaf": "754629054f550b6e32ea954c88a28d1196fa1261bc35e42ade07bf648f4b780d",
+    "parent": "6ee6f27abf4e45b383f75a136acf3fa6bd27e2fe4a77b3e9ca24056fb3f1545a",
+    "timestamp": "2026-07-31T06:15:15.476Z",
+    "source": "0001213900-26-013131",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3d92efdf70468f86a94f45beb95267171e3a3d0895d7814e88ea96cc24cd0943",
+    "verify": "https://origin.rootz.global/api/verify/754629054f550b6e32ea954c88a28d1196fa1261bc35e42ade07bf648f4b780d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.191Z",
+    "exported_at": "2026-07-31T06:15:15.476Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

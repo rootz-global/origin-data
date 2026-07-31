@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GHG",
+  "name": "GreenTree Hospitality Group Ltd.",
+  "cik": "0001724755",
+  "summary": "GreenTree Hospitality Group Ltd. is a China-based hospitality and restaurant company that operates primarily through franchising and hotel management. The company derives its revenues primarily from operations in China, offering services in the travel, hospitality, and restaurant industries. It operates through subsidiaries in China and has listed its securities overseas as American Depositary Shares (ADSs).",
+  "products": [
+    {
+      "name": "Hotel Franchise Services",
+      "type": "service",
+      "description": "Franchising and management services for hotels operating under GreenTree brands in China."
+    },
+    {
+      "name": "Restaurant Services",
+      "type": "service",
+      "description": "Restaurant industry operations and related hospitality services in China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GHG/profile",
+  "origin": {
+    "leaf": "e0dfb5f662cf54c2348f78d46d652411cecab5d2614520eb0dc3c20e9c067476",
+    "parent": "e605c296190f6bb6852f943bff57d6e591b387d0dac12ae8866426e3f1eec128",
+    "timestamp": "2026-07-31T06:15:40.490Z",
+    "source": "profile:0001724755",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e0dfb5f662cf54c2348f78d46d652411cecab5d2614520eb0dc3c20e9c067476",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.490Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

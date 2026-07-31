@@ -1,0 +1,80 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CCEC",
+  "name": "Capital Clean Energy Carriers Corp.",
+  "cik": "0001392326",
+  "summary": "Capital Clean Energy Carriers Corp. (CCEC) is a shipping company operating a fleet of LNG carriers, container carriers, and dry bulk vessels under long-term time and voyage charters. The company charters vessels to major energy and shipping companies including BP, Cheniere, Hapag-Lloyd, Hartree, and Engie. Revenue is primarily generated through time charter agreements with third-party charterers.",
+  "products": [
+    {
+      "name": "LNG Carrier Charter Services",
+      "type": "service",
+      "description": "Long-term time charter services for LNG/C vessels to energy companies such as BP and Cheniere."
+    },
+    {
+      "name": "Container Carrier Charter Services",
+      "type": "service",
+      "description": "Time charter services for container vessels including M/V Itajai Express and M/V Buenaventura Express."
+    },
+    {
+      "name": "Dry Bulk Vessel Charter Services",
+      "type": "service",
+      "description": "Charter services for dry bulk vessels under time and voyage charter agreements."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "BP",
+      "partnership_type": "strategic",
+      "description": "BP accounted for 31% of company revenues in 2023 as a time charterer.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cheniere",
+      "partnership_type": "strategic",
+      "description": "Cheniere accounted for 23% of company revenues in 2023 as a time charterer.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hapag-Lloyd",
+      "partnership_type": "strategic",
+      "description": "Hapag-Lloyd accounted for 15% of company revenues in 2023 as a time charterer.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hartree",
+      "partnership_type": "strategic",
+      "description": "Hartree accounted for 15% of company revenues in 2023 as a time charterer.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Engie",
+      "partnership_type": "strategic",
+      "description": "Engie accounted for 10% of company revenues in 2023 as a time charterer.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Capital Maritime",
+      "partnership_type": "strategic",
+      "description": "Capital Maritime and its affiliates provide vessel dropdown opportunities and management services.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CCEC/profile",
+  "origin": {
+    "leaf": "ca4d6d22bf242c6df55aae43ceefb7230944ecf75f73acf4e1de79894f0df3f0",
+    "parent": "ab2434f00c3f8c63e2006d9da412657c800857e671cf3173c40c2fe82dd49103",
+    "timestamp": "2026-07-31T06:15:34.559Z",
+    "source": "profile:0001392326",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ca4d6d22bf242c6df55aae43ceefb7230944ecf75f73acf4e1de79894f0df3f0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.559Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

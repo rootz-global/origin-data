@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Silver Elephant Mining Corp. is a mineral exploration company focused on vanadium, silver, and coal properties. Its key projects include the Gibellini Project (vanadium), the Pulacayo Project (silver), and the Ulaan Ovoo coal property. The company is in the exploration stage with no commercial production at most properties and has no history of profitable mining operations.",
+  "tags": [
+    "vanadium-mining-and-exploration",
+    "silver-mining-and-exploration",
+    "coal-mining-and-exploration"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SILEF",
   "origin": {
-    "leaf": "40b2d6481c8debdfd80c6871c3bcce8ffefa180cf16625297827369ed6c41dd5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.382Z",
-    "source": null,
+    "leaf": "177b1348598439b4a24bc0fc0dfc5007f67f1def2f03b81b720eb2cee4df1724",
+    "parent": "7182618f3df8fbeb4812c16f1acf2e2c847499b75ed787366e94d48a9f9a49dd",
+    "timestamp": "2026-07-31T06:15:26.446Z",
+    "source": "0001654954-22-006300",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/40b2d6481c8debdfd80c6871c3bcce8ffefa180cf16625297827369ed6c41dd5",
+    "verify": "https://origin.rootz.global/api/verify/177b1348598439b4a24bc0fc0dfc5007f67f1def2f03b81b720eb2cee4df1724",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.382Z",
+    "exported_at": "2026-07-31T06:15:26.446Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TTAM",
+  "name": "Titan America SA",
+  "cik": "0002035304",
+  "summary": "Titan America SA is a U.S.-focused construction materials company that produces and sells cement, aggregates, ready-mix concrete, precast concrete products (including concrete block), and mortars. The company operates primarily in the Mid-Atlantic region, serving residential and non-residential construction markets. Its products are distributed via truck, rail, and barge from facilities located adjacent to owned limestone reserves.",
+  "products": [
+    {
+      "name": "Cement",
+      "type": "hardware",
+      "description": "Portland cement produced via kilning and grinding processes using limestone from owned reserves."
+    },
+    {
+      "name": "Aggregates",
+      "type": "hardware",
+      "description": "Construction aggregates sourced from owned and leased quarry reserves."
+    },
+    {
+      "name": "Ready-mix concrete",
+      "type": "hardware",
+      "description": "Concrete mixed to specification and delivered to construction sites."
+    },
+    {
+      "name": "Precast concrete products",
+      "type": "hardware",
+      "description": "Includes concrete block and other precast items for construction use."
+    },
+    {
+      "name": "Mortars",
+      "type": "hardware",
+      "description": "Cement-based mortar products for construction applications."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TTAM/profile",
+  "origin": {
+    "leaf": "8eddce40a91611dd1a046f9b63f954a4cbfe4d551fbec941fa34515e1c6939f0",
+    "parent": "cba526c04677f19c2a009bd9d7a76cf7e2f0d0048c1d575ef720bea2589765f8",
+    "timestamp": "2026-07-31T06:15:32.854Z",
+    "source": "profile:0002035304",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8eddce40a91611dd1a046f9b63f954a4cbfe4d551fbec941fa34515e1c6939f0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.854Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

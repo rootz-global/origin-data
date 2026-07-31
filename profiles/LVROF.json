@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LVROF",
+  "name": "Lavoro Ltd",
+  "cik": "0001945711",
+  "summary": "Lavoro Ltd is a Latin American agricultural inputs distributor operating primarily in Brazil, Colombia, and other Latin American countries. The company distributes agrochemicals, fertilizers, and seeds to farmers, and operates retail facilities staffed by responsible technicians. Lavoro pursues growth through acquisitions and joint ventures in the agricultural sector, subject to regulatory oversight by Brazilian authorities including CADE, MAPA, ANVISA, and IBAMA.",
+  "products": [
+    {
+      "name": "Agrochemicals",
+      "type": "service",
+      "description": "Chemical crop protection products distributed to farmers, regulated by ANVISA and MAPA."
+    },
+    {
+      "name": "Fertilizers",
+      "type": "service",
+      "description": "Agricultural fertilizer products distributed through Lavoro's retail network."
+    },
+    {
+      "name": "Seeds",
+      "type": "service",
+      "description": "Agricultural seeds commercialized through Lavoro's distribution facilities."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LVROF/profile",
+  "origin": {
+    "leaf": "1107c4d0f79a8302a1d152a5f710a5a69fb921450dc7170ce4916f8e38949f80",
+    "parent": "4817cc3de945da6c867be8fa463fa47fd3b2bd96718f82be4908a84b693c1af6",
+    "timestamp": "2026-07-31T06:15:54.114Z",
+    "source": "profile:0001945711",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1107c4d0f79a8302a1d152a5f710a5a69fb921450dc7170ce4916f8e38949f80",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:54.114Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

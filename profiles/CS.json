@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CS",
+  "name": "CoinShares PLC",
+  "cik": "0002087587",
+  "summary": "CoinShares PLC (formerly Odysseus Holdings Limited) is a Jersey-incorporated holding company that owns 100% of CoinShares International Limited, a leading digital asset investment business. Following a Business Combination with Vine Hill Capital Investment Corp., CoinShares PLC became the ultimate holding company. Prior to the combination, CoinShares International Limited's ordinary shares were listed on the Nasdaq First North Growth Market in Stockholm, Sweden. All business operations are conducted through CoinShares International Limited and its subsidiaries.",
+  "products": [
+    {
+      "name": "Digital Asset Investment Services",
+      "type": "service",
+      "description": "Investment products and services in digital assets offered through CoinShares International Limited and its subsidiaries."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "White & Case LLP",
+      "partnership_type": "strategic",
+      "description": "U.S. securities counsel for the Company before and after the Business Combination.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Carey Olsen Jersey LLP",
+      "partnership_type": "strategic",
+      "description": "Jersey law counsel for the Company before and after the Business Combination.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CS/profile",
+  "origin": {
+    "leaf": "7279c302fad298310d84df0254d34bcf444510321390be48f41f97152c774e39",
+    "parent": "c188577f1ad16501987451c1f3b4842ce76629bcaba7360f56a22a8cc3629837",
+    "timestamp": "2026-07-31T06:15:51.835Z",
+    "source": "profile:0002087587",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7279c302fad298310d84df0254d34bcf444510321390be48f41f97152c774e39",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.835Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

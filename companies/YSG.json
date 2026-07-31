@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Yatsen Holding Ltd is a China-based beauty company that sells beauty and skincare products through e-commerce platforms, offline experience stores, and distributors. The company operates multiple brands, uses ODM/OEM manufacturing partners, and markets products via brand ambassadors and KOLs. In 2024, 16.9% of net revenues came from distributor sales. It targets consumers seeking affordable, high-quality beauty products.",
+  "tags": [
+    "beauty-and-skincare-retail-in-china",
+    "e-commerce-beauty-sales",
+    "offline-beauty-retail",
+    "distributor-based-beauty-sales"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YSG",
   "origin": {
-    "leaf": "c720e775c72a8e9027b0766c10adff6d9df44e663fe032c91eefd1bb6e63f9b3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.722Z",
-    "source": null,
+    "leaf": "f073a6882d69f943a372c4d47f5bf958222d5eae077bae9b18c5ed1748bb97f2",
+    "parent": "e03288711320349f50e4737685e7dc3931be1145c8138c39d367a9a25b1a18ad",
+    "timestamp": "2026-07-31T06:15:12.163Z",
+    "source": "0000950170-25-056464",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c720e775c72a8e9027b0766c10adff6d9df44e663fe032c91eefd1bb6e63f9b3",
+    "verify": "https://origin.rootz.global/api/verify/f073a6882d69f943a372c4d47f5bf958222d5eae077bae9b18c5ed1748bb97f2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.722Z",
+    "exported_at": "2026-07-31T06:15:12.163Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

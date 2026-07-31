@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DQ",
+  "name": "DAQO NEW ENERGY CORP.",
+  "cik": "0001477641",
+  "summary": "Daqo New Energy Corp. is a Cayman Islands-incorporated holding company that manufactures and sells high-purity polysilicon in China through its PRC subsidiaries. Polysilicon is a key raw material used in the solar photovoltaic industry for the production of solar cells and modules. The company operates manufacturing facilities in Xinjiang, China, and sells primarily to solar wafer manufacturers.",
+  "products": [
+    {
+      "name": "High-purity polysilicon",
+      "type": "hardware",
+      "description": "A key raw material used in the manufacturing of solar cells and modules for the photovoltaic industry."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DQ/profile",
+  "origin": {
+    "leaf": "2029d12bc06a47326226333536b01d156e51b40044485719268bf4cca7c0dae0",
+    "parent": "39428c34083fb486652c4d8df0b148be2ffd5108dcaa67d9a95490df23924177",
+    "timestamp": "2026-07-31T06:15:34.180Z",
+    "source": "profile:0001477641",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2029d12bc06a47326226333536b01d156e51b40044485719268bf4cca7c0dae0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.180Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Lianhe Sowell International Group Ltd is a China-based company operating in the machine vision industry. It provides machine vision technology-empowered solutions and face recognition products to customers' factories in China and overseas. The company maintains long-term cooperative relationships with repeat customers, offering high-quality products under standard sales agreements, and has long-term framework agreements with Dongguan Kangzhihui Electronics Co., Ltd. and Shenzhen Zhongnan High-tech Co., Ltd.",
+  "tags": [
+    "machine-vision-industry-in-china",
+    "industrial-automation",
+    "face-recognition-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LHSW",
   "origin": {
-    "leaf": "d192117485a8f4113e23744135e80a5eebf6c619bb887bdc5725e3a263c13a67",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.221Z",
-    "source": null,
+    "leaf": "a9a8a608b09ac6fdbf35008edd8ecda0c3ac7d5a8fdcef6a03fa1ceaaf731198",
+    "parent": "7f3a99534b3937a6d5d67121451c65588a200173bf64ec191ce36de71177c82d",
+    "timestamp": "2026-07-31T06:15:20.222Z",
+    "source": "0001213900-25-077169",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d192117485a8f4113e23744135e80a5eebf6c619bb887bdc5725e3a263c13a67",
+    "verify": "https://origin.rootz.global/api/verify/a9a8a608b09ac6fdbf35008edd8ecda0c3ac7d5a8fdcef6a03fa1ceaaf731198",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.221Z",
+    "exported_at": "2026-07-31T06:15:20.222Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

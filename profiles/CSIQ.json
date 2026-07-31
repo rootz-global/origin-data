@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CSIQ",
+  "name": "Canadian Solar Inc.",
+  "cik": "0001375877",
+  "summary": "Canadian Solar Inc. is a Canadian parent company with consolidated subsidiaries engaged in solar energy. The company manufactures solar photovoltaic modules and develops, builds, and operates solar power plants globally. It has significant manufacturing operations in China and provides solar energy solutions including modules, energy storage systems, and utility-scale solar projects across international markets.",
+  "products": [
+    {
+      "name": "Solar PV Modules",
+      "type": "hardware",
+      "description": "Photovoltaic solar modules manufactured primarily in China for global markets."
+    },
+    {
+      "name": "Energy Storage Systems",
+      "type": "hardware",
+      "description": "Battery energy storage solutions offered alongside solar power products."
+    },
+    {
+      "name": "Utility-Scale Solar Projects",
+      "type": "service",
+      "description": "Development, construction, and operation of large-scale solar power plants globally."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CSIQ/profile",
+  "origin": {
+    "leaf": "8c2fa6502919cd2d4d48eff2df85f523c8bb6731976b4e9d78dc42e61657eab4",
+    "parent": "6d30f6f0b841e80d2b8d7325867572d6ed4288fdb6dc4ed11b0b4ba94c392401",
+    "timestamp": "2026-07-31T06:15:34.907Z",
+    "source": "profile:0001375877",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8c2fa6502919cd2d4d48eff2df85f523c8bb6731976b4e9d78dc42e61657eab4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.907Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

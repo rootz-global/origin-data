@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SFL",
+  "name": "SFL Corp Ltd.",
+  "cik": "0001289877",
+  "summary": "SFL Corporation Ltd. is a Bermuda-incorporated shipping and offshore company that owns and operates a diversified fleet engaged in transporting crude oil and oil products, dry bulk cargoes, containerized cargoes, and rolling cargo (car carriers), as well as offshore drilling and related activities. The company charters its vessels to customers under various charter arrangements and generates revenue from these charter hire agreements across multiple global shipping markets.",
+  "products": [
+    {
+      "name": "Crude Oil Tankers",
+      "type": "service",
+      "description": "Vessels engaged in seaborne transportation of crude oil under charter agreements."
+    },
+    {
+      "name": "Oil Product Tankers",
+      "type": "service",
+      "description": "Vessels transporting refined oil products under charter arrangements."
+    },
+    {
+      "name": "Dry Bulk Carriers",
+      "type": "service",
+      "description": "Vessels carrying dry bulk cargoes such as commodities and raw materials."
+    },
+    {
+      "name": "Container Vessels",
+      "type": "service",
+      "description": "Vessels transporting containerized cargo measured in TEU (twenty-foot equivalent units)."
+    },
+    {
+      "name": "Car Carriers",
+      "type": "service",
+      "description": "Vessels transporting rolling cargo measured in CEU (car equivalent units)."
+    },
+    {
+      "name": "Offshore Drilling Units",
+      "type": "service",
+      "description": "Assets engaged in offshore drilling and related activities."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SFL/profile",
+  "origin": {
+    "leaf": "d541ff94f39747f190e6c69112a982d967158954e31455dc55405f81bb20efb5",
+    "parent": "1ed81fdae7bc65732b9710ce62404f3a093c307e63a391295fe783a57594e8f0",
+    "timestamp": "2026-07-31T06:15:34.154Z",
+    "source": "profile:0001289877",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d541ff94f39747f190e6c69112a982d967158954e31455dc55405f81bb20efb5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.154Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

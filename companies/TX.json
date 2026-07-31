@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ternium S.A. is a steel and mining company that produces flat and long steel products for various industries. Its mining segment includes iron ore exploration and exploitation operations through subsidiaries Las Encinas and Consorcio Peña Colorada in Mexico, and Mineração Usiminas in Brazil. The company supplies steel products across multiple markets and faces risks related to environmental regulations, community relations, and mining concessions.",
+  "tags": [
+    "steel-manufacturing",
+    "iron-ore-mining",
+    "mexico",
+    "brazil"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TX",
   "origin": {
-    "leaf": "ab5c53a7a3a17a7ece01597b7305e59b48f823cc5337c8caeaacae07338b77d5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.541Z",
-    "source": null,
+    "leaf": "70d433854bb25f1de132f92766f7acd3dc9bf117afa5ccfa89d521c957ac85b7",
+    "parent": "453a968ee417d3e70e8f3788ae464d80e735002a6cf8986deac74cb7a044ca02",
+    "timestamp": "2026-07-31T06:15:05.315Z",
+    "source": "0001342874-26-000020",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ab5c53a7a3a17a7ece01597b7305e59b48f823cc5337c8caeaacae07338b77d5",
+    "verify": "https://origin.rootz.global/api/verify/70d433854bb25f1de132f92766f7acd3dc9bf117afa5ccfa89d521c957ac85b7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.541Z",
+    "exported_at": "2026-07-31T06:15:05.315Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

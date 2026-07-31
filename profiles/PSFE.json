@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PSFE",
+  "name": "Paysafe Ltd",
+  "cik": "0001833835",
+  "summary": "Paysafe Ltd is a global payments platform specializing in payment processing and digital wallets. The company operates through two primary segments: Merchant Solutions (payment processing for merchants) and Digital Wallets (eCash and digital wallet services for consumers). Paysafe serves merchants, consumers, and regulated industries including online gambling and gaming, offering products such as Skrill, NETELLER, and paysafecard across multiple geographies.",
+  "products": [
+    {
+      "name": "Skrill",
+      "type": "platform",
+      "description": "Digital wallet platform for consumer payments and money transfers."
+    },
+    {
+      "name": "NETELLER",
+      "type": "platform",
+      "description": "Digital wallet service primarily used in online gambling and gaming verticals."
+    },
+    {
+      "name": "paysafecard",
+      "type": "service",
+      "description": "eCash prepaid payment solution allowing consumers to pay online without bank accounts."
+    },
+    {
+      "name": "Digital Wallet",
+      "type": "platform",
+      "description": "Broader digital wallet business segment offering electronic money and payment services."
+    },
+    {
+      "name": "Merchant Solutions",
+      "type": "service",
+      "description": "Payment processing services for merchants across various industry verticals."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PSFE/profile",
+  "origin": {
+    "leaf": "21e97215a7a46d198de17ce4c14281484ede22c73187fabe1a7a1f9e546cece1",
+    "parent": "ce2ce4a64ecf606e0422fc534ccdd81afe08aa23d676cfa56ea0e310542ced97",
+    "timestamp": "2026-07-31T06:15:36.747Z",
+    "source": "profile:0001833835",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/21e97215a7a46d198de17ce4c14281484ede22c73187fabe1a7a1f9e546cece1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.747Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "BeLive Holdings (BLIV) is a Singapore-based technology company that provides e-commerce solutions under the 'BeLive Solutions' brand. Its platform enables live commerce and shoppable short videos for clients ranging from small and midsize businesses to large enterprises. The company offers subscription-based services and customer solutions, helping businesses integrate interactive video commerce into their e-commerce platforms.",
+  "tags": [
+    "small-and-midsize-businesses",
+    "mid-market-enterprises",
+    "large-enterprise-customers",
+    "e-commerce",
+    "ifrs"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BLIV",
   "origin": {
-    "leaf": "4da1ccfe83ee661dd9507583542930b7cb6623cd9edb0a5827e147a448cd04b7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.737Z",
-    "source": null,
+    "leaf": "c342d452b7dce97d23d4a9959d40401f7fdcb8d884ec667082fb4843fc50a741",
+    "parent": "c92f422136c82133616378c08bd147f35231e1ae6cf5fa0f92826c747a2ec64c",
+    "timestamp": "2026-07-31T06:15:18.450Z",
+    "source": "0001641172-25-010956",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4da1ccfe83ee661dd9507583542930b7cb6623cd9edb0a5827e147a448cd04b7",
+    "verify": "https://origin.rootz.global/api/verify/c342d452b7dce97d23d4a9959d40401f7fdcb8d884ec667082fb4843fc50a741",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.737Z",
+    "exported_at": "2026-07-31T06:15:18.450Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

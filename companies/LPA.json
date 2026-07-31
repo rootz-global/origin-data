@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Logistic Properties of the Americas (LPA) is a real estate company focused on industrial and logistics properties across Latin America, specifically operating in Costa Rica, Colombia, Peru, and Mexico. The company develops, acquires, and leases industrial facilities to tenants in consumer goods distribution (37.4% of GLA), retail (23.7%), third-party logistics (31.3%), and other industries (7.6%), serving the growing demand for logistics and warehouse space in emerging markets.",
+  "tags": [
+    "consumer-goods-distribution",
+    "retail",
+    "third-party-logistics",
+    "industrial-real-estate",
+    "latin-american-emerging-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LPA",
   "origin": {
-    "leaf": "f9793d557b5529999af8c9af5f524ca04f1a45ee1abb43708201f89f4a3525d0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.201Z",
-    "source": null,
+    "leaf": "5e1d89082d8def0c126571c26c320b714dfcd5a8c833f7412d92e977e555fab9",
+    "parent": "5615acbcdc0a7368759df5bd8aca462f7291231f8f760f3110cc9bcdabcec86d",
+    "timestamp": "2026-07-31T06:15:15.540Z",
+    "source": "0001997711-26-000045",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f9793d557b5529999af8c9af5f524ca04f1a45ee1abb43708201f89f4a3525d0",
+    "verify": "https://origin.rootz.global/api/verify/5e1d89082d8def0c126571c26c320b714dfcd5a8c833f7412d92e977e555fab9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.201Z",
+    "exported_at": "2026-07-31T06:15:15.540Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

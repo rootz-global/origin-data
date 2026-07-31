@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ferrovial SE is a global infrastructure company specializing in the development, investment, operation, and maintenance of transportation infrastructure assets. Its core businesses include toll roads (notably 407 ETR in Canada and express lanes in the US), airports (including a stake in Heathrow and the New Terminal One at JFK), and a Construction Division. The company operates across multiple geographies including the US, Canada, and Europe.",
+  "tags": [
+    "toll-roads-and-managed-lanes",
+    "airport-infrastructure",
+    "construction",
+    "infrastructure-investment-and-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FER",
   "origin": {
-    "leaf": "bd643b46744c927fed99baf234fc8dfcd08e58db7a66f0ca1c55e6bd4d32d192",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.349Z",
-    "source": null,
+    "leaf": "d83cc7768cb64d97bafbc072f9fbaf4274062a30d00e260662b015dc2f4e6924",
+    "parent": "5cec527d5ad48eea4903d280999bb51897e195d256aefdf374ac0e68fda017ce",
+    "timestamp": "2026-07-31T06:15:03.437Z",
+    "source": "0001628280-26-011789",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bd643b46744c927fed99baf234fc8dfcd08e58db7a66f0ca1c55e6bd4d32d192",
+    "verify": "https://origin.rootz.global/api/verify/d83cc7768cb64d97bafbc072f9fbaf4274062a30d00e260662b015dc2f4e6924",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.349Z",
+    "exported_at": "2026-07-31T06:15:03.437Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "National Steel Co (Companhia Siderúrgica Nacional) is a Brazilian integrated producer of steel, iron ore, and cement products. The company operates mining, steel, cement, logistics, and energy businesses primarily in Brazil. It exports products internationally and is affected by global steel and iron ore markets, particularly China as the largest world steel producer and main iron ore consumer.",
+  "tags": [
+    "steel",
+    "iron-ore",
+    "cement",
+    "logistics",
+    "energy",
+    "ifrs-accounting-standards-as-issued-by-the-iasb"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SID",
   "origin": {
-    "leaf": "561e4545b8f21ac3878f163e4320038687a9b5c28caee58f338c2fd7a19a40f8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.943Z",
-    "source": null,
+    "leaf": "34ad7433561a526bdc203b0f47fe27c3bc167031ee651eb76768d4fdc8b2645a",
+    "parent": "18a620b82e3e40a3102fa7c5c41277a73a4fce9e8a6b0ee42864ee0d6df0bc11",
+    "timestamp": "2026-07-31T06:15:07.438Z",
+    "source": "0001292814-25-001805",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/561e4545b8f21ac3878f163e4320038687a9b5c28caee58f338c2fd7a19a40f8",
+    "verify": "https://origin.rootz.global/api/verify/34ad7433561a526bdc203b0f47fe27c3bc167031ee651eb76768d4fdc8b2645a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.943Z",
+    "exported_at": "2026-07-31T06:15:07.438Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

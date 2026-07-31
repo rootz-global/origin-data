@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Galiano Gold Inc. (formerly Keegan Resources) is a Canadian gold exploration company focused on the Esaase Concession mineral property located in Ghana. The company has no revenue-generating operations and is in the exploration stage. It has completed core drilling programs to determine measured, indicated, and inferred mineral resources at the Esaase Property, with no known commercial ore reserves established.",
+  "tags": [
+    "gold-exploration",
+    "mining-exploration-in-ghana",
+    "ni-43-101",
+    "canadian-gaap",
+    "us-gaap"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GAU",
   "origin": {
-    "leaf": "c33118fe14a5f126223923d6414960b6605c24af173b02f626a5f83d1255eb06",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.263Z",
-    "source": null,
+    "leaf": "e9e738baee7bd0ebd6e02c13c4f7b6eba82bf18851ce6baa793618f5bc2bb5f0",
+    "parent": "f45b322d6df95b83a7469e549ceb0a9e8d910adad1b46d979a1db1e1703e2ff8",
+    "timestamp": "2026-07-31T06:15:10.036Z",
+    "source": "0001199073-11-000676",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c33118fe14a5f126223923d6414960b6605c24af173b02f626a5f83d1255eb06",
+    "verify": "https://origin.rootz.global/api/verify/e9e738baee7bd0ebd6e02c13c4f7b6eba82bf18851ce6baa793618f5bc2bb5f0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.263Z",
+    "exported_at": "2026-07-31T06:15:10.036Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LANV",
+  "name": "Lanvin Group Holdings Ltd",
+  "cik": "0001922097",
+  "summary": "Lanvin Group Holdings Ltd is a luxury fashion conglomerate operating multiple luxury brands. The company sells apparel, accessories, and footwear through directly operated stores (DOSs), wholesale channels, and e-commerce platforms. It competes in the personal luxury goods industry globally, targeting consumers seeking high-end fashion products across various distribution channels including digital platforms and physical retail locations in prestigious city locations worldwide.",
+  "products": [
+    {
+      "name": "Luxury Apparel",
+      "type": "hardware",
+      "description": "High-end clothing sold through directly operated stores and e-commerce platforms."
+    },
+    {
+      "name": "Luxury Accessories",
+      "type": "hardware",
+      "description": "Premium accessories sold via DTC and wholesale channels globally."
+    },
+    {
+      "name": "Luxury Footwear",
+      "type": "hardware",
+      "description": "High-end footwear products sold through retail and digital channels."
+    },
+    {
+      "name": "E-commerce Platform",
+      "type": "platform",
+      "description": "Digital platform for direct-to-consumer sales of luxury goods."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LANV/profile",
+  "origin": {
+    "leaf": "99f77f8155c4ed426d0e59bfe7e8b7591625b19d9a96c1ca1337c16b68f17061",
+    "parent": "1c980f2eae754a806a1920b3295a5abaf828fde53c90c44249a6cf3095693e83",
+    "timestamp": "2026-07-31T06:15:39.206Z",
+    "source": "profile:0001922097",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/99f77f8155c4ed426d0e59bfe7e8b7591625b19d9a96c1ca1337c16b68f17061",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.206Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

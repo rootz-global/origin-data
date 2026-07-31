@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Skyline Builders Group Holding Limited is a Cayman Islands holding company with one operating subsidiary based in Hong Kong. The company operates in the construction and building sector in Hong Kong. It generates all revenues and profits through its Hong Kong subsidiary. The company has no operations, subsidiaries, or VIE structures in mainland China and does not intend to establish any.",
+  "tags": [
+    "construction",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SKBL",
   "origin": {
-    "leaf": "490583f4277db872e30ce2d7eecbff30befd0ad250fb442dd28c4669b7dfaf1b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.583Z",
-    "source": null,
+    "leaf": "fb4386163b9d25a092c04b15d6b55460a2fd36222ec875b39c936f9043954ef8",
+    "parent": "168b1ebf6c6d3cc7435b5b25eb41987d723bff694cbf8a7bd48564858bd4c9bd",
+    "timestamp": "2026-07-31T06:15:17.876Z",
+    "source": "0001213900-25-073107",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/490583f4277db872e30ce2d7eecbff30befd0ad250fb442dd28c4669b7dfaf1b",
+    "verify": "https://origin.rootz.global/api/verify/fb4386163b9d25a092c04b15d6b55460a2fd36222ec875b39c936f9043954ef8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.583Z",
+    "exported_at": "2026-07-31T06:15:17.876Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0131",
-  "summary": null,
-  "tags": [],
+  "summary": "Predictmedix Inc. is an AI-based health screening company that develops and licenses proprietary artificial intelligence software for health and safety screening products. Its primary product, the Infectious Disease Screening Station (IDSS), screens individuals for signs of infectious disease. The company also has development-stage products for impairment screening (alcohol/cannabis) and mental health screening. It licenses its AI software to third-party fabricators and sellers, primarily Juiceworks Exhibits in North America.",
+  "tags": [
+    "workplace-health-and-safety-screening",
+    "infectious-disease-screening",
+    "impairment-screening-(alcohol/cannabis)",
+    "mental-health-screening",
+    "ifrs-(international-financial-reporting-standards)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PMEDF",
   "origin": {
-    "leaf": "399c09502181e6a6ba8cc8a61c422ce0d0eb9e931bd3e88d302738d378c1c339",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.374Z",
-    "source": null,
+    "leaf": "221c6b9c274f467ef3a8ebcc0d5c238d048e7bd19f65ef1946be1ec8bbf112c5",
+    "parent": "303803e67c04caaf764f0b3560aa40e250e594071cd56b307e69259c7ca2f1b5",
+    "timestamp": "2026-07-31T06:15:26.396Z",
+    "source": "0001062993-23-013696",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/399c09502181e6a6ba8cc8a61c422ce0d0eb9e931bd3e88d302738d378c1c339",
+    "verify": "https://origin.rootz.global/api/verify/221c6b9c274f467ef3a8ebcc0d5c238d048e7bd19f65ef1946be1ec8bbf112c5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.374Z",
+    "exported_at": "2026-07-31T06:15:26.396Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

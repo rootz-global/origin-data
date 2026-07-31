@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ADAG",
+  "name": "Adagene Inc.",
+  "cik": "0001818838",
+  "summary": "Adagene Inc. is a Cayman Islands holding company with substantive operations in China through Adagene (Suzhou) Limited and in the U.S. through Adagene Incorporated. The company is a clinical-stage biopharmaceutical company focused on developing antibody-based therapies using proprietary platforms. Its lead product candidate is ADG126 (muzastotug), currently in phase 1b/2 and phase 2 clinical studies.",
+  "products": [
+    {
+      "name": "ADG126 (muzastotug)",
+      "type": "platform",
+      "description": "Lead product candidate, an antibody-based therapy currently in phase 1b/2 and phase 2 clinical studies."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ADAG/profile",
+  "origin": {
+    "leaf": "ed57a807dfac9ad9c24c3c5ff0dd30742ed9b0646051e1f590c90a48c29ffdc3",
+    "parent": "4d8bb03d5e61c3160b134bfcde10cdb5a8b1c58b3d1087a0eb74003f668e73f0",
+    "timestamp": "2026-07-31T06:15:39.394Z",
+    "source": "profile:0001818838",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ed57a807dfac9ad9c24c3c5ff0dd30742ed9b0646051e1f590c90a48c29ffdc3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.394Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

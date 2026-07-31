@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ascendis Pharma A/S is a biopharmaceutical company applying its proprietary TransCon technology platform to develop and commercialize therapies in endocrinology rare disease and oncology. Its approved products include SKYTROFA (lonapegsomatropin) for growth hormone deficiency in pediatric and adult patients, and YORVIPATH (palopegteriparatide) for hypoparathyroidism in adults. The company operates in the U.S. and EU and has additional pipeline candidates including TransCon CNP and oncology candidates.",
+  "tags": [
+    "endocrinology-rare-disease",
+    "oncology",
+    "pediatric-growth-hormone-deficiency",
+    "adult-growth-hormone-deficiency",
+    "hypoparathyroidism",
+    "transcon-technology-platform"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ASND",
   "origin": {
-    "leaf": "df6aeb49d90c6180943fff37625d63a803d0983d2202bc8361400681d5e4f6e2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.455Z",
-    "source": null,
+    "leaf": "c311a52e6d4505141ab29b9a5c9b27dc48cd82ba27a6b39c9f8012c255a185ab",
+    "parent": "49e99f93044d1c12ff2bed22bc1cf62033af4cbff6676db5036cfff109f592ca",
+    "timestamp": "2026-07-31T06:15:04.495Z",
+    "source": "0001193125-26-046590",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/df6aeb49d90c6180943fff37625d63a803d0983d2202bc8361400681d5e4f6e2",
+    "verify": "https://origin.rootz.global/api/verify/c311a52e6d4505141ab29b9a5c9b27dc48cd82ba27a6b39c9f8012c255a185ab",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.455Z",
+    "exported_at": "2026-07-31T06:15:04.495Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

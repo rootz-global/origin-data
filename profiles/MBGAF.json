@@ -1,0 +1,72 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MBGAF",
+  "name": "DAIMLER AG",
+  "cik": "0001067318",
+  "summary": "Daimler AG is a German automotive manufacturer operating five segments: Mercedes-Benz Cars, Daimler Trucks, Mercedes-Benz Vans, Daimler Buses, and Daimler Financial Services. The company produces passenger cars under the Mercedes-Benz brand, commercial trucks, vans, and buses, while also providing financial services. In 2009, the company generated €78.9 billion in revenue across global markets.",
+  "products": [
+    {
+      "name": "Mercedes-Benz Cars",
+      "type": "hardware",
+      "description": "Passenger vehicles including the S-Class, sold globally under the Mercedes-Benz brand."
+    },
+    {
+      "name": "Daimler Trucks",
+      "type": "hardware",
+      "description": "Commercial trucks including those produced by Mitsubishi Fuso Truck and Bus Corporation and Daimler Trucks North America."
+    },
+    {
+      "name": "Mercedes-Benz Vans",
+      "type": "hardware",
+      "description": "Commercial and passenger vans sold under the Mercedes-Benz brand."
+    },
+    {
+      "name": "Daimler Buses",
+      "type": "hardware",
+      "description": "Buses sold globally under the Daimler brand."
+    },
+    {
+      "name": "Daimler Financial Services",
+      "type": "service",
+      "description": "Financial services including leasing and financing for vehicle customers and dealers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "EADS",
+      "partnership_type": "strategic",
+      "description": "Daimler holds a proportionate equity stake in EADS and recognizes a share of its net results.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Chrysler",
+      "partnership_type": "strategic",
+      "description": "Daimler previously held a 19.9% equity interest in Chrysler, which was disposed of in 2009.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mitsubishi Fuso Truck and Bus Corporation",
+      "partnership_type": "strategic",
+      "description": "Subsidiary involved in truck and bus operations, undergoing realignment and repositioning in 2009.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MBGAF/profile",
+  "origin": {
+    "leaf": "42a6b272e3a72d8ff9b592e6f71c79a6e572bbcd87b6b0574011bb1ab8cfe5cc",
+    "parent": "e6a1670c23b84dd2180a05e7da2305a41010322bb2cd74dce093eadf0a77cf77",
+    "timestamp": "2026-07-31T06:15:51.977Z",
+    "source": "profile:0001067318",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/42a6b272e3a72d8ff9b592e6f71c79a6e572bbcd87b6b0574011bb1ab8cfe5cc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.977Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

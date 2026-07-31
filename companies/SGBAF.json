@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "SES S.A. is a satellite operator that provides satellite-based communications services using a fleet of geostationary orbit (GEO) and medium earth orbit (MEO) satellites. The company offers capacity and connectivity services to customers across various sectors. SES relies on a limited number of satellite manufacturers and launch service providers to build and deploy its satellites, which have design lives of approximately 15 years for GEO and 12 years for MEO satellites.",
+  "tags": [
+    "satellite-communications",
+    "satellite-capacity-and-connectivity"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SGBAF",
   "origin": {
-    "leaf": "d50768d1ac760d4b9a002a468a63f2ff030ccea304c64d9196f7b7613b032675",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.535Z",
-    "source": null,
+    "leaf": "317c68355906e824808242fba861acb359f6737d5ad03af9b024dcf2276d69c6",
+    "parent": "418533116a25ad0046c4e5d16edae7399dfb9eee1862d8e4ba002aabeb7040aa",
+    "timestamp": "2026-07-31T06:15:27.014Z",
+    "source": "0001193125-26-138166",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d50768d1ac760d4b9a002a468a63f2ff030ccea304c64d9196f7b7613b032675",
+    "verify": "https://origin.rootz.global/api/verify/317c68355906e824808242fba861acb359f6737d5ad03af9b024dcf2276d69c6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.535Z",
+    "exported_at": "2026-07-31T06:15:27.014Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

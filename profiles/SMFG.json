@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SMFG",
+  "name": "SUMITOMO MITSUI FINANCIAL GROUP, INC.",
+  "cik": "0001022837",
+  "summary": "Sumitomo Mitsui Financial Group (SMFG) is a Japanese financial holding company operating through SMBC Group. It provides banking, leasing, securities, consumer finance, and other financial services. Key operations include commercial banking via SMBC, investment banking, retail banking, and settlement services. The group operates globally with offices in Japan, Iran, Burma (Yangon), and other international markets.",
+  "products": [
+    {
+      "name": "Commercial Banking",
+      "type": "service",
+      "description": "Corporate and retail banking services including loans, deposits, and trade finance through SMBC."
+    },
+    {
+      "name": "Settlement Services",
+      "type": "service",
+      "description": "Settlement services for trade transactions, including between Japan and Iran under applicable regulations."
+    },
+    {
+      "name": "Sustainable Finance",
+      "type": "service",
+      "description": "Financing products supporting clients' climate change transition and sustainability efforts."
+    },
+    {
+      "name": "Correspondent Banking",
+      "type": "service",
+      "description": "Correspondent and payable-through account services with financial institutions globally."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SMFG/profile",
+  "origin": {
+    "leaf": "514afe00e0a4896ad0666b20498ab527fc8f5f1c4516da1e7eb87bead3fae844",
+    "parent": "4472768340dfd7b335dee2984720ce8e305a8ed0378c64fd4743854d3c3a4011",
+    "timestamp": "2026-07-31T06:15:28.031Z",
+    "source": "profile:0001022837",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/514afe00e0a4896ad0666b20498ab527fc8f5f1c4516da1e7eb87bead3fae844",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.031Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

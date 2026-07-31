@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ATMP",
+  "name": "BARCLAYS BANK PLC",
+  "cik": "0000312070",
+  "summary": "Barclays Bank PLC is a wholly-owned subsidiary of Barclays PLC, incorporated in England, operating as a global banking and financial services institution. It issues exchange-traded notes (ETNs) including iPath Bloomberg Commodity Index ETN, iPath Series B Carbon ETN, iPath Series B S&P 500 VIX Short-Term and Mid-Term Futures ETNs, and iPath Select MLP ETN, listed on NYSE Arca and CBOE BZX Exchange. The company files with reduced disclosure as a subsidiary of a reporting company.",
+  "products": [
+    {
+      "name": "iPath Bloomberg Commodity Index Total Return ETN (DJP)",
+      "type": "platform",
+      "description": "Exchange-traded note tracking the Bloomberg Commodity Index Total Return, listed on NYSE Arca."
+    },
+    {
+      "name": "iPath Series B Carbon ETN (GRN)",
+      "type": "platform",
+      "description": "Exchange-traded note providing exposure to carbon markets, listed on NYSE Arca."
+    },
+    {
+      "name": "iPath Series B S&P 500 VIX Short-Term Futures ETNs (VXX)",
+      "type": "platform",
+      "description": "Exchange-traded note tracking S&P 500 VIX short-term futures, listed on CBOE BZX Exchange."
+    },
+    {
+      "name": "iPath Series B S&P 500 VIX Mid-Term Futures ETNs (VXZ)",
+      "type": "platform",
+      "description": "Exchange-traded note tracking S&P 500 VIX mid-term futures, listed on CBOE BZX Exchange."
+    },
+    {
+      "name": "iPath Select MLP ETN (ATMP)",
+      "type": "platform",
+      "description": "Exchange-traded note providing exposure to select master limited partnerships, listed on CBOE BZX Exchange."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ATMP/profile",
+  "origin": {
+    "leaf": "961f9546f743b812b6bdf943cdd7201107f0c1c236820195f157149a4a850f5a",
+    "parent": "c34db796afb09ebd69866926477959b080a16cdee63d9f828831449152b9fb56",
+    "timestamp": "2026-07-31T06:15:53.714Z",
+    "source": "profile:0000312070",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/961f9546f743b812b6bdf943cdd7201107f0c1c236820195f157149a4a850f5a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.714Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

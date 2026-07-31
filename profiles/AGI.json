@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AGI",
+  "name": "ALAMOS GOLD INC",
+  "cik": "0001178819",
+  "summary": "Alamos Gold Inc. is a Canadian gold mining and exploration company formed in 2003 through the amalgamation of Alamos Minerals and National Gold Corporation. The company's primary focus is the Salamandra Property in the State of Sonora, Mexico, a gold mining property. Operations are conducted through four wholly owned Mexican subsidiaries involved in mineral exploration and development.",
+  "products": [
+    {
+      "name": "Gold Mining - Salamandra Property",
+      "type": "service",
+      "description": "Gold and silver extraction from the Salamandra Property in Sonora, Mexico, subject to royalty agreements based on Net Smelter Returns."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Tenedoramex",
+      "partnership_type": "licensing",
+      "description": "Royalty for Technical Expertise Agreement granting NSR royalties on gold and silver products from the Salamandra Property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kennecott",
+      "partnership_type": "licensing",
+      "description": "Co-assignee with Tenedoramex of the RTE Agreement royalties on the Salamandra Property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "H. Morgan & Company",
+      "partnership_type": "strategic",
+      "description": "Provided a Cdn$5.7 million loan to Alamos Minerals used to prepay Debentures related to Salamandra Property acquisition.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AGI/profile",
+  "origin": {
+    "leaf": "0b6df8fc8b063627f25e713538e9be80942081abfc9a8a7540b0f49559799984",
+    "parent": "24d311075f2e7e8d32636977f6eacf00a44f878aef4a951202492cb02c7e73ca",
+    "timestamp": "2026-07-31T06:15:29.103Z",
+    "source": "profile:0001178819",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0b6df8fc8b063627f25e713538e9be80942081abfc9a8a7540b0f49559799984",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.103Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

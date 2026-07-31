@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Baird Medical Investment Holdings Ltd is a Cayman Islands holding company that conducts operations through its wholly-owned PRC subsidiaries in China. The company develops and manufactures microwave ablation medical devices, including microwave ablation therapeutic apparatus (models MTI-5AT, MTI-5B, MTI-5C, MTI-5DT, MTI-5ET) and various disposable microwave ablation needles, as well as disposable sterile biopsy needles. Products are classified as Class II and Class III medical devices under Chinese regulations and are sold through a distributor network.",
+  "tags": [
+    "medical-devices",
+    "microwave-ablation-therapy",
+    "minimally-invasive-surgical-instruments",
+    "china-healthcare-market",
+    "prc-class-iii-medical-device-registration",
+    "prc-class-ii-medical-device-registration",
+    "2022-supervisory-and-administrative-measures-for-production"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BDMD",
   "origin": {
-    "leaf": "0e934da42dd25e3ee6ee59443a8ad825563e20102c6e229a65ae74532b99f1a5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.361Z",
-    "source": null,
+    "leaf": "fb04a112a269ea858537ee515d30ff3b84f932a7ba0c3dea0e09c29a2639ee3b",
+    "parent": "8b37d6ce290cb8d9ea5a06df56fdb646ab117f51ab5ea9c8aa6cdd0b9648b787",
+    "timestamp": "2026-07-31T06:15:16.458Z",
+    "source": "0001410578-25-001328",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0e934da42dd25e3ee6ee59443a8ad825563e20102c6e229a65ae74532b99f1a5",
+    "verify": "https://origin.rootz.global/api/verify/fb04a112a269ea858537ee515d30ff3b84f932a7ba0c3dea0e09c29a2639ee3b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.361Z",
+    "exported_at": "2026-07-31T06:15:16.458Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

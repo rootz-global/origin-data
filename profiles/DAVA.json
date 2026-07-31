@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DAVA",
+  "name": "Endava plc",
+  "cik": "0001656081",
+  "summary": "Endava plc is a leading provider of next-generation technology services enabling clients to accelerate growth and tackle complex challenges. The company offers digital transformation, AI-native delivery, agile software development, and enterprise modernization services. Operating for over 25 years, Endava serves clients across payments, financial services, healthcare, and other sectors from delivery centers in Europe, Latin America, Asia-Pacific, North America, and the Middle East.",
+  "products": [
+    {
+      "name": "The Endava Adaptive Model (TEAM)",
+      "type": "service",
+      "description": "Delivery framework encompassing an Engagement Model, Interaction Model (TEAS), and Engineering Practices for large-scale distributed agile project delivery."
+    },
+    {
+      "name": "Endava Flow",
+      "type": "platform",
+      "description": "AI agent-enabled lean delivery model providing a continuous change pipeline, shifting from SDLC to a Change Delivery Life Cycle (CDLC)."
+    },
+    {
+      "name": "TEAM Enterprise Scaling (TEAS)",
+      "type": "service",
+      "description": "Interaction model defining how agile delivery is implemented across every organizational level within the TEAM framework."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DAVA/profile",
+  "origin": {
+    "leaf": "ecb8a294a6644025321a01b26c4911b0b58d37159842d3f94d10eae66628c556",
+    "parent": "9530a3b4e0915ae212a26cd7a85b638a29ca9f6f3b12be66dfa7b20bfad85037",
+    "timestamp": "2026-07-31T06:15:38.817Z",
+    "source": "profile:0001656081",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ecb8a294a6644025321a01b26c4911b0b58d37159842d3f94d10eae66628c556",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.817Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

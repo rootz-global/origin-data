@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FEDU",
+  "name": "Four Seasons Education (Cayman) Inc.",
+  "cik": "0001709819",
+  "summary": "Four Seasons Education (Cayman) Inc. is a China-based education company offering non-academic tutoring, quality education programs, research and academic study travel, learning technology and content solutions, and online video recordings. It operates learning centers and study camps under the Four Seasons Education brand, primarily in Shanghai, and provides technology-powered solutions such as the Intellectual Math Lab with AI-driven teaching methodologies to private learning institutions across China.",
+  "products": [
+    {
+      "name": "Intellectual Math Lab",
+      "type": "platform",
+      "description": "AI-driven math tutoring platform using speech recognition and automatic tracking with self-developed intelligent class content development system."
+    },
+    {
+      "name": "Learning Technology and Content Solutions",
+      "type": "software",
+      "description": "Technology and content solutions provided to private learning institutions in China, leveraging core technology capabilities."
+    },
+    {
+      "name": "Research and Academic Study Travel",
+      "type": "service",
+      "description": "Tourism and study travel services for learners combining academic research and travel experiences."
+    },
+    {
+      "name": "Online Video Recordings",
+      "type": "platform",
+      "description": "Online provision of educational video recordings as part of digital learning offerings."
+    },
+    {
+      "name": "Non-Academic Tutoring Programs",
+      "type": "service",
+      "description": "After-school tutoring and quality education programs offered at physical learning centers and study camps."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Shanghai Fuxi",
+      "partnership_type": "strategic",
+      "description": "VIE entity entering service agreements with private schools to receive service fees representing a significant portion of school profits.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fangda Partners",
+      "partnership_type": "strategic",
+      "description": "PRC legal counsel advising on regulatory compliance, licenses, permits, and contractual arrangements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FEDU/profile",
+  "origin": {
+    "leaf": "66ebd76218f824f3235ce9f65ab3281e8ce35122263fad7e99491003d0c5c80d",
+    "parent": "42d9edd7613edfb967aff436717be19fbb4a8819a23949027638a426b2f43dbc",
+    "timestamp": "2026-07-31T06:15:45.218Z",
+    "source": "profile:0001709819",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/66ebd76218f824f3235ce9f65ab3281e8ce35122263fad7e99491003d0c5c80d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:45.218Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

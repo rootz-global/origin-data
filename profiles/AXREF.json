@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AXREF",
+  "name": "AMARC RESOURCES LTD",
+  "cik": "0001175596",
+  "summary": "Amarc Resources Ltd. is a British Columbia-based mineral exploration company focused on acquiring and exploring porphyry copper-gold-molybdenum-silver deposits. The company operates three district-scale projects: JOY (40% interest, co-owned with Freeport-McMoRan), DUKE (100% owned, funded by Boliden), and IKE (100% owned), all located in British Columbia, Canada. All properties are at the exploration stage.",
+  "products": [
+    {
+      "name": "JOY District",
+      "type": "service",
+      "description": "Porphyry Cu-Au-Ag exploration district in northern BC, hosting AuRORA, PINE, Canyon, and Twins deposits; 40% Amarc / 60% Freeport."
+    },
+    {
+      "name": "DUKE District",
+      "type": "service",
+      "description": "Porphyry Cu-Mo-Au-Ag exploration district 80 km northeast of Smithers, BC; 100% owned by Amarc, funded by Boliden."
+    },
+    {
+      "name": "IKE District",
+      "type": "service",
+      "description": "Porphyry Cu-Mo-Ag and Cu-Au exploration district 33 km northwest of Gold Bridge, BC; 100% owned by Amarc."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Freeport-McMoRan Mineral Properties Canada Inc.",
+      "partnership_type": "strategic",
+      "description": "Freeport earned 60% interest in JOY District by investing $35 million; Amarc retains 40% and acts as manager.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Boliden Mineral Canada Ltd.",
+      "partnership_type": "strategic",
+      "description": "Boliden funds DUKE District exploration; invested $20 million through end of 2024 with additional $10 million committed for 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Canasil Resources Inc.",
+      "partnership_type": "strategic",
+      "description": "Amarc holds the Brenda Property (22 mineral claims) under option from Canasil Resources Inc. within the JOY District.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Finlay Minerals Ltd.",
+      "partnership_type": "strategic",
+      "description": "Freeport holds a portion of the PIL Property under option from Finlay Minerals Ltd. within the JOY area of interest.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AXREF/profile",
+  "origin": {
+    "leaf": "6e83dc2686a07087a6f7dcf73149fac83008a3f6daa20568eb29d08cec6b4725",
+    "parent": "cd6ba8f4bbe783cdb773599c4624354541d02b0759d52b868750748670a77753",
+    "timestamp": "2026-07-31T06:15:39.948Z",
+    "source": "profile:0001175596",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6e83dc2686a07087a6f7dcf73149fac83008a3f6daa20568eb29d08cec6b4725",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.948Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

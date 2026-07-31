@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KBSX",
+  "name": "FST Corp.",
+  "cik": "0002014254",
+  "summary": "The provided 10-K excerpt for FST Corp. (ticker: KBSX) contains only U.S. federal income tax discussion, exchange controls, and PFIC-related disclosures related to a Business Combination involving a company called Tristar. No specific business operations, products, or services are described in the provided text. Insufficient information is available to summarize what the company does.",
+  "live_api": "https://origin.rootz.global/api/company/KBSX/profile",
+  "origin": {
+    "leaf": "25f899f65ec914a11c6809ad945e982cee1c5b71253ed8c69bdaa348cd722be0",
+    "parent": "2171dcfb71c328ffcdf72b37b45493673c0d048286b7b392c050eceb5adccf96",
+    "timestamp": "2026-07-31T06:15:42.731Z",
+    "source": "profile:0002014254",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/25f899f65ec914a11c6809ad945e982cee1c5b71253ed8c69bdaa348cd722be0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.731Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

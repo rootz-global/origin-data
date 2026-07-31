@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FMFC",
+  "name": "Kandal M Venture Ltd",
+  "cik": "0002024656",
+  "summary": "Kandal M Venture Ltd (ticker: FMFC) is a holding company operating through its Cambodian subsidiary FMF, which manufactures handbags and fashion accessories. The company produces products using leather, PVC, fabric, and hardware, supplying to a limited number of customers, primarily fashion conglomerates in the affordable luxury market. Revenue is highly concentrated, with one customer accounting for 79.8% of total revenue for the year ended March 31, 2025.",
+  "products": [
+    {
+      "name": "Handbags",
+      "type": "hardware",
+      "description": "Manufactured handbags using leather, PVC, fabric, and hardware supplied to fashion conglomerate customers in the affordable luxury market."
+    },
+    {
+      "name": "Fashion Accessories",
+      "type": "hardware",
+      "description": "Fashion items and accessories produced at the company's Cambodian manufacturing facility."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FMFC/profile",
+  "origin": {
+    "leaf": "b2dfa9438d48b965ff210f46b3c6f79be941f103a8f9405084f8e97bc3de48b9",
+    "parent": "ce8592caa94156dc0046c88ae0e3da42d6b330b0178e2106fd97b1c1837a2833",
+    "timestamp": "2026-07-31T06:15:47.868Z",
+    "source": "profile:0002024656",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b2dfa9438d48b965ff210f46b3c6f79be941f103a8f9405084f8e97bc3de48b9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.868Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

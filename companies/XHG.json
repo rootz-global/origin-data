@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "XChange TEC.INC (formerly FLJ Group Limited) is a Cayman Islands holding company operating through subsidiaries and variable interest entities in China. Following its acquisition of Alpha Mind in December 2023, the company operates an insurance agency and insurance technology business in the PRC through Alpha Mind's subsidiary Jiachuang Yingan (Beijing) Information & Technology Co., Ltd. and consolidated VIEs Huaming Insurance Agency Co., Ltd. and Huaming Yunbao (Tianjin) Technology Co., Ltd.",
+  "tags": [
+    "insurance-agency",
+    "insurance-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/XHG",
   "origin": {
-    "leaf": "bc125dcf0b952836cf8c72bd53dc6383b5da9c866bb6e6ebbcc3b6e100fe43a1",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.571Z",
-    "source": null,
+    "leaf": "148e5c74dc362144d51cb31de9fd0e187066af3202648b15c058000dac715e5a",
+    "parent": "85dfa56715f41cf33285c88558b9fce9dbc02487a31a323d3fea4731314701fa",
+    "timestamp": "2026-07-31T06:15:17.829Z",
+    "source": "0001213900-26-004379",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bc125dcf0b952836cf8c72bd53dc6383b5da9c866bb6e6ebbcc3b6e100fe43a1",
+    "verify": "https://origin.rootz.global/api/verify/148e5c74dc362144d51cb31de9fd0e187066af3202648b15c058000dac715e5a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.571Z",
+    "exported_at": "2026-07-31T06:15:17.829Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

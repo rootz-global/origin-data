@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Golar LNG Limited is a Bermuda-based company specializing in Floating Liquefied Natural Gas (FLNG) vessels. The company owns and operates FLNG units including FLNG Hilli and FLNG Gimi, providing liquefaction services under long-term charters. Golar is converting the Fuji LNG into the MKII FLNG and has secured 20-year charters with SESA for both FLNG Hilli redeployment and MKII FLNG deployment in Argentina.",
+  "tags": [
+    "floating-lng-liquefaction",
+    "natural-gas-and-lng-industry",
+    "offshore-energy-infrastructure"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GLNG",
   "origin": {
-    "leaf": "929597dc42fa2252bdbcb6e2918c865e26c8c5a600b8026bca1b4e05aa8698a5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.607Z",
-    "source": null,
+    "leaf": "7820880c5aaaeb62ec206822a9a848e0471440b9bda16d052bcd71f3a8823f0e",
+    "parent": "688ab473184ffeb6e1d65163d53c8a88d5ecd89c4dff0925151c26c725138311",
+    "timestamp": "2026-07-31T06:15:05.748Z",
+    "source": "0001628280-26-021198",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/929597dc42fa2252bdbcb6e2918c865e26c8c5a600b8026bca1b4e05aa8698a5",
+    "verify": "https://origin.rootz.global/api/verify/7820880c5aaaeb62ec206822a9a848e0471440b9bda16d052bcd71f3a8823f0e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.607Z",
+    "exported_at": "2026-07-31T06:15:05.748Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

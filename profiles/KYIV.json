@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KYIV",
+  "name": "Kyivstar Group Ltd.",
+  "cik": "0002062440",
+  "summary": "Kyivstar Group Ltd. is a leading telecommunications provider and digital business operating in Ukraine. Through its subsidiary JSC Kyivstar and UTC, it provides mobile and fixed-line telecommunications services. The company operates a combined telecommunications network across Ukraine, offering connectivity services to consumers and businesses, while also pursuing digital business initiatives.",
+  "products": [
+    {
+      "name": "Mobile telecommunications services",
+      "type": "service",
+      "description": "Mobile network services provided across Ukraine through Kyivstar's telecommunications infrastructure."
+    },
+    {
+      "name": "Fixed-line telecommunications services",
+      "type": "service",
+      "description": "Fixed-line telecom services provided to customers in Ukraine as part of the combined network."
+    },
+    {
+      "name": "Digital business services",
+      "type": "platform",
+      "description": "Digital business offerings complementing core telecommunications services in Ukraine."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "VEON",
+      "partnership_type": "strategic",
+      "description": "Majority shareholder providing technology and intellectual property rights to Kyivstar Group.",
+      "start_date": null
+    },
+    {
+      "partner_name": "UTC",
+      "partnership_type": "strategic",
+      "description": "Combined telecommunications network operations in Ukraine alongside Kyivstar.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KYIV/profile",
+  "origin": {
+    "leaf": "24b3c2125d707a2b127e659469d03afdaeafe6844429c63270d36c34200d4c3c",
+    "parent": "403d87ad0cfa50804f397bfda79aa35cc4657d5fa6525e08d34726ff818e4a96",
+    "timestamp": "2026-07-31T06:15:33.038Z",
+    "source": "profile:0002062440",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/24b3c2125d707a2b127e659469d03afdaeafe6844429c63270d36c34200d4c3c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.038Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

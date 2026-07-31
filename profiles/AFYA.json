@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AFYA",
+  "name": "Afya Ltd",
+  "cik": "0001771007",
+  "summary": "Afya Ltd is a Brazilian medical education company operating across three segments: Undergraduate (medical school and health science programs), Continuing Education (residency and graduate courses for physicians), and Medical Practice Solutions (digital tools for clinical decision-making and clinical management). As of December 31, 2025, Afya had 25,556 medical school students, 55,039 continuing education students, and 195,504 active paying users on its digital health platforms.",
+  "products": [
+    {
+      "name": "Medical School Programs",
+      "type": "service",
+      "description": "Undergraduate medical degree programs with 3,705 operating seats across Brazil."
+    },
+    {
+      "name": "Undergraduate Health Science Programs",
+      "type": "service",
+      "description": "Health science undergraduate programs with 26,545 students as of end of 2025."
+    },
+    {
+      "name": "Residency Journey (B2P)",
+      "type": "service",
+      "description": "Continuing education residency preparation courses for physicians, with 12,990 students."
+    },
+    {
+      "name": "Graduate Journey (B2P)",
+      "type": "service",
+      "description": "Graduate continuing education courses for physicians with 10,234 students."
+    },
+    {
+      "name": "Clinical Decision",
+      "type": "platform",
+      "description": "Digital clinical decision-support tool with 156,598 active paying users."
+    },
+    {
+      "name": "Clinical Management (Shosp)",
+      "type": "software",
+      "description": "Clinical management software for physicians, with 38,906 active paying users."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AFYA/profile",
+  "origin": {
+    "leaf": "1362a39e39a50c610d9665a37582e359be8f4911b67920fdfc5c482c09c37134",
+    "parent": "7a65313c90c27297b2df28bdd6b4be45bb33b512312939fbd31286fd6bd027fd",
+    "timestamp": "2026-07-31T06:15:34.296Z",
+    "source": "profile:0001771007",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1362a39e39a50c610d9665a37582e359be8f4911b67920fdfc5c482c09c37134",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.296Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

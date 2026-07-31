@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LZMH",
+  "name": "LZ Technology Holdings Ltd",
+  "cik": "0001967397",
+  "summary": "LZ Technology Holdings Ltd is a Cayman Islands holding company that conducts business operations in China through its primary operating subsidiary, Lianzhang Portal Network Technology Co., Ltd. (96.85% owned), and its subsidiaries. The company operates through multiple PRC entities engaged in digital technology, media, e-commerce, network technology, cultural media, audiovisual technology, and life services businesses across various Chinese cities including Xiamen, Huzhou, Wuxi, Shanghai, Guangzhou, and Taizhou.",
+  "products": [
+    {
+      "name": "Digital Technology Services",
+      "type": "service",
+      "description": "Digital technology services provided through Lianzhang Digital Technology (Xiamen) Co., Ltd."
+    },
+    {
+      "name": "Digital Marketing Planning",
+      "type": "service",
+      "description": "Digital marketing planning services provided through Lianzhang Digital Marketing Planning (Xiamen) Co., Ltd."
+    },
+    {
+      "name": "Cultural Media Services",
+      "type": "service",
+      "description": "Cultural media services provided through LianZhang Media Co., Ltd. and related entities."
+    },
+    {
+      "name": "E-commerce Services",
+      "type": "platform",
+      "description": "E-commerce services provided through Xiamen Limited E-commerce Co., Ltd."
+    },
+    {
+      "name": "Network Technology Services",
+      "type": "service",
+      "description": "Network technology services provided through Xiamen Infinity Network Technology Co., Ltd. and Taizhou Quanxiang Network Technology Co., Ltd."
+    },
+    {
+      "name": "Life Services",
+      "type": "service",
+      "description": "Life services provided through Lianzhang Life Services Co., Ltd. and Lianzhang Life Services (Xiamen) Co., Ltd."
+    },
+    {
+      "name": "Audiovisual Technology",
+      "type": "service",
+      "description": "Audiovisual technology services provided through Lianzhang (Xiamen) Audiovisual Technology Co., Ltd."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LZMH/profile",
+  "origin": {
+    "leaf": "5e9f5cb9c344f1164dbf5c43780d4dffec59fe572a0ccd4a419b09f5cfd24b2e",
+    "parent": "2e3b6b9fef257cb759503a6185fb2d80738ad192ee0a83caeeee3b549686c09a",
+    "timestamp": "2026-07-31T06:15:39.135Z",
+    "source": "profile:0001967397",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5e9f5cb9c344f1164dbf5c43780d4dffec59fe572a0ccd4a419b09f5cfd24b2e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.135Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

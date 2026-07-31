@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AURE",
+  "name": "Aurelion Inc.",
+  "cik": "0001765850",
+  "summary": "Aurelion Inc. (AURE) operates through subsidiaries in two primary segments: wealth management services and AI solutions. The wealth management business targets high net worth and ultra-high net worth individuals primarily in Asia, generating referral fees from savings plans and insurance products. Its subsidiary InnoSphere Tech provides AI Solutions via its WealthAI 360 System to wealth management enterprise clients, involving data processing and large model training.",
+  "products": [
+    {
+      "name": "WealthAI 360 System",
+      "type": "platform",
+      "description": "AI-powered solution for wealth management enterprise clients involving data processing and specialized large model training."
+    },
+    {
+      "name": "Wealth Management Referral Services",
+      "type": "service",
+      "description": "Referral fee-based service connecting high net worth clients with product brokers distributing savings plans and insurance products."
+    },
+    {
+      "name": "AI Solutions (InnoSphere Tech)",
+      "type": "service",
+      "description": "AI solution technology services provided to wealth management-related enterprise clients."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Product brokers (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Non-exclusive partnerships with product brokers who distribute general insurance and investment-linked insurance products to clients.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AURE/profile",
+  "origin": {
+    "leaf": "b19cbf28d43fdd2fc7c888a2f24d3af327742fed66008c018479b0aef9da2e86",
+    "parent": "2ee04778d7806ef06b1480fc317084effd08dd8b9c0416a32962acbb63f29d50",
+    "timestamp": "2026-07-31T06:15:42.056Z",
+    "source": "profile:0001765850",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b19cbf28d43fdd2fc7c888a2f24d3af327742fed66008c018479b0aef9da2e86",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.056Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

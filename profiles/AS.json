@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AS",
+  "name": "Amer Sports, Inc.",
+  "cik": "0001988894",
+  "summary": "Amer Sports, Inc. is a global sports and outdoor company operating iconic brands including Arc'teryx, Salomon, Wilson, Atomic, and Peak Performance. The company offers apparel, footwear, sports equipment, protective gear, and accessories across multiple categories. Products are sold through direct-to-consumer channels including owned retail stores and e-commerce platforms, as well as wholesale distribution partnerships worldwide.",
+  "products": [
+    {
+      "name": "Arc'teryx",
+      "type": "hardware",
+      "description": "Premium outdoor apparel, footwear, and accessories"
+    },
+    {
+      "name": "Salomon",
+      "type": "hardware",
+      "description": "Outdoor footwear, apparel, and sports equipment"
+    },
+    {
+      "name": "Wilson",
+      "type": "hardware",
+      "description": "Sports equipment, protective gear, and accessories"
+    },
+    {
+      "name": "Atomic",
+      "type": "hardware",
+      "description": "Winter sports equipment including ski gear"
+    },
+    {
+      "name": "Peak Performance",
+      "type": "hardware",
+      "description": "Premium outdoor and sports apparel and accessories"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "ANTA Sports",
+      "partnership_type": "strategic",
+      "description": "Principal shareholder with contractual obligations and potential conflicts of interest noted in risk factors",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AS/profile",
+  "origin": {
+    "leaf": "c4150f1c622a1364e241422f5d93a02276a8173376c43377fdf2dd64edfc1106",
+    "parent": "bda865c68e7f9bb29b57af84f7fef5f044e17f05a12c0e0dcd9559009ee825e5",
+    "timestamp": "2026-07-31T06:15:29.064Z",
+    "source": "profile:0001988894",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c4150f1c622a1364e241422f5d93a02276a8173376c43377fdf2dd64edfc1106",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.064Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

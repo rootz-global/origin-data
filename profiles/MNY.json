@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MNY",
+  "name": "MoneyHero Ltd",
+  "cik": "0001974044",
+  "summary": "MoneyHero Ltd is an online financial services aggregator operating across Greater Southeast Asia, including Hong Kong, Singapore, Taiwan, and the Philippines. The company operates platforms that help users compare and apply for personal finance products such as credit cards, personal loans, and insurance. It also conducts insurance brokerage operations facilitating end-to-end user journeys, and generates revenue through clicks, leads, applications, and approved applications from commercial partners.",
+  "products": [
+    {
+      "name": "MoneyHero Platform",
+      "type": "platform",
+      "description": "Online financial services aggregator enabling users to compare and apply for credit cards, personal loans, and insurance products."
+    },
+    {
+      "name": "Insurance Brokerage Operations",
+      "type": "service",
+      "description": "End-to-end insurance brokerage service facilitating payments and transactions between users and insurance providers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Google Analytics",
+      "partnership_type": "strategic",
+      "description": "Used Google Analytics (UA and GA4) to measure key business metrics including monthly unique users, traffic, and clicks.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MNY/profile",
+  "origin": {
+    "leaf": "cc93fc78663579fb27ebac9b347582237f8963a663637644523773e2830da6ce",
+    "parent": "2f18a46f59bb3807f357a6aef86b856f28a942976ac89139d496f69bae24597f",
+    "timestamp": "2026-07-31T06:15:42.998Z",
+    "source": "profile:0001974044",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cc93fc78663579fb27ebac9b347582237f8963a663637644523773e2830da6ce",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.998Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

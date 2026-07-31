@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Regencell Bioscience Holdings Ltd is an early-stage Traditional Chinese Medicine (TCM) bioscience company focused on research, development, and commercialization of TCM treatments for neurocognitive disorders, specifically Attention Deficit Hyperactivity Disorder (ADHD) and Autism Spectrum Disorder (ASD). The company is developing standardized liquid-based TCM formula candidates but has no approved products, no generated revenue, and no granted or pending patents. Operations have been funded primarily through proceeds from its initial public offering.",
+  "tags": [
+    "neurocognitive-disorder-treatment",
+    "attention-deficit-hyperactivity-disorder-(adhd)",
+    "autism-spectrum-disorder-(asd)",
+    "traditional-chinese-medicine-(tcm)-bioscience",
+    "hong-kong-pharmaceutical/regulatory-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RGC",
   "origin": {
-    "leaf": "97214aff280c6d6e672116abef268db580202cc5113a727fe6b8593aa1e582b7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.469Z",
-    "source": null,
+    "leaf": "1cf50be88428bb01394409ac2a7a0f3b99d9883e31c6c9c6935d0d9fc865dc68",
+    "parent": "252e877c6b7a3fd3a5d1acbb1852b830a50dbdbdf0917b8876531ea6380f9f5f",
+    "timestamp": "2026-07-31T06:15:04.621Z",
+    "source": "0001213900-25-104686",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/97214aff280c6d6e672116abef268db580202cc5113a727fe6b8593aa1e582b7",
+    "verify": "https://origin.rootz.global/api/verify/1cf50be88428bb01394409ac2a7a0f3b99d9883e31c6c9c6935d0d9fc865dc68",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.469Z",
+    "exported_at": "2026-07-31T06:15:04.621Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

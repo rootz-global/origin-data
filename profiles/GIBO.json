@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GIBO",
+  "name": "GIBO HOLDINGS Ltd",
+  "cik": "0002034520",
+  "summary": "GIBO HOLDINGS LIMITED is a Cayman Islands exempted company that filed a Special Financial Report under Rule 15d-2 following the SEC's declaration of effectiveness of its Form F-4 Registration Statement on March 12, 2025. The filing covers audited consolidated financial statements for fiscal year ended December 31, 2024. The document does not describe specific business operations, products, or services in the provided section.",
+  "live_api": "https://origin.rootz.global/api/company/GIBO/profile",
+  "origin": {
+    "leaf": "038a566becae2cf83ab058cc82440f088818467828677c83026265d3f0086d1b",
+    "parent": "e9fd5e6bd2ac034f8df220ee7b18f7812274dd5405bf2f2bc656da0be8c5ee5e",
+    "timestamp": "2026-07-31T06:15:43.870Z",
+    "source": "profile:0002034520",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/038a566becae2cf83ab058cc82440f088818467828677c83026265d3f0086d1b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.870Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

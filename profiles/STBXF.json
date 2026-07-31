@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "STBXF",
+  "name": "Starbox Group Holdings Ltd.",
+  "cik": "0001914818",
+  "summary": "Starbox Group Holdings Ltd. is a Malaysia-based digital advertising and cash rebates company. It operates GETBATS and SEEBATS websites and mobile apps, providing targeted digital advertising services to retail merchant advertisers using a composite database of consumer spending behaviors. The company also licenses its Data Management System software to clients, generating revenue through multi-year licensing agreements. It launched its cash rebates and digital advertising business in 2019 and its software licensing business in 2023.",
+  "products": [
+    {
+      "name": "GETBATS",
+      "type": "platform",
+      "description": "Cash rebates website and mobile app connecting retail merchants with members, collecting consumer spending data for targeted advertising."
+    },
+    {
+      "name": "SEEBATS",
+      "type": "platform",
+      "description": "Website and mobile app where digital advertisements are placed for audience viewing."
+    },
+    {
+      "name": "Data Management System",
+      "type": "software",
+      "description": "Licensed software system providing database access, staff training, and technical support to clients under multi-year agreements."
+    },
+    {
+      "name": "Digital Advertising Services",
+      "type": "service",
+      "description": "Targeted digital advertising and advertising design and consultancy services for retail merchant advertisers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brandavision Sdn Bhd",
+      "partnership_type": "licensing",
+      "description": "Three-year software licensing agreement for Data Management System, database access, staff training, and technical support; total contract RM12,400,000.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/STBXF/profile",
+  "origin": {
+    "leaf": "fca1738420d9d89ad44409004215a032be66b627bb024df770304cef616a85df",
+    "parent": "770d6016d3723e33830aba8411f511f0c1536dcf2dc77ae12d0d1e3bf78014c5",
+    "timestamp": "2026-07-31T06:15:50.206Z",
+    "source": "profile:0001914818",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fca1738420d9d89ad44409004215a032be66b627bb024df770304cef616a85df",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:50.206Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

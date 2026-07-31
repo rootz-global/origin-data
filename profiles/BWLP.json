@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BWLP",
+  "name": "BW LPG Ltd",
+  "cik": "0001649313",
+  "summary": "BW LPG Ltd is a leading LPG shipping company operating a fleet of Very Large Gas Carriers (VLGCs) and other LPG vessels. The Group provides LPG transportation services globally, generating revenue through spot market voyages, time charters, and Contracts of Affreightment (CoAs). It also operates a Product Services segment engaged in LPG trading, leveraging arbitrage opportunities and chartered-in vessels to optimize shipping routes and profitability.",
+  "products": [
+    {
+      "name": "LPG Shipping Services",
+      "type": "service",
+      "description": "Transportation of LPG globally via VLGCs and other carriers on spot market, time charter, and CoA basis."
+    },
+    {
+      "name": "Product Services",
+      "type": "service",
+      "description": "LPG trading activities utilizing arbitrage opportunities and chartered-in vessels to optimize routes and profitability."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BWLP/profile",
+  "origin": {
+    "leaf": "c10b155b03bc3180c040385ab9365dc5380367e76abbb0bbe7ae1727d3e12c0f",
+    "parent": "370904bf21171801cdfddebc4de5e0fec3cfa5723913da70b1b14889d6ad8a26",
+    "timestamp": "2026-07-31T06:15:32.912Z",
+    "source": "profile:0001649313",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c10b155b03bc3180c040385ab9365dc5380367e76abbb0bbe7ae1727d3e12c0f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.912Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

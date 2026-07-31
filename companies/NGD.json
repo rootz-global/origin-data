@@ -7,13 +7,16 @@
   "sic": "1000",
   "sic_description": "Metal Mining",
   "state_of_incorporation": "A1",
-  "headquarters": null,
+  "headquarters": "Vancouver, BC",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "DRC Resources is a Canadian mineral exploration company with no current ongoing mining operations or production history. Its principal asset is the Afton Copper-Gold Project in British Columbia, Canada. The company is engaged in exploration and development activities, with resources not yet proven to be reserves. It has no significant income and relies on equity financing to fund operations.",
+  "tags": [
+    "mineral-exploration",
+    "mining-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NGD",
   "origin": {
-    "leaf": "e829110201444c133f6b389339bf1bbefc2cc32298d95598319651a377c1291f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.251Z",
-    "source": null,
+    "leaf": "ea1d861cc34373bd108f2c07988b50f6e0c0a73fb5e99bf258d50b9c555a70c1",
+    "parent": "687cccb95399ce0930804c378c4db4eea47a3f69f393dab2e3a1e1b21535474b",
+    "timestamp": "2026-07-31T06:15:25.740Z",
+    "source": "0001137171-05-000540",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e829110201444c133f6b389339bf1bbefc2cc32298d95598319651a377c1291f",
+    "verify": "https://origin.rootz.global/api/verify/ea1d861cc34373bd108f2c07988b50f6e0c0a73fb5e99bf258d50b9c555a70c1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.251Z",
+    "exported_at": "2026-07-31T06:15:25.740Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

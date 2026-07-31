@@ -1,0 +1,82 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CRESY",
+  "name": "CRESUD INC",
+  "cik": "0001034957",
+  "summary": "Cresud is an Argentine holding company engaged in agricultural and real estate activities. It owns and operates farmlands in Argentina, Brazil, Bolivia, and Paraguay, producing grains and cattle. Through its 54.06% stake in IRSA, it operates shopping malls, office buildings, hotels, and residential properties in Argentina. It also holds interests in BrasilAgro (35.22%), FyO (51.2%), and Agrofy (18.6%), providing crop trading, agro marketplace, and agricultural services.",
+  "products": [
+    {
+      "name": "Agricultural Farmlands",
+      "type": "service",
+      "description": "Ownership and operation of 26 farms totaling 578,217 hectares across Argentina, Brazil, Bolivia, and Paraguay for grain and cattle production."
+    },
+    {
+      "name": "Shopping Malls",
+      "type": "service",
+      "description": "IRSA operates shopping malls in Argentina, including Alto Avellaneda and Terrazas de Mayo."
+    },
+    {
+      "name": "Office Buildings",
+      "type": "service",
+      "description": "IRSA owns and leases office buildings including 261 Della Paolera tower in Buenos Aires."
+    },
+    {
+      "name": "Luxury Hotels",
+      "type": "service",
+      "description": "IRSA operates luxury hotels as part of its diversified real estate portfolio in Argentina."
+    },
+    {
+      "name": "Crop Trading Services (FyO)",
+      "type": "platform",
+      "description": "FyO provides crop brokerage, futures and options, consulting, logistics, financial services, and input distribution."
+    },
+    {
+      "name": "Agrofy",
+      "type": "platform",
+      "description": "Online agro marketplace for agriculture in Argentina and Brazil, exceeding 40 million visits."
+    },
+    {
+      "name": "BrasilAgro",
+      "type": "service",
+      "description": "Agricultural land acquisition and farming operations in Brazil, Bolivia, and Paraguay replicating Cresud's business model."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Cape Town LLC",
+      "partnership_type": "strategic",
+      "description": "Co-founder of BrasilAgro in 2005 to replicate Cresud's agricultural business model in Brazil.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tarpon Investimentos S.A.",
+      "partnership_type": "strategic",
+      "description": "Co-founder of BrasilAgro in 2005 alongside Cresud and other partners.",
+      "start_date": null
+    },
+    {
+      "partner_name": "The Bank of New York Mellon",
+      "partnership_type": "strategic",
+      "description": "Depositary agent for Cresud's ADSs in the United States.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CRESY/profile",
+  "origin": {
+    "leaf": "905e5ff0690ffc473fd2ce46a56b2284bd44ed7740c5a21a5563e64e22bff58c",
+    "parent": "eab0db1f210d22ffab485cdbc9c37103ff00115592e21bb330fb996bfea7d5c2",
+    "timestamp": "2026-07-31T06:15:34.942Z",
+    "source": "profile:0001034957",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/905e5ff0690ffc473fd2ce46a56b2284bd44ed7740c5a21a5563e64e22bff58c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:34.942Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

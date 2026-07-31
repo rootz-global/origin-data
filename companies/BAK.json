@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Braskem S.A. is a Brazilian petrochemical company that produces and sells polyethylene, polypropylene, PVC, and other petrochemical and chemical products. The company operates in Brazil, Mexico, the United States, Europe, and other global markets. It sources key raw materials including naphtha, ethane, ethanol, and propylene, with Petrobras as its primary raw material supplier in Brazil and Pemex supplying ethane in Mexico.",
+  "tags": [
+    "petrochemical-industry",
+    "brazil",
+    "latin-america",
+    "united-states",
+    "europe",
+    "mexico",
+    "global-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BAK",
   "origin": {
-    "leaf": "b30af56cbef89465a0f7e8c9329119665712baaf1b70c753910693403e2f82bc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.986Z",
-    "source": null,
+    "leaf": "ee8beb9da0b47ba0c8012a419978061f19a45d32806ee36e740af40b7ba9d822",
+    "parent": "eeec7520f6d907901e1c31837aa55ef878fd770b9993d49d8f5d46ae606c5020",
+    "timestamp": "2026-07-31T06:15:07.797Z",
+    "source": "0001292814-25-001192",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b30af56cbef89465a0f7e8c9329119665712baaf1b70c753910693403e2f82bc",
+    "verify": "https://origin.rootz.global/api/verify/ee8beb9da0b47ba0c8012a419978061f19a45d32806ee36e740af40b7ba9d822",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.986Z",
+    "exported_at": "2026-07-31T06:15:07.797Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

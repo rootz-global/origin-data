@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KARO",
+  "name": "Karooooo Ltd.",
+  "cik": "0001828102",
+  "summary": "Karooooo Ltd. is a Singapore-incorporated global provider of SaaS-based mobility data analytics solutions, primarily through its Cartrack platform. The company offers fleet management, stolen vehicle recovery (SVR), video telematics, and mobility analytics services to consumers, sole proprietors, SMBs, and large enterprises. Karooooo also operates Karooooo Logistics, a delivery management SaaS platform. It serves customers across South Africa and other emerging markets, leveraging telematics hardware, AI, machine learning, and big data analytics.",
+  "products": [
+    {
+      "name": "Cartrack",
+      "type": "platform",
+      "description": "SaaS fleet management and mobility data analytics platform offering telematics, SVR, and video solutions."
+    },
+    {
+      "name": "Karooooo Logistics",
+      "type": "software",
+      "description": "SaaS delivery management platform for logistics operations."
+    },
+    {
+      "name": "Stolen Vehicle Recovery (SVR)",
+      "type": "service",
+      "description": "Vehicle recovery service utilizing third-party security officers and telematics data."
+    },
+    {
+      "name": "Video Telematics",
+      "type": "hardware",
+      "description": "In-vehicle video monitoring solution integrated with the SaaS platform."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Original Equipment Manufacturers (OEMs)",
+      "partnership_type": "OEM",
+      "description": "OEM-fitted telemetry integrated into vehicles as part of hardware procurement and customer acquisition.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Vehicle insurance providers",
+      "partnership_type": "strategic",
+      "description": "Partnership to offer risk mitigation discounts and integrate insurance services with the platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fuel card providers",
+      "partnership_type": "strategic",
+      "description": "Integration of fuel cards with the SaaS platform to enhance fleet management capabilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "GPS navigation device providers",
+      "partnership_type": "strategic",
+      "description": "Integration of GPS navigation devices with the SaaS platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KARO/profile",
+  "origin": {
+    "leaf": "ecf5fc24d290a8fefc0a0c887d148908b5502b29cb8690140c374c20196947d9",
+    "parent": "01a6dc00a5f4879a16bf72582260a0162809cef1237bb9f449da3769543fb8ef",
+    "timestamp": "2026-07-31T06:15:33.862Z",
+    "source": "profile:0001828102",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ecf5fc24d290a8fefc0a0c887d148908b5502b29cb8690140c374c20196947d9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.862Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

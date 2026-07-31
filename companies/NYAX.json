@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nayax Ltd. is a technology company providing cashless payment solutions and management tools primarily for unattended retail and self-service markets. The company offers hardware payment terminals, software platforms, and data analytics services. Nayax integrates AI-powered tools using Large Language Models such as OpenAI's ChatGPT and Anthropic's Claude to enable natural language database queries for internal and customer-facing applications.",
+  "tags": [
+    "unattended-retail",
+    "self-service-commerce",
+    "eu-artificial-intelligence-act-(ai-act)",
+    "gdpr",
+    "uk-gdpr"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NYAX",
   "origin": {
-    "leaf": "3687e043a0d27cdd5ee66980fe94f779da21d58e97e79ef49952a76b1c6a494c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.877Z",
-    "source": null,
+    "leaf": "c2723af68e631b12703279a74ba21901ae2396f4db25bd5182be9283be3401ff",
+    "parent": "b2a3a5d085a109871b2dd704f80d22c976045b357fe8d3a8a2caa62d52e814a8",
+    "timestamp": "2026-07-31T06:15:07.110Z",
+    "source": "0001178913-26-000779",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3687e043a0d27cdd5ee66980fe94f779da21d58e97e79ef49952a76b1c6a494c",
+    "verify": "https://origin.rootz.global/api/verify/c2723af68e631b12703279a74ba21901ae2396f4db25bd5182be9283be3401ff",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.877Z",
+    "exported_at": "2026-07-31T06:15:07.111Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

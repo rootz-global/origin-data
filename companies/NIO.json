@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NIO Inc. is a Chinese electric vehicle manufacturer offering premium smart EVs under the NIO brand and mass-market EVs under the ONVO brand. The company provides full-stack in-house developed assisted and intelligent driving features (NAD, OSD), and comprehensive power solutions including home charging (Power Home), battery swapping (Power Swap), supercharging (Power Charger), destination charging, mobile charging (Power Mobile), and Battery as a Service (BaaS).",
+  "tags": [
+    "premium-electric-vehicles",
+    "mass-market-electric-vehicles",
+    "electric-vehicle-charging-and-battery-swapping-infrastructure",
+    "automotive-aftersales-services",
+    "china-new-energy-vehicle-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NIO",
   "origin": {
-    "leaf": "18e758dde6b28fdc59c0dc008f612f8523bd5eb287ea1871adfb8a0d300ee3fd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.445Z",
-    "source": null,
+    "leaf": "e4f573ec527765f9551276f555dd5807ce10e8b1d4d3aa0f62010283c7caae51",
+    "parent": "801e95cbe20f7a2be904c5a43722b78e5c770004117ae5d2f9c49810b426ec8e",
+    "timestamp": "2026-07-31T06:15:04.407Z",
+    "source": "0001410578-25-000661",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/18e758dde6b28fdc59c0dc008f612f8523bd5eb287ea1871adfb8a0d300ee3fd",
+    "verify": "https://origin.rootz.global/api/verify/e4f573ec527765f9551276f555dd5807ce10e8b1d4d3aa0f62010283c7caae51",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.445Z",
+    "exported_at": "2026-07-31T06:15:04.407Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

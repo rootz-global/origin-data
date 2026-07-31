@@ -1,0 +1,85 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CVVUF",
+  "name": "CANALASKA URANIUM LTD",
+  "cik": "0001023109",
+  "summary": "CanAlaska Uranium Ltd. is a Canadian exploration-stage company focused on acquiring and exploring mineral properties, principally uranium deposits in the Athabasca Basin area of Saskatchewan, Canada. The company operates 18 projects in the Athabasca Basin, manages joint ventures with partners including Mitsubishi and a Korean consortium, and aims to advance projects to exploitation or arrange joint venture funding from industry partners and end users.",
+  "products": [
+    {
+      "name": "West McArthur Uranium Project",
+      "type": "service",
+      "description": "50/50 joint venture uranium exploration project covering ~36,000 hectares in Athabasca Basin, Saskatchewan, operated by CanAlaska."
+    },
+    {
+      "name": "Cree East Property",
+      "type": "service",
+      "description": "Uranium exploration property in Athabasca Basin operated under Canada-Korea Uranium Limited Partnership with a Korean consortium."
+    },
+    {
+      "name": "Fond Du Lac Project",
+      "type": "service",
+      "description": "Uranium exploration project in Athabasca Basin, Saskatchewan, Canada."
+    },
+    {
+      "name": "NW Manitoba Project",
+      "type": "service",
+      "description": "Uranium exploration project located in northwestern Manitoba, Canada."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Mitsubishi Development Pty Ltd.",
+      "partnership_type": "strategic",
+      "description": "50/50 joint venture on West McArthur project; Mitsubishi earned 50% interest by investing $11.0 million.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hanwha Resources (Canada) Ltd.",
+      "partnership_type": "strategic",
+      "description": "Part of Korean consortium holding 50% of Canada-Korea Uranium Limited Partnership for Cree East property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kores Canada Corp.",
+      "partnership_type": "strategic",
+      "description": "Part of Korean consortium holding 50% of Canada-Korea Uranium Limited Partnership for Cree East property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kepco Canada Energy Ltd.",
+      "partnership_type": "strategic",
+      "description": "Part of Korean consortium holding 50% of Canada-Korea Uranium Limited Partnership for Cree East property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "SK Networks Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Part of Korean consortium holding 50% of Canada-Korea Uranium Limited Partnership for Cree East property.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Stevenson Mining Ltd.",
+      "partnership_type": "strategic",
+      "description": "Purchased the Reefton project from CanAlaska, leading to liquidation of New Zealand subsidiary Golden Fern Resources Limited.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CVVUF/profile",
+  "origin": {
+    "leaf": "1322023fd68b1e109fcda868bc356f32d7ebb93896796aedd57722aef6e874b9",
+    "parent": "110f90be4aa3ec5125c6a7891c6ade566061fb987f46c535011b411963708044",
+    "timestamp": "2026-07-31T06:15:40.862Z",
+    "source": "profile:0001023109",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1322023fd68b1e109fcda868bc356f32d7ebb93896796aedd57722aef6e874b9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.862Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

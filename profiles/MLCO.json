@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MLCO",
+  "name": "Melco Resorts & Entertainment LTD",
+  "cik": "0001381640",
+  "summary": "Melco Resorts & Entertainment Limited is a developer, owner, and operator of integrated resort facilities in Asia and Europe. The company operates City of Dreams in Macau and Manila, Studio City in Macau, Altira Macau, City of Dreams Mediterranean in Cyprus, and properties in Sri Lanka. Its offerings include casino gaming, hotels, entertainment, retail, and food and beverage services.",
+  "products": [
+    {
+      "name": "City of Dreams Macau",
+      "type": "service",
+      "description": "Integrated resort in Macau offering casino gaming, hotels, entertainment, and retail."
+    },
+    {
+      "name": "Studio City Casino",
+      "type": "service",
+      "description": "Casino operated by Melco Resorts Macau under a Studio City Casino Agreement in Macau."
+    },
+    {
+      "name": "City of Dreams Manila",
+      "type": "service",
+      "description": "Integrated resort in the Philippines offering gaming, hotels, and entertainment."
+    },
+    {
+      "name": "City of Dreams Mediterranean",
+      "type": "service",
+      "description": "Integrated casino resort located in Cyprus offering gaming and non-gaming amenities."
+    },
+    {
+      "name": "Altira Macau",
+      "type": "service",
+      "description": "Casino hotel property operated by Melco in Macau."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Studio City Entertainment Limited",
+      "partnership_type": "licensing",
+      "description": "Melco Resorts Macau operates Studio City Casino under the Studio City Casino Agreement with Studio City Entertainment.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MLCO/profile",
+  "origin": {
+    "leaf": "9a9e7c4f3c1aa263566e34aa73f551ab90d739161b0951fc0440fbe308f62aed",
+    "parent": "4ec5d93e01927faa16512d9b3d546fcc0de23b00d5cc0c397f2fe405e15a3d69",
+    "timestamp": "2026-07-31T06:15:33.048Z",
+    "source": "profile:0001381640",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9a9e7c4f3c1aa263566e34aa73f551ab90d739161b0951fc0440fbe308f62aed",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.048Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

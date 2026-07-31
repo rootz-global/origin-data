@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BABA",
+  "name": "Alibaba Group Holding Ltd",
+  "cik": "0001577552",
+  "summary": "Alibaba Group Holding Ltd is a Chinese multinational technology company operating e-commerce, cloud computing, digital media, and entertainment businesses. Its core platforms include Taobao and Tmall for domestic retail, Alibaba International Digital Commerce Group (AIDC) for cross-border e-commerce, and Alibaba Cloud for cloud computing and AI infrastructure. The company also operates Amap, Hujing Digital Media and Entertainment Group, and develops AI foundation models under the Qwen brand.",
+  "products": [
+    {
+      "name": "Taobao",
+      "type": "platform",
+      "description": "China's leading consumer e-commerce marketplace focused on user growth and experience."
+    },
+    {
+      "name": "Tmall",
+      "type": "platform",
+      "description": "Chinese B2C e-commerce platform for brands and merchants offering high-quality products."
+    },
+    {
+      "name": "Alibaba Cloud",
+      "type": "service",
+      "description": "Cloud computing and AI infrastructure platform; top cloud provider in Asia Pacific with triple-digit AI revenue growth."
+    },
+    {
+      "name": "Qwen",
+      "type": "software",
+      "description": "Open-source AI foundation model family; over 200 models released with 300 million global downloads."
+    },
+    {
+      "name": "Amap",
+      "type": "platform",
+      "description": "Digital mapping and navigation platform that achieved a profitable quarter in fiscal year 2025."
+    },
+    {
+      "name": "Alibaba International Digital Commerce Group (AIDC)",
+      "type": "platform",
+      "description": "Cross-border and international e-commerce business delivering robust revenue growth."
+    },
+    {
+      "name": "Hujing Digital Media and Entertainment Group",
+      "type": "platform",
+      "description": "Digital media and entertainment business that achieved a profitable quarter in fiscal year 2025."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BABA/profile",
+  "origin": {
+    "leaf": "4f07d02f922e0727aa76893a4db2b2bd69d34a11065bb2d54994e91d39bef9a3",
+    "parent": "d32a947299b0197660736fa94d423b05c829db14302c6e287d9b4252eb52e04f",
+    "timestamp": "2026-07-31T06:15:27.823Z",
+    "source": "profile:0001577552",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4f07d02f922e0727aa76893a4db2b2bd69d34a11065bb2d54994e91d39bef9a3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.823Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

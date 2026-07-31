@@ -1,0 +1,124 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLOB",
+  "name": "Globant S.A.",
+  "cik": "0001557860",
+  "summary": "Globant S.A. is a global technology services provider founded in 2003 in Argentina, offering AI and digital transformation services through software engineering, design, and innovation. The company delivers services via time-and-materials and fixed-price contracts, as well as a subscription-based AI Pods model. Key offerings include Globant Enterprise AI (GEAI), an agentic innovation platform, GUT Network for marketing/advertising, and industry-specific AI Studios across sectors including financial services, healthcare, media, and retail.",
+  "products": [
+    {
+      "name": "Globant Enterprise AI (GEAI)",
+      "type": "platform",
+      "description": "Agentic innovation platform enabling development, orchestration, and governance of private AI-powered systems with Corporate, AI, and Agents hubs."
+    },
+    {
+      "name": "AI Pods",
+      "type": "service",
+      "description": "Subscription-based delivery model providing scalable AI-enabled capabilities across software engineering, product development, design, and quality assurance."
+    },
+    {
+      "name": "GeneXus",
+      "type": "platform",
+      "description": "Agentic suite for enterprise systems evolution combining native agentic low-code with generative and symbolic AI for deterministic code generation."
+    },
+    {
+      "name": "Globant CODA",
+      "type": "platform",
+      "description": "Agentic suite for software development combining agents, low-code/no-code tools, and embedded AI assistants to accelerate the Software Development Life Cycle."
+    },
+    {
+      "name": "GUT Network",
+      "type": "service",
+      "description": "Global marketing and advertising network offering strategy, advertising, content, media, martech, design, product, and commerce services."
+    },
+    {
+      "name": "Digital Studio",
+      "type": "service",
+      "description": "Core studio integrating AI into the software development lifecycle covering cybersecurity, data, IoT, blockchain, payments, and other capabilities."
+    },
+    {
+      "name": "Enterprise Studio",
+      "type": "service",
+      "description": "Core studio providing end-to-end business process transformation services leveraging SAP, ServiceNow, Salesforce, Oracle, AWS, Adobe, Google Cloud, and Microsoft."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amazon Web Services (AWS)",
+      "partnership_type": "strategic",
+      "description": "Strategic Collaboration Agreement; achieved AWS Premier Tier Partner status and AWS Managed Service Provider designation with multiple AWS competencies.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google Cloud",
+      "partnership_type": "strategic",
+      "description": "Strategic Partner Agreement with Google Cloud; received Google Cloud Partner Awards and recognition as Industry Solution Services Partner of the Year.",
+      "start_date": null
+    },
+    {
+      "partner_name": "OpenAI",
+      "partnership_type": "development",
+      "description": "Collaboration announced in 2025 focused on advancing responsible AI solutions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Adobe",
+      "partnership_type": "strategic",
+      "description": "Achieved Adobe Platinum Partner status.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Salesforce",
+      "partnership_type": "strategic",
+      "description": "Received Salesforce expert-level implementation recognition.",
+      "start_date": null
+    },
+    {
+      "partner_name": "FIFA",
+      "partnership_type": "strategic",
+      "description": "Renewed collaboration with FIFA for industry-specific capabilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Riot Games",
+      "partnership_type": "strategic",
+      "description": "New partnership established in 2025 for industry-specific capabilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unity",
+      "partnership_type": "strategic",
+      "description": "New partnership established in 2025 for industry-specific capabilities.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Red Sea Global",
+      "partnership_type": "strategic",
+      "description": "Partnership established in connection with opening Middle East regional headquarters in Riyadh.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Named finalist for Microsoft's Telco and Media Partner of the Year Award.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLOB/profile",
+  "origin": {
+    "leaf": "a7d2aae8acda6c0e725837c8ec3d8350fe916f6ac84a0943d70d3302114916a9",
+    "parent": "7ecc958000a533048e95103e1a8810b676f5fa6f661ac6b6e06786a2e462ceeb",
+    "timestamp": "2026-07-31T06:15:33.230Z",
+    "source": "profile:0001557860",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a7d2aae8acda6c0e725837c8ec3d8350fe916f6ac84a0943d70d3302114916a9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.230Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

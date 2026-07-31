@@ -1,0 +1,112 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VIVO",
+  "name": "VivoPower PLC",
+  "cik": "0001681348",
+  "summary": "VivoPower is a global sustainable energy solutions B Corporation focused on electric vehicles, battery microgrids, solar development, and digital assets. Its core subsidiary Tembo e-LV produces ruggedized battery-electric vehicle conversion kits and the Tembo Tusker electric pickup truck for mining, agriculture, defense, and safari industries. In May 2025, VivoPower launched a digital asset and decentralized finance strategy, becoming the first publicly listed XRP-focused digital asset treasury company.",
+  "products": [
+    {
+      "name": "Tembo EUV Conversion Kits",
+      "type": "hardware",
+      "description": "Battery-electric conversion kits for off-road and ruggedized vehicles including Toyota LandCruisers for mining, construction, and safari sectors."
+    },
+    {
+      "name": "Tembo Tusker",
+      "type": "hardware",
+      "description": "Fully electric single and dual cab pickup truck with 65kWh and 77kWh options, ranges of 330km to 400km, priced from A$74,000."
+    },
+    {
+      "name": "Tembo PUV Conversion Kits",
+      "type": "hardware",
+      "description": "Battery-electric conversion kits for Jeepney public utility vehicles in the Philippines."
+    },
+    {
+      "name": "Tembo SES EV Charging Solutions",
+      "type": "hardware",
+      "description": "Portfolio of EV charging solutions for home and commercial applications."
+    },
+    {
+      "name": "Sustainable Energy Solutions",
+      "type": "service",
+      "description": "Design, evaluation, sale, and implementation of renewable energy infrastructure including microgrids and solar projects."
+    },
+    {
+      "name": "Digital Asset Treasury",
+      "type": "platform",
+      "description": "XRP-focused digital asset treasury and decentralized finance solutions strategy, including digital asset mining activities."
+    },
+    {
+      "name": "Caret Solar Development",
+      "type": "service",
+      "description": "Development of utility-scale solar farms in the United States."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Sarao Motors",
+      "partnership_type": "development",
+      "description": "Definitive agreement to electrify the Philippine Jeepney fleet, targeting the estimated $10 billion market.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Asilia Africa",
+      "partnership_type": "strategic",
+      "description": "Definitive supply agreement for Tembo EUVs to support sustainable safari operations across East Africa.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Associated Vehicle Assemblers Ltd. (AVA)",
+      "partnership_type": "strategic",
+      "description": "Heads of Agreement for assembling Tembo EUVs in Kenya targeting East and Southern African markets.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Green Watt",
+      "partnership_type": "strategic",
+      "description": "Definitive Distribution Agreement worth up to $85 million for 1,600 Tembo EUV units in Saudi Arabia over five years.",
+      "start_date": null
+    },
+    {
+      "partner_name": "The Safari Collection",
+      "partnership_type": "strategic",
+      "description": "Inaugural EV conversion kit order secured in Kenya following Asilia Africa agreement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Energi Holdings",
+      "partnership_type": "strategic",
+      "description": "Proposed $100 million investment in Tembo at $200 million enterprise value, expected via SPAC transaction.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CCTS",
+      "partnership_type": "strategic",
+      "description": "Definitive Business Combination Agreement signed with Tembo at combined enterprise value of $904 million.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Innovative Solar Systems LLC (ISS)",
+      "partnership_type": "development",
+      "description": "Former joint venture partner in Caret; VivoPower acquired remaining 50% interest for $1 on June 30, 2021.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VIVO/profile",
+  "origin": {
+    "leaf": "db20c6ec4fea10a645dfcf66b767a8d4ec8c155150268db159010a93b5d5a473",
+    "parent": "917bc507f7c65ee341a41b937a060534c26e36497aec12887b43da5eb963c855",
+    "timestamp": "2026-07-31T06:15:51.735Z",
+    "source": "profile:0001681348",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/db20c6ec4fea10a645dfcf66b767a8d4ec8c155150268db159010a93b5d5a473",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:51.735Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

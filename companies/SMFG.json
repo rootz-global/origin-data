@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Sumitomo Mitsui Financial Group (SMFG) is a Japanese financial holding company operating through SMBC Group. It provides banking, leasing, securities, consumer finance, and other financial services. Key operations include commercial banking via SMBC, investment banking, retail banking, and settlement services. The group operates globally with offices in Japan, Iran, Burma (Yangon), and other international markets.",
+  "tags": [
+    "commercial-banking",
+    "investment-banking",
+    "consumer-finance",
+    "leasing",
+    "securities",
+    "international-banking"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SMFG",
   "origin": {
-    "leaf": "2ba5bc14af22480f6f6d5ae9b482ea112df567e125fa6dc9fa558d0e5a2f0ed2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.304Z",
-    "source": null,
+    "leaf": "ede5b56e029c4d8beb87e80acb6bdb0b2cdd718ddf126dabb7c03cba7fb87234",
+    "parent": "e92d2162e33830cf617261d9ec07458ed4827cf520f3d083418bf142cfd71722",
+    "timestamp": "2026-07-31T06:15:02.765Z",
+    "source": "0001193125-25-149706",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2ba5bc14af22480f6f6d5ae9b482ea112df567e125fa6dc9fa558d0e5a2f0ed2",
+    "verify": "https://origin.rootz.global/api/verify/ede5b56e029c4d8beb87e80acb6bdb0b2cdd718ddf126dabb7c03cba7fb87234",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.304Z",
+    "exported_at": "2026-07-31T06:15:02.765Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

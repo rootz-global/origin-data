@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Tian'an Technology Group Ltd operates through its subsidiary Shanghai Qige, which develops and sells products containing graphene materials. The company serves business customers through a direct sales force and distribution channels within China. Shanghai Qige relies on third-party manufacturers and generates significant revenue from a limited number of major customers, with one customer accounting for 33% of revenues as of December 31, 2024.",
+  "tags": [
+    "graphene-materials-and-products",
+    "natural-products-and-ingredients"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TANAF",
   "origin": {
-    "leaf": "eabb378221dd80b8b16f22173989dd8aa833e6c24c964f80a6ca8cfcd8fb3ccd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.567Z",
-    "source": null,
+    "leaf": "193de1bfdc661a494e56991b66e7de9d428d7482fa4225a0ee93cc8bde0ce708",
+    "parent": "d1b6c5e1de550fd8a482dfdf31672d801e03d1e2ed3fc501aeeefb5c2da0d719",
+    "timestamp": "2026-07-31T06:15:27.168Z",
+    "source": "0001641172-25-006170",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/eabb378221dd80b8b16f22173989dd8aa833e6c24c964f80a6ca8cfcd8fb3ccd",
+    "verify": "https://origin.rootz.global/api/verify/193de1bfdc661a494e56991b66e7de9d428d7482fa4225a0ee93cc8bde0ce708",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.567Z",
+    "exported_at": "2026-07-31T06:15:27.168Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

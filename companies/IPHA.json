@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Innate Pharma SA is a global, clinical-stage oncology-focused biotech company developing a portfolio of product candidates targeting immuno-oncology. Its pipeline includes monalizumab, lacutamab, IPH5201, IPH5301, IPH6401/SAR514, IPH6501, and IPH4502, focused on checkpoint inhibitors, tumor-targeting antibodies, and antibodies affecting the tumor microenvironment. The company co-develops assets with AstraZeneca and Sanofi, aiming to activate innate and adaptive immune systems against cancerous cells.",
+  "tags": [
+    "oncology",
+    "immuno-oncology",
+    "hematologic-malignancies",
+    "solid-tumors",
+    "autoimmune-diseases"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IPHA",
   "origin": {
-    "leaf": "df8f1c0e90cd82265380df732be9dd9fdae8e53f148faac77067f7aabca774cd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.118Z",
-    "source": null,
+    "leaf": "58bedba3dc9961b301f860bffab2bf3187600554caeb9d43678ef44a2b2755b8",
+    "parent": "8cf7af3b9f86d9f020f8479d78c98cbbde80f53950022bb4d135e9eb2ea96a0c",
+    "timestamp": "2026-07-31T06:15:14.961Z",
+    "source": "0001598599-26-000005",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/df8f1c0e90cd82265380df732be9dd9fdae8e53f148faac77067f7aabca774cd",
+    "verify": "https://origin.rootz.global/api/verify/58bedba3dc9961b301f860bffab2bf3187600554caeb9d43678ef44a2b2755b8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.118Z",
+    "exported_at": "2026-07-31T06:15:14.961Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

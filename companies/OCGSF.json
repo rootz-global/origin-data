@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0831",
-  "summary": null,
-  "tags": [],
+  "summary": "Miranda Gold Corp. (now Outcrop Silver & Gold Corp) is a mineral exploration company. The filing references consolidated financial statements prepared under IFRS expressed in Canadian dollars. The excerpt provides limited operational detail, primarily covering financial reporting methodology and selected financial data disclosures. Specific exploration activities, properties, or mineral resources are not described in the provided text.",
+  "tags": [
+    "mineral-exploration",
+    "international-financial-reporting-standards-(ifrs)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/OCGSF",
   "origin": {
-    "leaf": "e3f6fe484536be5f83622ca98831c582ff8816ed91c5972a9a464023c10d921e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.297Z",
-    "source": null,
+    "leaf": "d4c75c20f7022489c6a9ec5c5c047b59b42527ec3f2473f9831b61d8d705c66d",
+    "parent": "fe33ed7683d68cf1df93c458d9cfdb23b510e6b2e91ceac4d0997e66f2ce5bb5",
+    "timestamp": "2026-07-31T06:15:26.031Z",
+    "source": "0001552781-18-000531",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e3f6fe484536be5f83622ca98831c582ff8816ed91c5972a9a464023c10d921e",
+    "verify": "https://origin.rootz.global/api/verify/d4c75c20f7022489c6a9ec5c5c047b59b42527ec3f2473f9831b61d8d705c66d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.297Z",
+    "exported_at": "2026-07-31T06:15:26.031Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

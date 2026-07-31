@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ardagh Metal Packaging S.A. (AMPSA) is a global manufacturer of metal beverage cans. The company produces aluminum and steel beverage packaging for customers in the beer, carbonated soft drinks, energy drinks, and other beverage segments. AMPSA operates production facilities across Europe and the Americas, supplying metal cans to major beverage brands under long-term customer contracts.",
+  "tags": [
+    "metal-beverage-packaging",
+    "beer-packaging",
+    "carbonated-soft-drinks-packaging",
+    "energy-drinks-packaging",
+    "europe",
+    "americas",
+    "ifrs-accounting-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AMBP",
   "origin": {
-    "leaf": "013db38b922e724fca37eeb9abd7e66ab5f0a43373c5a7ae0805616a5ced546f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.838Z",
-    "source": null,
+    "leaf": "bfa219ac6a25cbbcde82023c62fbdf2c0872ac40b90fcb048cd89cd5085c344b",
+    "parent": "65d13def727c14ca6f3883bd00a23d68c17ea3049434531e2f57a0b7010f449f",
+    "timestamp": "2026-07-31T06:15:06.823Z",
+    "source": "0001104659-26-024068",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/013db38b922e724fca37eeb9abd7e66ab5f0a43373c5a7ae0805616a5ced546f",
+    "verify": "https://origin.rootz.global/api/verify/bfa219ac6a25cbbcde82023c62fbdf2c0872ac40b90fcb048cd89cd5085c344b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.838Z",
+    "exported_at": "2026-07-31T06:15:06.823Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

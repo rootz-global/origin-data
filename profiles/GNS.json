@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GNS",
+  "name": "Genius Group Ltd",
+  "cik": "0001847806",
+  "summary": "Genius Group Ltd is a global education and entrepreneur development company operating through multiple segments: Academy (GeniusU Edtech platform, Property Investors Network), Schools (Education Angels in New Zealand, Pro Education in Bali), and Resorts (Tau Game Lodge, Matla Game Lodge, Vision Villas, Genius Café). The company delivers digital and in-person entrepreneur education programs, early childhood education, property investment courses, and hospitality services across 103 countries with over 6 million students and users.",
+  "products": [
+    {
+      "name": "GeniusU",
+      "type": "platform",
+      "description": "Edtech platform delivering digital and in-person entrepreneur education programs globally."
+    },
+    {
+      "name": "Property Investors Network (PIN)",
+      "type": "service",
+      "description": "Property investment courses, events and memberships delivered across fifty city chapters in England, UK."
+    },
+    {
+      "name": "Education Angels",
+      "type": "service",
+      "description": "Home-based early childhood education and care services for children aged 0-5 in New Zealand."
+    },
+    {
+      "name": "Pro Education (Pro Ed)",
+      "type": "service",
+      "description": "Early learning, primary and middle school campuses in Bali, Indonesia offering tuition and enrollment services."
+    },
+    {
+      "name": "Tau Game Lodge",
+      "type": "service",
+      "description": "Hospitality and safari services including accommodation, food and beverage, and game drives."
+    },
+    {
+      "name": "Matla Game Lodge",
+      "type": "service",
+      "description": "Hospitality and safari services including accommodation, food and beverage, and game drives."
+    },
+    {
+      "name": "Vision Villas",
+      "type": "service",
+      "description": "Hospitality services managed under the Entrepreneur Resorts segment."
+    },
+    {
+      "name": "Genius Café",
+      "type": "service",
+      "description": "Food and beverage service managed under the Entrepreneur Resorts segment."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GNS/profile",
+  "origin": {
+    "leaf": "8b108a04b382e9ff1fc10fff523b7a244e01a50f11851dfe099a73371b409d89",
+    "parent": "667abf47a45fae2ed6b3a092dedd0476518e47497ab9439c665364a8b9bbf343",
+    "timestamp": "2026-07-31T06:15:43.244Z",
+    "source": "profile:0001847806",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8b108a04b382e9ff1fc10fff523b7a244e01a50f11851dfe099a73371b409d89",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.244Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Banco Santander (Brasil) S.A. is a Brazilian financial institution offering banking products and services including lending, transaction monitoring, sanctions screening, and customer experience solutions enhanced by artificial intelligence. The bank operates under Brazilian Central Bank regulation and utilizes AI to reduce operational risk and improve services. It is subject to Brazilian financial regulations, data protection laws, and deposit-insurance system (FGC) obligations.",
+  "tags": [
+    "retail-banking",
+    "corporate-banking",
+    "financial-services",
+    "brazilian-financial-market",
+    "ai-governance-and-transparency-requirements-(brazil-bill-of-law-no.-2,338/23)",
+    "eca-digital-(law-no.-15,211)-age-assurance-and-data-protection-framework",
+    "lgpd-(brazilian-general-data-protection-law)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BSBR",
   "origin": {
-    "leaf": "47d635be0a3003090427412e57a1fdc1394136fbfa92a25d47651b06a17a9b2c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.352Z",
-    "source": null,
+    "leaf": "bf8f6c4f65a945efbf7c3f61c68f5dd4795fd660501c05ab23d4d27dcfa1ccfb",
+    "parent": "2b6150fa46c246b18fe5c12cf9cc0ab715964fe051c6a1eba3e99d24e9116cda",
+    "timestamp": "2026-07-31T06:15:03.484Z",
+    "source": "0001292814-26-000592",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47d635be0a3003090427412e57a1fdc1394136fbfa92a25d47651b06a17a9b2c",
+    "verify": "https://origin.rootz.global/api/verify/bf8f6c4f65a945efbf7c3f61c68f5dd4795fd660501c05ab23d4d27dcfa1ccfb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.352Z",
+    "exported_at": "2026-07-31T06:15:03.484Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

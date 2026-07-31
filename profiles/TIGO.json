@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TIGO",
+  "name": "MILLICOM INTERNATIONAL CELLULAR SA",
+  "cik": "0000912958",
+  "summary": "Millicom International Cellular SA (ticker: TIGO) is a telecommunications company that provides mobile and fixed-line services including voice, data, and broadband. The company operates primarily in Latin America and Africa, offering services under the Tigo brand. Its offerings include mobile telephony, mobile financial services, cable television, and internet services to consumers and businesses.",
+  "products": [
+    {
+      "name": "Tigo Mobile",
+      "type": "service",
+      "description": "Mobile telephony and data services offered under the Tigo brand"
+    },
+    {
+      "name": "Tigo Money",
+      "type": "platform",
+      "description": "Mobile financial services platform for payments and transfers"
+    },
+    {
+      "name": "Tigo Business",
+      "type": "service",
+      "description": "Telecommunications and data services for business customers"
+    },
+    {
+      "name": "Cable/Broadband",
+      "type": "service",
+      "description": "Fixed-line broadband and cable television services"
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TIGO/profile",
+  "origin": {
+    "leaf": "38888da11e17ca17ecf056d96e4458f7f944fa1123e6a2bfa76e0a0b50b4c23f",
+    "parent": "dbfd345e9a342871ab50ee6fc29bca513d008d4b6ecbac3cec79f2b388aa92d6",
+    "timestamp": "2026-07-31T06:15:29.436Z",
+    "source": "profile:0000912958",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/38888da11e17ca17ecf056d96e4458f7f944fa1123e6a2bfa76e0a0b50b4c23f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.436Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

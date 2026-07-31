@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NIP Group Inc. is a Cayman Islands holding company engaged in esports operations through subsidiaries in Sweden (Ninjas in Pyjamas Gaming AB) and China (Wuhan Xingjingweiwu Culture & Sports Development Co., Ltd.). Its business includes esports team operations, talent management, and event production. It also operates through VIEs in China for businesses subject to foreign investment restrictions, such as radio and television program production services.",
+  "tags": [
+    "esports",
+    "talent-management",
+    "event-production",
+    "radio-and-television-program-production"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NIPG",
   "origin": {
-    "leaf": "0da1c5bed6ab8b69fffccf672014475384a845c5bb00772c1c018f0c47894459",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.307Z",
-    "source": null,
+    "leaf": "ab7ea21e88ec3c113f0fdb9aed88dc0adcab0bf1b45f51368586c9aa4624ac00",
+    "parent": "43cfde3e526eb823d28aa105b5e93eaea11014b16cbabb896db040ccd89487c8",
+    "timestamp": "2026-07-31T06:15:16.103Z",
+    "source": "0001641172-25-009662",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0da1c5bed6ab8b69fffccf672014475384a845c5bb00772c1c018f0c47894459",
+    "verify": "https://origin.rootz.global/api/verify/ab7ea21e88ec3c113f0fdb9aed88dc0adcab0bf1b45f51368586c9aa4624ac00",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.307Z",
+    "exported_at": "2026-07-31T06:15:16.103Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

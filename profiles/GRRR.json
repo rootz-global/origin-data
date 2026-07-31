@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GRRR",
+  "name": "Gorilla Technology Group Inc.",
+  "cik": "0001903145",
+  "summary": "Gorilla Technology Group Inc. is an AI and cybersecurity company providing Smart City AI and cybersecurity services and products. Key offerings include video intelligence, IoT technologies, and cybersecurity solutions. The company serves government and public sector clients including the Government of Egypt, Taiwan's Criminal Investigation Bureau, and Taoyuan Airport, with operations in Asia-Pacific, MENA, the European Union, and the United States.",
+  "products": [
+    {
+      "name": "Security Convergence Devices",
+      "type": "hardware",
+      "description": "AI-based platform integrated into devices enabling organizations to proactively secure networks without manual intervention, developed with Lanner Electronics."
+    },
+    {
+      "name": "Smart City AI Platform",
+      "type": "platform",
+      "description": "AI-driven platform providing video intelligence and IoT technologies for smart city deployments."
+    },
+    {
+      "name": "Cybersecurity Services",
+      "type": "service",
+      "description": "Cybersecurity solutions including secure governmental air-gapped network infrastructure as delivered under the Egypt Contract."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Lanner Electronics Inc.",
+      "partnership_type": "development",
+      "description": "Collaborated to introduce a new line of Security Convergence Devices integrating an AI-based platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GRRR/profile",
+  "origin": {
+    "leaf": "cffd9b912804005da76f39f076091ccab02e8c2e5931eabf23dd5475cacf872f",
+    "parent": "b6daed3fa53c1ad113c0b014fcbac55efeacee82a8296b055e8e187874504d99",
+    "timestamp": "2026-07-31T06:15:38.850Z",
+    "source": "profile:0001903145",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cffd9b912804005da76f39f076091ccab02e8c2e5931eabf23dd5475cacf872f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.850Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

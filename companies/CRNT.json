@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ceragon Networks Ltd is a global provider of wireless transport solutions, delivering high-capacity wireless backhaul and fronthaul equipment and services to mobile operators and other service providers. The company offers point-to-point microwave and millimeter-wave radio systems, managed services, software-based services (SaaS), and solutions for wireless communication network design, supporting network transitions from 4G to 5G technologies across emerging and developed markets worldwide.",
+  "tags": [
+    "mobile-operators-(4g/5g-backhaul-and-fronthaul)",
+    "private-networks",
+    "emerging-markets",
+    "european-markets",
+    "managed-services",
+    "software-as-a-service-(saas)",
+    "4g",
+    "5g"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CRNT",
   "origin": {
-    "leaf": "bf7e2ed05f24e5aec4e074569edf83ae67264c592e8a04950ca30ab934d33127",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.914Z",
-    "source": null,
+    "leaf": "4ae7171a1d75618349d430120d8ae9a54f502281687088e9e52f41f00422bbf9",
+    "parent": "4fb3e31e9b2a124b8e56f865375d7f13a2440643df7749b897bd48288fcf1297",
+    "timestamp": "2026-07-31T06:15:13.258Z",
+    "source": "0001178913-25-000997",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bf7e2ed05f24e5aec4e074569edf83ae67264c592e8a04950ca30ab934d33127",
+    "verify": "https://origin.rootz.global/api/verify/4ae7171a1d75618349d430120d8ae9a54f502281687088e9e52f41f00422bbf9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.914Z",
+    "exported_at": "2026-07-31T06:15:13.258Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

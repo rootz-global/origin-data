@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RGC",
+  "name": "Regencell Bioscience Holdings Ltd",
+  "cik": "0001829667",
+  "summary": "Regencell Bioscience Holdings Ltd is an early-stage Traditional Chinese Medicine (TCM) bioscience company focused on research, development, and commercialization of TCM treatments for neurocognitive disorders, specifically Attention Deficit Hyperactivity Disorder (ADHD) and Autism Spectrum Disorder (ASD). The company is developing standardized liquid-based TCM formula candidates but has no approved products, no generated revenue, and no granted or pending patents. Operations have been funded primarily through proceeds from its initial public offering.",
+  "products": [
+    {
+      "name": "Standardized Liquid-Based TCM Formula for ADHD",
+      "type": "platform",
+      "description": "A standardized liquid-based Traditional Chinese Medicine formula under research and development for treatment of Attention Deficit Hyperactivity Disorder."
+    },
+    {
+      "name": "Standardized Liquid-Based TCM Formula for ASD",
+      "type": "platform",
+      "description": "A standardized liquid-based Traditional Chinese Medicine formula under research and development for treatment of Autism Spectrum Disorder."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RGC/profile",
+  "origin": {
+    "leaf": "cce6e9a71f474ef8c1e40bdac0e09872346eb0227f3ee68308040f3d0a1886a0",
+    "parent": "b3ed8aa28c1f1b444014cf428ef507389e6e3022eb8c80376ed41ad0315f6374",
+    "timestamp": "2026-07-31T06:15:29.432Z",
+    "source": "profile:0001829667",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cce6e9a71f474ef8c1e40bdac0e09872346eb0227f3ee68308040f3d0a1886a0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.432Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Amer Sports, Inc. is a global sports and outdoor company operating iconic brands including Arc'teryx, Salomon, Wilson, Atomic, and Peak Performance. The company offers apparel, footwear, sports equipment, protective gear, and accessories across multiple categories. Products are sold through direct-to-consumer channels including owned retail stores and e-commerce platforms, as well as wholesale distribution partnerships worldwide.",
+  "tags": [
+    "sports-and-outdoor-apparel",
+    "athletic-footwear",
+    "sports-equipment",
+    "protective-gear-and-accessories",
+    "direct-to-consumer-e-commerce",
+    "wholesale-retail"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AS",
   "origin": {
-    "leaf": "a1b50cff3cb4855b11ff8a8a4035821b1f6abaa8cae78f6fe690948e751c809b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.419Z",
-    "source": null,
+    "leaf": "a1af72458e5a940d316f42dfd438867d0b6a682c5f66ad0a1500618a5e1ade07",
+    "parent": "42948ae04135563976bde0430b174a829960ed9e3e16bfabbc08c1dd9b52ee88",
+    "timestamp": "2026-07-31T06:15:04.214Z",
+    "source": "0001988894-26-000004",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a1b50cff3cb4855b11ff8a8a4035821b1f6abaa8cae78f6fe690948e751c809b",
+    "verify": "https://origin.rootz.global/api/verify/a1af72458e5a940d316f42dfd438867d0b6a682c5f66ad0a1500618a5e1ade07",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.419Z",
+    "exported_at": "2026-07-31T06:15:04.214Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SB",
+  "name": "SAFE BULKERS, INC.",
+  "cik": "0001434754",
+  "summary": "Safe Bulkers, Inc. is an international provider of marine dry-bulk transportation services, operating a fleet of dry-bulk vessels that transport bulk cargoes including coal, grain, and other commodities. The company is pursuing a fleet renewal strategy acquiring 20 environmentally advanced GHG-EEDI Phase 3 NOx-Tier III compliant newbuilds, including two methanol dual-fueled Kamsarmax vessels, to comply with evolving environmental regulations.",
+  "products": [
+    {
+      "name": "Dry-bulk marine transportation",
+      "type": "service",
+      "description": "Seaborne transportation of dry-bulk commodities including coal using a fleet of dry-bulk vessels."
+    },
+    {
+      "name": "GHG-EEDI Phase 3 NOx-Tier III newbuild vessels",
+      "type": "hardware",
+      "description": "Environmentally advanced dry-bulk newbuild vessels compliant with GHG-EEDI Phase 3 and NOx-Tier III standards."
+    },
+    {
+      "name": "Methanol dual-fuel Kamsarmax vessels",
+      "type": "hardware",
+      "description": "Dual-fuel Kamsarmax newbuilds capable of operating on fossil fuels or alternative low-carbon intensity fuels such as methanol."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SB/profile",
+  "origin": {
+    "leaf": "6af9016c3b4cd418faf3b285c713ffe9760c7545cfbc823990aaf61029826fca",
+    "parent": "ac9a8015b92ef77123e000cc44a97121e29246911bbf22021cd3e92adb99706e",
+    "timestamp": "2026-07-31T06:15:35.644Z",
+    "source": "profile:0001434754",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6af9016c3b4cd418faf3b285c713ffe9760c7545cfbc823990aaf61029826fca",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.644Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

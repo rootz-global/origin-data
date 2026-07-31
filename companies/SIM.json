@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Grupo Simec, S.A.B. de C.V. is a Mexican steel producer that manufactures and sells steel products, including long products, serving cyclical industries such as construction, energy, metals service centers, appliance, and automotive sectors. The company operates steel plants in Mexico and Brazil, sourcing raw materials including scrap metal and ferroalloys, and sells products domestically and in export markets.",
+  "tags": [
+    "construction",
+    "energy",
+    "metals-service-centers",
+    "appliance",
+    "automotive",
+    "mexico",
+    "brazil",
+    "export-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SIM",
   "origin": {
-    "leaf": "09b5ccd24c42524f7a1679dfbe07995c5677c6697432477e7ac00e8dfee14f24",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.646Z",
-    "source": null,
+    "leaf": "b8a65d4fc30d4a17031671bdd1c35c728ac9ed16c0e8cc7da9e4f51f63928290",
+    "parent": "37489ca378e933fc0e283bae1927020efdee8f0bb6236f643418547c6004268a",
+    "timestamp": "2026-07-31T06:15:05.904Z",
+    "source": "0001213900-25-044060",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/09b5ccd24c42524f7a1679dfbe07995c5677c6697432477e7ac00e8dfee14f24",
+    "verify": "https://origin.rootz.global/api/verify/b8a65d4fc30d4a17031671bdd1c35c728ac9ed16c0e8cc7da9e4f51f63928290",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.646Z",
+    "exported_at": "2026-07-31T06:15:05.904Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

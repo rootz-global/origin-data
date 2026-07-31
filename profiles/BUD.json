@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BUD",
+  "name": "Anheuser-Busch InBev SA/NV",
+  "cik": "0001668717",
+  "summary": "Anheuser-Busch InBev SA/NV is a multinational beverage company and one of the world's largest brewers. It produces, markets, and distributes a portfolio of beer, other alcohol beverages, and non-beer products across global markets. The company operates through own and third-party distribution networks, owns and licenses well-known brands, and engages in contract brewing. It also holds stakes in associates and conducts regular acquisitions and divestitures.",
+  "products": [
+    {
+      "name": "Beer (various brands)",
+      "type": "service",
+      "description": "Brewed beer products sold under owned and licensed brand families across global markets."
+    },
+    {
+      "name": "Other alcohol beverages",
+      "type": "service",
+      "description": "Non-beer alcoholic beverages produced and distributed by AB InBev and its subsidiaries."
+    },
+    {
+      "name": "Non-beer products",
+      "type": "service",
+      "description": "Non-alcoholic and other non-beer beverages subject to excise and indirect taxes in various jurisdictions."
+    },
+    {
+      "name": "San Miguel beers (UK distribution)",
+      "type": "service",
+      "description": "Distribution and promotion of San Miguel beers in the United Kingdom under agreement with Mahou."
+    },
+    {
+      "name": "Pabst contract brewing",
+      "type": "service",
+      "description": "Contract brewing services for Pabst Brewing Company, reported within Global Export and Holding Companies segment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Mahou",
+      "partnership_type": "strategic",
+      "description": "Agreement for AB InBev to become distributor and promoter of San Miguel beers in the United Kingdom effective 1 January 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Pabst Brewing Company",
+      "partnership_type": "strategic",
+      "description": "Contract brewing agreement entered in year ended 31 December 2025, results reported in Global Export and Holding Companies segment.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BUD/profile",
+  "origin": {
+    "leaf": "225962eb1a41c713693cdd807742561b189d0faa385f25b1ebb94de4c2854012",
+    "parent": "a81d2c4c478f86bf14427ac438bde77d2fde4a12454c2841c10cc724ba46a868",
+    "timestamp": "2026-07-31T06:15:28.000Z",
+    "source": "profile:0001668717",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/225962eb1a41c713693cdd807742561b189d0faa385f25b1ebb94de4c2854012",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.000Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Amber International Holding Limited (formerly iClick Interactive Asia Group Limited) operates Amber DWM, a digital asset wealth management platform under the brand Amber Premium. The company provides market access, execution infrastructure, and investment solutions for institutional investors and high-net-worth individuals (HNWIs) in the digital asset sector. It completed a merger with Amber DWM on March 12, 2025, with Amber DWM becoming a wholly-owned subsidiary.",
+  "tags": [
+    "digital-asset-wealth-management",
+    "institutional-crypto-finance",
+    "high-net-worth-individual-(hnwi)-investment-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AMBR",
   "origin": {
-    "leaf": "2f4d76b67cc135b2a32458209b656c1386e663311ba7f873105925cc48858b27",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.867Z",
-    "source": null,
+    "leaf": "fea9e8387fd38bf7510a24ff630f4beb5489a13f241df8b43ab8c7226b181163",
+    "parent": "ba02c37c40cab2e95f7961268dcd93cee23eda98cb9c0dc65ed96cdc45469a76",
+    "timestamp": "2026-07-31T06:15:12.987Z",
+    "source": "0001410578-25-001405",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2f4d76b67cc135b2a32458209b656c1386e663311ba7f873105925cc48858b27",
+    "verify": "https://origin.rootz.global/api/verify/fea9e8387fd38bf7510a24ff630f4beb5489a13f241df8b43ab8c7226b181163",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.868Z",
+    "exported_at": "2026-07-31T06:15:12.987Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

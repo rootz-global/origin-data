@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CRCUF",
+  "name": "Canagold Resources Ltd.",
+  "cik": "0000868822",
+  "summary": "Canagold Resources Ltd. (formerly Canarc Resource Corp.) is a Canadian mineral exploration company focused on the exploration and development of gold and silver mineral properties. The company holds mineral property interests and conducts exploration activities aimed at discovering commercially viable ore bodies. It does not currently generate revenue from production and relies on external financing for operations.",
+  "products": [
+    {
+      "name": "Gold and Silver Mineral Properties",
+      "type": "service",
+      "description": "Exploration and development of gold and silver mineral property interests, targeting discovery of commercially viable ore bodies."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CRCUF/profile",
+  "origin": {
+    "leaf": "2a84123cc95f684f8f1be1d92baccdcc81b50660e8c340d7d78b8abb10f6b9a5",
+    "parent": "a65a85f9724717cd842dd90716d7bf446efc437fe730fb4dbb39744d1d72b872",
+    "timestamp": "2026-07-31T06:15:41.640Z",
+    "source": "profile:0000868822",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2a84123cc95f684f8f1be1d92baccdcc81b50660e8c340d7d78b8abb10f6b9a5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:41.640Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

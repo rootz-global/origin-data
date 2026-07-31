@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GGR",
+  "name": "Gogoro Inc.",
+  "cik": "0001886190",
+  "summary": "Gogoro Inc. is a Cayman Islands-based company that develops and sells electric powered two-wheelers (ePTWs), battery packs, and battery swapping stations. The company operates a battery swapping network and partners with OEM manufacturers. Gogoro also provides ride-share vehicles and pursues B2B business models. It faces significant competition and operates primarily in Taiwan, with international expansion efforts, including India where government FAME and PLI subsidies affect demand.",
+  "products": [
+    {
+      "name": "Electric Scooters (ePTWs)",
+      "type": "hardware",
+      "description": "Electric powered two-wheelers sold to consumers and through OEM partners."
+    },
+    {
+      "name": "Battery Packs",
+      "type": "hardware",
+      "description": "Swappable battery packs designed for use in ePTWs and the battery swapping network."
+    },
+    {
+      "name": "Battery Swapping Stations",
+      "type": "hardware",
+      "description": "Infrastructure stations enabling consumers to swap depleted batteries for charged ones."
+    },
+    {
+      "name": "Ride-Share Vehicles",
+      "type": "hardware",
+      "description": "Electric vehicles offered for ride-sharing purposes as part of Gogoro's product portfolio."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "OEM partners",
+      "partnership_type": "OEM",
+      "description": "Collaborations with original equipment manufacturers to produce and distribute ePTWs.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Manufacturing partners",
+      "partnership_type": "strategic",
+      "description": "Partners involved in the manufacturing of Gogoro products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Demand generation partners",
+      "partnership_type": "strategic",
+      "description": "Partners that assist in generating market demand for Gogoro products and services.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GGR/profile",
+  "origin": {
+    "leaf": "f66f5e566540e25185c231db218b521b49d58044377f5de8a5137c1e36d2564b",
+    "parent": "350c6e8c8ff01f8f4b9b86b4924c6332e9391b88dbc98f54c8d59d8d02cc4922",
+    "timestamp": "2026-07-31T06:15:43.273Z",
+    "source": "profile:0001886190",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f66f5e566540e25185c231db218b521b49d58044377f5de8a5137c1e36d2564b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.273Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

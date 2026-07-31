@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "INVZ",
+  "name": "Innoviz Technologies Ltd.",
+  "cik": "0001835654",
+  "summary": "Innoviz Technologies Ltd. is an Israeli company founded in 2016 that designs and develops LiDAR products, components, and complementary software stacks for autonomous driving systems. The company supplies LiDAR sensors directly to automotive OEMs and is expanding into non-automotive markets including intelligent transportation systems, perimeter security, industrial, robotics, construction, and smart cities applications. The first vehicles deploying Innoviz LiDAR technology became commercially available to end users in 2024.",
+  "products": [
+    {
+      "name": "LiDAR Sensor",
+      "type": "hardware",
+      "description": "LiDAR sensing hardware designed for autonomous driving and non-automotive applications including transportation and security."
+    },
+    {
+      "name": "Complementary Software Stack",
+      "type": "software",
+      "description": "Software stack paired with LiDAR hardware to support autonomous driving and perception systems."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Automotive OEMs",
+      "partnership_type": "OEM",
+      "description": "Direct supplier relationships with automotive OEMs for integration of LiDAR technology into production vehicles.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/INVZ/profile",
+  "origin": {
+    "leaf": "894169324f67aa9fc09879374a7f1591dc80e3ecf24ba4bd1fee79a3d15782e0",
+    "parent": "45fbdd87e293a04f94c6ab6d3f0453e96d82ac154efa297a8179bd50ecf61aac",
+    "timestamp": "2026-07-31T06:15:40.290Z",
+    "source": "profile:0001835654",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/894169324f67aa9fc09879374a7f1591dc80e3ecf24ba4bd1fee79a3d15782e0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.290Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

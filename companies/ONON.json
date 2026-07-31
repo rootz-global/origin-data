@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "On Holding AG is a premium performance footwear, apparel, and accessories company. It sells products under the On brand, featuring proprietary technologies such as CloudTec cushioning and the Speedboard. Key products include running shoes like the Cloudsurfer, Cloudswift, and Cloud lines. The company sells through direct-to-consumer (DTC) channels including physical and e-commerce stores, as well as wholesale distribution partnerships globally.",
+  "tags": [
+    "premium-performance-footwear",
+    "athletic-apparel",
+    "athletic-accessories",
+    "direct-to-consumer-retail",
+    "wholesale-distribution",
+    "running-and-performance-sports",
+    "cloudtec",
+    "speedboard"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ONON",
   "origin": {
-    "leaf": "493d6f854d0e43007fe5fb414586dff6b487e2d45173e5c02f6588bb6ef5bb94",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.487Z",
-    "source": null,
+    "leaf": "64c0278f1f2e0552c5b7e1e13b448fbdafc3324342c009f20b308effcfe99401",
+    "parent": "54b7134fe0d0bb663d012b61cf582ce7ee2fdd17de083fc579c29ec2d338d777",
+    "timestamp": "2026-07-31T06:15:04.758Z",
+    "source": "0001858985-26-000008",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/493d6f854d0e43007fe5fb414586dff6b487e2d45173e5c02f6588bb6ef5bb94",
+    "verify": "https://origin.rootz.global/api/verify/64c0278f1f2e0552c5b7e1e13b448fbdafc3324342c009f20b308effcfe99401",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.487Z",
+    "exported_at": "2026-07-31T06:15:04.758Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

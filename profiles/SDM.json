@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SDM",
+  "name": "Smart Digital Group Ltd",
+  "cik": "0002014955",
+  "summary": "Smart Digital Group Ltd provides three core services through its operating entities: event planning and execution services (organizing and coordinating events involving logistics, permits, and third-party suppliers), internet media services (designing and producing marketing content distributed via internet platforms and social media networks), and software customization and marketing services (developing software platforms and solutions for customers). The company operates as a holding entity relying on its operating subsidiaries to generate revenue.",
+  "products": [
+    {
+      "name": "Event Planning and Execution Services",
+      "type": "service",
+      "description": "Fixed-term contracts for organizing and coordinating events, managing logistics, safety, security, and third-party supplier relationships."
+    },
+    {
+      "name": "Internet Media Services",
+      "type": "service",
+      "description": "Designing and producing marketing content and materials distributed via internet platforms and social media networks to target audiences."
+    },
+    {
+      "name": "Software Customization and Marketing Services",
+      "type": "software",
+      "description": "Custom software platform development and solutions with technical support for customer retention and acquisition."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SDM/profile",
+  "origin": {
+    "leaf": "033fbdb549da77d6176588191637bd0af7b74b0c82809c65389d20b84295959c",
+    "parent": "bc77c61363c8954d36ad26af8fd025ba1e508021e66d5036302880180fc4665b",
+    "timestamp": "2026-07-31T06:15:42.797Z",
+    "source": "profile:0002014955",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/033fbdb549da77d6176588191637bd0af7b74b0c82809c65389d20b84295959c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.797Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

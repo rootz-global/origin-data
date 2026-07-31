@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Bank of Chile (Banco de Chile) is a Chilean commercial bank providing a broad range of financial products and services including retail and corporate banking, loans, credit cards, overdraft facilities, leasing, interest rate and cross-currency swaps, and off-balance sheet credit commitments. The bank operates under Chilean GAAP and Basel III capital requirements, supervised by the CMF, and serves individual consumers, businesses, and institutional clients throughout Chile.",
+  "tags": [
+    "chilean-retail-banking",
+    "chilean-corporate-banking",
+    "chilean-financial-services",
+    "capital-markets-and-trading",
+    "basel-iii"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BCH",
   "origin": {
-    "leaf": "bb296d513ed83b0fa8b34f726481620614b96ae59bbfd8d9035ac630e840ff98",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.424Z",
-    "source": null,
+    "leaf": "50862dc42323ef2e6e13f30b2dc78b4a751ce9c7536b1ac030283ad90a214b97",
+    "parent": "47db91f696e1f46c7a8124b12ea2874c433fb9e16e2484f043713363d3c4ddc6",
+    "timestamp": "2026-07-31T06:15:04.250Z",
+    "source": "0001213900-25-035593",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bb296d513ed83b0fa8b34f726481620614b96ae59bbfd8d9035ac630e840ff98",
+    "verify": "https://origin.rootz.global/api/verify/50862dc42323ef2e6e13f30b2dc78b4a751ce9c7536b1ac030283ad90a214b97",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.424Z",
+    "exported_at": "2026-07-31T06:15:04.250Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

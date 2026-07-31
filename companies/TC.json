@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Token Cat Limited is a Cayman Islands holding company that conducts operations primarily through subsidiaries and variable interest entities (VIEs) in China. The company provides offline marketing services and online marketing services, including livestreaming services, primarily in the automotive sector. Operations are conducted through wholly foreign-owned enterprises (WFOEs) and VIEs, with a Hong Kong subsidiary, TuanChe Information Limited, serving as an intermediary for fund transfers.",
+  "tags": [
+    "automotive-marketing",
+    "offline-event-marketing",
+    "online-marketing-and-livestreaming"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TC",
   "origin": {
-    "leaf": "b12cd66223a477687245a814c26a548a090a6d658ef64cb5a87d5238a44be69e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.878Z",
-    "source": null,
+    "leaf": "52c79a71124927af24a140fa1a9a901508f30779999551946061a9a2c6428c99",
+    "parent": "3a4164717ecfee640b2a9045df84e6abf558420440f8e4953fd2aa2906e36c7d",
+    "timestamp": "2026-07-31T06:15:18.969Z",
+    "source": "0001013762-25-004225",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b12cd66223a477687245a814c26a548a090a6d658ef64cb5a87d5238a44be69e",
+    "verify": "https://origin.rootz.global/api/verify/52c79a71124927af24a140fa1a9a901508f30779999551946061a9a2c6428c99",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.878Z",
+    "exported_at": "2026-07-31T06:15:18.969Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

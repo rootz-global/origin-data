@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NAMM",
+  "name": "Namib Minerals",
+  "cik": "0002026514",
+  "summary": "Namib Minerals is a gold mining company incorporated in the Cayman Islands, operating three gold mines in Zimbabwe: the How Mine (currently producing), and the Mazowe Mine and Redwing Mine (in care and maintenance, with restart preparations underway). The How Mine has produced approximately 1.84Moz of gold since 1941. The company also evaluates opportunities to acquire mining interests in the DRC for critical battery metals.",
+  "products": [
+    {
+      "name": "Gold",
+      "type": "hardware",
+      "description": "Primary mined commodity produced at the How Mine and historically at Mazowe and Redwing mines in Zimbabwe."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "African Banking Corporation of Zimbabwe Limited",
+      "partnership_type": "strategic",
+      "description": "Provided borrowings to partly fund capital expenditures alongside internal cash flows.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NAMM/profile",
+  "origin": {
+    "leaf": "7e16336cdf8b2750302f1616c6a8b6dc01a9fc79d681a193c1cad9e6056ccc79",
+    "parent": "ad1da8e35860eb93017d69929024c2a2b1b3eba6ede726a8fefc93745592f3d9",
+    "timestamp": "2026-07-31T06:15:40.494Z",
+    "source": "profile:0002026514",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7e16336cdf8b2750302f1616c6a8b6dc01a9fc79d681a193c1cad9e6056ccc79",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.494Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

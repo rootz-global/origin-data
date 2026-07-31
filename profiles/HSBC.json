@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HSBC",
+  "name": "HSBC HOLDINGS PLC",
+  "cik": "0001089113",
+  "summary": "HSBC Holdings plc is one of the largest banking and financial services organisations in the world, headquartered in London, UK. The company provides a broad range of financial services including retail banking, commercial banking, wealth management, and investment banking. Guided by its purpose of 'opening up a world of opportunity,' HSBC operates across multiple global markets and is listed on the London, Hong Kong, Bermuda, and New York stock exchanges.",
+  "products": [
+    {
+      "name": "Retail Banking",
+      "type": "service",
+      "description": "Personal banking services offered to individual customers globally."
+    },
+    {
+      "name": "Commercial Banking",
+      "type": "service",
+      "description": "Banking and financial services provided to businesses and corporates."
+    },
+    {
+      "name": "Wealth Management",
+      "type": "service",
+      "description": "Investment and wealth advisory services for individuals and institutions."
+    },
+    {
+      "name": "Investment Banking",
+      "type": "service",
+      "description": "Capital markets, advisory, and financing services for institutional clients."
+    },
+    {
+      "name": "American Depositary Shares",
+      "type": "service",
+      "description": "ADS listed on NYSE, each representing 5 ordinary shares of nominal value US$0.50."
+    },
+    {
+      "name": "Subordinated and Senior Unsecured Notes",
+      "type": "service",
+      "description": "Various fixed and floating rate debt securities listed on the New York Stock Exchange."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HSBC/profile",
+  "origin": {
+    "leaf": "0dbecfc75404947eba9825e4a336be1638dfa6c21cbc0413a07100e88400539d",
+    "parent": "11db46659dd059b2e1203f99878bff084fdd3b537a3435937c14f4027f508b07",
+    "timestamp": "2026-07-31T06:15:27.838Z",
+    "source": "profile:0001089113",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0dbecfc75404947eba9825e4a336be1638dfa6c21cbc0413a07100e88400539d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.838Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

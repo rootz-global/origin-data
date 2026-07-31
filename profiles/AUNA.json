@@ -1,0 +1,75 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AUNA",
+  "name": "AUNA S.A.",
+  "cik": "0001799207",
+  "summary": "AUNA S.A. is a Latin American healthcare company operating hospitals, clinics, and prepaid healthcare plans across Mexico, Peru, and Colombia. Its principal brands include Auna, Oncosalud, Clínica Delgado, Clínica Las Américas, IMAT Oncomédica, OCA Hospital Auna, Doctors Hospital Auna, and Doctors Hospital East Auna. The company provides oncology services, general healthcare services, and prepaid health plans, serving patients through both direct pay and third-party insurance and institutional providers including government payers.",
+  "products": [
+    {
+      "name": "Oncosalud",
+      "type": "service",
+      "description": "Prepaid oncology healthcare plans offered primarily in Peru"
+    },
+    {
+      "name": "Clínica Delgado",
+      "type": "service",
+      "description": "Hospital and clinical healthcare services in Peru"
+    },
+    {
+      "name": "Clínica Las Américas",
+      "type": "service",
+      "description": "Hospital and clinical healthcare services in Colombia"
+    },
+    {
+      "name": "IMAT Oncomédica",
+      "type": "service",
+      "description": "Oncology-focused healthcare services in Colombia"
+    },
+    {
+      "name": "OCA Hospital Auna",
+      "type": "service",
+      "description": "Hospital healthcare services under the Auna brand"
+    },
+    {
+      "name": "Doctors Hospital Auna",
+      "type": "service",
+      "description": "Hospital healthcare services under the Auna brand"
+    },
+    {
+      "name": "Doctors Hospital East Auna",
+      "type": "service",
+      "description": "Hospital healthcare services under the Auna brand"
+    },
+    {
+      "name": "Prepaid Healthcare Plans",
+      "type": "service",
+      "description": "Annual prepaid health plans adjusted in pricing on a yearly basis"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "ADRES (Administradora de los Recursos del Sistema)",
+      "partnership_type": "strategic",
+      "description": "Colombian government health resources administrator providing payments for healthcare services in Colombia",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AUNA/profile",
+  "origin": {
+    "leaf": "e195b45ffc70cad6b327090e4ecf97b88ecf689357bcc3e38a957811ad8eacac",
+    "parent": "a3ee2d545ed6df62e4fa360fa11948076cd0623f4183769483a849af4545e50b",
+    "timestamp": "2026-07-31T06:15:36.635Z",
+    "source": "profile:0001799207",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e195b45ffc70cad6b327090e4ecf97b88ecf689357bcc3e38a957811ad8eacac",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:36.635Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

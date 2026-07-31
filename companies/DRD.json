@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "DRDGOLD Ltd is a South African gold mining company specializing in surface gold tailings retreatment. It operates two main segments: Ergo Mining, which processes historic tailings dumps east of Johannesburg, and Far West Gold Recoveries (FWGR), which processes tailings on the western Witwatersrand. The company extracts gold from tailings storage facilities and deposits processed material into new tailings facilities.",
+  "tags": [
+    "gold-mining",
+    "surface-tailings-retreatment",
+    "south-african-mining-industry",
+    "dam-safety-evaluation-(dse)-by-approved-professional-person-(app)",
+    "department-of-water-and-sanitation-(dws)-regulatory-requirements"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DRD",
   "origin": {
-    "leaf": "b0702537136f3e48f753a68fb0294c971f05010b9c6ebf292824b4ef712a770a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.821Z",
-    "source": null,
+    "leaf": "a21a20b35f475a3be5e1c2b71dc27530cf47d08dbbe186552ab7b51f94c6f28c",
+    "parent": "dda1b7b956fd7bcb5cb12a49b8079690478af7938399bb90cf27c361787ae032",
+    "timestamp": "2026-07-31T06:15:06.681Z",
+    "source": "0001628280-25-047346",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b0702537136f3e48f753a68fb0294c971f05010b9c6ebf292824b4ef712a770a",
+    "verify": "https://origin.rootz.global/api/verify/a21a20b35f475a3be5e1c2b71dc27530cf47d08dbbe186552ab7b51f94c6f28c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.821Z",
+    "exported_at": "2026-07-31T06:15:06.681Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

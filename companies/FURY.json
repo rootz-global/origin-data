@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Fury Gold Mines Ltd is a Canadian mineral exploration company focused on gold exploration. The company holds interests in the Eau Claire Project and the Committee Bay Project. It does not conduct mining operations or generate revenues. Fury Gold also holds a 16.11% indirect minority economic interest in Dolly Varden Silver Corp, obtained following the February 2022 sale of the Homestake Ridge Project.",
+  "tags": [
+    "gold-mineral-exploration",
+    "junior-resource/mining-sector"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FURY",
   "origin": {
-    "leaf": "99ffa9ac23b3c889ada3b0dcb17f99d8fb549632597272eb2de6354de71a38ab",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.148Z",
-    "source": null,
+    "leaf": "a228ab08ee787074bf18154a6d23088403898009d11e2dbedd27532580cea160",
+    "parent": "142b4b1b54ae72adc2b85945c6c74fde19cd29ae9894b7ec8ca397bd28fd0371",
+    "timestamp": "2026-07-31T06:15:15.194Z",
+    "source": "0001437749-25-010348",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/99ffa9ac23b3c889ada3b0dcb17f99d8fb549632597272eb2de6354de71a38ab",
+    "verify": "https://origin.rootz.global/api/verify/a228ab08ee787074bf18154a6d23088403898009d11e2dbedd27532580cea160",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.148Z",
+    "exported_at": "2026-07-31T06:15:15.194Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

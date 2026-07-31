@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Fang Holdings Ltd (SFUNY) is a PRC-based company subject to extensive Chinese data security, cybersecurity, and personal information protection regulations. The provided filing excerpt focuses primarily on regulatory compliance obligations under PRC laws including the Data Security Law, Cybersecurity Review Measures, and Personal Information Protection Law. Specific business products and services are not described in the provided text excerpt.",
+  "tags": [
+    "data-security-technology-data-classification-and-grading-rules-(effective-october-1,-2024)",
+    "prc-data-security-law-(effective-september-2021)",
+    "personal-information-protection-law-(effective-november-1,-2021)",
+    "cybersecurity-review-measures-(effective-february-15,-2022)",
+    "measures-for-the-security-assessment-of-cross-border-data-transmission-(effective-september-1,-2022)",
+    "network-data-security-management-regulation-(effective-january-1,-2025)",
+    "eu-general-data-protection-regulation-(effective-may-25,-2018)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SFUNY",
   "origin": {
-    "leaf": "d199d4272b71fa1368ba16059822cc898d9cd5d56be1fbfcbeca2195231454e7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.392Z",
-    "source": null,
+    "leaf": "707d82dcb10a3a81d8144a84f51f9b696f5ab3eafb02931cf041c3ad5bd5af36",
+    "parent": "cb65a1f5994bf13c242881e4541e0c568e661d07f6d4ed3b7c243b7cdc779b7a",
+    "timestamp": "2026-07-31T06:15:26.483Z",
+    "source": "0001104659-25-114997",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d199d4272b71fa1368ba16059822cc898d9cd5d56be1fbfcbeca2195231454e7",
+    "verify": "https://origin.rootz.global/api/verify/707d82dcb10a3a81d8144a84f51f9b696f5ab3eafb02931cf041c3ad5bd5af36",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.392Z",
+    "exported_at": "2026-07-31T06:15:26.483Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

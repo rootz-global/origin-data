@@ -1,0 +1,93 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ECO",
+  "name": "Okeanis Eco Tankers Corp.",
+  "cik": "0001964954",
+  "summary": "Okeanis Eco Tankers Corp. is an international shipping company incorporated in the Marshall Islands, operating a fleet of VLCC and Suezmax crude oil tankers. The company owns and charters modern eco-design tanker vessels, including vessels named under the 'Nissos' brand. It is listed on the NYSE and Oslo Stock Exchange, with executive offices in Greece.",
+  "products": [
+    {
+      "name": "VLCC Tankers",
+      "type": "service",
+      "description": "Very Large Crude Carrier vessels used for crude oil transportation, including vessels such as Nissos Kea, Nissos Nikouria, Nissos Kythnos, Nissos Donoussa, Nissos Anafi."
+    },
+    {
+      "name": "Suezmax Tankers",
+      "type": "service",
+      "description": "Suezmax crude oil tanker vessels including Milos, Poliegos, Nissos Piperi, and Nissos Serifopoula."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "CMB Financial Leasing",
+      "partnership_type": "strategic",
+      "description": "Sale and leaseback agreements on VLCC vessels Nissos Kea, Nissos Nikouria, and Nissos Anafi.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kexim Asia Limited",
+      "partnership_type": "strategic",
+      "description": "Led syndicate providing $34.7 million senior secured credit facility for Suezmax vessel Milos.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Danish Ship Finance A/S",
+      "partnership_type": "strategic",
+      "description": "Provided $60.0 million senior secured credit facility for VLCC vessel Nissos Kythnos.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Bank SinoPac Co., Ltd",
+      "partnership_type": "strategic",
+      "description": "Provided $31.11 million senior secured credit facility for Suezmax vessel Poliegos.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Alpha Bank S.A.",
+      "partnership_type": "strategic",
+      "description": "Provided $130.0 million facility for Nissos Nikouria and Nissos Anafi, and $45.0 million facility for Nissos Piperi.",
+      "start_date": null
+    },
+    {
+      "partner_name": "E.SUN Commercial Bank, Ltd.",
+      "partnership_type": "strategic",
+      "description": "Led syndicate providing $65.0 million secured term loan for VLCC vessel Nissos Kea.",
+      "start_date": null
+    },
+    {
+      "partner_name": "National Bank of Greece S.A.",
+      "partnership_type": "strategic",
+      "description": "Provided $45.0 million facility for Suezmax vessel Nissos Serifopoula.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fearnley Securities AS",
+      "partnership_type": "strategic",
+      "description": "Global coordinator and joint bookrunner for the 2025 Registered Direct Offering.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Clarksons Securities AS",
+      "partnership_type": "strategic",
+      "description": "Joint bookrunner for the 2025 Registered Direct Offering.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ECO/profile",
+  "origin": {
+    "leaf": "0bc07229bfe7323f256e18d29ad696bb1a6e496bd77348f13b90a41b49fa84ee",
+    "parent": "a5388b4f254ec9d9e787384520fc58cdc9d278f131f4028e3f2414cb7a9ffd2d",
+    "timestamp": "2026-07-31T06:15:33.255Z",
+    "source": "profile:0001964954",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0bc07229bfe7323f256e18d29ad696bb1a6e496bd77348f13b90a41b49fa84ee",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:33.255Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

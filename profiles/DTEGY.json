@@ -1,0 +1,75 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DTEGY",
+  "name": "DEUTSCHE TELEKOM AG",
+  "cik": "0000946770",
+  "summary": "Deutsche Telekom AG is a German telecommunications company operating fixed network and mobile communications services in Germany. Its fixed network offers network communications, IP/Internet services (including DSL broadband, Complete Packages, and Entertain), wholesale services, and value-added services. Its mobile division, T-Mobile Deutschland, provides voice and data services to consumers and businesses, sells terminal equipment, and manages radio towers through Deutsche Funkturm GmbH (DFMG).",
+  "products": [
+    {
+      "name": "Complete Packages",
+      "type": "service",
+      "description": "Bundled telephony and broadband Internet packages offered to fixed network customers in Germany."
+    },
+    {
+      "name": "Entertain",
+      "type": "service",
+      "description": "Fixed network product portfolio combining broadband Internet with entertainment features and new rate plans."
+    },
+    {
+      "name": "DSL Broadband",
+      "type": "service",
+      "description": "Broadband Internet access service provided over fixed network lines to retail and business customers."
+    },
+    {
+      "name": "T-Mobile Mobile Services",
+      "type": "service",
+      "description": "Mobile voice and data services offered to consumer and retail customers in Germany, including smartphone data plans."
+    },
+    {
+      "name": "Wholesale Services",
+      "type": "service",
+      "description": "National and international interconnection, unbundled local loop access, resale access products, and carrier transmission services."
+    },
+    {
+      "name": "ImmobilienScout",
+      "type": "platform",
+      "description": "Online real estate portal consolidated since October 2007, contributing to IP/Internet revenues."
+    },
+    {
+      "name": "Radio Tower Leasing (DFMG)",
+      "type": "service",
+      "description": "Deutsche Funkturm GmbH manages and leases radio towers and spare tower capacity to third parties."
+    },
+    {
+      "name": "Telekom Shop",
+      "type": "service",
+      "description": "Retail outlets selling products and services including terminal equipment for fixed and mobile customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "O2",
+      "partnership_type": "strategic",
+      "description": "National roaming agreement allowing O2 customer traffic to route through T-Mobile Deutschland's network; expired end of 2009.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DTEGY/profile",
+  "origin": {
+    "leaf": "61008b880c7d24b9abdf52f89f7ffe30150da0a6b594b58506d5c025ea88fb0d",
+    "parent": "fa70d6d5a5688f1a9136d981bd03965632dfdd69d6dc5951afb8dc629710b9b7",
+    "timestamp": "2026-07-31T06:15:27.923Z",
+    "source": "profile:0000946770",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/61008b880c7d24b9abdf52f89f7ffe30150da0a6b594b58506d5c025ea88fb0d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.923Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

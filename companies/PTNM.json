@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Pitanium Ltd is a beauty and personal care company operating through its Operating Subsidiary, which markets skincare, haircare, and cosmetic products under the brands PITANIUM and BIG PI. The company sells through both offline retail channels and online platforms. Products are designed, developed, and produced via OEM and ODM suppliers. The company reported gross profit margins of 81.17% and 83.02% for fiscal years ended September 30, 2024 and 2025, respectively.",
+  "tags": [
+    "beauty-and-personal-care",
+    "skincare",
+    "haircare",
+    "cosmetics",
+    "e-commerce-/-online-retail",
+    "offline-retail"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PTNM",
   "origin": {
-    "leaf": "cc4191e733587844dd8061832f14597d0370b8fcf1df9f7d94ff6b8d464ffe15",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.814Z",
-    "source": null,
+    "leaf": "fcda9f2b68bf51bbb2520f070345fa90be16c8430d4904de64032756713c9ccc",
+    "parent": "516bb8a59f39cc14bf963fb4cc25934f31ec35d39a6a167bfe6da521334cbfb3",
+    "timestamp": "2026-07-31T06:15:12.702Z",
+    "source": "0001493152-26-004355",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cc4191e733587844dd8061832f14597d0370b8fcf1df9f7d94ff6b8d464ffe15",
+    "verify": "https://origin.rootz.global/api/verify/fcda9f2b68bf51bbb2520f070345fa90be16c8430d4904de64032756713c9ccc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.814Z",
+    "exported_at": "2026-07-31T06:15:12.702Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

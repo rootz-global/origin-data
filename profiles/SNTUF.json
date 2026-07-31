@@ -1,0 +1,70 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SNTUF",
+  "name": "Santander UK plc",
+  "cik": "0001087711",
+  "summary": "Santander UK plc is a UK-based retail and commercial bank, regulated by the PRA and FCA, and a subsidiary of Banco Santander SA. It provides mortgages, consumer auto finance, unsecured loans, credit cards, banking and savings accounts, investment and insurance products to individuals, and growth-focused support and services for businesses. It serves 13.6 million active UK customers, holds £167.3bn in mortgage lending and £183.6bn in customer deposits, with approximately 15,400 full-time equivalent employees.",
+  "products": [
+    {
+      "name": "Mortgages",
+      "type": "service",
+      "description": "Residential mortgage lending with £167.3bn in outstanding balances."
+    },
+    {
+      "name": "Consumer Auto Finance",
+      "type": "service",
+      "description": "Auto financing products for individual consumers."
+    },
+    {
+      "name": "Unsecured Loans",
+      "type": "service",
+      "description": "Personal unsecured lending products for retail customers."
+    },
+    {
+      "name": "Credit Cards",
+      "type": "service",
+      "description": "Credit card products for individual customers."
+    },
+    {
+      "name": "Banking and Savings Accounts",
+      "type": "service",
+      "description": "Retail banking and savings deposit accounts with £183.6bn in customer deposits."
+    },
+    {
+      "name": "Investment and Insurance Products",
+      "type": "service",
+      "description": "Investment and insurance offerings for individual customers."
+    },
+    {
+      "name": "Business Banking Services",
+      "type": "service",
+      "description": "Growth-focused financial support and services for companies."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Banco Santander SA",
+      "partnership_type": "strategic",
+      "description": "Parent group providing global capabilities, scale, technology platforms, and cards infrastructure to Santander UK.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SNTUF/profile",
+  "origin": {
+    "leaf": "121ea5c01cfd5922ba53f496d6defed3c2d189dbe898aa90e592647a1f1cbc5c",
+    "parent": "36a4dbaa80ce3e1db472b3ac2709b89f8bf6b31d6271822babd987679e1e68a9",
+    "timestamp": "2026-07-31T06:15:53.693Z",
+    "source": "profile:0001087711",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/121ea5c01cfd5922ba53f496d6defed3c2d189dbe898aa90e592647a1f1cbc5c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.694Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

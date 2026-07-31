@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SHIP",
+  "name": "Seanergy Maritime Holdings Corp.",
+  "cik": "0001448397",
+  "summary": "Seanergy Maritime Holdings Corp. is a Marshall Islands-incorporated shipping company that owns and operates a fleet of vessels engaged in the transportation of dry bulk cargo. The company charters its vessels under time charters and voyage charters, generating income from shipping services. Vessels are managed through a technical manager that provides technical, support, and administrative services in exchange for management fees.",
+  "products": [
+    {
+      "name": "Time Charter Services",
+      "type": "service",
+      "description": "Chartering of dry bulk vessels to customers for a fixed period under time charter agreements."
+    },
+    {
+      "name": "Voyage Charter Services",
+      "type": "service",
+      "description": "Chartering of dry bulk vessels for specific voyages, transporting cargo between ports."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Technical Manager (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Provides technical, support, and administrative services for fleet management in exchange for management fees.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SHIP/profile",
+  "origin": {
+    "leaf": "83c06151b4b86ba5de62e5c42d5f31938aa142d88aece29563dc327425f9f396",
+    "parent": "a5a7be35de55bdf2684d25b563233443c0d5bbb932ebdf27815cb0055e5e1323",
+    "timestamp": "2026-07-31T06:15:38.483Z",
+    "source": "profile:0001448397",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/83c06151b4b86ba5de62e5c42d5f31938aa142d88aece29563dc327425f9f396",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.483Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

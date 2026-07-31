@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NA",
+  "name": "Nano Labs Ltd",
+  "cik": "0001872302",
+  "summary": "Nano Labs Ltd is a Cayman Islands holding company operating primarily through subsidiaries in China and Hong Kong. It is a leading Web 3.0 infrastructure and product solution provider in China, primarily engaged in the design and manufacturing of integrated circuits (ICs). The company completed its IPO on July 11, 2022, and a supplemental offering on September 27, 2022, listing Class A ordinary shares on the Nasdaq Stock Market.",
+  "products": [
+    {
+      "name": "Integrated Circuits (ICs)",
+      "type": "hardware",
+      "description": "Design and manufacturing of ICs as part of Web 3.0 infrastructure solutions."
+    },
+    {
+      "name": "Web 3.0 Infrastructure Solutions",
+      "type": "platform",
+      "description": "Infrastructure and product solutions supporting Web 3.0 ecosystem in China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NA/profile",
+  "origin": {
+    "leaf": "7416b687b4299bbca2155d10eebdacd8f1a1e588f3e4252096ced85f66a613f5",
+    "parent": "400f89d493375ec42b6e08e33b23506a142639727bb2d01fe7c4146dd934350a",
+    "timestamp": "2026-07-31T06:15:42.413Z",
+    "source": "profile:0001872302",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7416b687b4299bbca2155d10eebdacd8f1a1e588f3e4252096ced85f66a613f5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:42.413Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

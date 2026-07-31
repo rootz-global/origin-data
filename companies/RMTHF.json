@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Magic Software Enterprises Ltd. is an Israel-based global provider of software platforms, IT services, and technology solutions. The company offers core product families including application development and integration platforms, along with IT consulting, cloud computing, managed services, digital advertising, and field sales distribution systems. It serves customers across multiple industries including communications and government sectors, and grows through an active M&A strategy expanding its geographic footprint and solution portfolio.",
+  "tags": [
+    "communications-industry",
+    "israeli-government-sector",
+    "consumer-goods-manufacturing-and-distribution",
+    "digital-advertising",
+    "cloud-computing-and-managed-services",
+    "it-consulting-and-staffing",
+    "sarbanes-oxley-act-sections-302-and-404(a)",
+    "open-source-software-licenses"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RMTHF",
   "origin": {
-    "leaf": "696da36a8594e6896aafb217b084fec243a574506bbc4f53b2c78295faea2ecd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.491Z",
-    "source": null,
+    "leaf": "558edd02438834596c01d5ac6e02947c0d3e892714b1b1bc72f9a1b368edaae2",
+    "parent": "48a909a6a891945ad0b82e719cd7c64307614192b36129ff35eeebfc59ece58c",
+    "timestamp": "2026-07-31T06:15:26.836Z",
+    "source": "0001213900-25-043459",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/696da36a8594e6896aafb217b084fec243a574506bbc4f53b2c78295faea2ecd",
+    "verify": "https://origin.rootz.global/api/verify/558edd02438834596c01d5ac6e02947c0d3e892714b1b1bc72f9a1b368edaae2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.491Z",
+    "exported_at": "2026-07-31T06:15:26.836Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

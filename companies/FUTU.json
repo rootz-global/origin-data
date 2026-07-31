@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Futu Holdings Ltd is a digitized brokerage and wealth management platform operating primarily through its Moomoo and Futubull apps. The company provides online brokerage services for trading stocks, options, ETFs, and other securities, as well as wealth management product distribution including money market, fixed income, and equity funds. It also operates NiuNiu Community, a social platform for investor education and content sharing, serving retail clients across multiple markets.",
+  "tags": [
+    "online-brokerage-and-securities-trading",
+    "wealth-management-and-fund-distribution",
+    "investor-education-and-financial-content",
+    "retail-investors-in-china,-hong-kong,-and-united-states"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FUTU",
   "origin": {
-    "leaf": "96d029411184f3cefea694de8ac4b5787ba6621ce913c1aa1d9ec36a98dda186",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.420Z",
-    "source": null,
+    "leaf": "243fafe8c5a17d9bd2aaab2a0b965ee19ad2ebdec645162ee67ae5309c694350",
+    "parent": "09bfed62eeac5bb2b95f1107ee102986c8ca717dc978131a3c2cdfa88da4534a",
+    "timestamp": "2026-07-31T06:15:04.220Z",
+    "source": "0001410578-25-000706",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/96d029411184f3cefea694de8ac4b5787ba6621ce913c1aa1d9ec36a98dda186",
+    "verify": "https://origin.rootz.global/api/verify/243fafe8c5a17d9bd2aaab2a0b965ee19ad2ebdec645162ee67ae5309c694350",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.420Z",
+    "exported_at": "2026-07-31T06:15:04.220Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

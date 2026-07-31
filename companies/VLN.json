@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Valens Semiconductor Ltd. (VLN) is a fabless semiconductor company that designs and sells high-speed connectivity chips primarily for automotive and cross-industry markets. Its products enable high-bandwidth, low-latency data transmission over structured cabling. Key offerings include chipsets for ADAS, in-vehicle connectivity, and audio-video extension applications. The company relies on TSMC in Taiwan for silicon wafer manufacturing and sells to customers globally, with approximately 15% of 2025 revenues from China.",
+  "tags": [
+    "automotive",
+    "cross-industry-(audio-video-extension)",
+    "export-administration-regulations-(ear)",
+    "bis-advanced-computing-integrated-circuit-export-controls"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/VLN",
   "origin": {
-    "leaf": "a968ccb30eaeae8780d338a2ed8385922ae689c30815b7ae28cd6a6d598d9c90",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.138Z",
-    "source": null,
+    "leaf": "aa9da40ec7e1383b5af8f9114b3aa53f9f0b443b9620edf43958ce00a69842c2",
+    "parent": "7f5eb714958f41d772e981c9c8aa0db66db886fcac0b736f965e77c2e1ae5f0b",
+    "timestamp": "2026-07-31T06:15:15.115Z",
+    "source": "0001213900-26-020108",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a968ccb30eaeae8780d338a2ed8385922ae689c30815b7ae28cd6a6d598d9c90",
+    "verify": "https://origin.rootz.global/api/verify/aa9da40ec7e1383b5af8f9114b3aa53f9f0b443b9620edf43958ce00a69842c2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.138Z",
+    "exported_at": "2026-07-31T06:15:15.115Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

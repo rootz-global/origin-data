@@ -1,0 +1,70 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TLK",
+  "name": "PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK",
+  "cik": "0001001807",
+  "summary": "Perusahaan Perseroan PT Telekomunikasi Indonesia Tbk (Telkom) is Indonesia's state-owned telecommunications company providing fixed wireline, cellular, internet, broadband, and satellite services. Key offerings include fixed line telephony via PSTN, cellular services through subsidiary Telkomsel, fiber optic and copper broadband access, IP Core network services, satellite communications, electronic money, and internet/data services to consumers and businesses across Indonesia.",
+  "products": [
+    {
+      "name": "Fixed Wireline Network",
+      "type": "service",
+      "description": "Fixed line telephone services via PSTN copper and fiber optic access network across Indonesia."
+    },
+    {
+      "name": "Cellular Services (Telkomsel)",
+      "type": "service",
+      "description": "Cellular telecommunications services and networks provided through subsidiary PT Telekomunikasi Selular."
+    },
+    {
+      "name": "Internet and Broadband Services",
+      "type": "service",
+      "description": "Internet and broadband services including fiber optic and copper access network connectivity."
+    },
+    {
+      "name": "Satellite Services",
+      "type": "service",
+      "description": "Satellite communications services supporting connectivity especially in eastern Indonesia."
+    },
+    {
+      "name": "Electronic Money",
+      "type": "service",
+      "description": "Regulated electronic money business offering digital payment services."
+    },
+    {
+      "name": "IP Core Network",
+      "type": "platform",
+      "description": "Core internet protocol network infrastructure supporting data and voice traffic routing."
+    },
+    {
+      "name": "BTS Infrastructure",
+      "type": "hardware",
+      "description": "Base transceiver stations for cellular network coverage shared with competitors under regulation."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Global technology companies",
+      "partnership_type": "strategic",
+      "description": "Partnerships with global technology companies to expand services and capabilities, with benefits not guaranteed.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TLK/profile",
+  "origin": {
+    "leaf": "fa233ef250424e753dfa5726b1db073949b5ee6d7b43f34250bf4d2399b7154f",
+    "parent": "5ab9fe29476c2976023fc151c4f15d5612bb85146c02deaa3399b88702cc7649",
+    "timestamp": "2026-07-31T06:15:29.123Z",
+    "source": "profile:0001001807",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fa233ef250424e753dfa5726b1db073949b5ee6d7b43f34250bf4d2399b7154f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.123Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

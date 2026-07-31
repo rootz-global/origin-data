@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SNDL",
+  "name": "SNDL Inc.",
+  "cik": "0001766600",
+  "summary": "SNDL Inc. is a Canadian cannabis and liquor retail company incorporated in 2006 that began cultivating cannabis in 2012 and selling it in 2018 following federal legalization in Canada. The company operates corporate-owned and franchised cannabis retail stores, liquor retail outlets, and a cannabis cultivation and production business. It also has an investments segment deploying capital to strategic initiatives, including a joint venture called SunStream.",
+  "products": [
+    {
+      "name": "Adult-use cannabis",
+      "type": "hardware",
+      "description": "Cultivated and processed cannabis products sold primarily in the premium segment of the Canadian adult-use market."
+    },
+    {
+      "name": "Cannabis retail (corporate-owned and franchised)",
+      "type": "service",
+      "description": "Retail cannabis stores operated directly and through franchisees under the Inner Spirit network."
+    },
+    {
+      "name": "Liquor retail",
+      "type": "service",
+      "description": "Liquor retail operations acquired through the acquisition of Alcanna Inc. in 2022."
+    },
+    {
+      "name": "Strategic investments (SunStream)",
+      "type": "service",
+      "description": "Joint venture focused on deploying capital to strategic cannabis-related initiatives, including U.S. cannabis companies."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "SunStream",
+      "partnership_type": "strategic",
+      "description": "Joint venture investment entity focused on deploying capital to cannabis-related strategic initiatives.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SNDL/profile",
+  "origin": {
+    "leaf": "1992f6b10a7c40510a77fe539f6f3d3de3986da3ea6926ef880da241f280e43f",
+    "parent": "44a6341afd8d15b5d49f2b907093bffbb27865c457590c8192020abf159c6a28",
+    "timestamp": "2026-07-31T06:15:37.775Z",
+    "source": "profile:0001766600",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1992f6b10a7c40510a77fe539f6f3d3de3986da3ea6926ef880da241f280e43f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.775Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

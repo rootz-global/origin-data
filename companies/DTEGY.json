@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Deutsche Telekom AG is a German telecommunications company operating fixed network and mobile communications services in Germany. Its fixed network offers network communications, IP/Internet services (including DSL broadband, Complete Packages, and Entertain), wholesale services, and value-added services. Its mobile division, T-Mobile Deutschland, provides voice and data services to consumers and businesses, sells terminal equipment, and manages radio towers through Deutsche Funkturm GmbH (DFMG).",
+  "tags": [
+    "fixed-network-telecommunications",
+    "mobile-communications",
+    "broadband-internet",
+    "wholesale-telecommunications-services",
+    "online-real-estate-(immobilienscout)",
+    "small--and-medium-sized-business-customers"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DTEGY",
   "origin": {
-    "leaf": "27d147a9778c5db6765524a20f9cd278188fa5ac9a0c892c711c468c5610e996",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.293Z",
-    "source": null,
+    "leaf": "f9011f039ccba72a3ca666f59faa3edb378e743363d7f26d981d752895cd0762",
+    "parent": "7b2fcf70879adf8abc4a28b6db6780591a58455889e010b10ca1214f775b0dba",
+    "timestamp": "2026-07-31T06:15:02.511Z",
+    "source": "0000946770-10-000006",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/27d147a9778c5db6765524a20f9cd278188fa5ac9a0c892c711c468c5610e996",
+    "verify": "https://origin.rootz.global/api/verify/f9011f039ccba72a3ca666f59faa3edb378e743363d7f26d981d752895cd0762",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.293Z",
+    "exported_at": "2026-07-31T06:15:02.511Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

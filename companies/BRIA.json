@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "BrilliA Inc (formerly Bra Pro) is an Indonesia-based lingerie and apparel company that designs and sells brassiere and other apparel products, primarily in North America. The company operates through its subsidiary MAP, which licenses the DIANA brand from PT Diana Mode Indonesia and works with third-party manufacturers using raw materials sourced from PRC and Indonesia. It derives a substantial portion of revenues from brassiere sales in North America.",
+  "tags": [
+    "north-america-lingerie-and-apparel",
+    "indonesia-lingerie-and-apparel",
+    "hong-kong-apparel"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BRIA",
   "origin": {
-    "leaf": "db125892364bc08e60f2c305302435757db25c26e855bd1dec560c3edb3123cb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.586Z",
-    "source": null,
+    "leaf": "171c6f85cca8754c782557d4a60d32f447942ae2ff2fa7aeb62a578a8e8b2cb9",
+    "parent": "4d38d1c421a0db6266aeeff05e6014f53441ccf0734a784350193cbb6d9813fa",
+    "timestamp": "2026-07-31T06:15:17.889Z",
+    "source": "0001213900-25-066324",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db125892364bc08e60f2c305302435757db25c26e855bd1dec560c3edb3123cb",
+    "verify": "https://origin.rootz.global/api/verify/171c6f85cca8754c782557d4a60d32f447942ae2ff2fa7aeb62a578a8e8b2cb9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.587Z",
+    "exported_at": "2026-07-31T06:15:17.889Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

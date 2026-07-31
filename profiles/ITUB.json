@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ITUB",
+  "name": "Itau Unibanco Holding S.A.",
+  "cik": "0001132597",
+  "summary": "Itau Unibanco Holding S.A. is a Brazilian financial institution offering banking, insurance, pension, and capital markets services. It operates through branches and subsidiaries in Brazil and internationally, including the Bahamas, Cayman Islands, Colombia, Chile, Uruguay, Paraguay, Panama, the United States, the United Kingdom, Portugal, and Switzerland. The company provides retail and investment banking, anti-money laundering compliance, credit, foreign exchange, asset management, and insurance products, regulated by Brazil's Central Bank, CMN, and CVM.",
+  "products": [
+    {
+      "name": "Retail Banking",
+      "type": "service",
+      "description": "Deposit, credit, and lending services offered to individual and corporate clients in Brazil and abroad."
+    },
+    {
+      "name": "Investment Banking",
+      "type": "service",
+      "description": "Capital markets and investment banking services including underwriting and securities portfolio management."
+    },
+    {
+      "name": "Insurance Products",
+      "type": "service",
+      "description": "Private insurance, health insurance, open private pension, capitalization and reinsurance products regulated by SUSEP, ANS, and CNSP."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Management of third-party funds and investment portfolios under CVM regulation."
+    },
+    {
+      "name": "Foreign Exchange Services",
+      "type": "service",
+      "description": "Foreign currency transactions, import/export financing, and exchange control services."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ITUB/profile",
+  "origin": {
+    "leaf": "1cf0826ac5da472def853ef5c22c0597f8360468ebe6175fa18bce15835ca3ce",
+    "parent": "0cf6c6815b2fb1e7908cbd61d90132a6eb443910083047dc6daba1ef9d741dd1",
+    "timestamp": "2026-07-31T06:15:28.139Z",
+    "source": "profile:0001132597",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1cf0826ac5da472def853ef5c22c0597f8360468ebe6175fa18bce15835ca3ce",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.139Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

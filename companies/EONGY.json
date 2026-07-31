@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "E.ON SE is a German energy company operating in continental Europe, the U.K., and the U.S. through subsidiaries E.ON Energie, E.ON Ruhrgas, E.ON Nordic, E.ON UK, and E.ON U.S. The company generates and distributes electricity and natural gas, and has divested non-core businesses including chemicals (Degussa), real estate (Viterra), aluminum, and oil segments to focus solely on energy.",
+  "tags": [
+    "continental-european-energy",
+    "u.k.-energy",
+    "u.s.-energy",
+    "pan-european-gas",
+    "nordic-energy",
+    "central-european-electricity-and-gas-distribution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EONGY",
   "origin": {
-    "leaf": "a9ac04e81205491d636ee6bd6b4722980fb5688967656cc7ba11db04a9aebbee",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.339Z",
-    "source": null,
+    "leaf": "c9eb7523c4e72f452e6f1b0f441af2f41174cdbe25b4c4c95e5c2b9e64f2d748",
+    "parent": "4201e86e56ca97751d70405ea026cbbd32a01da2e1c81ccb0aa5866fbf75a193",
+    "timestamp": "2026-07-31T06:15:03.359Z",
+    "source": "0000950124-07-001344",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a9ac04e81205491d636ee6bd6b4722980fb5688967656cc7ba11db04a9aebbee",
+    "verify": "https://origin.rootz.global/api/verify/c9eb7523c4e72f452e6f1b0f441af2f41174cdbe25b4c4c95e5c2b9e64f2d748",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.339Z",
+    "exported_at": "2026-07-31T06:15:03.359Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

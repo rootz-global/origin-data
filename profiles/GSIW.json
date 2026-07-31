@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GSIW",
+  "name": "Garden Stage Ltd",
+  "cik": "0001954269",
+  "summary": "Garden Stage Ltd is a Cayman Islands holding company operating through Hong Kong subsidiaries. I Win Securities offers Type 1 (dealing in securities) regulated activities; I Win Asset Management provides Type 4 (advising on securities) and Type 9 (asset management) regulated activities; I Win Consulting provides general consulting services. All operations are conducted in Hong Kong and regulated by the Hong Kong Securities and Futures Commission (HKSFC).",
+  "products": [
+    {
+      "name": "Securities Dealing",
+      "type": "service",
+      "description": "Type 1 regulated activity (dealing in securities) provided by I Win Securities, licensed by HKSFC."
+    },
+    {
+      "name": "Securities Advisory",
+      "type": "service",
+      "description": "Type 4 regulated activity (advising on securities) provided by I Win Asset Management, licensed by HKSFC."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Type 9 regulated activity (asset management) provided by I Win Asset Management, licensed by HKSFC."
+    },
+    {
+      "name": "General Consulting",
+      "type": "service",
+      "description": "General consulting services provided by I Win Consulting to clients."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GSIW/profile",
+  "origin": {
+    "leaf": "5d70814096439f478c5afafb314024f744cc4c3746df2b6a8bdb32bb3b98405e",
+    "parent": "8960a1fe79737e035d17e68cb76c0d6ab8dfcac77d679b4788e1381cfbbe7ab0",
+    "timestamp": "2026-07-31T06:15:45.346Z",
+    "source": "profile:0001954269",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5d70814096439f478c5afafb314024f744cc4c3746df2b6a8bdb32bb3b98405e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:45.346Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

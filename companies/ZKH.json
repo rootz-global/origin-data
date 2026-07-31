@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ZKH Group Ltd is a China-based industrial maintenance, repair, and operations (MRO) products and services company. It operates an online platform connecting buyers and suppliers of MRO products, serving industrial customers across mainland China. The company facilitates procurement of a broad range of industrial supplies and has completed its IPO on the NYSE, listing American Depositary Shares (ADSs).",
+  "tags": [
+    "industrial-mro-procurement",
+    "china-industrial-supply-chain"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZKH",
   "origin": {
-    "leaf": "852d86adbd104b5224e6b4f58d87e443e69afb25313b3b5e90d8abaf644fd26a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.411Z",
-    "source": null,
+    "leaf": "9b5d5b1156ee9bc8a45dc3c59a1577084e504e39302035f0fa189f3fe94ae377",
+    "parent": "94d4eb00cdeaba041f864edc62a8d5fa6ab2ba1a4df65d9bb6fe5307546ebf4f",
+    "timestamp": "2026-07-31T06:15:10.871Z",
+    "source": "0001410578-25-000779",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/852d86adbd104b5224e6b4f58d87e443e69afb25313b3b5e90d8abaf644fd26a",
+    "verify": "https://origin.rootz.global/api/verify/9b5d5b1156ee9bc8a45dc3c59a1577084e504e39302035f0fa189f3fe94ae377",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.411Z",
+    "exported_at": "2026-07-31T06:15:10.871Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

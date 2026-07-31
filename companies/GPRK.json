@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "GeoPark Ltd is an oil and gas exploration and production company operating in Colombia, Argentina, and Brazil. The company holds working and/or economic interests in hydrocarbon blocks across these countries, producing oil and natural gas. Key relationships include national oil companies Ecopetrol, YPF, GyP, and Petrobras. GeoPark does not own the underlying reserves, which are sovereign-owned, but manages exploration, production, and marketing of produced hydrocarbons under government-granted concession contracts.",
+  "tags": [
+    "oil-and-gas-exploration-and-production",
+    "colombia-hydrocarbons-market",
+    "argentina-hydrocarbons-market",
+    "brazil-hydrocarbons-market",
+    "voluntary-principles-on-security-and-human-rights",
+    "u.s.-foreign-corrupt-practices-act-(fcpa)",
+    "uk-bribery-act"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GPRK",
   "origin": {
-    "leaf": "b4db431f7b7800f24f1a753adb56dccf9b6c9fcca73e1e585d094ad8386576f3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.397Z",
-    "source": null,
+    "leaf": "e13c67c8bfe58c13052ad410a14849240c754289dbfa955964a9c442795a879d",
+    "parent": "4c837ade9a87d9a236e8a45c7cd893f60b154a578186c46c5a8b11d0694315b1",
+    "timestamp": "2026-07-31T06:15:10.797Z",
+    "source": "0001104659-26-037819",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b4db431f7b7800f24f1a753adb56dccf9b6c9fcca73e1e585d094ad8386576f3",
+    "verify": "https://origin.rootz.global/api/verify/e13c67c8bfe58c13052ad410a14849240c754289dbfa955964a9c442795a879d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.397Z",
+    "exported_at": "2026-07-31T06:15:10.797Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

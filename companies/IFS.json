@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Intercorp Financial Services Inc. (IFS) is a Peruvian financial holding company operating three business segments: banking (Interbank), insurance (Interseguro), and wealth management (Inteligo). Interbank is Peru's second largest consumer lender with 149 financial stores, 1,750 ATMs, and 7,501 correspondent agents. Interseguro is the leading annuities provider in Peru with 30.5% market share. Inteligo provides wealth management services to high-net-worth individuals. IFS also owns Izipay, a payments and acquiring company.",
+  "tags": [
+    "retail-banking-and-consumer-lending",
+    "mortgage-lending",
+    "commercial-and-sme-lending",
+    "life-insurance-and-annuities",
+    "wealth-management-and-brokerage",
+    "payments-and-acquiring-services",
+    "ifrs-8-operating-segments",
+    "ifrs-accounting-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IFS",
   "origin": {
-    "leaf": "4bd6157c8a7cb75abe0df97be2c5eaf4c12c6cda1fd6275fd33ac8f0f035a42b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.604Z",
-    "source": null,
+    "leaf": "a831700dbe9ba281e00d9455cd5e8d6c93a30ebe6ddc74408930990deef584b2",
+    "parent": "4754427008c4e008129126dc97db7e294a68b5196146495a13201dcf0cfd2afb",
+    "timestamp": "2026-07-31T06:15:05.735Z",
+    "source": "0000950170-25-058715",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4bd6157c8a7cb75abe0df97be2c5eaf4c12c6cda1fd6275fd33ac8f0f035a42b",
+    "verify": "https://origin.rootz.global/api/verify/a831700dbe9ba281e00d9455cd5e8d6c93a30ebe6ddc74408930990deef584b2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.604Z",
+    "exported_at": "2026-07-31T06:15:05.735Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

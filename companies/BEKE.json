@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "KE Holdings Inc. (Beike) is a Cayman Islands holding company operating primarily through PRC subsidiaries and VIEs in China. It operates the Beike and Lianjia platforms, providing real estate brokerage services, housing transactions, and complementary services including online payment and financial services. The company connects homebuyers, sellers, renters, and real estate agents through its mobile apps and websites, including ke.com.",
+  "tags": [
+    "residential-real-estate-brokerage",
+    "housing-transactions",
+    "value-added-telecommunication-services",
+    "financial-services",
+    "prc-data-security-law",
+    "prc-personal-information-protection-law",
+    "cybersecurity-review-measures"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BEKE",
   "origin": {
-    "leaf": "e93cae535e1ed1b34038a16d9104be2dfc765fa3edfc1af6667c46b63152b1ea",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.434Z",
-    "source": null,
+    "leaf": "dac3dcc4d17db414bb05befe25276a0f918c84d507e048235adcf1c9bf9a6bd0",
+    "parent": "43010187d9de793c091aa1739d20062b764c55e6926533855002b3710480b394",
+    "timestamp": "2026-07-31T06:15:04.315Z",
+    "source": "0001410578-25-000783",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e93cae535e1ed1b34038a16d9104be2dfc765fa3edfc1af6667c46b63152b1ea",
+    "verify": "https://origin.rootz.global/api/verify/dac3dcc4d17db414bb05befe25276a0f918c84d507e048235adcf1c9bf9a6bd0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.434Z",
+    "exported_at": "2026-07-31T06:15:04.315Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

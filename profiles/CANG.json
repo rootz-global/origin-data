@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CANG",
+  "name": "Cango Inc.",
+  "cik": "0001725123",
+  "summary": "Cango Inc. is a Cayman Islands holding company operating primarily through consolidated VIEs in China. The company previously operated an automotive financing facilitation business in China and has expanded into bitcoin mining operations, as evidenced by Mining Machines assets and bitcoin collateral receivables on its balance sheet. Operations are conducted via VIE structures with subsidiaries generating revenues from automotive and mining-related activities.",
+  "products": [
+    {
+      "name": "Automotive Financing Facilitation",
+      "type": "service",
+      "description": "Facilitation of automotive financing for car buyers and dealers through third-party collaborations in China."
+    },
+    {
+      "name": "Bitcoin Mining Operations",
+      "type": "hardware",
+      "description": "Bitcoin mining using Mining Machines with associated bitcoin collateral receivables on the balance sheet."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CANG/profile",
+  "origin": {
+    "leaf": "d25924d0db7154dcc70f680d7d658a3064da85434394856d17f388d95bfec8a3",
+    "parent": "8ae04da412ee48cf31f0ca63e16ab6b603edab2ead3af82c55024b282b247e12",
+    "timestamp": "2026-07-31T06:15:40.002Z",
+    "source": "profile:0001725123",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d25924d0db7154dcc70f680d7d658a3064da85434394856d17f388d95bfec8a3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.002Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

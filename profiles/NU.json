@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NU",
+  "name": "Nu Holdings Ltd.",
+  "cik": "0001691493",
+  "summary": "Nu Holdings Ltd. is a digital financial services company operating primarily in Brazil, Mexico, and Colombia, with IT and support operations in the United States and Uruguay. The company offers credit cards, banking products, and other financial services through a digital platform. It uses proprietary credit scoring systems and serves customers via mobile and online channels without traditional branch infrastructure.",
+  "products": [
+    {
+      "name": "Credit Card",
+      "type": "service",
+      "description": "Consumer credit card product offered digitally across Latin American markets."
+    },
+    {
+      "name": "Prepaid Card",
+      "type": "service",
+      "description": "Prepaid card product with transaction authorization through card network infrastructure."
+    },
+    {
+      "name": "Digital Banking Platform",
+      "type": "platform",
+      "description": "Mobile and online platform providing financial products and services to customers in Brazil, Mexico, and Colombia."
+    },
+    {
+      "name": "Internal Credit Scoring System",
+      "type": "platform",
+      "description": "Proprietary system assessing customer risk profiles using quantitative and qualitative factors."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Credit and prepaid card transaction authorization providers",
+      "partnership_type": "strategic",
+      "description": "Third-party providers supporting card transaction authorization on the platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "National financial system network infrastructure providers",
+      "partnership_type": "strategic",
+      "description": "Providers supporting national payment network connectivity and operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cloud storage and computing providers",
+      "partnership_type": "strategic",
+      "description": "Third-party cloud infrastructure supporting platform operations and data storage.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NU/profile",
+  "origin": {
+    "leaf": "cf771dbba292340c3511a705c5c8453bb870a0b39830a64810319f68e636834e",
+    "parent": "02095852a926652249d73968bf3eadaa43d4f5373e307c11d45a5cbf6e4b9f45",
+    "timestamp": "2026-07-31T06:15:28.236Z",
+    "source": "profile:0001691493",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cf771dbba292340c3511a705c5c8453bb870a0b39830a64810319f68e636834e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.236Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

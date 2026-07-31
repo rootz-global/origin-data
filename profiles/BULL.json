@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BULL",
+  "name": "Webull Corp",
+  "cik": "0001866364",
+  "summary": "Webull Corp operates the Webull Platform, an online brokerage and financial services platform offering stock trading, securities, and margin financing services. The company provides mobile and desktop trading applications primarily in the United States, relying on Apex Clearing Corporation for trade clearing and settlement. Webull historically offered digital assets trading via its app through Webull Pay LLC, which was spun off in July 2023.",
+  "products": [
+    {
+      "name": "Webull App",
+      "type": "platform",
+      "description": "Mobile trading application offering stock, securities trading, and historically digital assets access for retail investors."
+    },
+    {
+      "name": "Webull Platform",
+      "type": "platform",
+      "description": "Online brokerage platform providing stock trading, margin financing, and investment services."
+    },
+    {
+      "name": "Margin Financing Services",
+      "type": "service",
+      "description": "Margin lending services funded through clearing partner Apex Clearing for U.S. brokerage customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Apex Clearing Corporation",
+      "partnership_type": "strategic",
+      "description": "Clearing partner that holds brokerage accounts, settles and clears U.S. stock trades, and funds margin financing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "PEAK6 Investments LLC",
+      "partnership_type": "strategic",
+      "description": "Indirect owner of Apex Clearing and minority shareholder of Webull Corporation through PEAK6 Group LLC.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BULL/profile",
+  "origin": {
+    "leaf": "12941eaebfcc9238ab822d71fff217a64be700f56a6d2dd71c5a95e1207fd01c",
+    "parent": "60a843754987d164c925317a03421ae1854f2bfe687cd75c58efcd165a7c2654",
+    "timestamp": "2026-07-31T06:15:32.959Z",
+    "source": "profile:0001866364",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/12941eaebfcc9238ab822d71fff217a64be700f56a6d2dd71c5a95e1207fd01c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:32.959Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

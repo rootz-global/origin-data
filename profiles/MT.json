@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MT",
+  "name": "ArcelorMittal",
+  "cik": "0001243429",
+  "summary": "ArcelorMittal is a global steel and mining company. The filing references business operations including steel products, raw materials sourcing, mineral reserves and resources, research and development, and sales and marketing. The company operates across multiple segments with a focus on sustainable development. Specific product lines, markets, and strategic transactions are detailed in referenced sections of the annual report.",
+  "products": [
+    {
+      "name": "Steel Products",
+      "type": "hardware",
+      "description": "Steel products manufactured and sold across global markets, with details referenced in the business overview section."
+    },
+    {
+      "name": "Mineral Resources",
+      "type": "service",
+      "description": "Mining operations providing raw materials including mineral reserves and resources as referenced in the filing."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MT/profile",
+  "origin": {
+    "leaf": "a505a177baf034426d988735cd65ed875e4fd14e9a4fa2721e7262bc0e4995f9",
+    "parent": "4d5a645d9d448738c0709e570aad129d6b4a42750c6334348d25a1c6c458166a",
+    "timestamp": "2026-07-31T06:15:28.454Z",
+    "source": "profile:0001243429",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a505a177baf034426d988735cd65ed875e4fd14e9a4fa2721e7262bc0e4995f9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.454Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

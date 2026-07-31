@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Pampa Energy Inc. is an Argentine energy company engaged in oil and gas exploration and production, natural gas transportation, and electricity generation. The company operates hydrocarbon concessions primarily in the Neuquina and Austral basins, produces crude oil and natural gas, and participates in joint operations with third parties. It also holds an interest in OCP Ltd., an oil pipeline operator in Ecuador.",
+  "tags": [
+    "oil-and-gas-exploration-and-production",
+    "natural-gas-transportation",
+    "electricity-generation",
+    "argentine-domestic-energy-market",
+    "international-hydrocarbon-export-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PAM",
   "origin": {
-    "leaf": "c771249691b9e0814484d1331b7968ccd4907060615f00e164e962008fe903a2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.644Z",
-    "source": null,
+    "leaf": "02c51cf90114b39028d0ea2cf99639f41a0ccacd3106c113840bee0ff74aa0ab",
+    "parent": "bbe1092c6fae8eff1379b36678fdd76f34e06aa4746f69d9dec382a8908fa19c",
+    "timestamp": "2026-07-31T06:15:05.900Z",
+    "source": "0001292814-25-001504",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c771249691b9e0814484d1331b7968ccd4907060615f00e164e962008fe903a2",
+    "verify": "https://origin.rootz.global/api/verify/02c51cf90114b39028d0ea2cf99639f41a0ccacd3106c113840bee0ff74aa0ab",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.645Z",
+    "exported_at": "2026-07-31T06:15:05.900Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

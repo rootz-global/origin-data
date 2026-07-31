@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MTC",
+  "name": "MMTEC, INC.",
+  "cik": "0001742518",
+  "summary": "MMTEC, INC. is a financial technology company that operates electronic trading platforms and marketplaces, offering services in financial markets including securities trading. The company has pursued strategic acquisitions, including Alpha Mind, acquired in June 2023 and sold in December 2023. It has incurred substantial net losses, primarily attributable to allowances for credit losses on notes receivable and interest expense on convertible promissory notes.",
+  "products": [
+    {
+      "name": "Electronic Trading Platform",
+      "type": "platform",
+      "description": "An electronic marketplace for securities trading, processing personal and sensitive user data."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MTC/profile",
+  "origin": {
+    "leaf": "ca6a0398ba79386ecfb23e4d4bf874d2b8746b1ea8f8b500cecf39814645ae43",
+    "parent": "2a048ad862a362aec25c3211bd9be693cdccc3fe427c1a96ba6a19f5e1078f90",
+    "timestamp": "2026-07-31T06:15:40.636Z",
+    "source": "profile:0001742518",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ca6a0398ba79386ecfb23e4d4bf874d2b8746b1ea8f8b500cecf39814645ae43",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.636Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

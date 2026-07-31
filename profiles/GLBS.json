@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLBS",
+  "name": "GLOBUS MARITIME LTD",
+  "cik": "0001499780",
+  "summary": "Globus Maritime Ltd is an international dry bulk shipping company that owns and operates dry bulk vessels to transport dry bulk cargoes by sea. The company charters its vessels on short-term time charters or on the spot market. It operates in the international seaborne transportation industry, focusing on dry bulk products including energy resources, commodities, and semi-finished and finished consumer and industrial products.",
+  "products": [
+    {
+      "name": "Dry Bulk Vessel Charter Services",
+      "type": "service",
+      "description": "Short-term time charters and spot market charters for dry bulk vessels transporting commodities and goods by sea."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLBS/profile",
+  "origin": {
+    "leaf": "c0d18573587ba17303bbd8090a65a01c14cd08c8362b96fff040df5830edee81",
+    "parent": "4e098e07cb32354f232f3cd8f6d1e6877f4a143f1f3631af6df2bd9afcab8a06",
+    "timestamp": "2026-07-31T06:15:43.361Z",
+    "source": "profile:0001499780",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c0d18573587ba17303bbd8090a65a01c14cd08c8362b96fff040df5830edee81",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:43.361Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

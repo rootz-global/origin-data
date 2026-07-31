@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "OST",
+  "name": "Ostin Technology Group Co., Ltd.",
+  "cik": "0001803407",
+  "summary": "Ostin Technology Group Co., Ltd. is a China-based company that operates through PRC subsidiaries. The filing's Item 1 section focuses primarily on regulatory, tax, and compliance risks related to PRC operations, currency exchange, employee benefits, and PCAOB audit inspection requirements. Specific products or services are not described in the provided text excerpt.",
+  "live_api": "https://origin.rootz.global/api/company/OST/profile",
+  "origin": {
+    "leaf": "eaaeb2810964b6e01db6abf0c76192c23623e146fa12715af5351c1b2cbfd011",
+    "parent": "492e8eb00b1c8a20abde40681c8f8124b6b64ddb869f67eca5842a3417d5ddf2",
+    "timestamp": "2026-07-31T06:15:47.254Z",
+    "source": "profile:0001803407",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/eaaeb2810964b6e01db6abf0c76192c23623e146fa12715af5351c1b2cbfd011",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:47.254Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

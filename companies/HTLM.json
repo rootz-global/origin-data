@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "HomesToLife Ltd (HTLM) is a Singapore-based furniture company operating through three core divisions: an export division, a leather trading division, and a consumer retail division with direct operations in Singapore and Korea. The company sells premium upholstered sofas and leather materials. It recently acquired HTL Marketing, a B2B procurer and supplier of premium upholstered sofas and leather materials for sofa manufacturing.",
+  "tags": [
+    "consumer-retail-furniture-(singapore-and-korea)",
+    "b2b-export-of-upholstered-furniture",
+    "leather-trading-for-sofa-manufacturing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HTLM",
   "origin": {
-    "leaf": "af917aee64a8aa509f58755899e5ecc5c58514ada8b17eb0dd5fae54d458c6b0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.027Z",
-    "source": null,
+    "leaf": "396c6f552d380210dd192b26a98e51d8ff5e6ee1cfeb0271bcf36b33fc32e2d5",
+    "parent": "41272b940e43e22843d40b540c8f6179313f241db5b45be89a541bbb2cb531fa",
+    "timestamp": "2026-07-31T06:15:14.229Z",
+    "source": "0001493152-26-012071",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/af917aee64a8aa509f58755899e5ecc5c58514ada8b17eb0dd5fae54d458c6b0",
+    "verify": "https://origin.rootz.global/api/verify/396c6f552d380210dd192b26a98e51d8ff5e6ee1cfeb0271bcf36b33fc32e2d5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.027Z",
+    "exported_at": "2026-07-31T06:15:14.229Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

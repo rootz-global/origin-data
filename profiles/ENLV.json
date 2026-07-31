@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ENLV",
+  "name": "Enlivex Ltd.",
+  "cik": "0001596812",
+  "summary": "Enlivex Ltd. (formerly Enlivex Therapeutics Ltd.) is an Israel-based quality longevity company operating a dual strategy: clinical development of Allocetra, a macrophage reprogramming therapy targeting osteoarthritis and inflammatory conditions, and a cryptocurrency treasury anchored in RAIN tokens—the native governance token of the RAIN decentralized prediction markets protocol built on Arbitrum. The company is preparing a Phase IIb global trial for Allocetra in knee osteoarthritis following positive Phase IIa results.",
+  "products": [
+    {
+      "name": "Allocetra",
+      "type": "service",
+      "description": "Macrophage reprogramming therapy designed to restore immune balance and treat inflammatory and degenerative conditions, currently in Phase I/II trial for moderate to severe knee osteoarthritis."
+    },
+    {
+      "name": "RAIN Token Treasury",
+      "type": "platform",
+      "description": "Cryptocurrency treasury strategy holding RAIN tokens, the native governance and utility token of the RAIN decentralized prediction markets and options protocol built on Arbitrum."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Elinnovation Labs Ltd.",
+      "partnership_type": "strategic",
+      "description": "Asset management agreement to manage the Company's digital asset treasury, including RAIN token acquisition and DeFi strategies.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ENLV/profile",
+  "origin": {
+    "leaf": "3c9065b0f47fcf1bd9f1ec43899e7256080ee3442abf9c7c06b2417e77abcbdb",
+    "parent": "c40909a44f8836f761720fee245fa4e3b5e8614e21feb5afecb544ef93047208",
+    "timestamp": "2026-07-31T06:15:39.109Z",
+    "source": "profile:0001596812",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/3c9065b0f47fcf1bd9f1ec43899e7256080ee3442abf9c7c06b2417e77abcbdb",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.109Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NYXH",
+  "name": "Nyxoah SA",
+  "cik": "0001857190",
+  "summary": "Nyxoah SA is a Belgian medical device company focused on developing and commercializing the Genio system, an implantable neurostimulation device for treating obstructive sleep apnea (OSA) via dual-sided hypoglossal nerve stimulation. The company received CE-Mark certification in Europe in March 2019 and FDA approval in August 2025. First commercial sales occurred in Germany in July 2020 and in the United States in September 2025. In 2025, Nyxoah generated 10.0 million in sales.",
+  "products": [
+    {
+      "name": "Genio system",
+      "type": "hardware",
+      "description": "Implantable neurostimulation device providing dual-sided hypoglossal nerve stimulation for treatment of obstructive sleep apnea; CE-Mark certified and FDA approved."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "European Investment Bank",
+      "partnership_type": "strategic",
+      "description": "37.5 million loan facility agreement entered in July 2024 to support company operations and development.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NYXH/profile",
+  "origin": {
+    "leaf": "f31eb691bd512d7ffee75dab69f45608410051ec7c36ad10182150671cae6c13",
+    "parent": "1ba12f756af4775959380435fbe9c145b72b06d79bb58dbe064d02e9b840e39f",
+    "timestamp": "2026-07-31T06:15:40.420Z",
+    "source": "profile:0001857190",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f31eb691bd512d7ffee75dab69f45608410051ec7c36ad10182150671cae6c13",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:40.420Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

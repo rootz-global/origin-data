@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SUPV",
+  "name": "Grupo Supervielle S.A.",
+  "cik": "0001517399",
+  "summary": "Grupo Supervielle S.A. is an Argentine financial services holding company operating primarily through Banco Supervielle, offering banking, credit card services, asset management, and related financial products. The company focuses on middle and lower-middle-income individuals and SMEs, and has a significant business serving senior citizens through an agreement with ANSES, Argentina's social security administration.",
+  "products": [
+    {
+      "name": "Banking Services",
+      "type": "service",
+      "description": "Retail and commercial banking products including loans and deposits targeting individuals and SMEs."
+    },
+    {
+      "name": "Credit Card Services",
+      "type": "service",
+      "description": "Credit card products offered to retail and commercial customers in Argentina."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Investment and asset management services for clients in Argentina."
+    },
+    {
+      "name": "Senior Citizen Financial Services",
+      "type": "service",
+      "description": "Financial services for senior citizens through agreement with ANSES, Argentina's social security agency."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "ANSES",
+      "partnership_type": "strategic",
+      "description": "Agreement to provide financial services to senior citizens through Argentina's social security administration.",
+      "start_date": null
+    },
+    {
+      "partner_name": "International Monetary Fund (IMF)",
+      "partnership_type": "strategic",
+      "description": "Argentina's IMF Agreement for up to U.S.$44 billion affecting the macroeconomic environment in which the company operates.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SUPV/profile",
+  "origin": {
+    "leaf": "9a4762285bc26701ad2552ae1eb647310a43839358617a51457d91aeb7d30488",
+    "parent": "ec1225a6e9cdcdc95847bef72273898bd638a60e2e306d318f54b9d6104c459e",
+    "timestamp": "2026-07-31T06:15:35.000Z",
+    "source": "profile:0001517399",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9a4762285bc26701ad2552ae1eb647310a43839358617a51457d91aeb7d30488",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.000Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

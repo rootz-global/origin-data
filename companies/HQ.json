@@ -8,12 +8,15 @@
   "sic_description": "Services-Computer Programming Services",
   "state_of_incorporation": "U0",
   "headquarters": null,
-  "founded": null,
+  "founded": "2025",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Horizon Quantum Holdings Ltd. is a Singapore-based quantum computing company formed through a business combination with DMY (a SPAC) completed March 19, 2026. The company, originally incorporated as Horizon Quantum Computing Pte. Ltd., operates in the quantum computing sector. It raised approximately $111.86 million through PIPE private placements and has a commercial relationship with IonQ, Inc. for quantum computing hardware procurement.",
+  "tags": [
+    "quantum-computing",
+    "technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HQ",
   "origin": {
-    "leaf": "670c96458cbadfa8b50aa5f5f36a1e0b9d4ac01dc2cafe64cee704910ff38633",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.440Z",
-    "source": null,
+    "leaf": "a0ee0833847ce794d26d258a5118742c333319e46d8b3118d704608665563093",
+    "parent": "a49fc86f83ee39217010ced9e8443e697107f3f452029162e423d861c0b17679",
+    "timestamp": "2026-07-31T06:15:11.017Z",
+    "source": "0001213900-26-034058",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/670c96458cbadfa8b50aa5f5f36a1e0b9d4ac01dc2cafe64cee704910ff38633",
+    "verify": "https://origin.rootz.global/api/verify/a0ee0833847ce794d26d258a5118742c333319e46d8b3118d704608665563093",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.440Z",
+    "exported_at": "2026-07-31T06:15:11.017Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

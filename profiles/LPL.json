@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LPL",
+  "name": "LG Display Co., Ltd.",
+  "cik": "0001290109",
+  "summary": "LG Display Co., Ltd. is a South Korean manufacturer of display panels, primarily producing thin-film transistor liquid crystal display (TFT-LCD) and organic light-emitting diode (OLED) panels. The company supplies panels for IT products (notebook computers, desktop monitors, tablet computers), televisions, mobile and other products, and automotive products. OLED products accounted for 55% of revenues in 2024, reflecting the company's ongoing strategic shift away from TFT-LCD manufacturing.",
+  "products": [
+    {
+      "name": "OLED Display Panels",
+      "type": "hardware",
+      "description": "Organic light-emitting diode panels for mobile, IT, television, and automotive applications; 55% of 2024 revenues."
+    },
+    {
+      "name": "TFT-LCD Display Panels",
+      "type": "hardware",
+      "description": "Thin-film transistor liquid crystal display panels for televisions, IT products, and other applications; being phased down."
+    },
+    {
+      "name": "IT Display Panels",
+      "type": "hardware",
+      "description": "Display panels for notebook computers, desktop monitors, and tablet computers; 35.4% of 2024 revenue."
+    },
+    {
+      "name": "Mobile Display Panels",
+      "type": "hardware",
+      "description": "Display panels for mobile and other products; 33.0% of 2024 revenue."
+    },
+    {
+      "name": "Television Display Panels",
+      "type": "hardware",
+      "description": "Display panels for televisions; 22.4% of 2024 revenue."
+    },
+    {
+      "name": "Automotive Display Panels",
+      "type": "hardware",
+      "description": "Display panels for automotive products; 8.6% of 2024 revenue."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "TCL China Star Optoelectronics Technology (TCL CSOT)",
+      "partnership_type": "strategic",
+      "description": "September 2024 agreement for LG Display to dispose of its entire equity interest in LG Display (China) Co., Ltd. and LG Display Guangzhou Co., Ltd. for approximately W 2.2 trillion.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LPL/profile",
+  "origin": {
+    "leaf": "1aee8edf29681668631912859f4c2114c8e87edf152d3a57cc389f4d1759efd8",
+    "parent": "909462e1226e3c467201e4dc34f75ad5acf6e56d11c40649553a1118c5728bf5",
+    "timestamp": "2026-07-31T06:15:31.277Z",
+    "source": "profile:0001290109",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1aee8edf29681668631912859f4c2114c8e87edf152d3a57cc389f4d1759efd8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:31.277Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

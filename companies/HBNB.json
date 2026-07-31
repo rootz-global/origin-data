@@ -8,12 +8,16 @@
   "sic_description": "Hotels & Motels",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2024",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Hotel101 Global Holdings Corp. (HBNB) is a Cayman Islands exempted company formed to effectuate a Business Combination with Hotel101 Global. Upon closing, HBNB became the parent of Hotel101 Global, which develops and operates Hotel101-branded hotel properties. The company has projects in development including Hotel101-Madrid and up to 10 projects planned for Saudi Arabia through a joint venture with a member of Saudi Arabia's Horizon Group.",
+  "tags": [
+    "hospitality",
+    "hotel-development-and-operations",
+    "real-estate"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HBNB",
   "origin": {
-    "leaf": "d4ca8e84636d202718c7732e1edfb067559d76f8102e04decb76af6bbe001703",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.908Z",
-    "source": null,
+    "leaf": "7ddd0e0245bf95214b53ffb16ca505e2e87a5012f741b8c2bf62291c0a3bc975",
+    "parent": "19ab8a6ba9b62facb9676e616f6739e587dee07bed38727bb2a73abe11d56c36",
+    "timestamp": "2026-07-31T06:15:07.253Z",
+    "source": "0001213900-25-061812",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d4ca8e84636d202718c7732e1edfb067559d76f8102e04decb76af6bbe001703",
+    "verify": "https://origin.rootz.global/api/verify/7ddd0e0245bf95214b53ffb16ca505e2e87a5012f741b8c2bf62291c0a3bc975",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.908Z",
+    "exported_at": "2026-07-31T06:15:07.253Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Qilun Group Inc. is a China-based company operating as an artwork company and creator and distributor of cultural and creative collectibles and artisanal home goods. The company designs and develops products for consumer markets, stores valuable works of art at its facilities, and operates within the art and collectibles industry. It is incorporated in the Cayman Islands with operations conducted in mainland China and Hong Kong.",
+  "tags": [
+    "art-and-collectibles",
+    "cultural-and-creative-products",
+    "artisanal-home-goods",
+    "china-domestic-consumer-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/QLUNF",
   "origin": {
-    "leaf": "725a88aef055ead43cab748fa32894273cba537376cf1e32854b29674a2af664",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.579Z",
-    "source": null,
+    "leaf": "9d598dc9ddc4c9082beab1e8987619475b77306f5870eec74e7d75461813f2ba",
+    "parent": "23859369010df2554c5226ab29e340cdd4a562dfdfdf92e9c3e83c0f6a87693c",
+    "timestamp": "2026-07-31T06:15:27.251Z",
+    "source": "0001493152-23-020250",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/725a88aef055ead43cab748fa32894273cba537376cf1e32854b29674a2af664",
+    "verify": "https://origin.rootz.global/api/verify/9d598dc9ddc4c9082beab1e8987619475b77306f5870eec74e7d75461813f2ba",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.579Z",
+    "exported_at": "2026-07-31T06:15:27.251Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Hello Group Inc. (MOMO) operates internet platforms in China, including online live broadcast services and social networking. The company provides virtual gifting features on its platforms, enabling users to send virtual gifts to live broadcasters. Hello Group is subject to extensive PRC regulations governing cybersecurity, data protection, online live broadcast, and virtual gifting, and holds personal information of over one million users.",
+  "tags": [
+    "online-live-broadcast",
+    "social-networking",
+    "virtual-gifting",
+    "prc-cybersecurity-law",
+    "prc-data-security-law",
+    "gdpr",
+    "ccpa"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MOMO",
   "origin": {
-    "leaf": "8d13fe8542d9932c8ff03c5f95988e36b04ec256fa80cf4e583ca167c7cbad96",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.143Z",
-    "source": null,
+    "leaf": "f5b4f8bbea29f860e85b0227bbdc24b67962d55b7c5f84814ab466aec835f213",
+    "parent": "433805edde3ccb37a3bc2fea22c25c015e43e763874e8ce7de7f4706a024f0da",
+    "timestamp": "2026-07-31T06:15:09.385Z",
+    "source": "0001193125-25-098265",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8d13fe8542d9932c8ff03c5f95988e36b04ec256fa80cf4e583ca167c7cbad96",
+    "verify": "https://origin.rootz.global/api/verify/f5b4f8bbea29f860e85b0227bbdc24b67962d55b7c5f84814ab466aec835f213",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.143Z",
+    "exported_at": "2026-07-31T06:15:09.385Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "UXIN",
+  "name": "Uxin Ltd",
+  "cik": "0001729173",
+  "summary": "Uxin Ltd is a China-based used car platform that operates inspection, reconditioning, and retail centers for used vehicles. The company establishes subsidiaries in cities such as Hefei, Zhengzhou, and Wuhan to conduct automobile intelligent remanufacturing operations. Uxin partners with local government-affiliated entities to fund and develop regional operations, offering used car sales and related services to consumers in China.",
+  "products": [
+    {
+      "name": "Used Car Retail Platform",
+      "type": "platform",
+      "description": "Online and offline platform for buying and selling used cars in China."
+    },
+    {
+      "name": "Automobile Intelligent Remanufacturing",
+      "type": "service",
+      "description": "Vehicle inspection, reconditioning, and remanufacturing services operated through regional subsidiaries."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Hefei Construction Investment",
+      "partnership_type": "strategic",
+      "description": "Equity investment agreement to establish Uxin Hefei subsidiary with mutual repurchase rights.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Zhengzhou Airport Automobile Industry Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Equity investment agreement to establish Uxin Zhengzhou automobile intelligent remanufacturing subsidiary.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Wuhan Junshan Urban Asset Operation Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Agreement to establish Uxin Wuhan intelligent remanufacturing investee company.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/UXIN/profile",
+  "origin": {
+    "leaf": "a15371edee1495a449318cd9c1e91d76aeb4a0eab09a371792f2ad095a1316f7",
+    "parent": "56f936005e430525ec74ed4b706e2783d3bd9f8b5adb61239330c2303acece66",
+    "timestamp": "2026-07-31T06:15:35.703Z",
+    "source": "profile:0001729173",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a15371edee1495a449318cd9c1e91d76aeb4a0eab09a371792f2ad095a1316f7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:35.703Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

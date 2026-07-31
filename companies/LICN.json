@@ -8,12 +8,15 @@
   "sic_description": "Services-Management Consulting Services",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2016",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Lichen International Limited (formerly Lichen China Limited) is a Cayman Islands holding company whose primary operating entity, Lichen Zixun, conducts business in China. The company provides financial and taxation services including agency bookkeeping, tax-related services, financial advisory, and training services to small and medium-sized enterprises in China, operating through subsidiaries including Bondly XM and Lichen Singapore.",
+  "tags": [
+    "small-and-medium-sized-enterprises-(smes)-in-china",
+    "financial-and-taxation-services-market-in-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LICN",
   "origin": {
-    "leaf": "758bef30c8b61b362c31bbf4982637bb889bec47c5fa85d5b07b22780c1fcc1c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.227Z",
-    "source": null,
+    "leaf": "5f0df61754ae5434b63f7cb23e42132e7d214c891c2640a8ecf3b705a3fe4abc",
+    "parent": "ec7a8671e4636829c7f9576483e5cc4b036c2033b64a732fb5c3317301f04865",
+    "timestamp": "2026-07-31T06:15:15.690Z",
+    "source": "0001213900-25-036244",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/758bef30c8b61b362c31bbf4982637bb889bec47c5fa85d5b07b22780c1fcc1c",
+    "verify": "https://origin.rootz.global/api/verify/5f0df61754ae5434b63f7cb23e42132e7d214c891c2640a8ecf3b705a3fe4abc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.227Z",
+    "exported_at": "2026-07-31T06:15:15.690Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

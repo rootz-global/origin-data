@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "VALE",
+  "name": "Vale S.A.",
+  "cik": "0000917851",
+  "summary": "Vale S.A. is one of the world's largest metals and mining companies, and a leading producer of iron ore, iron ore pellets, and nickel. It also produces copper, with by-products including platinum group metals, gold, silver, and cobalt. Vale operates large logistics systems in Brazil including railroads, maritime terminals, and ports integrated with its mining operations, and has distribution centers for global iron ore delivery. It also holds investments in energy through joint ventures and consortiums.",
+  "products": [
+    {
+      "name": "Iron Ore",
+      "type": "hardware",
+      "description": "Extracted from three integrated systems in Brazil: Northern, Southeastern, and Southern Systems."
+    },
+    {
+      "name": "Iron Ore Pellets",
+      "type": "hardware",
+      "description": "Produced at eight pelletizing plants in Brazil and two in Oman."
+    },
+    {
+      "name": "Briquettes",
+      "type": "hardware",
+      "description": "Agglomerated iron ore product produced at two briquette plants in Brazil."
+    },
+    {
+      "name": "Nickel",
+      "type": "hardware",
+      "description": "Produced under the Vale Base Metals segment; contains by-products such as PGMs, gold, silver, and cobalt."
+    },
+    {
+      "name": "Copper",
+      "type": "hardware",
+      "description": "Produced under the Vale Base Metals segment; concentrates contain by-product metals."
+    },
+    {
+      "name": "Logistics Services",
+      "type": "service",
+      "description": "Railroads, maritime terminals, ports, and distribution centers integrated with mining operations."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/VALE/profile",
+  "origin": {
+    "leaf": "c5a04718318b7a2051e3c87b6a4c951394d25ac4911cc07a582a2c709a5f9105",
+    "parent": "d81b5858cac78c59478945570f6482848f20fa44ac66874d9863e1b460888d17",
+    "timestamp": "2026-07-31T06:15:28.241Z",
+    "source": "profile:0000917851",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c5a04718318b7a2051e3c87b6a4c951394d25ac4911cc07a582a2c709a5f9105",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:28.241Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

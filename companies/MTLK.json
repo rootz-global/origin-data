@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Metalink Ltd is an Israeli company that has not engaged in any significant business since February 2010, when it ceased active DSL semiconductor operations. Since March 2015, it no longer conducts any DSL business. The company holds approximately $1.996 million in cash and is seeking strategic alternatives, including a possible business combination with a domestic or foreign private or public operating entity.",
+  "tags": [
+    "dsl-semiconductors-(historical)",
+    "shell-company-seeking-business-combination",
+    "dsl"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MTLK",
   "origin": {
-    "leaf": "2c424056014662e5b33729d80a1b02f6595c4c09ddd2bef322e933392b6b8efc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.738Z",
-    "source": null,
+    "leaf": "60c0cde2f46db20b854250305fd46651d4cf2a5a86ad30b70fab9531c699ac8b",
+    "parent": "8146c15f7ff3c6c8f0870870cfd21fb5d3a5a23e562a5d00a90890eba51d4074",
+    "timestamp": "2026-07-31T06:15:22.746Z",
+    "source": "0001096906-25-000585",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2c424056014662e5b33729d80a1b02f6595c4c09ddd2bef322e933392b6b8efc",
+    "verify": "https://origin.rootz.global/api/verify/60c0cde2f46db20b854250305fd46651d4cf2a5a86ad30b70fab9531c699ac8b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.738Z",
+    "exported_at": "2026-07-31T06:15:22.746Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

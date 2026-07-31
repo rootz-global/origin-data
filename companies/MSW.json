@@ -8,12 +8,16 @@
   "sic_description": "Construction - Special Trade Contractors",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2022",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Ming Shing Group Holdings Limited is a Cayman Islands holding company that conducts business through its Hong Kong operating subsidiaries, MS (HK) Engineering Limited and MS Engineering Co., Limited. The company primarily engages in wet trades works including plastering, tile laying, brick laying, floor screeding, and marble works. To a lesser extent, it provides small-scale fitting out services such as renovation works to customers in Hong Kong.",
+  "tags": [
+    "wet-trades-construction",
+    "building-renovation-and-fitting-out",
+    "hong-kong-construction-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MSW",
   "origin": {
-    "leaf": "8b6cd72ee35e8abae23b1662f15c97f4f2bb6a325860da10d6191166921a02ba",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.073Z",
-    "source": null,
+    "leaf": "88ff4385ddfb88ea7941fd7f85679c7889669e1d9aa867fef3c80526b5bf590a",
+    "parent": "3257c094f3ae5e2169b1dae8c86b702831cb6d9702ae4501e1b9238235709476",
+    "timestamp": "2026-07-31T06:15:19.794Z",
+    "source": "0001641172-25-024398",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8b6cd72ee35e8abae23b1662f15c97f4f2bb6a325860da10d6191166921a02ba",
+    "verify": "https://origin.rootz.global/api/verify/88ff4385ddfb88ea7941fd7f85679c7889669e1d9aa867fef3c80526b5bf590a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.073Z",
+    "exported_at": "2026-07-31T06:15:19.794Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

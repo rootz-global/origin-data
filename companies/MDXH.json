@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "MDxHealth SA is a molecular diagnostics company focused on prostate cancer testing. Its key products include Confirm mdx (epigenetic test for prostate cancer recurrence), GPS mdx (Genomic Prostate Score for prostate cancer risk stratification), and Exo mdx (ExoDx liquid biopsy prostate cancer test). The company operates a CLIA-certified clinical laboratory and generates revenue primarily through reimbursement from third-party payors including Medicare and Medicaid.",
+  "tags": [
+    "molecular-diagnostics",
+    "prostate-cancer-diagnostics",
+    "clinical-laboratory-services",
+    "clia-certified-laboratory"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MDXH",
   "origin": {
-    "leaf": "01e89cf2f2a727feadf4d272952e7a3fc881b32eedf9cc1234df7199cf517ec1",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.146Z",
-    "source": null,
+    "leaf": "9d63eac737e441c247e1d575112b0c5164d942e2ae711c0b7857e42d1a28a323",
+    "parent": "2c98e29e318760c4461f96289dce69c7aa85bc7d526ea6abb8fc789333cb662b",
+    "timestamp": "2026-07-31T06:15:15.179Z",
+    "source": "0001213900-26-039540",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/01e89cf2f2a727feadf4d272952e7a3fc881b32eedf9cc1234df7199cf517ec1",
+    "verify": "https://origin.rootz.global/api/verify/9d63eac737e441c247e1d575112b0c5164d942e2ae711c0b7857e42d1a28a323",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.146Z",
+    "exported_at": "2026-07-31T06:15:15.179Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,77 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ARM",
+  "name": "ARM HOLDINGS PLC /UK",
+  "cik": "0001973239",
+  "summary": "ARM Holdings PLC is a semiconductor IP company that licenses processor architectures and related technology to semiconductor and systems companies. Its products include CPU, GPU, and NPU designs, compute subsystems (CSS), and chiplets. ARM's technology is used in automotive, IoT, enterprise electronics, and mobile/consumer electronics markets. The company earns revenue through licensing fees and royalties on chips shipped by customers incorporating its IP.",
+  "products": [
+    {
+      "name": "ARM CPU IP",
+      "type": "hardware",
+      "description": "Processor IP cores licensed to semiconductor and systems companies for integration into chips."
+    },
+    {
+      "name": "ARM GPU IP",
+      "type": "hardware",
+      "description": "Graphics processor IP licensed to customers for use in a range of electronic devices."
+    },
+    {
+      "name": "Neural Processing Units (NPUs)",
+      "type": "hardware",
+      "description": "Dedicated AI acceleration IP designed to handle neural network workloads."
+    },
+    {
+      "name": "Compute Subsystems (CSS)",
+      "type": "platform",
+      "description": "More integrated compute solutions combining multiple IP components for customers."
+    },
+    {
+      "name": "Chiplets",
+      "type": "hardware",
+      "description": "Modular chip components offered as part of ARM's expanded compute product portfolio."
+    },
+    {
+      "name": "Architecture Licenses",
+      "type": "service",
+      "description": "Licenses allowing customers to develop custom processors based on the ARM ISA."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Arm Technology (China) Co. Limited (Arm China)",
+      "partnership_type": "licensing",
+      "description": "Commercial relationship used to access the PRC market for ARM's products and services.",
+      "start_date": null
+    },
+    {
+      "partner_name": "EDA vendors",
+      "partnership_type": "development",
+      "description": "Collaboration to ensure ARM products are compatible with major EDA design tools.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Foundries",
+      "partnership_type": "development",
+      "description": "Collaboration to ensure ARM products are compatible with semiconductor manufacturing processes.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ARM/profile",
+  "origin": {
+    "leaf": "37131a43c37e3fa55bd9d9fc3f766a4da72c84d099db3a330e9f5f42e5eb2f8e",
+    "parent": "1bc04c8d88e069fd26305e1cc32613c3e641e89dadc0e07459aaa1fa305646b7",
+    "timestamp": "2026-07-31T06:15:27.950Z",
+    "source": "profile:0001973239",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/37131a43c37e3fa55bd9d9fc3f766a4da72c84d099db3a330e9f5f42e5eb2f8e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:27.950Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

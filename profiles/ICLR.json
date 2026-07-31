@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ICLR",
+  "name": "ICON PLC",
+  "cik": "0001060955",
+  "summary": "ICON plc is a global contract research organization (CRO) providing outsourced clinical development and research services to the pharmaceutical, biotechnology, and medical device industries. Services include clinical trial management, patient recruitment, investigator recruitment, interactive response technologies, and data management. ICON operates internationally, supporting drug development from early-phase research through regulatory approval, serving large pharma, biotech, and government clients.",
+  "products": [
+    {
+      "name": "Clinical Trial Management Services",
+      "type": "service",
+      "description": "End-to-end management of clinical trials for pharmaceutical, biotech, and medical device clients."
+    },
+    {
+      "name": "Interactive Response Technologies",
+      "type": "platform",
+      "description": "Technology platform providing randomization of patients and dosage information for enrolled clinical trial participants."
+    },
+    {
+      "name": "Senior Secured Revolving Loan Facility",
+      "type": "service",
+      "description": "Financial facility of $500 million available to support corporate operations and capital needs."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ICLR/profile",
+  "origin": {
+    "leaf": "568b4a25962580b3c4dbedfb5ab7c98e3655f02d7fe7570cc54355d2751b2e11",
+    "parent": "3faa485d55574ca1d479122243bc1242594049388a77cfa945c24eb821c05490",
+    "timestamp": "2026-07-31T06:15:29.760Z",
+    "source": "profile:0001060955",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/568b4a25962580b3c4dbedfb5ab7c98e3655f02d7fe7570cc54355d2751b2e11",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.760Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

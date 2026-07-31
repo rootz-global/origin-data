@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CSCIF",
+  "name": "COSCIENS Biopharma Inc.",
+  "cik": "0001113423",
+  "summary": "COSCIENS Biopharma Inc. is a Canadian biopharmaceutical company focused on oat-based pipeline products including oat-beta glucan, avenanthramides, and beta glucan from yeast, marketed primarily for cosmeceutical applications. The company sells predominantly through an exclusive long-term supply and distribution agreement with Symrise AG, which accounts for over 84% of revenues. It is also developing PGX Technology for potential commercialization.",
+  "products": [
+    {
+      "name": "Oat-Beta Glucan",
+      "type": "hardware",
+      "description": "Oat-derived ingredient used in cosmeceutical and nutrition applications, distributed through Symrise AG."
+    },
+    {
+      "name": "Avenanthramides",
+      "type": "hardware",
+      "description": "Oat-based bioactive compound for cosmeceutical pipeline products."
+    },
+    {
+      "name": "Beta Glucan from Yeast",
+      "type": "hardware",
+      "description": "Yeast-derived beta glucan ingredient in the company's oat-based pipeline portfolio."
+    },
+    {
+      "name": "PGX Technology",
+      "type": "platform",
+      "description": "Proprietary technology platform the company is seeking to successfully commercialize."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Symrise AG",
+      "partnership_type": "strategic",
+      "description": "Exclusive long-term supply and distribution agreement expiring December 31, 2026; accounts for over 84% of revenues.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CSCIF/profile",
+  "origin": {
+    "leaf": "b09e10a6ae7c06bddba6b3c3e77f3c950b4b4944791060d103cb0379258c63a7",
+    "parent": "454695f870d3a6203f873b3779480ed70e662441ab509d2a7b2366a183fd922c",
+    "timestamp": "2026-07-31T06:15:54.283Z",
+    "source": "profile:0001113423",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b09e10a6ae7c06bddba6b3c3e77f3c950b4b4944791060d103cb0379258c63a7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:54.283Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

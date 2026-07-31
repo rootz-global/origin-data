@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ATGL",
+  "name": "Alpha Technology Group Ltd",
+  "cik": "0001967621",
+  "summary": "Alpha Technology Group Ltd is a Hong Kong-based IT solutions and services company. It provides IT solutions including AI-powered Optical Character Recognition (AI-OCR) services, NFT-related services, and software development. The company serves customers in Hong Kong, offering technology solutions with a focus on automation and precision through AI technologies integrated into its OCR and broader IT service offerings.",
+  "products": [
+    {
+      "name": "AI-OCR Services",
+      "type": "service",
+      "description": "AI-powered Optical Character Recognition services for automating document processing with improved precision."
+    },
+    {
+      "name": "IT Solutions",
+      "type": "software",
+      "description": "Custom IT solutions and software development services for enterprise customers in Hong Kong."
+    },
+    {
+      "name": "NFT-Related Services",
+      "type": "service",
+      "description": "Services related to non-fungible tokens and digital assets in evolving digital ecosystems."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ATGL/profile",
+  "origin": {
+    "leaf": "1e80f61509e242c17007ba243625fb3ea06929e5906eb10ed985acd99bd98f6a",
+    "parent": "5cb269e601ffcfef36057dc18e03a904a2a0a243153b6c35d32baf8e265de6a0",
+    "timestamp": "2026-07-31T06:15:38.970Z",
+    "source": "profile:0001967621",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1e80f61509e242c17007ba243625fb3ea06929e5906eb10ed985acd99bd98f6a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:38.970Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

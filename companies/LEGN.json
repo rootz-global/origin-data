@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Legend Biotech Corp is a Cayman Islands holding company operating through subsidiaries in the United States, PRC, and EU. The company develops cell therapy products, with its primary commercial product being CARVYKTI (ciltacabtagene autoleucel, or cilta-cel), a CAR-T cell therapy. CARVYKTI is a registered trademark of Johnson & Johnson in the United States and is commercialized through a collaboration with Janssen Biotech, Inc., a Johnson & Johnson company.",
+  "tags": [
+    "cell-therapy-/-oncology",
+    "multiple-myeloma-treatment",
+    "biopharmaceuticals"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LEGN",
   "origin": {
-    "leaf": "7629aadb6e55659be9a6122a82784166acd375806ee136f4a87e0e4b5a07ce5c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.741Z",
-    "source": null,
+    "leaf": "528310add9b7507258556d37977bffa667c36a7a828dda0994ca225400980d00",
+    "parent": "9b5a92620f7d2942624f6abcd3f8672cffd1cecdad72b1bda49918462ff5fa8b",
+    "timestamp": "2026-07-31T06:15:06.283Z",
+    "source": "0001801198-26-000008",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7629aadb6e55659be9a6122a82784166acd375806ee136f4a87e0e4b5a07ce5c",
+    "verify": "https://origin.rootz.global/api/verify/528310add9b7507258556d37977bffa667c36a7a828dda0994ca225400980d00",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.741Z",
+    "exported_at": "2026-07-31T06:15:06.284Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BLTE",
+  "name": "BELITE BIO, INC",
+  "cik": "0001889109",
+  "summary": "Belite Bio, Inc. is a clinical-stage biopharmaceutical company focused on developing therapeutics for retinal diseases and other disorders. Its lead product candidate, tinlarebant (LBS-008), is being evaluated for autosomal recessive Stargardt disease (STGD1) and atrophic age-related macular degeneration (Geographic Atrophy). The company is also considering tinlarebant for nonalcoholic steatohepatitis. Belite Bio has no approved products and generates no product revenue.",
+  "products": [
+    {
+      "name": "tinlarebant (LBS-008)",
+      "type": "platform",
+      "description": "Lead product candidate in clinical development for Stargardt disease (STGD1), Geographic Atrophy (atrophic AMD), and potentially nonalcoholic steatohepatitis."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BLTE/profile",
+  "origin": {
+    "leaf": "be850a5ecfc829b552fdf9755204ffbfe48ec2ee40e1a89b8fa22318b9737444",
+    "parent": "32de5df5fb921f633561b942b10e312b9bd7f30e6808aba9a912ca34ac51efe8",
+    "timestamp": "2026-07-31T06:15:30.178Z",
+    "source": "profile:0001889109",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/be850a5ecfc829b552fdf9755204ffbfe48ec2ee40e1a89b8fa22318b9737444",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:30.178Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

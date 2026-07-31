@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "PolyPid Ltd. is an Israeli clinical-stage biopharmaceutical company focused on developing localized, controlled-release drug-device combination products using its proprietary PLEX (Polymer-Lipid Encapsulation matriX) technology. Its lead product candidate, D-PLEX100, targets prevention of surgical site infections (SSIs) in patients undergoing abdominal colorectal surgery. The company has never generated revenues and operates subsidiaries in Delaware (PolyPid Inc.) and Romania (PolyPid Pharma SRL).",
+  "tags": [
+    "surgical-site-infection-prevention",
+    "localized-drug-delivery",
+    "hospital/surgical-care",
+    "biopharmaceuticals",
+    "cgmp-(current-good-manufacturing-practices)",
+    "u.s.-gaap"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PYPD",
   "origin": {
-    "leaf": "89040c09bb65ebd21a7ddb93bcb2d89f44e3649db7a539f224016bac31a752f7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.283Z",
-    "source": null,
+    "leaf": "01d1e865624419e4743c1797e749a2ea347f1c6c5960eee2be9607249d571b86",
+    "parent": "ee94c87d9a16a38407215c48d5d4123fb897176f47f57ce5ffe26053933631e4",
+    "timestamp": "2026-07-31T06:15:15.962Z",
+    "source": "0001213900-26-020370",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/89040c09bb65ebd21a7ddb93bcb2d89f44e3649db7a539f224016bac31a752f7",
+    "verify": "https://origin.rootz.global/api/verify/01d1e865624419e4743c1797e749a2ea347f1c6c5960eee2be9607249d571b86",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.284Z",
+    "exported_at": "2026-07-31T06:15:15.962Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

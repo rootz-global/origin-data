@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NEXN",
+  "name": "Nexxen International Ltd.",
+  "cik": "0001849396",
+  "summary": "Nexxen International Ltd. is a programmatic advertising technology company operating a supply-side platform (SSP) and demand-side platform (DSP) that connects advertisers and publishers. The company provides data-driven advertising solutions across CTV, digital video, display, and other channels, enabling targeted ad campaigns using machine learning, proprietary algorithms, and data partnerships. Nexxen serves agencies, direct advertisers, DSPs, and publishers globally, with operations and significant employee presence in Israel.",
+  "products": [
+    {
+      "name": "Supply-Side Platform (SSP)",
+      "type": "platform",
+      "description": "Connects publishers to advertising demand, enabling programmatic selling of ad inventory across CTV, video, display, and other channels."
+    },
+    {
+      "name": "Demand-Side Platform (DSP)",
+      "type": "platform",
+      "description": "Enables advertisers and agencies to programmatically purchase advertising inventory from publishers through automated buying."
+    },
+    {
+      "name": "Data and Targeting Solutions",
+      "type": "service",
+      "description": "Provides targeted advertising campaign delivery using machine learning, generative AI, proprietary algorithms, and third-party data partnerships."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party data providers",
+      "partnership_type": "strategic",
+      "description": "Data partnerships to provide datasets used for delivering targeted advertising campaigns on the platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party data center and cloud hosting providers",
+      "partnership_type": "strategic",
+      "description": "Infrastructure partnerships supporting platform delivery and scaling of transaction volume.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Channel partners (publisher aggregators)",
+      "partnership_type": "strategic",
+      "description": "Channel partners aggregate large numbers of smaller publishers, providing significant advertising inventory to the platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NEXN/profile",
+  "origin": {
+    "leaf": "374828598919d9e536908f1fc31ea3ada0e24d4cda2e77e1bf6698f5c9a19d80",
+    "parent": "4bf34c6c5488a0a99110a6c3269870439a3892f65735a66e68251b5a8a1c450d",
+    "timestamp": "2026-07-31T06:15:37.288Z",
+    "source": "profile:0001849396",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/374828598919d9e536908f1fc31ea3ada0e24d4cda2e77e1bf6698f5c9a19d80",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:37.288Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

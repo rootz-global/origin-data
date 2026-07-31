@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HUHU",
+  "name": "HUHUTECH International Group Inc.",
+  "cik": "0001945415",
+  "summary": "HUHUTECH International Group Inc. is a Cayman Islands holding company that conducts operations in China and Japan through subsidiaries. Its primary operating entities include HUHU China (incorporated August 2015) and HUHU Japan (incorporated April 2022). The filing does not detail specific products or services offered by the company beyond its holding structure and regulatory disclosures regarding PRC cash transfer and dividend policies.",
+  "live_api": "https://origin.rootz.global/api/company/HUHU/profile",
+  "origin": {
+    "leaf": "c6dd4ea4d454cd7cf3c03e9d2534b794fb93ecd3b4f8d1fba6db0454f967c34a",
+    "parent": "9e7db90a065eeedd332fb41d36ea5454f81379dd7b8590b355abc4de5bb194ff",
+    "timestamp": "2026-07-31T06:15:39.253Z",
+    "source": "profile:0001945415",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c6dd4ea4d454cd7cf3c03e9d2534b794fb93ecd3b4f8d1fba6db0454f967c34a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.253Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

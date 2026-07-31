@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JFIN",
+  "name": "Jiayin Group Inc.",
+  "cik": "0001743102",
+  "summary": "Jiayin Group Inc. is a China-based online consumer finance marketplace that connects borrowers with institutional funding partners. The company operates through a VIE structure and provides credit facilitation services via its platform, matching individual borrowers seeking personal loans with financial institutions. It collects and processes borrower personal information and relies on third-party payment companies to handle fund transfers between parties.",
+  "products": [
+    {
+      "name": "Online Consumer Finance Marketplace",
+      "type": "platform",
+      "description": "Connects individual borrowers with institutional funding partners for personal loan facilitation in China."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party payment companies",
+      "partnership_type": "strategic",
+      "description": "Handle transfer of funds between borrowers and lenders on the platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Institutional funding partners",
+      "partnership_type": "strategic",
+      "description": "Provide capital that is transferred directly to borrowers facilitated through the platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JFIN/profile",
+  "origin": {
+    "leaf": "4d2bc9b0bd13e73f78a208b6aa49e7b7c1625c06649249dbcf34f9cec58a30ce",
+    "parent": "22c847f217b14e9ba74d9032d5ab9c0e27128e0fd63d936bba1f22bcb2477c68",
+    "timestamp": "2026-07-31T06:15:39.098Z",
+    "source": "profile:0001743102",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4d2bc9b0bd13e73f78a208b6aa49e7b7c1625c06649249dbcf34f9cec58a30ce",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:39.098Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

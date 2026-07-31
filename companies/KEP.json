@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Korea Electric Power Corporation (KEPCO) is South Korea's principal electric utility, responsible for the transmission, distribution, and retail sale of electricity nationwide. KEPCO operates through generation subsidiaries using nuclear, coal (bituminous and anthracite), LNG, oil, hydro, and renewable energy sources. It also pursues overseas expansion and new business strategies. In 2024, fuel costs constituted 27.5% of cost of sales.",
+  "tags": [
+    "electric-utility-/-power-generation",
+    "electricity-transmission-and-distribution",
+    "nuclear-power",
+    "renewable-energy",
+    "overseas-energy-markets",
+    "independent-power-production",
+    "imo-2020-(sulfur-content-regulation-for-ships-fuel-oil)",
+    "imo-2023-(energy-efficiency-and-carbon-emissions-regulation-for-ships)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/KEP",
   "origin": {
-    "leaf": "d5acec453222c67fa4f4a705e2b0c77ac1346fd4936583b43dd31d7b6fef01ca",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.427Z",
-    "source": null,
+    "leaf": "4ce77bcf99490fb1cd1ef7dafd68ea8a3b3d7266e90cfb6786bcfd94933c855d",
+    "parent": "c0a14ebbbf4c0a0ceab8e78743f6002403d64146a0398d0ba2fea9bd45d9e893",
+    "timestamp": "2026-07-31T06:15:04.265Z",
+    "source": "0001193125-25-100431",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d5acec453222c67fa4f4a705e2b0c77ac1346fd4936583b43dd31d7b6fef01ca",
+    "verify": "https://origin.rootz.global/api/verify/4ce77bcf99490fb1cd1ef7dafd68ea8a3b3d7266e90cfb6786bcfd94933c855d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.427Z",
+    "exported_at": "2026-07-31T06:15:04.265Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "STLA",
+  "name": "Stellantis N.V.",
+  "cik": "0001605484",
+  "summary": "Stellantis N.V. is a global automotive manufacturer formed through the merger of Fiat Chrysler Automobiles and PSA Group. The company designs, engineers, manufactures, and sells vehicles and related parts and services across multiple brands. Its operations span multiple geographic segments and it provides financial services related to its automotive business.",
+  "products": [
+    {
+      "name": "Passenger Vehicles",
+      "type": "hardware",
+      "description": "Automobiles and light-duty vehicles sold under multiple brand nameplates globally."
+    },
+    {
+      "name": "Commercial Vehicles",
+      "type": "hardware",
+      "description": "Light and heavy commercial vehicles designed for business and fleet use."
+    },
+    {
+      "name": "Vehicle Parts and Accessories",
+      "type": "hardware",
+      "description": "Replacement parts, accessories, and components for Stellantis vehicles."
+    },
+    {
+      "name": "Financial Services",
+      "type": "service",
+      "description": "Automotive-related financial products including financing and leasing for customers and dealers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/STLA/profile",
+  "origin": {
+    "leaf": "2a82cb005943a2cacdb8ae047fa6590d663ec5da4e35e32da9d2fdf69fd9c915",
+    "parent": "8ca0118b1f69ad9ac56aaccbd93f3dcebdf55a4d2ba96d5b9d9326ba92cd465c",
+    "timestamp": "2026-07-31T06:15:29.000Z",
+    "source": "profile:0001605484",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2a82cb005943a2cacdb8ae047fa6590d663ec5da4e35e32da9d2fdf69fd9c915",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.000Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

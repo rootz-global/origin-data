@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Afya Ltd is a Brazilian medical education company operating across three segments: Undergraduate (medical school and health science programs), Continuing Education (residency and graduate courses for physicians), and Medical Practice Solutions (digital tools for clinical decision-making and clinical management). As of December 31, 2025, Afya had 25,556 medical school students, 55,039 continuing education students, and 195,504 active paying users on its digital health platforms.",
+  "tags": [
+    "undergraduate-medical-and-health-science-education",
+    "continuing-medical-education",
+    "medical-practice-digital-solutions",
+    "business-to-physicians-(b2p)",
+    "business-to-business-(b2b)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AFYA",
   "origin": {
-    "leaf": "6f0e9bbae46c22037d816c78e69012fb1af35e253c25e5632e2b789462a98a58",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.009Z",
-    "source": null,
+    "leaf": "29196d21a7ca1df5ce3e93bdec0c6f493383827a8c084fdb3926e9c24f737849",
+    "parent": "73401085b0aa8ebbec79ae3ee62a74261e123e47136e1f99f8c9eabeec18bb2c",
+    "timestamp": "2026-07-31T06:15:07.967Z",
+    "source": "0001292814-26-002013",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6f0e9bbae46c22037d816c78e69012fb1af35e253c25e5632e2b789462a98a58",
+    "verify": "https://origin.rootz.global/api/verify/29196d21a7ca1df5ce3e93bdec0c6f493383827a8c084fdb3926e9c24f737849",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.009Z",
+    "exported_at": "2026-07-31T06:15:07.967Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Kandal M Venture Ltd (ticker: FMFC) is a holding company operating through its Cambodian subsidiary FMF, which manufactures handbags and fashion accessories. The company produces products using leather, PVC, fabric, and hardware, supplying to a limited number of customers, primarily fashion conglomerates in the affordable luxury market. Revenue is highly concentrated, with one customer accounting for 79.8% of total revenue for the year ended March 31, 2025.",
+  "tags": [
+    "affordable-luxury-fashion",
+    "handbag-manufacturing",
+    "cambodia"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FMFC",
   "origin": {
-    "leaf": "35908e19c687128a219f11077981eb1995db5eb9af367199cbc99a8acb9aafac",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.248Z",
-    "source": null,
+    "leaf": "7049def34963a43b5106ddf03ff225b1467f0e8cd10fcda2bead37225fe19e09",
+    "parent": "79d150ee10fef38267c637622e45f85e19225a74c3cfc1ea32cd59a20d7623d7",
+    "timestamp": "2026-07-31T06:15:20.324Z",
+    "source": "0001213900-25-069288",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/35908e19c687128a219f11077981eb1995db5eb9af367199cbc99a8acb9aafac",
+    "verify": "https://origin.rootz.global/api/verify/7049def34963a43b5106ddf03ff225b1467f0e8cd10fcda2bead37225fe19e09",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.248Z",
+    "exported_at": "2026-07-31T06:15:20.324Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

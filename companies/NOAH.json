@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Noah Holdings Ltd is a wealth and asset management company operating primarily in mainland China and internationally. It provides wealth management services including distribution of financial products (private equity, fixed income, mutual funds, insurance), and asset management services through its subsidiaries and consolidated affiliated entities, including Noah Investment and affiliated funds.",
+  "tags": [
+    "wealth-management",
+    "asset-management",
+    "private-equity-funds",
+    "fixed-income-products",
+    "mainland-china-financial-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NOAH",
   "origin": {
-    "leaf": "f131379d417d70cbb863be82c20b9e6498e8ffa28467837f597c2fb6a08c13a0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.240Z",
-    "source": null,
+    "leaf": "79b706c58a50e9483c2b9bd95673bf2c4d7f6aa36bf29ba08f7a4f328258ac94",
+    "parent": "0c4b740b4d8afd15aa6423ffd5c28e4aa45a37f020121a8b0e37bd612d3e4a9c",
+    "timestamp": "2026-07-31T06:15:09.914Z",
+    "source": "0001410578-25-000852",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f131379d417d70cbb863be82c20b9e6498e8ffa28467837f597c2fb6a08c13a0",
+    "verify": "https://origin.rootz.global/api/verify/79b706c58a50e9483c2b9bd95673bf2c4d7f6aa36bf29ba08f7a4f328258ac94",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.240Z",
+    "exported_at": "2026-07-31T06:15:09.914Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

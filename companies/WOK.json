@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "WORK Medical Technology Group LTD (WOK) is a China-based medical device company operating through PRC subsidiaries. The company manufactures and distributes medical devices, relying on suppliers for raw materials. All operations are conducted in the PRC, with the majority of revenue sourced from China. The company completed its IPO and filed with the CSRC in December 2023.",
+  "tags": [
+    "medical-devices",
+    "china-(prc)-healthcare-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WOK",
   "origin": {
-    "leaf": "51e8dc9e983f042e5741193392a6e9fb7e2c2e5632dac8b6de11e449b49f896f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.605Z",
-    "source": null,
+    "leaf": "378c0098d41fe8517659d4ad54462fcc8291fdb48b3a0fe869c89783ea5ba8ce",
+    "parent": "0b0526512aa3345b968c38806303fa8366149d9f3ce7bea4b1e09b1f269a6063",
+    "timestamp": "2026-07-31T06:15:21.828Z",
+    "source": "0001213900-26-010301",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/51e8dc9e983f042e5741193392a6e9fb7e2c2e5632dac8b6de11e449b49f896f",
+    "verify": "https://origin.rootz.global/api/verify/378c0098d41fe8517659d4ad54462fcc8291fdb48b3a0fe869c89783ea5ba8ce",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.605Z",
+    "exported_at": "2026-07-31T06:15:21.828Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

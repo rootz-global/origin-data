@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HHHEF",
+  "name": "37 CAPITAL INC",
+  "cik": "0000825171",
+  "summary": "37 Capital Inc. is a British Columbia-incorporated exploration-stage company with no operating revenue. It holds an interest in the Extra High mineral exploration property and previously invested in a Mexican gaming company, which has been written off. The company has not generated revenue in fiscal years 2020 through 2024 and finances operations through debt and equity financings.",
+  "products": [
+    {
+      "name": "Extra High Mineral Exploration Property",
+      "type": "service",
+      "description": "Mineral exploration property in which the Company holds an interest; currently in exploration stage with no known body of commercial ore."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HHHEF/profile",
+  "origin": {
+    "leaf": "03f740ad25431793d0eeab5c730ae242f9f446dbe1bdbc9f32c6ad3893aa9dd3",
+    "parent": "9c633b78385e76a9ad1c5c364b8b26d45211654d20fbfc18af4f1dac8ed396d1",
+    "timestamp": "2026-07-31T06:15:53.204Z",
+    "source": "profile:0000825171",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/03f740ad25431793d0eeab5c730ae242f9f446dbe1bdbc9f32c6ad3893aa9dd3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:53.204Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Avino Silver & Gold Mines Ltd is a Canadian mining company focused on the acquisition, exploration, development, and operation of silver and gold mineral properties. It operates the Avino Mine in Durango, Mexico, producing silver and gold concentrates sold to metals traders and smelters. The company also holds the San Gonzalo Mine (ceased operations 2019) and is acquiring the La Preciosa Property adjacent to its existing Avino operations.",
+  "tags": [
+    "silver-mining",
+    "gold-mining",
+    "base-metals-mining",
+    "mineral-exploration-and-development"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ASM",
   "origin": {
-    "leaf": "ef485978360e763c2cf94903c24be0bfa4cc0d4ce531ec30cdc707fbfdea00fa",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:51.101Z",
-    "source": null,
+    "leaf": "8598c023629601e4f6ace36f7fba38e9da7bcc1f6039e8049aa494856e8e4373",
+    "parent": "4cca67846c8378d3431854ff2c3a58591ae373a09e772f634a4f722edee676fa",
+    "timestamp": "2026-07-31T06:15:09.085Z",
+    "source": "0001477932-22-001757",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ef485978360e763c2cf94903c24be0bfa4cc0d4ce531ec30cdc707fbfdea00fa",
+    "verify": "https://origin.rootz.global/api/verify/8598c023629601e4f6ace36f7fba38e9da7bcc1f6039e8049aa494856e8e4373",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.101Z",
+    "exported_at": "2026-07-31T06:15:09.085Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

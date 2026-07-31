@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BIP",
+  "name": "Brookfield Infrastructure Partners L.P.",
+  "cik": "0001406234",
+  "summary": "Brookfield Infrastructure Partners L.P. owns and operates a diversified portfolio of long-life infrastructure assets across four segments: utilities, transport, midstream, and data. Its assets include regulated utilities, transportation networks, midstream pipelines, telecom towers, and semiconductor manufacturing foundries. The partnership generates stable, contracted cash flows, targets 12-15%+ after-tax equity returns on growth projects, and distributes 60-70% of Funds from Operations to unitholders.",
+  "products": [
+    {
+      "name": "Utilities Infrastructure",
+      "type": "service",
+      "description": "Regulated utility assets generating rate-base eligible infrastructure returns."
+    },
+    {
+      "name": "Transport Infrastructure",
+      "type": "service",
+      "description": "Transportation networks including global intermodal logistics operations."
+    },
+    {
+      "name": "Midstream Infrastructure",
+      "type": "service",
+      "description": "Midstream pipeline and processing assets generating contracted cash flows."
+    },
+    {
+      "name": "Data Infrastructure",
+      "type": "service",
+      "description": "Telecom towers, semiconductor manufacturing foundries, and data-related infrastructure assets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Brookfield",
+      "partnership_type": "strategic",
+      "description": "Brookfield holds Redeemable Partnership Units and serves as General Partner managing the partnership's operations and investments.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BIP/profile",
+  "origin": {
+    "leaf": "f60aee2ba8f4834a4482dc32a797c471889dbe46b00c4012be1a2ef1fe6ea04d",
+    "parent": "67c19c68a64608ec6375f43107aa56b2814aaaa474b24f48b0dbbc8211d7dadb",
+    "timestamp": "2026-07-31T06:15:29.218Z",
+    "source": "profile:0001406234",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f60aee2ba8f4834a4482dc32a797c471889dbe46b00c4012be1a2ef1fe6ea04d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-07-31T06:15:29.218Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}
