@@ -3,20 +3,92 @@
   "ticker": "NRUC",
   "name": "NATIONAL RURAL UTILITIES COOPERATIVE FINANCE CORP /DC/",
   "cik": "0000070502",
-  "summary": "PART I OVERVIEW Our financial statements include the consolidated accounts of National Rural Utilities Cooperative Finance Corporation (CFC) and National Cooperative Services Corporation (NCSC). Our principal operations are currently organized for management reporting purposes into two business segments, which are based on the accounts of the CFC and NCSC entities included in our consolidated financial statements and are discussed below. On December 1, 2023, Rural Telephone Finance Cooperative (...",
+  "summary": "National Rural Utilities Cooperative Finance Corporation (CFC) is a member-owned, nonprofit finance cooperative incorporated in 1969 in Washington, D.C. CFC provides loans, letters of credit, and debt guarantees to rural electric cooperatives, supplementing USDA Rural Utilities Service programs. Its consolidated subsidiary NCSC (doing business as Utility Capital Solutions) extends financial services to electric and telecommunications cooperatives. Loans to electric utility organizations represent approximately 98% of total loans outstanding.",
+  "products": [
+    {
+      "name": "Long-Term Loans",
+      "type": "service",
+      "description": "Senior secured or unsecured loans with terms up to 35 years for rural electric cooperative construction, acquisitions, and operations."
+    },
+    {
+      "name": "Line of Credit Loans",
+      "type": "service",
+      "description": "Variable-rate revolving credit facilities for liquidity, cash management, emergency, and bridge financing needs."
+    },
+    {
+      "name": "Syndicated Line of Credit and Term Loans",
+      "type": "service",
+      "description": "Large multi-lender unsecured variable-rate revolving or term loans for single borrowers, tenors from months to five years."
+    },
+    {
+      "name": "Letters of Credit and Guarantees",
+      "type": "service",
+      "description": "Credit enhancement products including letters of credit and guarantees of member debt obligations."
+    },
+    {
+      "name": "Commercial Paper",
+      "type": "service",
+      "description": "Short-term unsecured debt securities offered to members and capital markets investors."
+    },
+    {
+      "name": "Medium-Term Notes",
+      "type": "service",
+      "description": "Unsecured medium-term debt securities offered to members and in capital markets."
+    },
+    {
+      "name": "Collateral Trust Bonds",
+      "type": "service",
+      "description": "Secured long-term debt securities issued in capital markets to fund cooperative lending activities."
+    },
+    {
+      "name": "Subordinated Deferrable Interest Notes",
+      "type": "service",
+      "description": "Subordinated debt securities issued in capital markets as part of diversified funding strategy."
+    },
+    {
+      "name": "Select Notes and Daily Liquidity Fund Notes",
+      "type": "service",
+      "description": "Short- and long-term unsecured investment products offered to members and their affiliates."
+    },
+    {
+      "name": "Institutional Debt Placement Services",
+      "type": "service",
+      "description": "Broker-dealer services via Cooperative Securities LLC for advising, arranging, and structuring private debt financing transactions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Rural Utilities Service (USDA)",
+      "partnership_type": "strategic",
+      "description": "CFC supplements RUS Electric Loan Program; members may use CFC bridge loans pending RUS loan approval.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Federal Financing Bank (USDA Guaranteed Underwriter Program)",
+      "partnership_type": "strategic",
+      "description": "CFC accesses government-guaranteed funding through the USDA Guaranteed Underwriter Program.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Federal Agricultural Mortgage Corporation (Farmer Mac)",
+      "partnership_type": "strategic",
+      "description": "CFC has a revolving note purchase agreement with Farmer Mac as a funding source.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/NRUC/profile",
   "origin": {
-    "leaf": "b4e3e04493919ddaeee4de51268a1e7ea7346bcf5e9bbbfceed9facda5e87d00",
+    "leaf": "5bd6d4e66b8b3f6c3a5440ac53e19717c4b81bca0fbad4bd50e9c48224c7bb41",
     "parent": "d9512142b0d0cbe338e0bfa1571e3c4af2a6756032f286de58db86b16c768ae4",
-    "timestamp": "2026-04-12T03:12:59.592Z",
+    "timestamp": "2026-08-01T06:16:06.356Z",
     "source": "profile:0000070502",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b4e3e04493919ddaeee4de51268a1e7ea7346bcf5e9bbbfceed9facda5e87d00",
+    "verify": "https://origin.rootz.global/api/verify/5bd6d4e66b8b3f6c3a5440ac53e19717c4b81bca0fbad4bd50e9c48224c7bb41",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:59.592Z",
+    "exported_at": "2026-08-01T06:16:06.356Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
