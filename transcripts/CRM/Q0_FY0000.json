@@ -243,17 +243,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CRM/transcripts",
   "origin": {
-    "leaf": "0bb33becc3bac84c2085a32ef91220c4e6b0f1a634cddb77631fd3023f4afe3b",
+    "leaf": "6747f30bc4573f11bcba1567c43b218b3482d8ee78324afb01592690b2cc41f5",
     "parent": "7dd9d8123f0def9455aa8f92927b42c960742ad8842ce92d1ef2a38ac53f8c63c37a28ed682cc3f0aeb49b638f728171",
-    "timestamp": "2026-08-01T06:16:10.299Z",
+    "timestamp": "2026-08-02T06:17:28.388Z",
     "source": "transcript:CRM_Transcript-Salesforce-Inc-Q4-FY26-Earnings-Conference-Call-2-25-26.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0bb33becc3bac84c2085a32ef91220c4e6b0f1a634cddb77631fd3023f4afe3b",
+    "verify": "https://origin.rootz.global/api/verify/6747f30bc4573f11bcba1567c43b218b3482d8ee78324afb01592690b2cc41f5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-01T06:16:10.299Z",
+    "exported_at": "2026-08-02T06:17:28.388Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
