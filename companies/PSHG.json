@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Performance Shipping Inc. is a Marshall Islands-incorporated shipping company that operates tanker vessels in the international seaborne transportation market. The company charters its vessels to customers transporting crude oil and petroleum products worldwide. It manages its fleet through in-house management and is subject to international maritime regulations, including IMO 2020 sulfur regulations and ballast water discharge requirements.",
+  "tags": [
+    "international-tanker-shipping",
+    "crude-oil-transportation",
+    "refined-petroleum-products-transportation",
+    "imo-2020-low-sulfur-fuel-oil-regulations",
+    "ballast-water-discharge-regulations",
+    "classification-society-safety-requirements"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PSHG",
   "origin": {
-    "leaf": "ac4d80600fb6aedcd7c4ab35574e7f096984065658052142fde82ba8691c7511",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.836Z",
-    "source": null,
+    "leaf": "68c6a1e688ab3da65da27e152418fd44f0dc54ea43a13fe73e4e9c8530a0b38b",
+    "parent": "7a828248530b80a08c627ff31e1c34c49922d297c2bd493dcbbdce2327a0d9ed",
+    "timestamp": "2026-08-03T06:15:21.777Z",
+    "source": "0001140361-25-014093",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ac4d80600fb6aedcd7c4ab35574e7f096984065658052142fde82ba8691c7511",
+    "verify": "https://origin.rootz.global/api/verify/68c6a1e688ab3da65da27e152418fd44f0dc54ea43a13fe73e4e9c8530a0b38b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.836Z",
+    "exported_at": "2026-08-03T06:15:21.777Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

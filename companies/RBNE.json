@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Robin Energy Ltd. is a Marshall Islands-incorporated shipping company that operates a Handysize product tanker vessel engaged in the seaborne transportation of refined petroleum products. The company charters its vessel and relies on Castor Ships, a related party, and third-party sub-managers for fleet and business management. It operates in international shipping markets subject to cyclical charter rates and global energy demand dynamics.",
+  "tags": [
+    "product-tanker-shipping",
+    "refined-petroleum-products-transportation",
+    "international-seaborne-trade",
+    "imo-2020-low-sulfur-fuel-standards",
+    "international-ballast-water-convention",
+    "imo-greenhouse-gas-(ghg)-decarbonization-measures"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RBNE",
   "origin": {
-    "leaf": "f4a092f519801d865fa314bfa3b56a1e3bb2170e3e35c5c6e4d4392cdd1108d9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.927Z",
-    "source": null,
+    "leaf": "319a0e1a16f443ad4199b38586eb7503a1a0eb163dfcaebc24d7a1750cb3951c",
+    "parent": "a3b64f1436599c8e620bbc695e46df9e5cb7d114e351f860bc042ba27ea63dad",
+    "timestamp": "2026-08-03T06:15:22.693Z",
+    "source": "0001140361-25-013888",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f4a092f519801d865fa314bfa3b56a1e3bb2170e3e35c5c6e4d4392cdd1108d9",
+    "verify": "https://origin.rootz.global/api/verify/319a0e1a16f443ad4199b38586eb7503a1a0eb163dfcaebc24d7a1750cb3951c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.927Z",
+    "exported_at": "2026-08-03T06:15:22.693Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

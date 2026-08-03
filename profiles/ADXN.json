@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ADXN",
+  "name": "Addex Therapeutics Ltd.",
+  "cik": "0001574232",
+  "summary": "Addex Therapeutics Ltd. is a Swiss clinical-stage biopharmaceutical company focused on developing allosteric modulator drug candidates. Its lead program is a GABAB positive allosteric modulator (PAM) targeting chronic cough and substance use disorders, the latter partnered with Indivior. In April 2024, Addex divested its drug discovery platform to Neurosterix, retaining a 20% equity interest while continuing to develop remaining programs.",
+  "products": [
+    {
+      "name": "GABAB PAM (chronic cough)",
+      "type": "platform",
+      "description": "GABAB positive allosteric modulator drug candidate in development for chronic cough indication."
+    },
+    {
+      "name": "GABAB PAM (substance use disorders)",
+      "type": "platform",
+      "description": "GABAB positive allosteric modulator drug candidate partnered with Indivior for substance use disorders."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Indivior",
+      "partnership_type": "licensing",
+      "description": "Partner responsible for developing and commercializing GABAB PAM for the substance use disorders indication.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Neurosterix",
+      "partnership_type": "strategic",
+      "description": "Addex sold its allosteric modulator platform to Neurosterix, retaining 20% equity interest and a service agreement for employee resources.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kepler Cheuvreux",
+      "partnership_type": "strategic",
+      "description": "Sale agreement with Kepler Cheuvreux for potential additional equity offerings to fund operations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ADXN/profile",
+  "origin": {
+    "leaf": "34b571794b37d3bd592a88ec3b5bb7da4337310a7471beb9216447ffcfd13b1d",
+    "parent": "3aff57fa8b22463c2d6796d7de601c80f4fdcf534ba39853d711af569b1d859a",
+    "timestamp": "2026-08-03T06:15:59.893Z",
+    "source": "profile:0001574232",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/34b571794b37d3bd592a88ec3b5bb7da4337310a7471beb9216447ffcfd13b1d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.893Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

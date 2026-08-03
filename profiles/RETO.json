@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RETO",
+  "name": "ReTo Eco-Solutions, Inc.",
+  "cik": "0001687277",
+  "summary": "ReTo Eco-Solutions, Inc. is a BVI-incorporated holding company that conducts substantially all operations through subsidiaries in mainland China. The company operates through Sunoro Holdings and MeinMalzeBier as its primary PRC operating entities. ReTo is focused on eco-solutions businesses in China, with funds transferred to PRC subsidiaries as shareholder loans totaling approximately $4.2 million, $0.1 million, and $29.4 million for fiscal years 2022, 2023, and 2024 respectively.",
+  "live_api": "https://origin.rootz.global/api/company/RETO/profile",
+  "origin": {
+    "leaf": "e02fc3e4817e737b2e60b79136e53885ccb043cbfa5d3c12ecbd180a1ed89ad6",
+    "parent": "7c3df9e594c5aa8014a630fa1515b0f428d57821b05965f53eee0ee79626694f",
+    "timestamp": "2026-08-03T06:15:59.118Z",
+    "source": "profile:0001687277",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e02fc3e4817e737b2e60b79136e53885ccb043cbfa5d3c12ecbd180a1ed89ad6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.118Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "BIT Mining Limited is a Cayman Islands-based cryptocurrency mining company focused on Bitcoin mining operations in the United States and Ethiopia. The company operates mining data centers, deploys mining machines, and holds digital assets. It has ceased operations in China and Hong Kong, with current mining infrastructure including an 82.5 megawatt site in Akron, Ohio and newly acquired data centers in Ethiopia.",
+  "tags": [
+    "cryptocurrency-mining",
+    "blockchain-technology",
+    "digital-assets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SLAI",
   "origin": {
-    "leaf": "de3bef40cc549392f642560be8f9b772e8b0d34bcc66fb3b6317738a6ca07959",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.986Z",
-    "source": null,
+    "leaf": "8278e8bf1ebfa004790196de34c2fba191a14867826c46f8c45cf1d23cd76f3d",
+    "parent": "6251c153afed8f2002b651014183263e41ef12e7d55724915afc4d92f4fb1794",
+    "timestamp": "2026-08-03T06:15:23.108Z",
+    "source": "0001410578-25-000990",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/de3bef40cc549392f642560be8f9b772e8b0d34bcc66fb3b6317738a6ca07959",
+    "verify": "https://origin.rootz.global/api/verify/8278e8bf1ebfa004790196de34c2fba191a14867826c46f8c45cf1d23cd76f3d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.986Z",
+    "exported_at": "2026-08-03T06:15:23.108Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

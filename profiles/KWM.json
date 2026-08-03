@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KWM",
+  "name": "K Wave Media Ltd.",
+  "cik": "0002000756",
+  "summary": "K Wave Media Ltd. is a company formed through a Business Combination involving Global Star and Merger Sub. The company operates as a foreign private issuer incorporated in the Cayman Islands. Specific products and services are referenced in the Proxy Statement/Prospectus under 'K Waves Business' but are not detailed in this filing section. The company website is www.kwavemedia.com.",
+  "partnerships": [
+    {
+      "partner_name": "Duane Morris LLP",
+      "partnership_type": "strategic",
+      "description": "U.S. securities counsel for Global Star and Merger Sub, and will act as U.S. securities counsel to the Company following the Business Combination.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Loeb & Loeb LLP",
+      "partnership_type": "strategic",
+      "description": "Acted as U.S. securities counsel for the Company prior to closing of the Business Combination.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Maples and Calder (Cayman) LLP",
+      "partnership_type": "strategic",
+      "description": "Acted as counsel for the Company with respect to Cayman law.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Samil PricewaterhouseCoopers",
+      "partnership_type": "strategic",
+      "description": "Independent registered public accounting firm for K Wave Media Ltd. since inception and following the Business Combination.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KWM/profile",
+  "origin": {
+    "leaf": "d5c025ae5427d9b211099bad81a7e4bf6d23a5459e8eda10b2b244680601c244",
+    "parent": "1e3a3ed745f1bba388700d0383275b6b87a47db204ec75ec05e3563dad2108b2",
+    "timestamp": "2026-08-03T06:15:55.120Z",
+    "source": "profile:0002000756",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d5c025ae5427d9b211099bad81a7e4bf6d23a5459e8eda10b2b244680601c244",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.120Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

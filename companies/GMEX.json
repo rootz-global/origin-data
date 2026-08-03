@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "GMEX Robotics Corp (operating under the Fitell brand) is an online retailer of gym and fitness equipment, selling both proprietary brands and third-party brand names primarily to Australian and Asian consumers. Approximately 81% of its products are manufactured in China. Fitell aims to build a fitness and wellness ecosystem powered by technology. The company holds intangible assets including brand names and goodwill valued at approximately $337,504 as of June 30, 2025.",
+  "tags": [
+    "australian-fitness-and-gym-equipment-retail",
+    "asian-fitness-and-gym-equipment-retail",
+    "online-retail"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GMEX",
   "origin": {
-    "leaf": "bb32183b1b42462f8bda112b62bbcc2087c0a0c8d128159dee180ffc3b56568c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.644Z",
-    "source": null,
+    "leaf": "647f50c23b99f499cfb5aea373446bc0908d0d1db7675e3b611049fcb4ae9c81",
+    "parent": "6cb8d0d1c10c0f5c050fec045a9e04e061c47dd1bc315f5a3865f60271d486e6",
+    "timestamp": "2026-08-03T06:15:26.079Z",
+    "source": "0001493152-25-023553",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bb32183b1b42462f8bda112b62bbcc2087c0a0c8d128159dee180ffc3b56568c",
+    "verify": "https://origin.rootz.global/api/verify/647f50c23b99f499cfb5aea373446bc0908d0d1db7675e3b611049fcb4ae9c81",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.644Z",
+    "exported_at": "2026-08-03T06:15:26.079Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

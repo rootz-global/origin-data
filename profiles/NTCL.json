@@ -1,0 +1,77 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NTCL",
+  "name": "NetClass Technology Inc",
+  "cik": "0001927578",
+  "summary": "NetClass Technology Inc is a B2B smart education specialist incorporated in the Cayman Islands, operating primarily in China, Hong Kong, Singapore, and Japan. The company provides IT solutions including SaaS subscription services and application development to schools, training institutions, corporations, and public agencies. Its solution modules include teaching management, campus management, online teaching, online examination, EDC blockchain systems, data storage and computing, and lecturer evaluation services.",
+  "products": [
+    {
+      "name": "SaaS Subscription Service",
+      "type": "software",
+      "description": "Cloud-based subscription platform for educational institutions and corporations."
+    },
+    {
+      "name": "Teaching Management System",
+      "type": "platform",
+      "description": "Module for managing teaching operations within educational institutions."
+    },
+    {
+      "name": "Campus Management System",
+      "type": "platform",
+      "description": "Smart Campus management solution for schools and institutions."
+    },
+    {
+      "name": "Online Teaching Platform",
+      "type": "platform",
+      "description": "Platform enabling remote and online instruction delivery."
+    },
+    {
+      "name": "Online Examination System",
+      "type": "platform",
+      "description": "Digital examination and assessment control platform."
+    },
+    {
+      "name": "EDC Blockchain System",
+      "type": "platform",
+      "description": "Education Credit blockchain system for credentialing and records."
+    },
+    {
+      "name": "Mobile Learning Platform",
+      "type": "platform",
+      "description": "Mobile-based learning platform for educational content delivery."
+    },
+    {
+      "name": "Lecturer Evaluation Service",
+      "type": "service",
+      "description": "Service module for evaluating and rating lecturers and instructors."
+    },
+    {
+      "name": "Data Storage and Computing System",
+      "type": "software",
+      "description": "Big data cloud computing and storage service for educational clients."
+    },
+    {
+      "name": "Online Training Service",
+      "type": "service",
+      "description": "Online-training and credential development services offered via NetClass Education and NetClass Training."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NTCL/profile",
+  "origin": {
+    "leaf": "f76ac6583b1bce96d633f7265a183ee10f32660615ff956a933f70f54fc62083",
+    "parent": "53f8e9338149d57f7b6f99ee0be0dfae4479be0605dd5228c86c28b76c43343d",
+    "timestamp": "2026-08-03T06:15:59.209Z",
+    "source": "profile:0001927578",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f76ac6583b1bce96d633f7265a183ee10f32660615ff956a933f70f54fc62083",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.209Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

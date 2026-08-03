@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Aptorum Group Ltd is a pharmaceutical company focused on the research and development of therapeutic and diagnostic drug candidates. The company pursues preclinical and clinical development programs, including SACT-1, a drug candidate for neuroblastoma being developed via the FDA 505(b)(2) pathway. Aptorum does not currently generate revenue from product sales and relies on external financing to fund its operations.",
+  "tags": [
+    "pharmaceutical-drug-development",
+    "pediatric-oncology",
+    "diagnostics-technology",
+    "fda-good-manufacturing-practice-(cgmp)",
+    "fda-505(b)(2)-development-pathway"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/APM",
   "origin": {
-    "leaf": "55dd956217b0382f47ae53b48bcd23fcb3bab2c7eb0b58db5a566f0737e23193",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.279Z",
-    "source": null,
+    "leaf": "d2b687be98363fb907626ebb7e06b5cf7745dc8c4b640943e9ffbd0aa235e735",
+    "parent": "4a3575c77ec9ef87028f9c255b976efd6c818982e1ff8db3f42bc7acfbb050b0",
+    "timestamp": "2026-08-03T06:15:24.743Z",
+    "source": "0001213900-26-035484",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/55dd956217b0382f47ae53b48bcd23fcb3bab2c7eb0b58db5a566f0737e23193",
+    "verify": "https://origin.rootz.global/api/verify/d2b687be98363fb907626ebb7e06b5cf7745dc8c4b640943e9ffbd0aa235e735",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.279Z",
+    "exported_at": "2026-08-03T06:15:24.743Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

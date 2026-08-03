@@ -1,0 +1,65 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BMGL",
+  "name": "Basel Medical Group Ltd",
+  "cik": "0002004489",
+  "summary": "Basel Medical Group Ltd is a Singapore-based private healthcare provider offering specialist orthopedic, trauma, sports medicine, and neurosurgical services, as well as health screening and general practice. The company operates clinics within private hospitals and medical centers in Singapore, relying on specialist surgeons and medical practitioners to deliver clinical and specialist services to patients.",
+  "products": [
+    {
+      "name": "Specialist Orthopedic Services",
+      "type": "service",
+      "description": "Specialist orthopedic clinical and surgical services provided by experienced surgeon practitioners."
+    },
+    {
+      "name": "Trauma Services",
+      "type": "service",
+      "description": "Trauma care and related surgical services offered through clinic operations in Singapore."
+    },
+    {
+      "name": "Sports Medicine Services",
+      "type": "service",
+      "description": "Sports medicine consultations and treatments delivered by specialist doctors."
+    },
+    {
+      "name": "Neurosurgical Services",
+      "type": "service",
+      "description": "Neurosurgical specialist services provided by experienced neurosurgeons."
+    },
+    {
+      "name": "Health Screening",
+      "type": "service",
+      "description": "Health screening programs offered to patients and corporate clients."
+    },
+    {
+      "name": "General Practice",
+      "type": "service",
+      "description": "General practice medical consultations provided alongside specialist services."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "External radiologists/vendors",
+      "partnership_type": "strategic",
+      "description": "External vendors and service providers who second radiologists to the company for patient imaging services.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BMGL/profile",
+  "origin": {
+    "leaf": "9a7cb21b5e390dedcf3149cfbe8e5589e0be3f6768ce429b57d6afc8406643cc",
+    "parent": "0111de01f7f1216d3fbfae214fc72f8dd12144010d48ddd4f4fe3e49c397dae3",
+    "timestamp": "2026-08-03T06:15:58.634Z",
+    "source": "profile:0002004489",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9a7cb21b5e390dedcf3149cfbe8e5589e0be3f6768ce429b57d6afc8406643cc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.634Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

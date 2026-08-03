@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "WF Holding Ltd is a Malaysia-based manufacturer of fiberglass reinforced plastic (FRP) products. The company produces FRP components sold to customers including major project deliveries to Singapore and Australia. It purchases raw materials such as resin, chopped strand mat, woven roving, grating, hollow section, c-channel, plywood, and EPDM sheets from Malaysian and overseas suppliers, competing in the FRP manufacturing industry.",
+  "tags": [
+    "fiberglass-reinforced-plastic-manufacturing",
+    "singapore-construction/industrial-projects",
+    "australia-construction/industrial-projects",
+    "u.s.-gaap"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WFF",
   "origin": {
-    "leaf": "254e8622d624aa71076cc65d56f142d5d5ce5b9b75c86630c5e08075bb59279b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.261Z",
-    "source": null,
+    "leaf": "c0daa4dcf8a978d3ca5d8cdbb846f92e85111696b334468297d22f64ed8e4d28",
+    "parent": "dbbab56ebe325f0127ca7fb010dcba93149fcf8ff8db4306d3df2bc8896e0bf2",
+    "timestamp": "2026-08-03T06:15:24.618Z",
+    "source": "0001213900-25-037683",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/254e8622d624aa71076cc65d56f142d5d5ce5b9b75c86630c5e08075bb59279b",
+    "verify": "https://origin.rootz.global/api/verify/c0daa4dcf8a978d3ca5d8cdbb846f92e85111696b334468297d22f64ed8e4d28",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.261Z",
+    "exported_at": "2026-08-03T06:15:24.618Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

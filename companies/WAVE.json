@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Eco Wave Power Global AB (publ) develops wave energy conversion (WEC) technology that generates electricity from ocean and sea waves. The company installs wave energy power stations on existing marine structures such as breakwaters and jetties. It has generated revenue from wave energy projects and feasibility studies but has not yet achieved significant revenue from the sale of its WEC technology or power stations.",
+  "tags": [
+    "renewable-energy",
+    "wave-energy",
+    "electric-power-generation",
+    "marine-energy",
+    "international-financial-reporting-standards-(ifrs)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WAVE",
   "origin": {
-    "leaf": "63f48a56a4bd6f4d715169ded18c494b49d212030032b9c97aec16ff15253be1",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.648Z",
-    "source": null,
+    "leaf": "9ab629573719262d0aa7332d0b07d38eaa8ecdfabd4d36de81715231a05e3e6a",
+    "parent": "87bb91164af08558c8d86affc81fa844af8088c3109021458f1639fb3814aab2",
+    "timestamp": "2026-08-03T06:15:21.081Z",
+    "source": "0001213900-26-026655",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/63f48a56a4bd6f4d715169ded18c494b49d212030032b9c97aec16ff15253be1",
+    "verify": "https://origin.rootz.global/api/verify/9ab629573719262d0aa7332d0b07d38eaa8ecdfabd4d36de81715231a05e3e6a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.648Z",
+    "exported_at": "2026-08-03T06:15:21.081Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

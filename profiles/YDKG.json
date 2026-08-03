@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YDKG",
+  "name": "Yueda Digital Holding",
+  "cik": "0001413745",
+  "summary": "Yueda Digital Holding (YDKG) is a China-based company that has undergone multiple business realignments since its 2005 founding. The company operates in-flight content services (entertainment, advertising, digital multimedia) and in-flight connectivity services in China, and has re-entered cryptocurrency mining (Bitcoin) as of May 2024. It previously operated airport travel advertising, on-train Wi-Fi, and bus/gas station advertising businesses, which have since been divested or terminated.",
+  "products": [
+    {
+      "name": "In-flight Content Services",
+      "type": "service",
+      "description": "Provides in-flight entertainment, advertising, and digital multimedia content on aircraft in China."
+    },
+    {
+      "name": "In-flight Connectivity Business",
+      "type": "service",
+      "description": "Provides in-flight Wi-Fi connectivity services on aircraft, involving hardware installation and ongoing operation."
+    },
+    {
+      "name": "Cryptocurrency Mining (Bitcoin)",
+      "type": "service",
+      "description": "Re-entered Bitcoin mining business in May 2024 after disposing of prior crypto mining operations in March 2024."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unistar",
+      "partnership_type": "strategic",
+      "description": "Entered investment agreement in December 2020; shares repurchased in March 2024 as part of crypto business disposal.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Northern Shore",
+      "partnership_type": "strategic",
+      "description": "Entered investment agreement in February 2021; shares repurchased in March 2024 as part of crypto business disposal.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YDKG/profile",
+  "origin": {
+    "leaf": "e6f3266a69f28fa01ed8528f6f93cee3c4bec228de4f0597cafa78d63a83d307",
+    "parent": "4868ea0465945cf1be277688d4b825be3f439699bd3b3b27b8db8593e42b05e3",
+    "timestamp": "2026-08-03T06:16:02.175Z",
+    "source": "profile:0001413745",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e6f3266a69f28fa01ed8528f6f93cee3c4bec228de4f0597cafa78d63a83d307",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.175Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

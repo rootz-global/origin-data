@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Integrated Media Technology Ltd (IMTE) is a multi-segment company pursuing businesses in nano-coated plate filters, lamination operations for switchable glass, halal certification and sale of halal products, distribution of new energy products, and operating a digital assets exchange. As of the filing, the company has suspended its energy products distribution and digital assets exchange operations pending sufficient resources, while focusing on switchable glass lamination, halal products, and nano-coated plate filters.",
+  "tags": [
+    "switchable-glass",
+    "halal-products",
+    "nano-coated-filtration",
+    "new-energy-products",
+    "digital-assets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IMTE",
   "origin": {
-    "leaf": "2c80a38194eb00d335c365a989c85d3e5545bca731230075a69f50b78a03d9d6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.575Z",
-    "source": null,
+    "leaf": "48128a2901ac0fcd1098302ce59ec03f335a877f79081c8937a8d414edec6dae",
+    "parent": "efc73edcaf2f4043ae3f93690a33828df4096c94f38cebf4b29f73f07aa0c89c",
+    "timestamp": "2026-08-03T06:15:25.796Z",
+    "source": "0001213900-26-010827",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2c80a38194eb00d335c365a989c85d3e5545bca731230075a69f50b78a03d9d6",
+    "verify": "https://origin.rootz.global/api/verify/48128a2901ac0fcd1098302ce59ec03f335a877f79081c8937a8d414edec6dae",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.575Z",
+    "exported_at": "2026-08-03T06:15:25.796Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

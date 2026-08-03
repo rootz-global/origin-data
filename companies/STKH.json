@@ -8,12 +8,16 @@
   "sic_description": "Food and Kindred Products",
   "state_of_incorporation": "L3",
   "headquarters": null,
-  "founded": null,
+  "founded": "2019",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Steakholder Foods Ltd. (formerly known through predecessor Steakholder Innovation Ltd., founded September 2019) is an Israeli early-stage food technology company focused on commercializing alternative protein manufacturing technologies. The company develops and sells food production machines that manufacture structured alternative proteins without animal butchery. Initial revenues were generated in late 2024. The company operates under substantial going concern doubt with cumulative net losses of approximately $78.7 million through December 31, 2024.",
+  "tags": [
+    "alternative-proteins",
+    "food-technology",
+    "cultured-meat-/-alternative-food-manufacturing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/STKH",
   "origin": {
-    "leaf": "37d080fe036339b00410f38fce817ae5f9d9fc0fc3a9849d8408fb969ab8cedc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.179Z",
-    "source": null,
+    "leaf": "f2e96a196bcb12d7336c8bf9efe480d2ed9390bf21ea52f0500a3265940e2ced",
+    "parent": "3dff5ed5f4ed09fbb519bbb0ed7a60ca96ee85e3ef3bdd0f1c47e1b26fe52c2e",
+    "timestamp": "2026-08-03T06:15:24.170Z",
+    "source": "0001013762-25-004452",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/37d080fe036339b00410f38fce817ae5f9d9fc0fc3a9849d8408fb969ab8cedc",
+    "verify": "https://origin.rootz.global/api/verify/f2e96a196bcb12d7336c8bf9efe480d2ed9390bf21ea52f0500a3265940e2ced",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.179Z",
+    "exported_at": "2026-08-03T06:15:24.170Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

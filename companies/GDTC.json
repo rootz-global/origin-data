@@ -8,12 +8,15 @@
   "sic_description": "Pharmaceutical Preparations",
   "state_of_incorporation": "U0",
   "headquarters": null,
-  "founded": null,
+  "founded": "2018",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "CytoMed Therapeutics Limited is a Singapore-incorporated holding company conducting business primarily through its Malaysian subsidiaries, CytoMed Malaysia and IPSC Depository. The company focuses on research and clinical trial activities in the biotechnology/therapeutics space. It oversees operations in Malaysia and expects to expand research and clinical activities in Singapore going forward.",
+  "tags": [
+    "biotechnology",
+    "cell-therapy-/-clinical-research"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GDTC",
   "origin": {
-    "leaf": "7b71b361b7bdd2f3072b0cafa00f34bcdee724e4f78eb2d1e64f18f7eed001c8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.055Z",
-    "source": null,
+    "leaf": "449c45ec7563902535af853706b1d987d41661a22e792fd563d91800ff9159b7",
+    "parent": "2c4654906a413f3827cbeeb50773e5785972d8bd310ad47efe51a69c7783560b",
+    "timestamp": "2026-08-03T06:15:23.616Z",
+    "source": "0001493152-26-013813",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7b71b361b7bdd2f3072b0cafa00f34bcdee724e4f78eb2d1e64f18f7eed001c8",
+    "verify": "https://origin.rootz.global/api/verify/449c45ec7563902535af853706b1d987d41661a22e792fd563d91800ff9159b7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.055Z",
+    "exported_at": "2026-08-03T06:15:23.616Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

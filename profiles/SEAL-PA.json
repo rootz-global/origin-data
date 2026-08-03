@@ -1,0 +1,80 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SEAL-PA",
+  "name": "Seapeak LLC",
+  "cik": "0001308106",
+  "summary": "Seapeak LLC is an international provider of marine transportation services focusing on LNG and NGL. Formed in 2004, the company operates a fleet of 44 LNG carriers and 28 NGL carriers (including equity-accounted vessels) under medium to long-term fixed-rate time-charter contracts. It also holds a 30% interest in an LNG receiving and regasification terminal in Bahrain. Customers include major energy and utility companies such as Shell, TotalEnergies, and China Petroleum & Chemical Corporation.",
+  "products": [
+    {
+      "name": "LNG Marine Transportation",
+      "type": "service",
+      "description": "Transportation of liquefied natural gas via owned and equity-accounted LNG carriers under fixed-rate time-charter contracts."
+    },
+    {
+      "name": "NGL Marine Transportation",
+      "type": "service",
+      "description": "Transportation of natural gas liquids via owned and equity-accounted NGL carriers under time-charter contracts."
+    },
+    {
+      "name": "LNG Regasification Terminal",
+      "type": "service",
+      "description": "30% ownership interest in an LNG receiving and regasification terminal in Bahrain operated under a long-term fixed-rate contract."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "QGTC Nakilat (1643-6) Holdings Corporation",
+      "partnership_type": "strategic",
+      "description": "40% ownership joint venture operating four RasGas III LNG carriers.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mitsui & Co., Ltd. and NYK Energy Transport (Atlantic) Ltd.",
+      "partnership_type": "strategic",
+      "description": "33% ownership Angola Joint Venture operating four Angola LNG carriers.",
+      "start_date": null
+    },
+    {
+      "partner_name": "China LNG, CETS Investment Management (HK) Co. Ltd. and BW Investments Pte. Ltd",
+      "partnership_type": "strategic",
+      "description": "Pan Union joint venture with 20%-30% interests in four LNG carriers chartered to Methane Services Limited.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Exmar LPG Joint Venture",
+      "partnership_type": "strategic",
+      "description": "Joint venture operating 18 equity-accounted NGL carriers and 14 NGL carrier newbuildings.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Stonepeak",
+      "partnership_type": "strategic",
+      "description": "Investment firm that acquired 100% of Seapeak LLC via merger on January 13, 2022.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Bahrain LNG W.L.L.",
+      "partnership_type": "strategic",
+      "description": "Charterer of Seapeak Bahrain LNG carrier under time-charter expiring February 2039; also relates to Bahrain regasification terminal.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SEAL-PA/profile",
+  "origin": {
+    "leaf": "f0e03d7fdac52d71f46a530efcecc992bf4d18ea46473b675f2b9034200300f1",
+    "parent": "7e2c2510e7613e1ab9fa02d31faa846c665909a0ffa595be2274fb89dbb4a419",
+    "timestamp": "2026-08-03T06:16:12.624Z",
+    "source": "profile:0001308106",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f0e03d7fdac52d71f46a530efcecc992bf4d18ea46473b675f2b9034200300f1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:12.624Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

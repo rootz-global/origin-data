@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JYD",
+  "name": "Jayud Global Logistics Ltd",
+  "cik": "0001938186",
+  "summary": "Jayud Global Logistics Ltd is a China-based end-to-end supply chain solutions provider offering freight forwarding and warehousing services. The company operates self-owned and third-party warehouses in China (Shenzhen, Yiwu) and the United States (Houston, Texas; California), serving approximately 1,960 customers as of 2024. It procures cargo space via block space and spot agreements with carriers and engages third parties for transportation, last-mile delivery, and logistics operations.",
+  "products": [
+    {
+      "name": "Freight Forwarding Services",
+      "type": "service",
+      "description": "Procuring and managing cargo space on shipping routes via block space and spot agreements with carriers."
+    },
+    {
+      "name": "Warehousing Services",
+      "type": "service",
+      "description": "Container depot and warehouse storage services operated in China and the United States."
+    },
+    {
+      "name": "Last-Mile Delivery",
+      "type": "service",
+      "description": "End-to-end delivery services utilizing third-party transportation partners for final delivery to customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "HYTX Warehouse No.3 LLC",
+      "partnership_type": "strategic",
+      "description": "Jayud holds 20% equity interest in this entity operating a ~69,000 sq. ft. warehouse in California.",
+      "start_date": null
+    },
+    {
+      "partner_name": "HYTX Warehouse No.10 LLC",
+      "partnership_type": "strategic",
+      "description": "Jayud holds 49% equity interest in this entity operating a ~43,000 sq. ft. warehouse in California.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Yukon Flooring Bellaire LLC (Yukon)",
+      "partnership_type": "strategic",
+      "description": "Jayud acquired 95% equity interest in Yukon in October 2024, gaining a 28,320 sq. ft. warehouse in Houston, Texas.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JYD/profile",
+  "origin": {
+    "leaf": "2e503fc2f21cb688f41189beef7efc595ef340b2aa9886b75ad09c90c15afc2b",
+    "parent": "de7c17674f6ec378aae8fad72ff297040af09e171d1e4a4917808e787e557017",
+    "timestamp": "2026-08-03T06:15:59.668Z",
+    "source": "profile:0001938186",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2e503fc2f21cb688f41189beef7efc595ef340b2aa9886b75ad09c90c15afc2b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.668Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

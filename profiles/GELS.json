@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GELS",
+  "name": "Gelteq Ltd",
+  "cik": "0001920092",
+  "summary": "Gelteq Ltd is an Australian company incorporated in Victoria in 2018 that develops and commercializes gel-based products. The company operates through subsidiaries Nutrigel Pty Ltd, Sport Supplements Pty Ltd, and Gelteq US Inc. Gelteq markets its gel products directly and through partners, relying on third-party manufacturers and distributors. The company has a history of operating losses since inception and has recently commenced marketing its products.",
+  "products": [
+    {
+      "name": "Gel products",
+      "type": "hardware",
+      "description": "A new class of gel-based products commercialized through partners and direct sales, manufactured by third parties."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unknown third-party manufacturers",
+      "partnership_type": "OEM",
+      "description": "Gelteq relies on third-party manufacturers to produce its gel products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unknown third-party distributors",
+      "partnership_type": "licensing",
+      "description": "Gelteq relies on third-party partners to market and distribute its products under licensing arrangements.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GELS/profile",
+  "origin": {
+    "leaf": "e82a2912aa47493d84d3a271f6549d6f070656fc49a7921a5b6092f8e4dcd452",
+    "parent": "c50a308130c199158016bbfaa97dfe12bb28083218b134e1b735e52cf3c0d7e2",
+    "timestamp": "2026-08-03T06:16:00.342Z",
+    "source": "profile:0001920092",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e82a2912aa47493d84d3a271f6549d6f070656fc49a7921a5b6092f8e4dcd452",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:00.342Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

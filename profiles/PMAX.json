@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PMAX",
+  "name": "Powell Max Ltd",
+  "cik": "0002012096",
+  "summary": "Powell Max Ltd (PMAX) is a BVI holding company operating through Hong Kong subsidiaries JAN Financial and Miracle Media Production Limited. Founded in 2019, it provides financial communications services including financial printing, typesetting, proofreading, translation, design, electronic reporting, newspaper placement, and distribution. It serves companies listed on the HK Stock Exchange and listing applicants, helping them comply with HK Listing Rules disclosure and reporting obligations.",
+  "products": [
+    {
+      "name": "Financial Printing Services",
+      "type": "service",
+      "description": "Typesetting, proofreading, design, printing, and formatting of financial documents for HK Stock Exchange compliance."
+    },
+    {
+      "name": "Translation Services",
+      "type": "service",
+      "description": "Language support services for financial communications and regulatory filings."
+    },
+    {
+      "name": "Electronic Reporting",
+      "type": "service",
+      "description": "Preparation and submission of filings compatible with HK Stock Exchange ESS system."
+    },
+    {
+      "name": "Newspaper Placement and Distribution",
+      "type": "service",
+      "description": "Placement and distribution of financial communications in newspapers."
+    },
+    {
+      "name": "Conference Room Rental",
+      "type": "service",
+      "description": "Ancillary financial support service providing conference room facilities for client compliance needs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "YA II PN, Ltd.",
+      "partnership_type": "strategic",
+      "description": "Standby Equity Purchase Agreement for up to US$40 million in Class A Ordinary Shares over 36 months.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Revere Securities LLC",
+      "partnership_type": "strategic",
+      "description": "Finders fee agreement for cash and stock compensation related to SEPA and Pre-Advance proceeds.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PMAX/profile",
+  "origin": {
+    "leaf": "247a738795de5fdef6b213f3e667b9615b0e4f183b28051af9d765334847c114",
+    "parent": "b3c420c1edeeaf6b3adc24913a19fcf8582198df9ced8f936bdde736f6f482d8",
+    "timestamp": "2026-08-03T06:16:04.824Z",
+    "source": "profile:0002012096",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/247a738795de5fdef6b213f3e667b9615b0e4f183b28051af9d765334847c114",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.824Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

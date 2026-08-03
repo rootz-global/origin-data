@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Natuzzi S.p.A. is an Italian manufacturer of upholstered furniture, including leather and fabric sofas, armchairs, and home furnishings. The company sells products under the Natuzzi brand through a global retail network of mono-brand stores and galleries within multi-brand malls, operated directly or via franchise. In 2024, approximately 53.9% of net sales came from leather-upholstered furniture. The company operates production facilities in Italy, Romania, and Brazil.",
+  "tags": [
+    "upholstered-furniture",
+    "home-furnishings",
+    "retail-franchise",
+    "european-union",
+    "united-states",
+    "global-consumer-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NTZ",
   "origin": {
-    "leaf": "73c0e2bfcca391a905483ff12f74dca3d9ecdf6da49e968c65d8759d50dff447",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.687Z",
-    "source": null,
+    "leaf": "5cc234e62c150ebfa8822e399bac254f628a9ad2daebf7d6c651d2c59040bcf7",
+    "parent": "dece3ef61042c13a95b1b1705290a67972a1286cdf6320f728f8f0c2445b6d28",
+    "timestamp": "2026-08-03T06:15:21.257Z",
+    "source": "0000950170-25-060771",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/73c0e2bfcca391a905483ff12f74dca3d9ecdf6da49e968c65d8759d50dff447",
+    "verify": "https://origin.rootz.global/api/verify/5cc234e62c150ebfa8822e399bac254f628a9ad2daebf7d6c651d2c59040bcf7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.687Z",
+    "exported_at": "2026-08-03T06:15:21.257Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

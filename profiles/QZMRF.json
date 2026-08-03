@@ -1,0 +1,74 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "QZMRF",
+  "name": "QUARTZ MOUNTAIN RESOURCES LTD",
+  "cik": "0000811522",
+  "summary": "Quartz Mountain Resources Ltd. is a British Columbia-based mineral exploration company focused on acquiring and exploring mineral properties for commercially viable deposits. The company currently holds three BC properties: the Maestro property near Houston BC, the Jake Property located 160 km north of Smithers BC (targeting Cu-Au porphyry and epithermal silver-gold systems), and the Troy property. It has no operating revenue and finances activities through equity sales.",
+  "products": [
+    {
+      "name": "Jake Property",
+      "type": "service",
+      "description": "14 contiguous mineral claims (~6,731 ha) in northwestern BC targeting Cu-Au porphyry and Ag-rich polymetallic vein systems."
+    },
+    {
+      "name": "Maestro Property",
+      "type": "service",
+      "description": "Nine mineral claims near Houston, BC acquired in 2021, expanded with Lone Pine and North Claims in 2024."
+    },
+    {
+      "name": "Troy Property",
+      "type": "service",
+      "description": "Single mineral claim acquired by staking in April 2022 in British Columbia."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amarc Resources Ltd.",
+      "partnership_type": "strategic",
+      "description": "Option and joint venture agreement in 2012 for Galaxie and ZNT Projects; Amarc earned interests but terminated and returned them in April 2014.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Seabridge Resources Ltd.",
+      "partnership_type": "strategic",
+      "description": "Sold Quartz Mountain gold property to Seabridge in 2002 for shares, warrants, cash, and a 1% NSR.",
+      "start_date": null
+    },
+    {
+      "partner_name": "United Mineral Services Ltd.",
+      "partnership_type": "strategic",
+      "description": "Purchased 100% of Jake Property from UMS for $200,000; UMS owned by controlling shareholder Robert Dickinson.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Electrum Resource Corporation",
+      "partnership_type": "strategic",
+      "description": "Exercised option to acquire five adjacent Jake Property claims for $125,000 plus 2% NSR capped at $3 million.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Gold Royalty U.S. Corp.",
+      "partnership_type": "strategic",
+      "description": "Sold 1% NSR on Quartz Mountain gold property to Gold Royalty U.S. Corp. in February 2021.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/QZMRF/profile",
+  "origin": {
+    "leaf": "8b7dcf4830655aa185918e4d487a46b13086657969de2acfc9a9aef903f30fff",
+    "parent": "9b14fabaa394e27d8370883b412cda057e507b44227d81fdfc4044e70ed770ce",
+    "timestamp": "2026-08-03T06:15:55.243Z",
+    "source": "profile:0000811522",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8b7dcf4830655aa185918e4d487a46b13086657969de2acfc9a9aef903f30fff",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.243Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

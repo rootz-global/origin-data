@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SYNX",
+  "name": "Silynxcom Ltd.",
+  "cik": "0001976443",
+  "summary": "Silynxcom Ltd. is an Israel-based company that designs and manufactures sound protection personal tactical communication products for the military procurement market. Its products are sold primarily to government agencies and military services. The company operates through wholly owned subsidiaries Silynx Communications Inc. (Delaware) and Source of Sound Ltd. (Israel), distributing through a network of distributors and agents globally.",
+  "products": [
+    {
+      "name": "Sound Protection Personal Tactical Communication Products",
+      "type": "hardware",
+      "description": "Tactical communication devices with sound protection for military and government use, competing on functional performance, technology, comfort, design, and price."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SYNX/profile",
+  "origin": {
+    "leaf": "de0be4440e818a37b678afe8905a9ef89e7775419eb1c0795e1b1bacdaa5386d",
+    "parent": "2e4fe034cbcf5b34270605657dd007b891bec0ec8f1b3ddee4ef56ec79b6856a",
+    "timestamp": "2026-08-03T06:16:01.425Z",
+    "source": "profile:0001976443",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/de0be4440e818a37b678afe8905a9ef89e7775419eb1c0795e1b1bacdaa5386d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.426Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

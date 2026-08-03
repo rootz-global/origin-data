@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SPRC",
+  "name": "SciSparc Ltd.",
+  "cik": "0001611746",
+  "summary": "SciSparc Ltd. is a specialty clinical-stage pharmaceutical company focused on developing product candidates in late preclinical and early clinical stages. The company has not commercialized any pharmaceutical products but has begun early commercialization of CannAmide, a proprietary Palmitoylethanolamide (PEA) oral tablets formulation marketed to pharmacies and retail outlets in Canada. SciSparc is also pursuing a merger with AutoMax Motors Ltd. and has a subsidiary with eCommerce operations.",
+  "products": [
+    {
+      "name": "CannAmide",
+      "type": "hardware",
+      "description": "Proprietary Palmitoylethanolamide (PEA) oral tablets formulation intended for distribution to pharmacies and retail outlets across Canada."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "AutoMax Motors Ltd.",
+      "partnership_type": "strategic",
+      "description": "Proposed merger with AutoMax Motors Ltd., an automotive company; exchange ratio is fixed regardless of share price changes.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SPRC/profile",
+  "origin": {
+    "leaf": "681ee6ea0b83fc8a52bf97c01ef20fa9678760ff50dfc27b33f1680afde18341",
+    "parent": "5b508a78378fb686aa9c7a950b95536d8e3340e7a052e308ea9d44b317873665",
+    "timestamp": "2026-08-03T06:16:05.427Z",
+    "source": "profile:0001611746",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/681ee6ea0b83fc8a52bf97c01ef20fa9678760ff50dfc27b33f1680afde18341",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:05.427Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

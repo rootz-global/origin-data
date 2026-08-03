@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "NaaS Technology Inc. is a Cayman Islands holding company operating primarily through PRC subsidiaries in the electric vehicle (EV) charging service business in China. The company provides EV charging network services, previously conducted through VIE structures involving Kuaidian Power Beijing. Following a 2022 restructuring, NaaS operates entirely through direct subsidiaries without VIE arrangements, offering EV charging services and related technology support across China.",
+  "tags": [
+    "electric-vehicle-charging",
+    "china-ev-infrastructure",
+    "new-energy-technology",
+    "cybersecurity-review-measures-(2022)",
+    "pcaob-audit-inspection-standards",
+    "holding-foreign-companies-accountable-act-(hfcaa)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NAAS",
   "origin": {
-    "leaf": "c7edce2b6cb034188b20f775008b015baa2acdd1394ae58ac7ee69cd55029f92",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.734Z",
-    "source": null,
+    "leaf": "9959534bf273dcdeab2a963d1975875de07b433561008ccf6a0c41ddcc8f3bfd",
+    "parent": "128a49549b5446c41eddb124ce6537ec20f5c98579afecfeea6f1b2c8f73957d",
+    "timestamp": "2026-08-03T06:15:21.435Z",
+    "source": "0001410578-25-001444",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c7edce2b6cb034188b20f775008b015baa2acdd1394ae58ac7ee69cd55029f92",
+    "verify": "https://origin.rootz.global/api/verify/9959534bf273dcdeab2a963d1975875de07b433561008ccf6a0c41ddcc8f3bfd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.734Z",
+    "exported_at": "2026-08-03T06:15:21.435Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

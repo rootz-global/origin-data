@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TDTH",
+  "name": "Trident Digital Tech Holdings Ltd",
+  "cik": "0001983550",
+  "summary": "Trident Digital Tech Holdings Ltd is a Singapore-based technology company providing digital solutions including enterprise software and a Web 3.0-enabled e-commerce platform called Tridentity. The company serves clients in e-commerce, food and beverage, fintech, healthcare and service, wholesale and retail industries. Its solutions are priced on an enterprise-wide or per-user basis, and it focuses on digital transformation for businesses in Singapore and global markets.",
+  "products": [
+    {
+      "name": "Tridentity",
+      "type": "platform",
+      "description": "Web 3.0-enabled e-commerce platform allowing customers and merchants to transact in a transparent and secure way, launched December 2023."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TDTH/profile",
+  "origin": {
+    "leaf": "7919f9591df453f0a11a1d326eee338062aa46338b1640db98af44e75fc97411",
+    "parent": "1e50d74f841f64594a3144348df63d788491ff8111887dffa929b6b818036257",
+    "timestamp": "2026-08-03T06:15:55.964Z",
+    "source": "profile:0001983550",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7919f9591df453f0a11a1d326eee338062aa46338b1640db98af44e75fc97411",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.964Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

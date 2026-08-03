@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "BIT ORIGIN Ltd (BTOG) is a Cayman Islands-incorporated company engaged in cryptocurrency-related activities. In December 2021, it entered Bitcoin mining; in December 2023, it temporarily ceased U.S. Bitcoin mining due to high costs. As of the filing, it holds 70,543,745 Dogecoin under a dedicated treasury program launched July 2025, and holds supplier prepayments for 617 Aethir Cloud rendering miners and 134 MicroBT WhatsMiner M60S ASIC miners available for customer sales.",
+  "tags": [
+    "cryptocurrency-mining",
+    "crypto-asset-treasury-management",
+    "mining-hardware-sales"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BTOG",
   "origin": {
-    "leaf": "0ccbd807fbaeec38b15f0ed210f1780c3f560d147f326313ea229250f3c9fb60",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.473Z",
-    "source": null,
+    "leaf": "d79fbc11e37dda13f7a8e716e58d1672604464f98c544b74d04b5fe720bb4409",
+    "parent": "de4b70a9b7f882e8c91ac62591955020191212a8ee54a89dcefe47b663f14aa8",
+    "timestamp": "2026-08-03T06:15:25.449Z",
+    "source": "0001104659-25-105009",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0ccbd807fbaeec38b15f0ed210f1780c3f560d147f326313ea229250f3c9fb60",
+    "verify": "https://origin.rootz.global/api/verify/d79fbc11e37dda13f7a8e716e58d1672604464f98c544b74d04b5fe720bb4409",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.473Z",
+    "exported_at": "2026-08-03T06:15:25.449Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

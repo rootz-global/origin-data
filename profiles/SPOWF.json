@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SPOWF",
+  "name": "Strata Power Corp",
+  "cik": "0001227282",
+  "summary": "Strata Power Corporation is an exploration stage oil and natural gas company operating in Canada. The company has not yet generated revenues from operations and is focused on exploring and developing oil and natural gas properties. It relies heavily on CEO Trevor Newton and requires additional capital to fund operations and pursue its business plan.",
+  "products": [
+    {
+      "name": "Oil and Natural Gas Exploration",
+      "type": "service",
+      "description": "Exploration and development of oil and natural gas properties in Canada with no current production."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SPOWF/profile",
+  "origin": {
+    "leaf": "543ba568f45f45787eea68461f4c942d8ad2ab96bed326aaa7be36aa89d78d85",
+    "parent": "6e6260994a28d6d20391f46d9364d8e09718604ab988bdb1586a96efda0203fe",
+    "timestamp": "2026-08-03T06:16:07.346Z",
+    "source": "profile:0001227282",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/543ba568f45f45787eea68461f4c942d8ad2ab96bed326aaa7be36aa89d78d85",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:07.346Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

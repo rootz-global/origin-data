@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YQ",
+  "name": "17 Education & Technology Group Inc.",
+  "cik": "0001821468",
+  "summary": "17 Education & Technology Group Inc. (YQ) is a China-based educational technology company. After ceasing K-12 academic after-school tutoring services in mainland China at end of 2021 due to regulatory changes, the company pivoted to teaching and learning SaaS offerings launched in September 2021, targeting regional educational authorities, public and private schools with digital tools covering in-class interaction, class preparation, homework, academic assessment, and school-parent communication.",
+  "products": [
+    {
+      "name": "Teaching and Learning SaaS Offerings",
+      "type": "software",
+      "description": "Cloud-based educational platform for schools and educational authorities covering in-class interaction, class preparation, homework, academic assessment, and school-parent communication."
+    },
+    {
+      "name": "Smart In-School Classroom Solution",
+      "type": "platform",
+      "description": "Free smart classroom solution offered across mainland China for over a decade, forming the foundation for the company's SaaS pivot."
+    },
+    {
+      "name": "Student-Facing Digital Product and Content",
+      "type": "platform",
+      "description": "Educational digital products and content targeted at students and their families."
+    },
+    {
+      "name": "Educational Institution-Facing Digital Education Services",
+      "type": "service",
+      "description": "Digital education services offered to educational institutions as part of diversified post-regulatory-change offerings."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YQ/profile",
+  "origin": {
+    "leaf": "9ce06cebd0161b88ab1de509730769ec205f39eb8f711816204c992070ac462b",
+    "parent": "6a7be2a3992a4fe4bd6f056dd574875de31de3985f30fcc046d0655b4cc1ab9e",
+    "timestamp": "2026-08-03T06:15:57.353Z",
+    "source": "profile:0001821468",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9ce06cebd0161b88ab1de509730769ec205f39eb8f711816204c992070ac462b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.354Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

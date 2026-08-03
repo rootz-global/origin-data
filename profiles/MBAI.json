@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MBAI",
+  "name": "Check-Cap Ltd",
+  "cik": "0001610590",
+  "summary": "Check-Cap Ltd is an Israeli medical device company that developed C-Scan, a capsule-based system for colorectal cancer screening using low-dose X-ray imaging. The system includes C-Scan Cap (ingestible capsule), C-Scan Track (wearable detector), and C-Scan View (software). The company received FDA IDE approval for a U.S. pivotal study but pivotal efficacy results did not meet goals. Check-Cap is pursuing a Business Combination with Nobul, a real estate technology company.",
+  "products": [
+    {
+      "name": "C-Scan Cap",
+      "type": "hardware",
+      "description": "Ingestible capsule using low-dose X-ray imaging for colorectal cancer screening"
+    },
+    {
+      "name": "C-Scan Track",
+      "type": "hardware",
+      "description": "Wearable external detector used in conjunction with the C-Scan Cap system"
+    },
+    {
+      "name": "C-Scan View",
+      "type": "software",
+      "description": "Software component of the C-Scan system for imaging data viewing and analysis"
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Nobul",
+      "partnership_type": "strategic",
+      "description": "Planned Business Combination with Nobul, a real estate technology company; Check-Cap has loaned funds to Nobul pending transaction",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MBAI/profile",
+  "origin": {
+    "leaf": "50914ab8c92892221dc7ba83b1655053a2f1003e64305d6e1110f3cf6e4d3bfe",
+    "parent": "7041b5d862a7ac1d1cb8ed764192b835f37a6be4ddd2d20a144b41731dfb9f5e",
+    "timestamp": "2026-08-03T06:15:58.523Z",
+    "source": "profile:0001610590",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/50914ab8c92892221dc7ba83b1655053a2f1003e64305d6e1110f3cf6e4d3bfe",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.523Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

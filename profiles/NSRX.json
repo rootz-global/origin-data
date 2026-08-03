@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NSRX",
+  "name": "Nasus Pharma Ltd",
+  "cik": "0002029039",
+  "summary": "Nasus Pharma Ltd is a clinical-stage pharmaceutical company focused on developing proprietary intranasal powder product candidates. Its lead candidates include NS002 and NS001, with NS002 being a key priority for regulatory approval. The company has not generated revenues from its current activities, has incurred an accumulated deficit of approximately $18.5 million as of December 31, 2025, and operates primarily out of Israel.",
+  "products": [
+    {
+      "name": "NS002",
+      "type": "platform",
+      "description": "Proprietary intranasal powder product candidate in clinical development seeking regulatory approval."
+    },
+    {
+      "name": "NS001",
+      "type": "platform",
+      "description": "Proprietary intranasal powder product candidate in various stages of clinical development."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NSRX/profile",
+  "origin": {
+    "leaf": "c4b03bc1306e2a1a4623823c8ae419a78cd6e7048508b131980dac239edd914c",
+    "parent": "08743e56ae5fb6034a347287cef0fd2403c1820a00e7ad490516595b9746d92d",
+    "timestamp": "2026-08-03T06:15:56.081Z",
+    "source": "profile:0002029039",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c4b03bc1306e2a1a4623823c8ae419a78cd6e7048508b131980dac239edd914c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.081Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NCT",
+  "name": "Intercont (Cayman) Ltd",
+  "cik": "0002018529",
+  "summary": "Intercont (Cayman) Ltd is a Cayman Islands holding company that conducts operations through subsidiaries in Hong Kong and Singapore. The company operates in maritime shipping through its Shipping Subsidiaries and is developing a seaborne pulping business involving the trade of pulp and paper products. It relies on third-party intellectual property for its seaborne pulping operations and charters vessels in the global maritime shipping industry.",
+  "products": [
+    {
+      "name": "Maritime Shipping Services",
+      "type": "service",
+      "description": "Vessel chartering and maritime shipping operations conducted through Shipping Subsidiaries in Hong Kong and Singapore."
+    },
+    {
+      "name": "Seaborne Pulping Business",
+      "type": "service",
+      "description": "Early-stage experimental business involving seaborne transport and trade of pulp and paper products, relying on third-party intellectual property."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "White Lion Capital",
+      "partnership_type": "strategic",
+      "description": "Intercont entered into the White Lion Purchase Agreement on August 20, 2025 for ordinary share purchases.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Streeterville Capital, LLC",
+      "partnership_type": "strategic",
+      "description": "Intercont entered into the Streeterville Purchase Agreement on September 4, 2025 for ordinary share purchases.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NCT/profile",
+  "origin": {
+    "leaf": "778807cc90a759da587dad6adc256e32379063f55764f1b5b1feccb3db2903a4",
+    "parent": "b2a9874c02d3d17f028f7795ba93cfdcc7e8a2b0d0608f45e9fcd9723629a9bc",
+    "timestamp": "2026-08-03T06:16:05.151Z",
+    "source": "profile:0002018529",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/778807cc90a759da587dad6adc256e32379063f55764f1b5b1feccb3db2903a4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:05.151Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

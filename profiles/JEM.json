@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "JEM",
+  "name": "707 Cayman Holdings Ltd.",
+  "cik": "0002018222",
+  "summary": "707 Cayman Holdings Ltd., through its subsidiary 707IL, is a Hong Kong-based apparel supply chain management company. It sells quality apparel products and provides end-to-end supply chain management solutions including market trend analysis, design and product development, sourcing, production management, quality control, and logistics to mid-size brand owners and apparel companies in Western Europe, North America, the Middle East, and East Asia.",
+  "products": [
+    {
+      "name": "Supply Chain Management Total Solutions",
+      "type": "service",
+      "description": "End-to-end apparel supply chain services covering market trend analysis, design, sourcing, production management, quality control, and logistics."
+    },
+    {
+      "name": "Apparel Products",
+      "type": "hardware",
+      "description": "Finished apparel products including womenswear, menswear, and childrenswear sold to brand owners and apparel companies at a mark-up."
+    },
+    {
+      "name": "Market Trend Analysis",
+      "type": "service",
+      "description": "Research and analysis of fashion trends for customers conducted approximately six months before scheduled delivery."
+    },
+    {
+      "name": "Design and Product Development",
+      "type": "service",
+      "description": "In-house and outsourced apparel design services including techpack preparation, proto samples, and salesman samples."
+    },
+    {
+      "name": "Sourcing Services",
+      "type": "service",
+      "description": "Identification and vetting of third-party manufacturers and coordination of raw material sourcing for apparel production."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/JEM/profile",
+  "origin": {
+    "leaf": "989a4a18b18c0984dfed35b59fdc7a0d6828f750148321984fae7f960ce8fd33",
+    "parent": "ea035de189fe8240cdc93564d10e97d8ca6d731f6b9df7bee7f668c119cc7c9e",
+    "timestamp": "2026-08-03T06:16:04.802Z",
+    "source": "profile:0002018222",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/989a4a18b18c0984dfed35b59fdc7a0d6828f750148321984fae7f960ce8fd33",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.802Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

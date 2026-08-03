@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "FBS Global Ltd is a Singapore-based construction and interior fitting-out company. It provides interior decoration and finishing works (workhead CR06, graded L5) and general building works (workhead CW01, graded B2). The company operates primarily in Singapore, serving private customers on a project and tender basis, including new building developments and addition & alteration (A&A) projects.",
+  "tags": [
+    "construction-industry-in-singapore",
+    "interior-decoration-and-finishing",
+    "addition-and-alteration-(a&a)-projects",
+    "healthcare-building-and-refurbishment",
+    "building-and-construction-industry-security-of-payment-act-2004-(bcispa)",
+    "singapore-construction-registration-system-(crs)",
+    "bca-workhead-grading-cr06-(l5)",
+    "bca-workhead-grading-cw01-(b2)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FBGL",
   "origin": {
-    "leaf": "fb8ce56f4e690408a572f311c99572ed8e1f9643dd2e56213832434491e1f757",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.215Z",
-    "source": null,
+    "leaf": "1da386a6b8226436efe51265c82b6897ad3c4b15b034d939c7de4db6f2744aa9",
+    "parent": "b34b6f9219716bbb5f0fc2f5aaef88d4fca48dbf696f28ce5fb8a98000340446",
+    "timestamp": "2026-08-03T06:15:24.314Z",
+    "source": "0001641172-25-010641",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fb8ce56f4e690408a572f311c99572ed8e1f9643dd2e56213832434491e1f757",
+    "verify": "https://origin.rootz.global/api/verify/1da386a6b8226436efe51265c82b6897ad3c4b15b034d939c7de4db6f2744aa9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.215Z",
+    "exported_at": "2026-08-03T06:15:24.314Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

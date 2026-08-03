@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TMDE",
+  "name": "TMD Energy Ltd",
+  "cik": "0002009714",
+  "summary": "TMD Energy Limited is a Cayman Islands holding company operating through subsidiaries in oil trading and bunkering services in Malaysian waters. The company maintains a fleet of bunkering vessels managed by its own vessel management team, supplying bunker fuel to domestic and international liners and vessels of all types. It operates primarily through indirect subsidiaries owned by Straits Marine Fuels & Energy Sdn. Bhd. and is listed on NYSE American under ticker TMDE.",
+  "products": [
+    {
+      "name": "Bunker Fuel Supply",
+      "type": "service",
+      "description": "Supply of bunker fuel to domestic and international vessels and liners operating in Malaysian waters."
+    },
+    {
+      "name": "Oil Trading",
+      "type": "service",
+      "description": "Oil trading operations conducted through subsidiaries in Malaysian waters."
+    },
+    {
+      "name": "Vessel Management",
+      "type": "service",
+      "description": "In-house vessel management team overseeing a fleet of bunkering vessels."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Straits Energy Resources Berhad",
+      "partnership_type": "strategic",
+      "description": "Holding company providing group management, listing compliance, corporate governance, finance, and accounting services at an annual management fee.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TMDE/profile",
+  "origin": {
+    "leaf": "8549c5c6176937f0613f71e1345123db0c5fd3c0357f411a8d76ec2a931fed02",
+    "parent": "ae38fb57ce435fcfaac502df4d7fe2a87c5c0821c33216512e9408ee8e3b9e42",
+    "timestamp": "2026-08-03T06:15:56.063Z",
+    "source": "profile:0002009714",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8549c5c6176937f0613f71e1345123db0c5fd3c0357f411a8d76ec2a931fed02",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.063Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

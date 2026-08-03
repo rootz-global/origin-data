@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "GigaMedia Ltd is a digital entertainment services company operating primarily in Taiwan and Hong Kong through its FunTown platform. The company offers PC-based online games including MahJong games, casual games, and licensed titles such as Tales Runner (a multi-player sports game) and Yume100 (a single-player role-playing game). Revenues have been declining due to a shift in player preferences away from PC-based games. The company also pursues growth through acquisitions and strategic investments.",
+  "tags": [
+    "taiwan-digital-entertainment",
+    "hong-kong-digital-entertainment",
+    "pc-based-online-gaming",
+    "mobile-gaming"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GIGM",
   "origin": {
-    "leaf": "6cc961836a5e4433132d4fc8e1a644cd1c7dc9a593c4c0b09d7b49e1d31bdb0a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.960Z",
-    "source": null,
+    "leaf": "215c1a10df3c3782819c1dbf8978dd3e03d66d38e0a6c6faf785a556ee5d8bf8",
+    "parent": "4f5b39f024db223acac8e9796ed2df81ef919b527398835da95d7da5df1a8723",
+    "timestamp": "2026-08-03T06:15:22.981Z",
+    "source": "0000950170-25-059532",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6cc961836a5e4433132d4fc8e1a644cd1c7dc9a593c4c0b09d7b49e1d31bdb0a",
+    "verify": "https://origin.rootz.global/api/verify/215c1a10df3c3782819c1dbf8978dd3e03d66d38e0a6c6faf785a556ee5d8bf8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.960Z",
+    "exported_at": "2026-08-03T06:15:22.981Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

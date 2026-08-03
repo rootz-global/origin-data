@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HXHX",
+  "name": "Haoxin Holdings Ltd",
+  "cik": "0001936817",
+  "summary": "Haoxin Holdings Ltd is a China-based provider of temperature-controlled truckload services and urban delivery services with over 21 years of experience. Operating through subsidiaries Ningbo Haoxin, Zhejiang Haoxin, Longanda, and Haiyue, the company transports electronic devices, chemicals, fruit, food, and commercial goods. It operates a fleet of 82 tractors, 87 trailers, and 44 vans, and is accredited as a 3A-Grade transportation service provider by the China Federation of Logistics and Purchasing.",
+  "products": [
+    {
+      "name": "Temperature-Controlled Truckload Service",
+      "type": "service",
+      "description": "Long-haul refrigerated freight transport for food, chemicals, and commercial goods across China, launched in 2016."
+    },
+    {
+      "name": "Urban Delivery Services",
+      "type": "service",
+      "description": "City-level freight delivery services for factory logistics including electronics, fruit, food, and commercial goods, started in 2003."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HXHX/profile",
+  "origin": {
+    "leaf": "aab195734ae47fadda6ce63f43e00ab9c091b7f44c6641d382cd5f2e0780040b",
+    "parent": "bbc1c9513ec177d06100a59eea3c8eb791c7bfac651d059e292f102d5ec6114f",
+    "timestamp": "2026-08-03T06:16:02.147Z",
+    "source": "profile:0001936817",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/aab195734ae47fadda6ce63f43e00ab9c091b7f44c6641d382cd5f2e0780040b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.147Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

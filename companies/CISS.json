@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "C3is Inc. is a Marshall Islands-incorporated shipping company operating a fleet of drybulk and tanker vessels. The company transports drybulk commodities and crude oil via seaborne routes, chartering its vessels to customers. Its drybulk fleet consists of handysize vessels. Operations are managed by Brave Maritime, and the company is listed on the Nasdaq Capital Market under ticker CISS.",
+  "tags": [
+    "drybulk-shipping",
+    "tanker-shipping",
+    "marine-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CISS",
   "origin": {
-    "leaf": "539fea8a9830fef22fba4e3db72d43dfd0d1a50a9a5b44ace0b3e409b4d4cbdf",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.565Z",
-    "source": null,
+    "leaf": "29aa07f972ff824842f8575e642588782c149017d92f45aa01d1caebe1bac782",
+    "parent": "0791528ac40a2095c07a91ec743afa50e2fac3f7a01693a5211fc6db442b752a",
+    "timestamp": "2026-08-03T06:15:25.764Z",
+    "source": "0001193125-25-100539",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/539fea8a9830fef22fba4e3db72d43dfd0d1a50a9a5b44ace0b3e409b4d4cbdf",
+    "verify": "https://origin.rootz.global/api/verify/29aa07f972ff824842f8575e642588782c149017d92f45aa01d1caebe1bac782",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.565Z",
+    "exported_at": "2026-08-03T06:15:25.764Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

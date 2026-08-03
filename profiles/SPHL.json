@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SPHL",
+  "name": "SPRINGVIEW HOLDINGS LTD",
+  "cik": "0002002236",
+  "summary": "Springview Holdings Ltd is a Singapore-based building and construction company providing interior fitting-out, construction, and building projects, including Addition and Alteration (A&A) work. The company serves private sector customers, securing contracts through invited tenders. It relies on foreign workers, subcontractors, and suppliers of materials such as sand, cement, solid wood, and plywood to fulfill its contractual obligations.",
+  "products": [
+    {
+      "name": "Interior Fitting-Out Services",
+      "type": "service",
+      "description": "Interior fit-out work for building and construction projects in Singapore."
+    },
+    {
+      "name": "Construction Services",
+      "type": "service",
+      "description": "General construction services for building projects in Singapore."
+    },
+    {
+      "name": "Addition and Alteration (A&A) Work",
+      "type": "service",
+      "description": "Minor structural changes to buildings not increasing gross floor area by more than 50%."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SPHL/profile",
+  "origin": {
+    "leaf": "06a2c894a77688ab1c9b4df6fdae3ad709f98fa899f345ffc0a427ee2a8dcf43",
+    "parent": "b3219645cc0a4b388e7924c5bf7bbec40acbeb3c4e1d4f282f10d271b746105a",
+    "timestamp": "2026-08-03T06:16:01.987Z",
+    "source": "profile:0002002236",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/06a2c894a77688ab1c9b4df6fdae3ad709f98fa899f345ffc0a427ee2a8dcf43",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.987Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

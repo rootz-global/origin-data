@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PETZ",
+  "name": "TDH Holdings, Inc.",
+  "cik": "0001684425",
+  "summary": "TDH Holdings, Inc. (PETZ) is a commercial real estate management company focused on managing, acquiring, and leasing commercial properties. The company previously operated a restaurant business segment, which was fully discontinued in June 2024 when it sold its equity interests in Far Lings Inc. and Bo Lings Chinese Restaurant, Inc. Current revenue is substantially generated from its commercial real estate management business, with properties concentrated in Missouri, United States and Beijing.",
+  "products": [
+    {
+      "name": "Commercial Real Estate Management",
+      "type": "service",
+      "description": "Management, acquisition, and leasing of commercial properties generating rental revenue from tenants."
+    },
+    {
+      "name": "Restaurant Business (discontinued)",
+      "type": "service",
+      "description": "Operated restaurant locations including Far Lings Inc. and Bo Lings Chinese Restaurant, Inc., discontinued in Q2 2024."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PETZ/profile",
+  "origin": {
+    "leaf": "366cfa6295424bca66a91fa64a3c8ef34e1bdd79fe271ab493af00710cb35cd6",
+    "parent": "ff7dd5eba2f58c9bff036ff808cb54ff5fcd92ad626ff211feb0e2ca82476170",
+    "timestamp": "2026-08-03T06:15:58.112Z",
+    "source": "profile:0001684425",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/366cfa6295424bca66a91fa64a3c8ef34e1bdd79fe271ab493af00710cb35cd6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.112Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

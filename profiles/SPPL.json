@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SPPL",
+  "name": "SIMPPLE LTD.",
+  "cik": "0001948697",
+  "summary": "Simpple Ltd. is a Singapore-based facilities management company offering integrated robotic and technology solutions through its SIMPPLE Ecosystem and SIMPPLE.AI platform. Its products include cleaning robots, security robots, and android robots, primarily the Gaussian Robots manufactured by Shanghai Gaoxian. The company serves customers in Singapore and has expanded operations into Australia and New Zealand, with plans for further geographic expansion.",
+  "products": [
+    {
+      "name": "Gaussian Robots",
+      "type": "hardware",
+      "description": "Cleaning, security, and android robots manufactured by Shanghai Gaoxian used in facilities management services."
+    },
+    {
+      "name": "SIMPPLE Ecosystem",
+      "type": "platform",
+      "description": "Integrated technology platform supporting the company's facilities management and robotic service offerings."
+    },
+    {
+      "name": "SIMPPLE.AI",
+      "type": "software",
+      "description": "AI-focused development extension of the SIMPPLE Ecosystem being further developed for future growth."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Shanghai Gaoxian",
+      "partnership_type": "OEM",
+      "description": "Third-party manufacturer based in China producing the Gaussian Robots for Simpple Ltd.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SPPL/profile",
+  "origin": {
+    "leaf": "7f703aba1d4171db4533bbbd980e59a5a2f862a24893c9251c333da48df594a4",
+    "parent": "d6f66a10ac8e1bf555b28fe54adad7b332652475897784c166d34830fdb3df9c",
+    "timestamp": "2026-08-03T06:15:58.934Z",
+    "source": "profile:0001948697",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7f703aba1d4171db4533bbbd980e59a5a2f862a24893c9251c333da48df594a4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.934Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

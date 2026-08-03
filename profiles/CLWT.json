@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CLWT",
+  "name": "EURO TECH HOLDINGS CO LTD",
+  "cik": "0001026662",
+  "summary": "Euro Tech Holdings Co Ltd distributes advanced water treatment equipment, laboratory instruments, analyzers, test kits, related supplies, and power generation equipment (including recorders and power quality analyzers) to corporate customers in mainland China and Hong Kong. It operates through subsidiaries including Far East and Euro Tech Trading (Shanghai) Limited. The company does not sell to individual end-customers and focuses on business-to-business distribution.",
+  "products": [
+    {
+      "name": "Water Treatment Equipment",
+      "type": "hardware",
+      "description": "Advanced water treatment equipment distributed to corporate customers in China."
+    },
+    {
+      "name": "Laboratory Instruments",
+      "type": "hardware",
+      "description": "Laboratory instruments and analyzers distributed to business customers."
+    },
+    {
+      "name": "Test Kits and Related Supplies",
+      "type": "hardware",
+      "description": "Test kits and related supplies for water and environmental testing."
+    },
+    {
+      "name": "Power Generation Equipment",
+      "type": "hardware",
+      "description": "Power generation equipment including recorders and power quality analyzers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CLWT/profile",
+  "origin": {
+    "leaf": "42155fafb27666ec776e24d32e186d5b3ef8a66be8d6c9c8c4a925760b3c5a3f",
+    "parent": "b23e670965852c8beff8ed7debca86a62605b95a357633f3ce808b63ea5aba51",
+    "timestamp": "2026-08-03T06:15:59.445Z",
+    "source": "profile:0001026662",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/42155fafb27666ec776e24d32e186d5b3ef8a66be8d6c9c8c4a925760b3c5a3f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.446Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

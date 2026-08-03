@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "REE Automotive Ltd. is an early-stage electric vehicle company developing software-defined vehicles (SDVs) and electric vehicles (EVs). REE's core technology integrates vehicle components into the wheel arch (REEcorner), enabling flat, modular platforms. The company targets commercial fleet operators and works with OEM partners, operating an Integration Center in the UK for vehicle assembly and validation.",
+  "tags": [
+    "commercial-electric-vehicles",
+    "software-defined-vehicles-(sdv)",
+    "fleet-operators",
+    "automotive-oem-supply-chain"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/REE",
   "origin": {
-    "leaf": "ba2db3dc2028ea9bb1b6c90541082e3f9746c08cea6b1ebbe6a59273fea95a95",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.929Z",
-    "source": null,
+    "leaf": "083ec54cfddda512f31d25dbd5dc8176622a80a8292ab6e5bab9b383b2719f13",
+    "parent": "41c8c845c8afe27de7ac41efced7abe8c0ce7d57ed0e7b27a31dd665fed6aac1",
+    "timestamp": "2026-08-03T06:15:22.696Z",
+    "source": "0001628280-25-025661",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ba2db3dc2028ea9bb1b6c90541082e3f9746c08cea6b1ebbe6a59273fea95a95",
+    "verify": "https://origin.rootz.global/api/verify/083ec54cfddda512f31d25dbd5dc8176622a80a8292ab6e5bab9b383b2719f13",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.929Z",
+    "exported_at": "2026-08-03T06:15:22.696Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

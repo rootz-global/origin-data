@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WAI",
+  "name": "Top KingWin Ltd",
+  "cik": "0001938865",
+  "summary": "Top KingWin Ltd, through its operating entity Tiancheng Jinhui (established October 2018), provides corporate business training, advisory and transaction services, and artificial intelligence and corporate consulting services, primarily in China. The company serves clients in the equity investment industry, offering customized reports, marketing skills training, and related professional services on a project-by-project or short-term basis.",
+  "products": [
+    {
+      "name": "Corporate Business Training Services",
+      "type": "service",
+      "description": "Customized training programs including marketing skills training for corporate clients in China."
+    },
+    {
+      "name": "Advisory and Transaction Services",
+      "type": "service",
+      "description": "Professional advisory and transaction support services for clients in the equity investment industry."
+    },
+    {
+      "name": "Artificial Intelligence and Corporate Consulting Services",
+      "type": "service",
+      "description": "AI-related and corporate consulting services that grew significantly in 2024 to offset declines elsewhere."
+    },
+    {
+      "name": "Customized Reports",
+      "type": "service",
+      "description": "Tailored research and analytical reports produced by an in-house content creation team."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Shenzhen Cailian Hengtai Technology Co., Ltd.",
+      "partnership_type": "strategic",
+      "description": "Client accounting for 17% of third-party revenues; contract dated December 16, 2024, with one-year term.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WAI/profile",
+  "origin": {
+    "leaf": "34c70abc5558c5ff63799b089cfc3a86c1af3ff9bd9dcaebc5ecc5c1ddab55da",
+    "parent": "3811031af95b25b8a872dba66d44b65ff1fae23e6e2ee9c490c7bb27e900cd40",
+    "timestamp": "2026-08-03T06:16:02.511Z",
+    "source": "profile:0001938865",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/34c70abc5558c5ff63799b089cfc3a86c1af3ff9bd9dcaebc5ecc5c1ddab55da",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.511Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

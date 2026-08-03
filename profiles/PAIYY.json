@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PAIYY",
+  "name": "Aesthetic Medical International Holdings Group Ltd",
+  "cik": "0001757143",
+  "summary": "Aesthetic Medical International Holdings Group Ltd operates aesthetic medical treatment centers in China under the 'Pengai' brand. The company provides surgical procedures (e.g., rhinoplasty, breast augmentation), minimally invasive treatments (e.g., injections, thread lifting), and energy-based treatments (e.g., laser, radiofrequency). It manages multiple treatment centers across China, primarily in Shenzhen, subject to PRC medical and advertising regulations.",
+  "products": [
+    {
+      "name": "Surgical Aesthetic Procedures",
+      "type": "service",
+      "description": "Includes rhinoplasty, breast augmentation, and other surgical cosmetic operations performed at treatment centers."
+    },
+    {
+      "name": "Minimally Invasive Treatments",
+      "type": "service",
+      "description": "Includes injections, thread lifting, and similar non-surgical aesthetic procedures."
+    },
+    {
+      "name": "Energy-Based Treatments",
+      "type": "service",
+      "description": "Includes laser and radiofrequency-based aesthetic treatments offered at treatment centers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PAIYY/profile",
+  "origin": {
+    "leaf": "8741fd027e6f801dab9c1d1539740a5c1a3d71281fcaf20ee98eb4588bab60d1",
+    "parent": "851328180b20c2434e6d46eea739f3738105c46e794ccd0a8b3e9794dd128f22",
+    "timestamp": "2026-08-03T06:16:03.528Z",
+    "source": "profile:0001757143",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8741fd027e6f801dab9c1d1539740a5c1a3d71281fcaf20ee98eb4588bab60d1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.528Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CCM",
+  "name": "Concord Medical Services Holdings Ltd",
+  "cik": "0001472072",
+  "summary": "Concord Medical Services Holdings Ltd operates a network of cancer hospitals, cooperative centers, and clinics in China, providing radiotherapy and diagnostic imaging services. As of December 31, 2024, the company operated eight cooperative centers, four self-owned cancer hospitals and clinics, and an internet hospital. It leases medical equipment including linear accelerators and gamma knife systems to hospital partners under revenue-sharing arrangements.",
+  "products": [
+    {
+      "name": "Radiotherapy Services",
+      "type": "service",
+      "description": "Cancer treatment using linear accelerators and head gamma knife systems at cooperative centers and owned hospitals."
+    },
+    {
+      "name": "Diagnostic Imaging Services",
+      "type": "service",
+      "description": "Medical imaging services provided through cooperative centers and owned imaging diagnosis centers."
+    },
+    {
+      "name": "Lease and Management Services",
+      "type": "service",
+      "description": "Leasing medical equipment and managing cooperative centers for hospital partners under revenue-sharing arrangements."
+    },
+    {
+      "name": "Internet Hospital",
+      "type": "platform",
+      "description": "Online hospital platform operated as part of the company's broader healthcare network in China."
+    },
+    {
+      "name": "Cancer Hospital Operations",
+      "type": "service",
+      "description": "Self-owned comprehensive cancer hospital, diagnosis and treatment clinics, and imaging diagnosis center operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Tianjin Jiatai",
+      "partnership_type": "strategic",
+      "description": "Capital injection and equity acquisition transactions involving Shanghai Imaging Center and Wuxi Hospital in 2019.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ZR Guofu",
+      "partnership_type": "strategic",
+      "description": "Purchased 77.18% equity interest in Tianjin Jiatai from ZR Guofu in 2019, becoming sole shareholder.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Guangzhou Concord Management",
+      "partnership_type": "strategic",
+      "description": "Acquired 70% equity interest in Guangzhou Concord Management in 2020 to operate Guangzhou Outpatient Department.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Medical equipment manufacturers",
+      "partnership_type": "strategic",
+      "description": "Strategic agreements for preferential pricing on medical equipment purchases based on volume commitments.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CCM/profile",
+  "origin": {
+    "leaf": "bc3168a64443565225ac7be8a72789ff6cc0e335c5c2c92181ba7191cbbe63e6",
+    "parent": "c8b622afa3410f9824db7d48a9c448ac11cef3379db7618173c74cd7a0dd0ee6",
+    "timestamp": "2026-08-03T06:15:57.253Z",
+    "source": "profile:0001472072",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bc3168a64443565225ac7be8a72789ff6cc0e335c5c2c92181ba7191cbbe63e6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.253Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

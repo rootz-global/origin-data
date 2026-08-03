@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "EpicQuest Education Group International Ltd provides international education services primarily to students in China. Its offerings include study abroad programs, educational travel, and university-level education through Davis University. The company operates through business partners in China, including Renda Financial Education Technology Co., Ltd. and Wenfeng Shenghe Study Abroad Co. Ltd., and is expanding into Southeast Asian markets.",
+  "tags": [
+    "international-education-services-in-china",
+    "southeast-asian-education-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EEIQ",
   "origin": {
-    "leaf": "e66e2ce6c28e32f516ea66467aaff981276127a55e05aa4e9657b0de14177184",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.017Z",
-    "source": null,
+    "leaf": "6edee0d0f9f2f6216feeeb68e6d8bd624b3496e8f29a2acf8164b03080909e4a",
+    "parent": "bd9e81fe272f13c07d3e61ce583030b7831787e332e286ee4eb5cd6153088e8c",
+    "timestamp": "2026-08-03T06:15:23.294Z",
+    "source": "0001213900-26-008859",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e66e2ce6c28e32f516ea66467aaff981276127a55e05aa4e9657b0de14177184",
+    "verify": "https://origin.rootz.global/api/verify/6edee0d0f9f2f6216feeeb68e6d8bd624b3496e8f29a2acf8164b03080909e4a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.017Z",
+    "exported_at": "2026-08-03T06:15:23.295Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Infobird Co., Ltd (IFBD) is a Cayman Islands holding company that conducts operations in China through subsidiaries and a variable interest entity (VIE), Pinmu Century, and its subsidiaries. The company operates via Contractual Arrangements rather than direct ownership of its Chinese operating entities. The filing does not provide specific details about the products or services offered by the operating companies in this section.",
+  "tags": [
+    "china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IFBD",
   "origin": {
-    "leaf": "df8fd9eda9f62b05b235379937dc94e8f8bdeb7960a7acb1aedc0b83dc686642",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.237Z",
-    "source": null,
+    "leaf": "7fab935fae565d904466f594f2c7a033f9673854be21b6032ada9ab1cd1fe4d7",
+    "parent": "a8c0dd1667e8dd5b0b46eff5ca43a61ceb190f063fbfac280da70b488dbcde85",
+    "timestamp": "2026-08-03T06:15:24.477Z",
+    "source": "0001731122-26-000522",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/df8fd9eda9f62b05b235379937dc94e8f8bdeb7960a7acb1aedc0b83dc686642",
+    "verify": "https://origin.rootz.global/api/verify/7fab935fae565d904466f594f2c7a033f9673854be21b6032ada9ab1cd1fe4d7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.237Z",
+    "exported_at": "2026-08-03T06:15:24.477Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WNW",
+  "name": "Meiwu Technology Co Ltd",
+  "cik": "0001787803",
+  "summary": "Meiwu Technology Co Ltd is a British Virgin Islands holding company conducting business through PRC subsidiaries. Prior to December 2024, it operated via a VIE structure including entities in food, liquor, and catering. Following a December 2024 restructuring that terminated the VIE structure, the company transitioned its focus to a functional skincare business, operating through directly owned PRC subsidiaries.",
+  "products": [
+    {
+      "name": "Functional Skincare Products",
+      "type": "hardware",
+      "description": "Skincare products representing the company's new business focus following the December 2024 restructuring and termination of VIE structure."
+    },
+    {
+      "name": "Compulsory Certified Products",
+      "type": "hardware",
+      "description": "Products requiring compulsory product certifications under PRC regulations, sold through PRC subsidiaries."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WNW/profile",
+  "origin": {
+    "leaf": "7050faca24e8aeb8d3594942e73555c81097618f5889ba6c111dd1694ebcafa4",
+    "parent": "5cdd2f27c0f2b51a1629860ee66b3d5f78cb8edd1e97d54a6d618e08e9a4400a",
+    "timestamp": "2026-08-03T06:16:02.939Z",
+    "source": "profile:0001787803",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/7050faca24e8aeb8d3594942e73555c81097618f5889ba6c111dd1694ebcafa4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.939Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

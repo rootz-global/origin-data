@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Highway Holdings Limited is a British Virgin Islands holding company that manufactures metal and plastic components and assemblies through subsidiaries in Hong Kong, Shenzhen China, and Myanmar. The company produces parts for original equipment manufacturers across various industries. Operations are conducted via Hong Kong subsidiaries, Nissin Metal and Plastic (Shenzhen) Company Limited, and 84%-owned Kayser Myanmar Manufacturing Company Ltd.",
+  "tags": [
+    "original-equipment-manufacturing",
+    "metal-and-plastic-component-manufacturing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HIHO",
   "origin": {
-    "leaf": "7c6c2a2f46a5b951b856c1e4115f273b8610e6c1885675daf121eeff1e33b3d0",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.460Z",
-    "source": null,
+    "leaf": "ffe527a4faf1d8c95d0c5518df1881229fb95d1814af54076fa3c16ddef7cbbb",
+    "parent": "1751535312291f668c7b852f5feb8040dde8220b0b7a2d03fb2589c61ebce6ed",
+    "timestamp": "2026-08-03T06:15:25.400Z",
+    "source": "0001213900-25-059629",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7c6c2a2f46a5b951b856c1e4115f273b8610e6c1885675daf121eeff1e33b3d0",
+    "verify": "https://origin.rootz.global/api/verify/ffe527a4faf1d8c95d0c5518df1881229fb95d1814af54076fa3c16ddef7cbbb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.460Z",
+    "exported_at": "2026-08-03T06:15:25.400Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

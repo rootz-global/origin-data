@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "OCG",
+  "name": "Oriental Culture Holding LTD",
+  "cik": "0001776067",
+  "summary": "Oriental Culture Holding LTD is a Cayman Islands holding company that conducts business through its VIE, Jiangsu Yanggu, and its subsidiaries in China, as well as subsidiaries in Hong Kong. The VIE and its subsidiaries provide marketing, warehouse storage, and technical maintenance services in China. The company operates through contractual arrangements with its VIE rather than direct ownership of Chinese operating entities.",
+  "products": [
+    {
+      "name": "Marketing Services",
+      "type": "service",
+      "description": "Marketing services provided by the VIE and its subsidiaries in China."
+    },
+    {
+      "name": "Warehouse Storage Services",
+      "type": "service",
+      "description": "Warehouse storage services provided by the VIE and its subsidiaries in China."
+    },
+    {
+      "name": "Technical Maintenance Services",
+      "type": "service",
+      "description": "Technical maintenance services provided by the VIE and its subsidiaries in China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/OCG/profile",
+  "origin": {
+    "leaf": "95628415c121ca3941abc6e4265765a1282d2bce2002a0942e036e7c868df73f",
+    "parent": "08d0b8a44d8f0ca0e40c462360b6eaf6350e83f7929bd5f1dd6691261ba43f48",
+    "timestamp": "2026-08-03T06:16:03.920Z",
+    "source": "profile:0001776067",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/95628415c121ca3941abc6e4265765a1282d2bce2002a0942e036e7c868df73f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.920Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

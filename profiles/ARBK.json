@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ARBK",
+  "name": "Argo Blockchain Plc",
+  "cik": "0001841675",
+  "summary": "Argo Blockchain Plc is a cryptocurrency mining company incorporated in the UK, operating since December 2017. The company mines digital assets, primarily Bitcoin, using proof-of-work mining hardware housed in data center facilities. Argo relies on third-party mining pool operators for rewards and third-party custodians for digital asset storage. Its revenue is substantially dependent on cryptocurrency market values and mining volumes.",
+  "products": [
+    {
+      "name": "Cryptocurrency Mining Operations",
+      "type": "service",
+      "description": "Proof-of-work based digital asset mining, primarily Bitcoin, using specialized hardware in data center facilities."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Third-party mining pool operators",
+      "partnership_type": "strategic",
+      "description": "Argo relies on third-party mining pool operators to distribute mining rewards.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party custodian",
+      "partnership_type": "strategic",
+      "description": "Used for long-term holding and security of Argo's digital assets.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ARBK/profile",
+  "origin": {
+    "leaf": "79972b7c0b585ceaeb6b174eebb5206a23e7bce0fb7700a7df05107f3357142c",
+    "parent": "2e9813b69499f3ac14c049d85ffbfb923649fb5f71565552947d6e0fea06e8f2",
+    "timestamp": "2026-08-03T06:16:06.775Z",
+    "source": "profile:0001841675",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/79972b7c0b585ceaeb6b174eebb5206a23e7bce0fb7700a7df05107f3357142c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:06.775Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

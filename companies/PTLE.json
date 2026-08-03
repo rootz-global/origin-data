@@ -8,12 +8,15 @@
   "sic_description": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
   "state_of_incorporation": null,
   "headquarters": null,
-  "founded": null,
+  "founded": "2023",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "PTL Limited (PTL) is a BVI-incorporated holding company that conducts operations through its wholly-owned subsidiary, Petrolink Energy Limited, incorporated in Hong Kong in 2013. The company operates primarily in Hong Kong, with a non-operational representative office in Singapore (Petrolink Singapore) established for marketing and sales support. PTL has no material operations of its own and relies on its Hong Kong operating subsidiary for business activities.",
+  "tags": [
+    "energy",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PTLE",
   "origin": {
-    "leaf": "93d822b74b66470852e54e72ab878e7f06a599f0f7e23596becccfdc82049a1a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.653Z",
-    "source": null,
+    "leaf": "093f499b22d0e86aa7c435ea81617b44e6f7326e8e24b67a4361764f5b583499",
+    "parent": "1d4ace7d49f3939f74935d86ae8cd6c0686a54d21429a3b7e8b787f8ce17a8da",
+    "timestamp": "2026-08-03T06:15:21.099Z",
+    "source": "0001213900-25-044282",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/93d822b74b66470852e54e72ab878e7f06a599f0f7e23596becccfdc82049a1a",
+    "verify": "https://origin.rootz.global/api/verify/093f499b22d0e86aa7c435ea81617b44e6f7326e8e24b67a4361764f5b583499",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.653Z",
+    "exported_at": "2026-08-03T06:15:21.099Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

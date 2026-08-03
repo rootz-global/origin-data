@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "CNFinance Holdings Limited is a China-based holding company that conducts mortgage loan facilitation services primarily through its subsidiaries, including Shenfanlian Investment Group Co., Ltd. and Guangzhou Heze Information Technology Co., Ltd. The company connects borrowers seeking home equity loans with financial institutions in China, facilitating residential property-backed lending services.",
+  "tags": [
+    "mortgage-loan-facilitation",
+    "home-equity-lending",
+    "china-real-estate-finance",
+    "prc-data-security-law",
+    "personal-information-protection-law",
+    "measures-for-cyber-security-review"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CNF",
   "origin": {
-    "leaf": "352f8335b320f3c08c1f9e70223d02c0ee5665697329b2f9461cfe289a02b735",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.769Z",
-    "source": null,
+    "leaf": "fc97071deee78f514688227d818f4c6bd270e157ad2e782f9608ac1e8cdf5b95",
+    "parent": "234a03aa5213720efb3bb5013c6ec450921e7b9e3ac764ce9fa89d30b1e88823",
+    "timestamp": "2026-08-03T06:15:21.545Z",
+    "source": "0001213900-25-037031",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/352f8335b320f3c08c1f9e70223d02c0ee5665697329b2f9461cfe289a02b735",
+    "verify": "https://origin.rootz.global/api/verify/fc97071deee78f514688227d818f4c6bd270e157ad2e782f9608ac1e8cdf5b95",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.769Z",
+    "exported_at": "2026-08-03T06:15:21.545Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

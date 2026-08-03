@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Golden Heaven Group Holdings Ltd. is a China-based company that operates and leases amusement parks across multiple cities in China. Its operating entities manage parks such as Tongling West Lake Amusement World and Yueyang Amusement World, leasing them to third parties. The company is incorporated as a Cayman Islands holding entity with operations conducted through PRC-based subsidiaries in the amusement park industry.",
+  "tags": [
+    "amusement-park-industry",
+    "china-leisure-and-entertainment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GDHG",
   "origin": {
-    "leaf": "095b76ab06f4c36d0a591780e87ca97589f28297a510531d00676ee9bca586cb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.667Z",
-    "source": null,
+    "leaf": "0a23f7d513eb1df70fe0981f6ba8500f4c1a7327a7ab0889769edd884719d896",
+    "parent": "02bf1b7b2abdedd2d6a34be7dd2b5f8933094edc169bf1df6d0e59e5bfd20812",
+    "timestamp": "2026-08-03T06:15:21.149Z",
+    "source": "0001213900-26-005908",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/095b76ab06f4c36d0a591780e87ca97589f28297a510531d00676ee9bca586cb",
+    "verify": "https://origin.rootz.global/api/verify/0a23f7d513eb1df70fe0981f6ba8500f4c1a7327a7ab0889769edd884719d896",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.667Z",
+    "exported_at": "2026-08-03T06:15:21.149Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

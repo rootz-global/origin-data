@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Trident Digital Tech Holdings Ltd is a Singapore-based technology company providing digital solutions including enterprise software and a Web 3.0-enabled e-commerce platform called Tridentity. The company serves clients in e-commerce, food and beverage, fintech, healthcare and service, wholesale and retail industries. Its solutions are priced on an enterprise-wide or per-user basis, and it focuses on digital transformation for businesses in Singapore and global markets.",
+  "tags": [
+    "e-commerce",
+    "food-and-beverage",
+    "fintech",
+    "healthcare-and-service",
+    "wholesale-and-retail",
+    "web-3.0"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TDTH",
   "origin": {
-    "leaf": "c6099a7be5c919571cbd3957c0d72b7a341f0874926f0f726d71a08b065f81e3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.773Z",
-    "source": null,
+    "leaf": "5476015e9466210c8389ad7de29a8289c90a18ef13f23356041d6e803ee4f796",
+    "parent": "1bd6bfafc43598d64f8c0967514f4df5277bedc4700bd663b7de944456f214c9",
+    "timestamp": "2026-08-03T06:15:21.554Z",
+    "source": "0001213900-25-036076",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c6099a7be5c919571cbd3957c0d72b7a341f0874926f0f726d71a08b065f81e3",
+    "verify": "https://origin.rootz.global/api/verify/5476015e9466210c8389ad7de29a8289c90a18ef13f23356041d6e803ee4f796",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.773Z",
+    "exported_at": "2026-08-03T06:15:21.554Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

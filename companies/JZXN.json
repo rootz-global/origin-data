@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
-  "tags": [],
+  "summary": "Jiuzi Holdings, Inc. is a Cayman Islands holding company operating through its PRC subsidiary Zhejiang Jiuzi, which franchises new energy vehicles (NEVs) in China. The company sells NEV franchises to operators, providing brand licensing, supply chain support, and retail store management services for electric vehicles. It operates through a WFOE structure following the termination of its former VIE arrangement with Zhejiang Jiuzi.",
+  "tags": [
+    "new-energy-vehicle-retail-in-china",
+    "ev-franchise-operations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JZXN",
   "origin": {
-    "leaf": "3e12fc499044c69a9dcc2b85c6eb49d24b8600ef3762cc2b1f7f40254a3d05a6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.628Z",
-    "source": null,
+    "leaf": "0639dede79af28d03bd9a42c7bf49b782bccd063dda2a0f7418e4ec19abfe6e1",
+    "parent": "d7f81aac23dfd522dbb989653cb7494f79e009dc79e2c4f3f178d5b038e2362b",
+    "timestamp": "2026-08-03T06:15:25.994Z",
+    "source": "0001213900-26-019888",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3e12fc499044c69a9dcc2b85c6eb49d24b8600ef3762cc2b1f7f40254a3d05a6",
+    "verify": "https://origin.rootz.global/api/verify/0639dede79af28d03bd9a42c7bf49b782bccd063dda2a0f7418e4ec19abfe6e1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.628Z",
+    "exported_at": "2026-08-03T06:15:25.994Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

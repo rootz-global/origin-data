@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PPBT",
+  "name": "PURPLE BIOTECH LTD.",
+  "cik": "0001614744",
+  "summary": "Purple Biotech Ltd. is a clinical-stage biotechnology company focused on developing oncology therapeutic candidates. Its pipeline includes IM1240, IM1305, CM24, and NT219. The company acquires and develops combination products and novel therapeutic candidates, relying on third-party manufacturers and collaborators. It operates under licenses from Yissum Research and Development Company and Tel Hashomer Medical Research Infrastructure and Services Ltd.",
+  "products": [
+    {
+      "name": "IM1240",
+      "type": "platform",
+      "description": "Oncology therapeutic candidate in clinical development."
+    },
+    {
+      "name": "IM1305",
+      "type": "platform",
+      "description": "Oncology therapeutic candidate in clinical development."
+    },
+    {
+      "name": "CM24",
+      "type": "platform",
+      "description": "Oncology therapeutic candidate being developed, potentially with partners."
+    },
+    {
+      "name": "NT219",
+      "type": "platform",
+      "description": "Oncology therapeutic candidate being developed, potentially with partners."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Yissum Research and Development Company",
+      "partnership_type": "licensing",
+      "description": "In-license agreement covering certain therapeutic candidates including IM1240, IM1305, and/or NT219.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tel Hashomer Medical Research Infrastructure and Services Ltd.",
+      "partnership_type": "licensing",
+      "description": "In-license agreement covering certain therapeutic candidates including CM24 and/or others.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PPBT/profile",
+  "origin": {
+    "leaf": "b8caa27c6a34b4c2531f83ad1fbbfa748532d7f625f0b2883d2594cd7329a44a",
+    "parent": "cc93d7f8f0f340bebcdbb4d3debf85d969a2dc3c9710e3f2b7166d615f555106",
+    "timestamp": "2026-08-03T06:16:01.530Z",
+    "source": "profile:0001614744",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b8caa27c6a34b4c2531f83ad1fbbfa748532d7f625f0b2883d2594cd7329a44a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.530Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GNTA",
+  "name": "Genenta Science S.p.A.",
+  "cik": "0001838716",
+  "summary": "Genenta Science S.p.A. is an Italian clinical-stage biotechnology company developing lentiviral-based gene therapy product candidates, primarily Temferon for glioblastoma multiforme. The company has never generated revenue and is evolving into a next-generation strategic industrial consolidator focused on acquiring privately held businesses in national-security regulated sectors under Italy's Golden Power legislation, spanning Biotechnology, Defense, Aerospace, and National Security.",
+  "products": [
+    {
+      "name": "Temferon",
+      "type": "platform",
+      "description": "Lentiviral-based gene therapy product candidate in clinical development for glioblastoma multiforme, seeking regulatory approval via BLA and MAA submissions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "San Raffaele Hospital (OSR)",
+      "partnership_type": "licensing",
+      "description": "Exclusive license agreement granting Genenta rights to intellectual property underlying its novel lentiviral gene therapy technology.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Virtu Americas LLC",
+      "partnership_type": "strategic",
+      "description": "ATM sales agreement allowing Genenta to offer and sell ADSs with aggregate offering price up to $29,696,999.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Rodman & Renshaw LLC",
+      "partnership_type": "strategic",
+      "description": "Co-sales agent under ATM sales agreement for offering and selling ADSs subject to agreed terms and SEC regulations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GNTA/profile",
+  "origin": {
+    "leaf": "064ced24591fa1f31f851babc7bb759de694ae7ca0076bde97787da99ffc58bc",
+    "parent": "6af1429b4451d00f4590ae64293a1f8634a073cc62c09ca4ab4230b854025c59",
+    "timestamp": "2026-08-03T06:15:57.378Z",
+    "source": "profile:0001838716",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/064ced24591fa1f31f851babc7bb759de694ae7ca0076bde97787da99ffc58bc",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.378Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

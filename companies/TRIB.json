@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Trinity Biotech PLC is an Irish diagnostics company that develops, manufactures, and markets diagnostic tests and devices for infectious diseases, hemoglobin disorders, and diabetes management. Key products include rapid HIV tests, hemoglobin A1c testing systems, and biosensor technologies. The company operates in point-of-care and laboratory diagnostics markets globally, competing with major diagnostics firms and selling products through distributors and direct channels.",
+  "tags": [
+    "point-of-care-diagnostics",
+    "laboratory-diagnostics",
+    "hiv-testing-and-infectious-disease",
+    "diabetes-management-and-hemoglobin-testing",
+    "global-health-and-development-programs",
+    "clinical-laboratory-improvement-amendments-of-1988-(clia)",
+    "fda-premarket-clearance-and-approval-requirements",
+    "paycheck-protection-program-(cares-act)-compliance"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TRIB",
   "origin": {
-    "leaf": "1d3d935fc2d0169699018f4858dedb32a6468b0783e306d7803ddc2633cec94e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.098Z",
-    "source": null,
+    "leaf": "fb7d6cd01bc75da504937311c85bc450db4491f220817b4766c44d85e5442e85",
+    "parent": "7270d8c72c8f914b1413a765c109aa7c1d8ccd1b51436d754369b84e2207756d",
+    "timestamp": "2026-08-03T06:15:23.871Z",
+    "source": "0001178913-25-001835",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1d3d935fc2d0169699018f4858dedb32a6468b0783e306d7803ddc2633cec94e",
+    "verify": "https://origin.rootz.global/api/verify/fb7d6cd01bc75da504937311c85bc450db4491f220817b4766c44d85e5442e85",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.098Z",
+    "exported_at": "2026-08-03T06:15:23.871Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

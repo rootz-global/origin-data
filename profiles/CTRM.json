@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CTRM",
+  "name": "Castor Maritime Inc.",
+  "cik": "0001720161",
+  "summary": "Castor Maritime Inc. is an international shipping company providing dry bulk and container shipping services. Following a March 2023 spin-off of its Aframax/LR2 and Handysize segments to Toro, the company refocused on dry bulk shipping and expanded into container shipping. In December 2024, it acquired a 74.09% stake in MPC Capital, adding an asset management segment. The company operates secondhand vessels and manages its fleet through related-party manager Castor Ships.",
+  "products": [
+    {
+      "name": "Dry Bulk Shipping",
+      "type": "service",
+      "description": "Ocean transportation of dry bulk commodities such as grain and potash via chartered vessels."
+    },
+    {
+      "name": "Container Shipping",
+      "type": "service",
+      "description": "Seaborne transportation of containerized goods via container vessels."
+    },
+    {
+      "name": "Asset Management",
+      "type": "service",
+      "description": "Asset management services through MPC Capital, generating revenues based on assets under management."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Castor Ships",
+      "partnership_type": "strategic",
+      "description": "Related-party fleet and business manager responsible for managing Castor Maritime's vessel operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Toro",
+      "partnership_type": "strategic",
+      "description": "Entity that received Castor's Aframax/LR2 and Handysize segments via the March 2023 spin-off.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CTRM/profile",
+  "origin": {
+    "leaf": "2f77f0893aa3ae81debefe4dd81d52ac2028f2d8b80275ca66a475ed2b5267a8",
+    "parent": "5d305f3aa43f750964d3d28ee26205e2b259f0aa48f9ecb3aa54281148e20df1",
+    "timestamp": "2026-08-03T06:15:56.824Z",
+    "source": "profile:0001720161",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2f77f0893aa3ae81debefe4dd81d52ac2028f2d8b80275ca66a475ed2b5267a8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.824Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

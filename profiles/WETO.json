@@ -1,0 +1,33 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WETO",
+  "name": "Wetour Robotics Ltd",
+  "cik": "0001941158",
+  "summary": "Wetour Robotics Ltd (WETO) is a Cayman Islands exempted holding company with no material operations of its own. It operates through its wholly-owned U.S. subsidiary Wetour, a 50% direct equity interest in China-based Youba Tech and its subsidiary, and VIE agreements granting contractual exposure to Youba Tech's operations. The company consolidates Youba Tech's financials as primary beneficiary under U.S. GAAP.",
+  "partnerships": [
+    {
+      "partner_name": "Youba Tech",
+      "partnership_type": "strategic",
+      "description": "50% equity interest and 50% VIE interest through VIE Agreements; Youba Tech and its subsidiary consolidated into Webus financials as primary beneficiary.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WETO/profile",
+  "origin": {
+    "leaf": "b9ed9ecf5a6bb38127bf56e71f728ede5fa25ab3acea4ceb7baa504dc2133cb6",
+    "parent": "1d718bbe1de3b38b680bfe0c7574d0aec2d902a10dd7872c1b2cd5c16a93559d",
+    "timestamp": "2026-08-03T06:15:59.386Z",
+    "source": "profile:0001941158",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b9ed9ecf5a6bb38127bf56e71f728ede5fa25ab3acea4ceb7baa504dc2133cb6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.386Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

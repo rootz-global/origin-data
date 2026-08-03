@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IINN",
+  "name": "Inspira Technologies OXY B.H.N. Ltd",
+  "cik": "0001837493",
+  "summary": "Inspira Technologies OXY B.H.N. Ltd is an Israeli specialty medical device company focused on research, development, manufacturing, and commercialization of life support technologies. Its flagship product, the INSPIRA ART100, is an FDA 510(k)-cleared cardiopulmonary bypass system that oxygenates and circulates patient blood. The company also develops the HYLA continuous blood monitoring sensor and is pursuing alternatives to mechanical ventilation for critical care patients.",
+  "products": [
+    {
+      "name": "INSPIRA ART100",
+      "type": "hardware",
+      "description": "FDA 510(k)-cleared cardiopulmonary bypass system that oxygenates and circulates patient blood during short-duration procedures up to 6 hours."
+    },
+    {
+      "name": "HYLA Blood Sensor",
+      "type": "hardware",
+      "description": "Continuous blood monitoring technology designed to detect real-time changes in patient condition; undergoing clinical evaluation at Sheba Hospital."
+    },
+    {
+      "name": "INSPIRA ART",
+      "type": "hardware",
+      "description": "In-development respiratory support system designed to deliver oxygen directly into blood without mechanical ventilation, keeping patients awake."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Beilinson Hospital",
+      "partnership_type": "development",
+      "description": "Collaboration term sheet signed April 2024 for evaluation of INSPIRA ART100 with access to internally logged data and diagnostics.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Westchester Medical Center",
+      "partnership_type": "strategic",
+      "description": "Site of first human treatment using ART100 in a critical life-support procedure, completed April 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sheba Hospital",
+      "partnership_type": "development",
+      "description": "Clinical evaluation of HYLA blood monitoring technology in patients undergoing open-heart procedures.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IINN/profile",
+  "origin": {
+    "leaf": "cbc4d1158f92997de9953cc2e21da1ab41edc47f445d66f2e06c9a4e9731bf4b",
+    "parent": "f57ea7f5d3009b4c40a1bc3c840c60b3313293f761468930971b5e1be689f6de",
+    "timestamp": "2026-08-03T06:15:56.670Z",
+    "source": "profile:0001837493",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cbc4d1158f92997de9953cc2e21da1ab41edc47f445d66f2e06c9a4e9731bf4b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.670Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

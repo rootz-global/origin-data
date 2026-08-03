@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TNMG",
+  "name": "TNL Mediagene",
+  "cik": "0002013186",
+  "summary": "TNL Mediagene is a digital media and advertising technology company operating primarily in Japan and Taiwan, with presence across East and Southeast Asia. The company operates digital media brands, provides advertising technology and data analytics services, e-commerce and crowdfunding products, integrated marketing services, and retail media solutions. It focuses on content marketing, performance advertising, and leveraging AI and data analytics within fragmented regional digital media ecosystems.",
+  "products": [
+    {
+      "name": "Digital Media Brands",
+      "type": "platform",
+      "description": "Content-driven digital media properties targeting audiences in Japan, Taiwan, and East/Southeast Asia."
+    },
+    {
+      "name": "Advertising Technology Services",
+      "type": "service",
+      "description": "Data analytics and ad tech solutions for performance advertising and return on advertising spend optimization."
+    },
+    {
+      "name": "E-commerce and Crowdfunding Products",
+      "type": "platform",
+      "description": "Online commerce and crowdfunding offerings serving consumers and businesses in Japan and Taiwan."
+    },
+    {
+      "name": "Integrated Marketing Services",
+      "type": "service",
+      "description": "Full-service marketing solutions combining content, advertising, and data analytics for brand clients."
+    },
+    {
+      "name": "Retail Media Solutions",
+      "type": "platform",
+      "description": "Retail media advertising products aligned with the growing prominence of retail media in digital advertising."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TNMG/profile",
+  "origin": {
+    "leaf": "cfe27c9ccc643caa1de76269ee1ebe112a14ea595a59633690d9f2a1efe99b29",
+    "parent": "1ba25fd86bf608a4514e01c90a719c3183df54d40ce910d6b4f1a0b076d46b74",
+    "timestamp": "2026-08-03T06:16:03.030Z",
+    "source": "profile:0002013186",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cfe27c9ccc643caa1de76269ee1ebe112a14ea595a59633690d9f2a1efe99b29",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.030Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

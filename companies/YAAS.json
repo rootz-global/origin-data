@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Youxin Technology Ltd, through its subsidiary Guangzhou Youxin, operates a PaaS (Platform as a Service) cloud services platform. The company provides enterprise cloud computing services, including subscription-based software and professional services. It targets enterprise clients and depends on a small number of customers for a significant portion of its revenues. The company has limited operating history and operates primarily in China.",
+  "tags": [
+    "enterprise-cloud-computing",
+    "paas-cloud-services",
+    "china-technology-sector"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YAAS",
   "origin": {
-    "leaf": "ada8b2e8c4e839043a78f34646605b22113f57b280231fc6b5c2ba0d0aace53e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.033Z",
-    "source": null,
+    "leaf": "886a2961c470ebd403f03bb68494f232b9b9ec94b916f533e16c7ffca11f75b7",
+    "parent": "29486b3fb7c761bd5b34edff1efd81c7fc8863ad8028de341c5cc289ac450dbd",
+    "timestamp": "2026-08-03T06:15:23.484Z",
+    "source": "0001493152-26-004040",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ada8b2e8c4e839043a78f34646605b22113f57b280231fc6b5c2ba0d0aace53e",
+    "verify": "https://origin.rootz.global/api/verify/886a2961c470ebd403f03bb68494f232b9b9ec94b916f533e16c7ffca11f75b7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.033Z",
+    "exported_at": "2026-08-03T06:15:23.484Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

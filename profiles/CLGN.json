@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CLGN",
+  "name": "CollPlant Biotechnologies Ltd",
+  "cik": "0001631487",
+  "summary": "CollPlant Biotechnologies Ltd is a regenerative and aesthetic medicine company focused on medical aesthetics and 3D bioprinting of tissues and organs. The company develops and produces recombinant human collagen (rhCollagen) derived from tobacco plants, used in products including 3D-bioprinted breast implants and bioinks. It finances operations through product sales, technology licensing, development milestone payments, and public offerings, and has incurred significant losses since its 2004 inception.",
+  "products": [
+    {
+      "name": "rhCollagen",
+      "type": "platform",
+      "description": "Recombinant human collagen produced from tobacco plants for use in medical aesthetics and 3D bioprinting applications."
+    },
+    {
+      "name": "3D-Bioprinted Breast Implants",
+      "type": "hardware",
+      "description": "3D-bioprinted breast implant product candidates under development using rhCollagen technology."
+    },
+    {
+      "name": "Bioinks",
+      "type": "platform",
+      "description": "rhCollagen-based bioink products for use in 3D bioprinting of tissues and organs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed third-party collaborators",
+      "partnership_type": "development",
+      "description": "Company relies on third-party collaborators, distributors and resellers for sales and product development, including preclinical and clinical testing.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CLGN/profile",
+  "origin": {
+    "leaf": "f82908869c4a097776bf1c2a0b6b0cf4185198e951c6abbb606a1127f92c975c",
+    "parent": "d7ebd2ddcf62050c91fe5891b33abc0970c322bca5b3958ca0476e5458533d85",
+    "timestamp": "2026-08-03T06:16:01.124Z",
+    "source": "profile:0001631487",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f82908869c4a097776bf1c2a0b6b0cf4185198e951c6abbb606a1127f92c975c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.124Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

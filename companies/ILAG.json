@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Intelligent Living Application Group Inc. (ILAG) is a Cayman Islands holding company operating through wholly owned subsidiaries in Hong Kong and China. Its Chinese subsidiary, Dongguan Xingfa Hardware Products Co. Ltd. (Xingfa), manufactures lockset products in mainland China and sells them to affiliated entities in Hong Kong. The company's primary revenues and operations are based in Hong Kong, with senior management headquartered there.",
+  "tags": [
+    "lockset-manufacturing",
+    "hong-kong-retail/distribution"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ILAG",
   "origin": {
-    "leaf": "09d46524a1a5b4a04cbc18878bff7869059e5dcca5c1d3bca454582001056ffc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.392Z",
-    "source": null,
+    "leaf": "21e1c83e71715686e3de6d81d4d811f3dc3c84c0901af80c71c218cd02f2404e",
+    "parent": "0e99fbe51c49e40399d3d45f215629bae5af30ca10f1552412b6c1f4e5452dbd",
+    "timestamp": "2026-08-03T06:15:25.190Z",
+    "source": "0001641172-25-006445",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/09d46524a1a5b4a04cbc18878bff7869059e5dcca5c1d3bca454582001056ffc",
+    "verify": "https://origin.rootz.global/api/verify/21e1c83e71715686e3de6d81d4d811f3dc3c84c0901af80c71c218cd02f2404e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.392Z",
+    "exported_at": "2026-08-03T06:15:25.190Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

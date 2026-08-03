@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MI",
+  "name": "NFT Ltd",
+  "cik": "0001958713",
+  "summary": "NFT Ltd (formerly Takung Art) is transitioning from a PRC-based artwork unit trading platform to an internationally operated business focused on NFT and blockchain-related services. The company provides blockchain-based consulting services to companies engaged in NFT and related businesses, operates an NFT marketplace, and develops blockchain-based online games. Its Tianjin Takung artwork trading platform was suspended by local authorities in November 2021 due to PRC regulatory scrutiny on digital asset businesses.",
+  "products": [
+    {
+      "name": "NFT Marketplace",
+      "type": "platform",
+      "description": "Platform facilitating trading of NFTs representing digital works and assets on blockchain."
+    },
+    {
+      "name": "Blockchain Consulting Services",
+      "type": "service",
+      "description": "Consulting services for companies engaged in releasing NFTs and related blockchain businesses."
+    },
+    {
+      "name": "Blockchain-Based Online Games",
+      "type": "platform",
+      "description": "Online gaming platform leveraging blockchain technology."
+    },
+    {
+      "name": "Tianjin Takung Artwork Unit Trading Platform",
+      "type": "platform",
+      "description": "PRC-based platform for trading artwork units, suspended by local authorities in November 2021."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Silkroad International Bank",
+      "partnership_type": "strategic",
+      "description": "Primary banking partner holding $86,623,643 in company cash deposits as of December 31, 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MI/profile",
+  "origin": {
+    "leaf": "d717bbbf7d07bbad80bb69e1d60d6a936d107fe3f6e309e425e417771cc6d981",
+    "parent": "6045effcd372a23936c1a98240dfb6ee93482df9f2cd37a6b976092ec0fb4bb9",
+    "timestamp": "2026-08-03T06:16:03.168Z",
+    "source": "profile:0001958713",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d717bbbf7d07bbad80bb69e1d60d6a936d107fe3f6e309e425e417771cc6d981",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.168Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

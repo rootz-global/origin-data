@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLXG",
+  "name": "Galaxy Payroll Group Ltd",
+  "cik": "0001905920",
+  "summary": "Galaxy Payroll Group Limited is a BVI-incorporated holding company that provides payroll outsourcing and employment services across Hong Kong, Macau, Taiwan, and the PRC. Its operating subsidiaries serve multinational companies in retail, trading, industrial, IT, financial, professional services, education, and healthcare sectors. Services include acting as employer of record for seconded employees. Customers include global HR service providers (channels) and direct end-users.",
+  "products": [
+    {
+      "name": "Payroll Outsourcing Services",
+      "type": "service",
+      "description": "Outsourced payroll processing for end-users including multinational companies across Hong Kong, Macau, Taiwan, and PRC."
+    },
+    {
+      "name": "Employment Services",
+      "type": "service",
+      "description": "Employer-of-record and seconded employee services for end-users in Hong Kong and PRC, enabled by Labor Dispatch Operation Permit in PRC."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Major In-country Partner",
+      "partnership_type": "strategic",
+      "description": "Former Shareholder is a senior management member of a subsidiary of the Major In-country Partner; relationship referenced in founding history.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLXG/profile",
+  "origin": {
+    "leaf": "50bb34674bbfe083e3f6e2ff6cd346d0b662c2270453d98f6186547bf3bc0892",
+    "parent": "5aa245458e59a24aecd242b94df55d34cfc12ff26c5a4250d9295277f1157ced",
+    "timestamp": "2026-08-03T06:15:57.831Z",
+    "source": "profile:0001905920",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/50bb34674bbfe083e3f6e2ff6cd346d0b662c2270453d98f6186547bf3bc0892",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.831Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

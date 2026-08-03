@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ELPW",
+  "name": "Elong Power Holding Ltd.",
+  "cik": "0002015691",
+  "summary": "Elong Power Holding Ltd. is a Cayman Islands holding company whose PRC-based subsidiaries research, develop, and manufacture lithium-ion power batteries, lithium-ion power battery systems, backup power supplies, energy storage systems, and related accessories. Key operating entities include Huizhou Yipeng, Ganzhou Yipeng, Zibo Yipeng, and Elong Power (Zibo), serving battery and energy storage markets primarily in China.",
+  "products": [
+    {
+      "name": "Lithium-ion power batteries",
+      "type": "hardware",
+      "description": "Rechargeable lithium-ion power batteries developed and manufactured by Huizhou Yipeng and Ganzhou Yipeng."
+    },
+    {
+      "name": "Lithium-ion power battery systems",
+      "type": "hardware",
+      "description": "Integrated battery systems and accessories for power applications."
+    },
+    {
+      "name": "Backup power supplies",
+      "type": "hardware",
+      "description": "Backup power products developed and manufactured by Ganzhou Yipeng."
+    },
+    {
+      "name": "Energy storage systems",
+      "type": "hardware",
+      "description": "Energy storage systems and accessories produced by Ganzhou Yipeng and Zibo Yipeng."
+    },
+    {
+      "name": "Battery spare parts",
+      "type": "hardware",
+      "description": "Battery spare parts manufactured by Zibo Yipeng and Elong Power (Zibo)."
+    },
+    {
+      "name": "Energy storage technology services",
+      "type": "service",
+      "description": "Technology services related to energy storage provided by Zibo Yipeng and Elong Power (Zibo)."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ELPW/profile",
+  "origin": {
+    "leaf": "0ff3d0db18f2b76b20a4d7900187a57137e0e97b437a0465bc6356205fa7a6f3",
+    "parent": "a41c0b46269ff35aa751fdfb5252b293744b508cfe5ebaa8d72c75f4693ac50c",
+    "timestamp": "2026-08-03T06:16:04.677Z",
+    "source": "profile:0002015691",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/0ff3d0db18f2b76b20a4d7900187a57137e0e97b437a0465bc6356205fa7a6f3",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.677Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

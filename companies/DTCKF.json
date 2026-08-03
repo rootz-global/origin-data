@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Davis Commodities Ltd is a Singapore-based distributor of agricultural commodity products, primarily sugar, rice, and oil and fat products (including palm oil, palm olein, and coconut oil). The company sources finished packaged commodities from global suppliers in Brazil, India, Malaysia, Thailand, Indonesia, Vietnam, and Pakistan, then distributes them to customers in Asia, Africa, and the Middle East. It does not engage in milling, processing, or refining of raw materials.",
+  "tags": [
+    "asia",
+    "africa",
+    "middle-east"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DTCKF",
   "origin": {
-    "leaf": "f9ba43b93de9e943de45f72316867a5daa9ea8b5993f5bb4efa828e5f610e9a5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.515Z",
-    "source": null,
+    "leaf": "4531aa72dc7534fc2e12ce2ea604efbc0a691e766fa909598784356a84052124",
+    "parent": "d87e82594a6528bca785547ee5071ea4240e595fab0055df90480e4b3c33af3f",
+    "timestamp": "2026-08-03T06:15:25.588Z",
+    "source": "0001683168-25-002971",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f9ba43b93de9e943de45f72316867a5daa9ea8b5993f5bb4efa828e5f610e9a5",
+    "verify": "https://origin.rootz.global/api/verify/4531aa72dc7534fc2e12ce2ea604efbc0a691e766fa909598784356a84052124",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.515Z",
+    "exported_at": "2026-08-03T06:15:25.588Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

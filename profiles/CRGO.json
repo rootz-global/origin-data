@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CRGO",
+  "name": "Freightos Ltd",
+  "cik": "0001927719",
+  "summary": "Freightos Ltd (CRGO) operates a digital freight booking platform and SaaS solutions for the global freight industry. Its Platform connects carriers, freight forwarders, and importers/exporters to book air and ocean freight. Products include SaaS tools embedded in customer workflows and a marketplace (Platform) enabling digital freight transactions, with revenue from software subscriptions and transaction fees.",
+  "products": [
+    {
+      "name": "Freightos Platform",
+      "type": "platform",
+      "description": "Digital marketplace connecting carriers, freight forwarders, and importers/exporters for air and ocean freight booking."
+    },
+    {
+      "name": "Solutions (SaaS)",
+      "type": "software",
+      "description": "SaaS and software tools embedded into daily workflows of carriers, freight forwarders, and enterprise shippers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CRGO/profile",
+  "origin": {
+    "leaf": "6ff46e5ad9b5f7065499d13083fa62d1111b2ed8e254e607d0f50ef170b645ad",
+    "parent": "eeb72fa3d79193358bada5fa66e81e133df90acf500b1f425ea933492eb6c4bd",
+    "timestamp": "2026-08-03T06:15:50.307Z",
+    "source": "profile:0001927719",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6ff46e5ad9b5f7065499d13083fa62d1111b2ed8e254e607d0f50ef170b645ad",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:50.307Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

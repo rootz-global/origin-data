@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Zeta Network Group (ZNB) is a Singapore-based holding company providing online entertainment performances, online education services, metaverse services and products, and cryptocurrency mining. The company transitioned from a concrete business into online entertainment and education in 2020, expanded into the metaverse industry in January 2022, and began cryptocurrency mining in April 2025. It also maintains a Bitcoin treasury strategy as a significant component of its asset holdings.",
+  "tags": [
+    "online-entertainment",
+    "online-education",
+    "metaverse",
+    "cryptocurrency-mining",
+    "digital-assets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZNB",
   "origin": {
-    "leaf": "35990c4dd375d569809ed6537124aaca307d0c83542c6060d36185a9ede73c1c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.465Z",
-    "source": null,
+    "leaf": "ab14f6e5b05ee1ca36cc18cafbf08ca7da94d4423dfe46b355e0e8dd1f6f2aff",
+    "parent": "9902964e74f6918964b2b8f5ff5196b22d54c06f608c9623f6e1b76f43ad9429",
+    "timestamp": "2026-08-03T06:15:25.417Z",
+    "source": "0001213900-25-109175",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/35990c4dd375d569809ed6537124aaca307d0c83542c6060d36185a9ede73c1c",
+    "verify": "https://origin.rootz.global/api/verify/ab14f6e5b05ee1ca36cc18cafbf08ca7da94d4423dfe46b355e0e8dd1f6f2aff",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.465Z",
+    "exported_at": "2026-08-03T06:15:25.417Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

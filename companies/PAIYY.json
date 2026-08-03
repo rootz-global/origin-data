@@ -7,13 +7,16 @@
   "sic": "8093",
   "sic_description": "Services-Specialty Outpatient Facilities, NEC",
   "state_of_incorporation": "E9",
-  "headquarters": null,
+  "headquarters": "Shenzhen, China",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Aesthetic Medical International Holdings Group Ltd operates aesthetic medical treatment centers in China under the 'Pengai' brand. The company provides surgical procedures (e.g., rhinoplasty, breast augmentation), minimally invasive treatments (e.g., injections, thread lifting), and energy-based treatments (e.g., laser, radiofrequency). It manages multiple treatment centers across China, primarily in Shenzhen, subject to PRC medical and advertising regulations.",
+  "tags": [
+    "aesthetic-medical-services",
+    "china-private-healthcare"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PAIYY",
   "origin": {
-    "leaf": "cd7765757136583683632bd81d55c38297f5adcc685cc047aded408538efa51f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.422Z",
-    "source": null,
+    "leaf": "5fbb3fcc7689e920e6eeded81d9482b43a4f45647ad15ca10ac36e67a2e3d438",
+    "parent": "6fcc26b2b6b1fa41a8230162122730367fb76be5962b41a53690a1383dc240ee",
+    "timestamp": "2026-08-03T06:15:25.282Z",
+    "source": "0001410578-25-000920",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cd7765757136583683632bd81d55c38297f5adcc685cc047aded408538efa51f",
+    "verify": "https://origin.rootz.global/api/verify/5fbb3fcc7689e920e6eeded81d9482b43a4f45647ad15ca10ac36e67a2e3d438",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.422Z",
+    "exported_at": "2026-08-03T06:15:25.282Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "ReTo Eco-Solutions, Inc. is a BVI-incorporated holding company that conducts substantially all operations through subsidiaries in mainland China. The company operates through Sunoro Holdings and MeinMalzeBier as its primary PRC operating entities. ReTo is focused on eco-solutions businesses in China, with funds transferred to PRC subsidiaries as shareholder loans totaling approximately $4.2 million, $0.1 million, and $29.4 million for fiscal years 2022, 2023, and 2024 respectively.",
+  "tags": [
+    "china-eco-solutions",
+    "prc-domestic-operations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RETO",
   "origin": {
-    "leaf": "72cb7b0d292f927c9a0d7378ca4a83fc792f23a0910add43e39b4beee21bd990",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.119Z",
-    "source": null,
+    "leaf": "4410ee3ab73fd9d134afc33251b81adbbf927b5a785a57750aa3e53fe7f05961",
+    "parent": "2c4280bf0dd00bbe00180d04af0374224fdcf4b6a3c80e37c447c2c460714e9d",
+    "timestamp": "2026-08-03T06:15:23.990Z",
+    "source": "0001213900-25-041195",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/72cb7b0d292f927c9a0d7378ca4a83fc792f23a0910add43e39b4beee21bd990",
+    "verify": "https://origin.rootz.global/api/verify/4410ee3ab73fd9d134afc33251b81adbbf927b5a785a57750aa3e53fe7f05961",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.119Z",
+    "exported_at": "2026-08-03T06:15:23.991Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

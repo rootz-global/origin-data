@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Wearable Devices Ltd. develops wrist-based electromyography (EMG) gesture recognition technology under the brand 'Mudra SNC,' which tracks neural signals in the user's wrist. The company sells two consumer hardware products, the Mudra Band and Mudra Link, and pursues a B2B licensing model targeting consumer electronics companies and brands seeking to integrate gesture input technology into wearable and consumer electronic devices.",
+  "tags": [
+    "wearable-computing-devices",
+    "consumer-electronics",
+    "b2b-licensing-for-consumer-electronics-companies-and-brands",
+    "electromyography-(emg)",
+    "electroencephalography-(eeg)---referenced-as-competing-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WLDS",
   "origin": {
-    "leaf": "5022b26a781645548900fb8b3392688ab531f676db2ab10caf58d4792b35653e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.369Z",
-    "source": null,
+    "leaf": "56ba521a31bb415a8ff51bbb594302b279ac51f5ca91fb53f33581371fc729b3",
+    "parent": "ae553640af7804cbab6cb3ff23518f76b055401d3078621f5e23e8e701ee8d43",
+    "timestamp": "2026-08-03T06:15:25.108Z",
+    "source": "0001213900-26-026977",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5022b26a781645548900fb8b3392688ab531f676db2ab10caf58d4792b35653e",
+    "verify": "https://origin.rootz.global/api/verify/56ba521a31bb415a8ff51bbb594302b279ac51f5ca91fb53f33581371fc729b3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.369Z",
+    "exported_at": "2026-08-03T06:15:25.108Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

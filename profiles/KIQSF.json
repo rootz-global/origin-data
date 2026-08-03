@@ -1,0 +1,75 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KIQSF",
+  "name": "KELSO TECHNOLOGIES INC",
+  "cik": "0001161814",
+  "summary": "Kelso Technologies Inc. is a Canadian product engineering company specializing in research, development, production, and distribution of proprietary equipment for transportation applications. Core products include safety relief valves, vacuum relief valves, bottom outlet valves, and angle valves for railroad tank cars. The company also develops no-spill fast fuel loading systems, emergency response equipment for rail, and an automated suspension-based ADAS system for wilderness terrain vehicles through its KIQX subsidiary.",
+  "products": [
+    {
+      "name": "Safety Relief Valves",
+      "type": "hardware",
+      "description": "Valves for general purposes and pressure tank cars ensuring safe handling and transport of hazardous materials."
+    },
+    {
+      "name": "Vacuum Relief Valves",
+      "type": "hardware",
+      "description": "Tank car valves for safe containment and transport of hazardous and non-hazardous commodities."
+    },
+    {
+      "name": "Bottom Outlet Valves",
+      "type": "hardware",
+      "description": "Tank car bottom outlet valves featuring unique ceramic technology advantages."
+    },
+    {
+      "name": "K2AV Angle Valve",
+      "type": "hardware",
+      "description": "Proprietary angle valve for pressure tank car market, currently completing AAR field service trial."
+    },
+    {
+      "name": "Pressure Car Kit (PCH)",
+      "type": "hardware",
+      "description": "Complete kit for pressure tank cars including PCH head fitting, now available for full commercial use."
+    },
+    {
+      "name": "No-Spill Fast Fuel Loading Systems",
+      "type": "hardware",
+      "description": "Specialized fuel loading systems designed for rail industry operations."
+    },
+    {
+      "name": "KXI Wildertec Suspension System",
+      "type": "hardware",
+      "description": "Proprietary vehicle suspension system for wilderness terrain vehicles developed by KIQX subsidiary."
+    },
+    {
+      "name": "Automated Traction Optimization Method (ADAS)",
+      "type": "software",
+      "description": "Automated suspension-based Advanced Driver-Assistance System for wilderness terrain vehicles, patent pending."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "G&J Technologies Inc.",
+      "partnership_type": "development",
+      "description": "Technology Development Agreement for KXI Wildertec suspension program; arbitration resolved in April 2023 with Kelso retaining IP rights subject to 2.5% royalty.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KIQSF/profile",
+  "origin": {
+    "leaf": "4edd78e6814f6ac4ed143e91acfb8d8b951c27ebf9399b2c0bcc295fbc56bc15",
+    "parent": "15a79a7147ba0a30b189a18f2c4303ddb5a20e53df1b10b8451d0688ab7de4da",
+    "timestamp": "2026-08-03T06:16:01.720Z",
+    "source": "profile:0001161814",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4edd78e6814f6ac4ed143e91acfb8d8b951c27ebf9399b2c0bcc295fbc56bc15",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.721Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

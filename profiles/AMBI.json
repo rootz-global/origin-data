@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AMBI",
+  "name": "Ambipar Emergency Response",
+  "cik": "0001937441",
+  "summary": "Ambipar Emergency Response provides environmental and industrial services, including emergency response, environmental remediation, and industrial services. The company operates in Brazil and internationally, offering specialized services such as hazardous material response, spill containment, and environmental cleanup. It employs technical experts including engineers, biologists, and oceanographers, and relies on proprietary software developed internally to support its operations.",
+  "products": [
+    {
+      "name": "Proprietary Software",
+      "type": "software",
+      "description": "Internally developed software supporting environmental and industrial service operations."
+    },
+    {
+      "name": "Emergency Response Services",
+      "type": "service",
+      "description": "Hazardous material response, spill containment, and emergency environmental services."
+    },
+    {
+      "name": "Environmental Remediation Services",
+      "type": "service",
+      "description": "Environmental cleanup and remediation services for industrial and environmental incidents."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ambipar Group",
+      "partnership_type": "licensing",
+      "description": "Licenses intellectual property and technology from other entities within the Ambipar Group.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AMBI/profile",
+  "origin": {
+    "leaf": "226e3fb85d8f4ef08c25bf2c54cdf7929ea938ed6a12e8a8ca654e7a5f41c3fe",
+    "parent": "1c4f50674174776b5907006aa94ebee53226945253cb07214bdcc76159428a8c",
+    "timestamp": "2026-08-03T06:15:55.633Z",
+    "source": "profile:0001937441",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/226e3fb85d8f4ef08c25bf2c54cdf7929ea938ed6a12e8a8ca654e7a5f41c3fe",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.633Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

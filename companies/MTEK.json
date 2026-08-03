@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Maris Tech Ltd. is an Israeli technology company providing integrated intelligence solutions including video and image processing, AI-based analytics, and communication systems for defense, homeland security (HLS), and professional markets. The company develops and sells hardware and software products such as rugged computing platforms, video encoders/decoders, and AI-powered surveillance and situational awareness systems, serving governmental agencies and defense customers internationally.",
+  "tags": [
+    "defense",
+    "homeland-security-(hls)",
+    "professional-markets",
+    "governmental-agencies",
+    "international-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MTEK",
   "origin": {
-    "leaf": "3ce0f6254e186ddc40cc8ac78792ea9c5b663dd80959e1a5e0a7822505aeb0ce",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.046Z",
-    "source": null,
+    "leaf": "607abb42cca2bd361860e81e3b138ca3f54f242d4404b58eac81af8d51da25e9",
+    "parent": "441d9e87dada3ab58ea610cb165e1917f6392524600b0943033606e7c4593ed1",
+    "timestamp": "2026-08-03T06:15:23.582Z",
+    "source": "0001013762-25-004065",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3ce0f6254e186ddc40cc8ac78792ea9c5b663dd80959e1a5e0a7822505aeb0ce",
+    "verify": "https://origin.rootz.global/api/verify/607abb42cca2bd361860e81e3b138ca3f54f242d4404b58eac81af8d51da25e9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.046Z",
+    "exported_at": "2026-08-03T06:15:23.582Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

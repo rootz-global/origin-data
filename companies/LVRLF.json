@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "CordovaCann Corp. (formerly LiveReel Media Corporation) is a Canadian corporation operating in the cannabis industry. The company generates revenue primarily through cannabis-related operations, reporting approximately CAD $14.2 million in revenue for fiscal year ended June 30, 2025. It files as a foreign private issuer on Form 20-F and reports under IFRS accounting standards with Canadian dollars as its reporting currency.",
+  "tags": [
+    "cannabis",
+    "state-regulated-cannabis-markets-in-the-united-states",
+    "ifrs-accounting-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LVRLF",
   "origin": {
-    "leaf": "ba20fb4ce6f6a318ce7e10eed0ac96bd82661694e161bb4a0483174d0cf54bca",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.437Z",
-    "source": null,
+    "leaf": "c6dccf055f3fa6d962aa12d6027e2e261c239a2cccd7a9a8690e5a2a95b44cf4",
+    "parent": "911c5ef0e11868e530dd5f5d09c1e544e5bb23232d95d23663cc025b9b6e13a2",
+    "timestamp": "2026-08-03T06:15:25.330Z",
+    "source": "0001654954-26-000803",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ba20fb4ce6f6a318ce7e10eed0ac96bd82661694e161bb4a0483174d0cf54bca",
+    "verify": "https://origin.rootz.global/api/verify/c6dccf055f3fa6d962aa12d6027e2e261c239a2cccd7a9a8690e5a2a95b44cf4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.437Z",
+    "exported_at": "2026-08-03T06:15:25.330Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

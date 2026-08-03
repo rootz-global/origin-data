@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Oriental Culture Holding LTD is a Cayman Islands holding company that conducts business through its VIE, Jiangsu Yanggu, and its subsidiaries in China, as well as subsidiaries in Hong Kong. The VIE and its subsidiaries provide marketing, warehouse storage, and technical maintenance services in China. The company operates through contractual arrangements with its VIE rather than direct ownership of Chinese operating entities.",
+  "tags": [
+    "china",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/OCG",
   "origin": {
-    "leaf": "ce887410904340ff7f30a738abfb497545fd0bb6188000ff0d9ec82505fb4adb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.454Z",
-    "source": null,
+    "leaf": "b2b23daaf6efc06121ef0735442622e9b350b55dfd1ddc252e87ceaa201f0327",
+    "parent": "68c744adf8667ebf06f1c90fdff8ceed1400db9439158addb5eff7406a7d0efb",
+    "timestamp": "2026-08-03T06:15:25.384Z",
+    "source": "0001213900-25-043484",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ce887410904340ff7f30a738abfb497545fd0bb6188000ff0d9ec82505fb4adb",
+    "verify": "https://origin.rootz.global/api/verify/b2b23daaf6efc06121ef0735442622e9b350b55dfd1ddc252e87ceaa201f0327",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.454Z",
+    "exported_at": "2026-08-03T06:15:25.384Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

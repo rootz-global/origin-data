@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "POAS",
+  "name": "Phaos Technology (Cayman) Holdings Ltd",
+  "cik": "0002024258",
+  "summary": "Phaos Technology Holdings (Cayman) Limited is a Cayman Islands-incorporated company operating primarily from Singapore. Based on the 10-K filing's financial data, the company generates revenue from product sales (with cost of goods sold reported) and incurs research and development expenses, suggesting it is a technology company. However, the Item 1 Business Description section provided does not contain detailed information about specific products or services offered.",
+  "live_api": "https://origin.rootz.global/api/company/POAS/profile",
+  "origin": {
+    "leaf": "5075fdf1221f0b5b4f9b6ea706d50a7b7f69eb8afabf02fc5a6ebea7eb1dab83",
+    "parent": "76b463a098e14e2de9d9b8ef0fcf5390eb619d161d57f24a719906e386b57fe8",
+    "timestamp": "2026-08-03T06:15:56.426Z",
+    "source": "profile:0002024258",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5075fdf1221f0b5b4f9b6ea706d50a7b7f69eb8afabf02fc5a6ebea7eb1dab83",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.426Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Euroholdings Ltd. is an independent publicly traded shipping company focused on managing elder container vessels (older than twenty-five years) and other maritime opportunities. Formed via a spin-off from Euroseas Ltd., the company operates vintage containerships including the 1999-built M/V Joanna and the 1997-built M/V Aegean Express, chartering vessels in the international container shipping industry.",
+  "tags": [
+    "international-container-shipping",
+    "containership-chartering",
+    "elder/vintage-vessel-management"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EHLD",
   "origin": {
-    "leaf": "8bd70570577a38df1203ffdef916fe8d0d8c27cce71c24c1a4df15c02faae7bd",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.866Z",
-    "source": null,
+    "leaf": "12b6155d31fdc43b13d69daa2f21a7bfbaca13962b05850eccd6a9a289e51849",
+    "parent": "ddcd8513889cdc28691ed3179663bdea4fb6350e891c32144b552c30bee9a5ac",
+    "timestamp": "2026-08-03T06:15:22.094Z",
+    "source": "0000919574-25-003266",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8bd70570577a38df1203ffdef916fe8d0d8c27cce71c24c1a4df15c02faae7bd",
+    "verify": "https://origin.rootz.global/api/verify/12b6155d31fdc43b13d69daa2f21a7bfbaca13962b05850eccd6a9a289e51849",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.866Z",
+    "exported_at": "2026-08-03T06:15:22.094Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

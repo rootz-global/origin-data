@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nasus Pharma Ltd is a clinical-stage pharmaceutical company focused on developing proprietary intranasal powder product candidates. Its lead candidates include NS002 and NS001, with NS002 being a key priority for regulatory approval. The company has not generated revenues from its current activities, has incurred an accumulated deficit of approximately $18.5 million as of December 31, 2025, and operates primarily out of Israel.",
+  "tags": [
+    "clinical-stage-pharmaceuticals",
+    "intranasal-drug-delivery",
+    "epinephrine-formulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NSRX",
   "origin": {
-    "leaf": "7785c8eef3065514406585808bc5f2823b9b89a28f557d82de86ce1369da8184",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.788Z",
-    "source": null,
+    "leaf": "fb8ac62c40bacd6b2b74f1152a21b003f4677a735d6b68b8834a1ceb4ab68abb",
+    "parent": "51caafbbb03e6a5980b337207c59c48146ce9e860184c4d2dfa4a96aa7b91765",
+    "timestamp": "2026-08-03T06:15:21.605Z",
+    "source": "0001493152-26-012559",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7785c8eef3065514406585808bc5f2823b9b89a28f557d82de86ce1369da8184",
+    "verify": "https://origin.rootz.global/api/verify/fb8ac62c40bacd6b2b74f1152a21b003f4677a735d6b68b8834a1ceb4ab68abb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.788Z",
+    "exported_at": "2026-08-03T06:15:21.605Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

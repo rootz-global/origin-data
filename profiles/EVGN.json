@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EVGN",
+  "name": "Evogene Ltd.",
+  "cik": "0001574565",
+  "summary": "Evogene Ltd. is a computational biology company leveraging AI-driven platforms to develop products across agriculture, human health, and industrial applications. Its subsidiaries include AgPlenus (ag-chemical crop protection), Casterra (castor bean production), and an Ag-Seeds division (seed traits). Evogene also develops its ChemPass AI platform for small molecule-based drug discovery, seeking partnerships with pharmaceutical and biotechnology organizations for co-development.",
+  "products": [
+    {
+      "name": "ChemPass AI",
+      "type": "platform",
+      "description": "AI-driven computational platform for discovering and developing novel small molecule-based therapeutics through predictive modeling and partnership-based co-development."
+    },
+    {
+      "name": "AgPlenus ag-chemical product candidates",
+      "type": "platform",
+      "description": "Novel crop protection solutions developed via a target-based approach identifying biologically significant proteins to create ag-chemical compounds."
+    },
+    {
+      "name": "Casterra castor beans",
+      "type": "hardware",
+      "description": "Commercial castor bean products produced in part through third-party contractors by Evogene's Casterra subsidiary."
+    },
+    {
+      "name": "Ag-Seeds seed trait product candidates",
+      "type": "platform",
+      "description": "Seed trait product candidates developed internally to identify genomic elements with desired effects on target plant traits."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Undisclosed agriculture companies",
+      "partnership_type": "development",
+      "description": "Collaborations with major agriculture companies to develop improved seed traits and ag-chemical product candidates; collaborators may fund R&D expenses.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Undisclosed pharmaceutical/biotechnology organizations",
+      "partnership_type": "development",
+      "description": "Sought partnerships to co-develop novel small molecule-based therapeutics using the ChemPass AI platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EVGN/profile",
+  "origin": {
+    "leaf": "63f54a2a82a6ba221fc01a8375e11904bf4f59fb27a926363a93be6751e8071c",
+    "parent": "da4062f6b78df44ccc24a1e9c8e9362dad040106ce426ac0a9696c552239dd99",
+    "timestamp": "2026-08-03T06:16:00.863Z",
+    "source": "profile:0001574565",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/63f54a2a82a6ba221fc01a8375e11904bf4f59fb27a926363a93be6751e8071c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:00.863Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

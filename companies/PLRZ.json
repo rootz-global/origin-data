@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Polyrizon Ltd. is an Israeli-based clinical-stage medical technology company developing novel biopolymer-based product candidates. The company focuses on two main technology platforms: C&C (Capture and Combat) and T&T (Trap and Treat), with lead product PL-16 being pursued as a Class II medical device via FDA de novo classification. Polyrizon has not generated any revenue from product sales and continues to incur significant losses since inception.",
+  "tags": [
+    "medical-devices",
+    "pharmaceutical/drug-development",
+    "clinical-stage-biotechnology",
+    "fda-de-novo-classification-(class-ii-medical-device)",
+    "fda-section-505(b)(2)-of-ffdca",
+    "eu-hybrid-application-pathway"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PLRZ",
   "origin": {
-    "leaf": "9f8f5f09a7862a9062e250175305f6aff92a5aa1b650e4192eb2868db148c210",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.044Z",
-    "source": null,
+    "leaf": "5aa3e210d324b9a4a40159a0a01c37b24084fad171f171173ba0e840e5f10cbc",
+    "parent": "389d22702ea2092df90fcc8f406318fa12af77e5be77de685dfb2bd61e0e3d22",
+    "timestamp": "2026-08-03T06:15:23.573Z",
+    "source": "0001213900-26-034198",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9f8f5f09a7862a9062e250175305f6aff92a5aa1b650e4192eb2868db148c210",
+    "verify": "https://origin.rootz.global/api/verify/5aa3e210d324b9a4a40159a0a01c37b24084fad171f171173ba0e840e5f10cbc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.044Z",
+    "exported_at": "2026-08-03T06:15:23.573Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

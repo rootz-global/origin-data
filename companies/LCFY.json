@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Locafy Ltd is an Australian-based technology company that provides location-based digital marketing and search engine optimization (SEO) products and services. The company develops platform technology to help businesses improve their online local search visibility. Locafy has historically relied on government subsidies and R&D grants and serves customers seeking to enhance their presence in local and online search environments.",
+  "tags": [
+    "local-search-and-seo",
+    "digital-marketing",
+    "generative-ai-and-search-technology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LCFY",
   "origin": {
-    "leaf": "789750db4e9b3f2a2accbf68f3f79e639b4c4d3833cc505dc3bfd631c83e79f2",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.226Z",
-    "source": null,
+    "leaf": "21e66317747f1910731ce5efaee5dd28799eedae20e59365da6d912f96a3b543",
+    "parent": "4fa3cbaf712a691dc70d6c986d597856ae0ecd3d7ded80fb2f71391155d85ad3",
+    "timestamp": "2026-08-03T06:15:24.397Z",
+    "source": "0001493152-25-021910",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/789750db4e9b3f2a2accbf68f3f79e639b4c4d3833cc505dc3bfd631c83e79f2",
+    "verify": "https://origin.rootz.global/api/verify/21e66317747f1910731ce5efaee5dd28799eedae20e59365da6d912f96a3b543",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.226Z",
+    "exported_at": "2026-08-03T06:15:24.397Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

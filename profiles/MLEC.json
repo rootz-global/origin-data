@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MLEC",
+  "name": "Moolec Science SA",
+  "cik": "0001937737",
+  "summary": "Moolec Science SA is a molecular farming company that engineers plants to produce animal proteins and specialty oils within seeds. Key products include GLASO (a soybean-derived product) and porcine/bovine proteins expressed in plant hosts. The company targets the food ingredient market, offering science-based ingredients combining both plant and animal proteins from a single biological source.",
+  "products": [
+    {
+      "name": "GLASO",
+      "type": "hardware",
+      "description": "A soybean-derived ingredient stored in sealed plastic bags, requiring specific temperature and light conditions to maintain shelf life and properties."
+    },
+    {
+      "name": "Molecular Farming Animal Protein Ingredients",
+      "type": "platform",
+      "description": "Ingredients containing both engineered animal proteins and plant proteins produced via nuclear stable transformation of crops or microorganisms."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Bunge",
+      "partnership_type": "development",
+      "description": "Collaboration agreement with Bunge for development or commercialization of Moolec products.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MLEC/profile",
+  "origin": {
+    "leaf": "c71667432778c81509c449d26198f2f0a5ff1ef57ec36d819cad0c9ef068da18",
+    "parent": "7bc1d1e8d7b1ab5d80986c73704fc1ac02a3413e718dc3d77e5776186cdf15b8",
+    "timestamp": "2026-08-03T06:16:03.482Z",
+    "source": "profile:0001937737",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c71667432778c81509c449d26198f2f0a5ff1ef57ec36d819cad0c9ef068da18",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.483Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

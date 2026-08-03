@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Baijiayun Group Ltd is a China-based cloud video technology company that provides video-centric cloud products and services. The company operates through a VIE structure and offers a platform integrating video communications, cloud services, and data processing activities primarily to enterprise customers in China. It is listed on the OTC market under ticker RTCJF after being delisted from Nasdaq in 2025.",
+  "tags": [
+    "cloud-video-technology",
+    "enterprise-cloud-services",
+    "china-domestic-market",
+    "cybersecurity-review-measures-(prc)",
+    "pcaob-audit-inspection-requirements",
+    "overseas-listing-trial-measures-(csrc)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RTCJF",
   "origin": {
-    "leaf": "83bf3cb3406251aff19496fcfb4f73164041f2ced0092ec1010a9343ff44f893",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.327Z",
-    "source": null,
+    "leaf": "0d38d337d980e43dce69429e21132bc9d955f894dd387167a374e2ebc99100a8",
+    "parent": "813a218382a4d565bd9d7aebe02d564256f55ffdb8bb6f8ee0848db8f69ea160",
+    "timestamp": "2026-08-03T06:15:24.941Z",
+    "source": "0001213900-25-103210",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/83bf3cb3406251aff19496fcfb4f73164041f2ced0092ec1010a9343ff44f893",
+    "verify": "https://origin.rootz.global/api/verify/0d38d337d980e43dce69429e21132bc9d955f894dd387167a374e2ebc99100a8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.327Z",
+    "exported_at": "2026-08-03T06:15:24.941Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

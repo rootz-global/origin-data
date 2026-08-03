@@ -8,12 +8,16 @@
   "sic_description": "Pharmaceutical Preparations",
   "state_of_incorporation": "A1",
   "headquarters": null,
-  "founded": null,
+  "founded": "2000",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Avricore Health Inc. is a Canadian company focused on developing and implementing its HealthTab point-of-care testing (POCT) platform. During 2024, the company rolled out HealthTab to 776 Shoppers Drug Mart and affiliated Loblaws locations across Canada. Previously, the company operated OTC pharmaceutical products and T36 Antiseptic Hand Sanitizer lines, both discontinued. As of March 31, 2025, the company concluded operations with Shoppers Drug Mart and is redeploying assets to expand into the U.K. market.",
+  "tags": [
+    "point-of-care-testing-(pharmacy-retail)",
+    "canadian-pharmacy-market",
+    "united-kingdom-healthcare-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AVCRF",
   "origin": {
-    "leaf": "deb82c11c247333e9d00e03a26ff57ceb8efef88bf1fde720c41c89256077721",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.317Z",
-    "source": null,
+    "leaf": "c58c34bd24920060bcd9a23a5b2eea7c60bb82b967038fc73db51cb1a0bbe77f",
+    "parent": "e0e8d1ccd73438588403fabf81379d99cf7f83835c582671d3ee51ae719a56a1",
+    "timestamp": "2026-08-03T06:15:24.910Z",
+    "source": "0001641172-25-015266",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/deb82c11c247333e9d00e03a26ff57ceb8efef88bf1fde720c41c89256077721",
+    "verify": "https://origin.rootz.global/api/verify/c58c34bd24920060bcd9a23a5b2eea7c60bb82b967038fc73db51cb1a0bbe77f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.317Z",
+    "exported_at": "2026-08-03T06:15:24.910Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

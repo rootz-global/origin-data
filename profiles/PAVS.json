@@ -1,0 +1,45 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PAVS",
+  "name": "Paranovus Entertainment Technology Ltd.",
+  "cik": "0001751876",
+  "summary": "Paranovus Entertainment Technology Ltd. is a Cayman Islands holding company with operations in China and the United States. It operates an AI entertainment business through 2lab3 and a TikTok-driven e-commerce business through BW, which operates via Bomie US LLC in New Jersey and WooKoo LLC in Texas, providing e-commerce solutions and TikTok-based commerce services to customers.",
+  "products": [
+    {
+      "name": "2lab3 AI Entertainment",
+      "type": "platform",
+      "description": "Early-stage AI entertainment business incorporating generative AI technology and AI-generated content (AIGC) products."
+    },
+    {
+      "name": "TikTok-Driven E-Commerce",
+      "type": "service",
+      "description": "E-commerce business operated on TikTok through Bomie US LLC and WooKoo LLC, including e-commerce solutions for customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "TikTok",
+      "partnership_type": "strategic",
+      "description": "BW relies on TikTok's platform to conduct its e-commerce business; business is heavily dependent on TikTok's operation in the U.S.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PAVS/profile",
+  "origin": {
+    "leaf": "5b9547f0913fc1c796b68933ff8586fc9a4eb48387fe479358c33308b7fc33bf",
+    "parent": "e5a819c4944864c02d7d42daf85f0badfc2f2d8271caf2f16875deb3dc38c86d",
+    "timestamp": "2026-08-03T06:16:07.087Z",
+    "source": "profile:0001751876",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5b9547f0913fc1c796b68933ff8586fc9a4eb48387fe479358c33308b7fc33bf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:07.087Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

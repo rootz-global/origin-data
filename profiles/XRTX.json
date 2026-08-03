@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "XRTX",
+  "name": "XORTX Therapeutics Inc.",
+  "cik": "0001729214",
+  "summary": "XORTX Therapeutics Inc. is a clinical-stage biotechnology company developing pharmaceutical product candidates for kidney-related diseases. Its pipeline includes XRx-026 for gout treatment (most advanced program), XRx-008 for autosomal dominant polycystic kidney disease (ADPKD), and XRx-101 for acute kidney injury (AKI) associated with respiratory virus infections. The company has not generated any revenue to date and is advancing candidates through preclinical and clinical development stages.",
+  "products": [
+    {
+      "name": "XRx-026",
+      "type": "platform",
+      "description": "Most advanced product candidate in development for treatment of gout, closest to generating revenue, requires NDA approval from FDA."
+    },
+    {
+      "name": "XRx-008",
+      "type": "platform",
+      "description": "Product candidate in development for autosomal dominant polycystic kidney disease (ADPKD), advancing towards Phase 3 clinical trials."
+    },
+    {
+      "name": "XRx-101",
+      "type": "platform",
+      "description": "Product candidate in development for acute kidney injury (AKI) associated with respiratory virus infections, advancing towards Phase 3 clinical trials."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/XRTX/profile",
+  "origin": {
+    "leaf": "9c1a356b094184211ca0a754c0007db2c21e2e8fe35d0bff819b09aa589c2a65",
+    "parent": "2ddeb345a2f74997c6c7a5b8aa560c9952d6bb849b35730d1cb9c7d488e78a43",
+    "timestamp": "2026-08-03T06:16:04.304Z",
+    "source": "profile:0001729214",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9c1a356b094184211ca0a754c0007db2c21e2e8fe35d0bff819b09aa589c2a65",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.304Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

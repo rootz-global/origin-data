@@ -1,0 +1,95 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TLIH",
+  "name": "Ten-League International Holdings Ltd",
+  "cik": "0001982012",
+  "summary": "Ten-League International Holdings Ltd is a Singapore-based provider of turnkey project solutions, offering heavy equipment sales, rentals, and engineering consultancy services to port, construction, civil engineering, and underground foundation industries. Products include foundation equipment (drilling rigs, hydraulic grabs), hoist equipment (crawler cranes), excavators, and port machinery (reach stackers, electric prime movers). The company has over 25 years of operating history and derives substantially all revenue from Singapore-based customers.",
+  "products": [
+    {
+      "name": "Drilling Rig",
+      "type": "hardware",
+      "description": "Bores holes up to 150m depth and 4m diameter for foundation construction."
+    },
+    {
+      "name": "Vibratory Excavator",
+      "type": "hardware",
+      "description": "Drives sheet piles into soil via vibrations, maximum sheet pile depth of 18 meters."
+    },
+    {
+      "name": "Hydraulic Grab",
+      "type": "hardware",
+      "description": "Metal claw equipment for ground excavation, operates at maximum depth of 80 meters."
+    },
+    {
+      "name": "Casing Oscillator",
+      "type": "hardware",
+      "description": "Drives and extracts steel pipe casings from soil, up to 150m rotating depth."
+    },
+    {
+      "name": "Telescopic Crawler Crane",
+      "type": "hardware",
+      "description": "Hydraulic boom crane on tracked undercarriage, lifting capacity up to 160 tons."
+    },
+    {
+      "name": "Rough Terrain Crane",
+      "type": "hardware",
+      "description": "Off-road wheeled crane, maximum lifting capacity of 120 tons and boom up to 74 meters."
+    },
+    {
+      "name": "Lattice Boom Crawler Crane",
+      "type": "hardware",
+      "description": "High-capacity lattice boom crane, lifting capacity up to 800 tons."
+    },
+    {
+      "name": "Excavator",
+      "type": "hardware",
+      "description": "Heavy construction excavators ranging from 1,700 kg to 63,000 kg operational weight."
+    },
+    {
+      "name": "Electric Reach Stacker",
+      "type": "hardware",
+      "description": "Fully electric reach stacker for port yard container handling operations."
+    },
+    {
+      "name": "Empty Container Handler",
+      "type": "hardware",
+      "description": "Fully electric container handler supplied to port operators in Singapore since 2021."
+    },
+    {
+      "name": "Electric Prime Mover",
+      "type": "hardware",
+      "description": "Electric prime mover with swappable battery pack, 150-200 km range, battery swap in under 5 minutes."
+    },
+    {
+      "name": "Engineering Consultancy Services",
+      "type": "service",
+      "description": "Equipment retrofitting, upgrading, modernization, fleet management, sensor fusion, and remote control system integration."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "SANY",
+      "partnership_type": "OEM",
+      "description": "Main equipment supplier since 2007; one of the world's largest heavy equipment manufacturers, ranked in FT Global 500 and Forbes Global 2000.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TLIH/profile",
+  "origin": {
+    "leaf": "6b3f3e77f960b4a4e6f037fb79cf9d2302ae7b05be43809c64a21fd37d4b8589",
+    "parent": "e6b3e2dc0372721a1202d6e4efe1d4177ce42a501362ae420defa948546d530c",
+    "timestamp": "2026-08-03T06:16:00.617Z",
+    "source": "profile:0001982012",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6b3f3e77f960b4a4e6f037fb79cf9d2302ae7b05be43809c64a21fd37d4b8589",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:00.617Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLE",
+  "name": "Global Engine Group Holding Ltd",
+  "cik": "0001908705",
+  "summary": "Global Engine Group Holding Ltd (GLE) is a holding company with substantially all operations conducted through its subsidiaries GEL and Ace Vision in Hong Kong. The company provides professional practice offerings and services, including merger and acquisition advisory and related consulting services. It operates in capital markets and M&A advisory sectors, serving a concentrated customer base with a limited number of key clients.",
+  "products": [
+    {
+      "name": "M&A Advisory Services",
+      "type": "service",
+      "description": "Merger and acquisition advisory and related consulting services for clients in capital markets."
+    },
+    {
+      "name": "Practice Offerings",
+      "type": "service",
+      "description": "Professional practice offerings responsive to capital markets, legal, and regulatory requirements."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLE/profile",
+  "origin": {
+    "leaf": "da0848399d889827314f0cac81c8cfb02340bdb7dc32b4149bbc665de5ed1de7",
+    "parent": "d9b81c4232ec9a1cba5f6a93f15ee4e2f1dec5f373198d348e0a139f0e069524",
+    "timestamp": "2026-08-03T06:15:59.527Z",
+    "source": "profile:0001908705",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/da0848399d889827314f0cac81c8cfb02340bdb7dc32b4149bbc665de5ed1de7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.527Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

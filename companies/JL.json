@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "J-Long Group Ltd is a Cayman Islands holding company engaged in the distribution of reflective and non-reflective garment trims in Hong Kong. Operations are conducted through two subsidiaries: J-Long Limited (JLHK) in Hong Kong and J-Long Trims Vietnam Co., Ltd (JLVN) in Vietnam. The company distributes garment trim products and is not involved in any prohibited or restricted industries under China's Foreign Investment Law Negative List (2024).",
+  "tags": [
+    "garment-trims-distribution",
+    "hong-kong-apparel/textile-supply-chain",
+    "vietnam-manufacturing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JL",
   "origin": {
-    "leaf": "74e5cec1ba22b9ef21c9a32231fa7c93fbda481ab1d276886a8b0a07b7658f08",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.786Z",
-    "source": null,
+    "leaf": "2e3d1b2ad17338fadbe021e195e1174736b94274f2f2a4e554c48f46dd7e563e",
+    "parent": "b7ff54508d33e009e3b229a0e1b1fcd2f9fef83702ff50b62b980cbc179a8282",
+    "timestamp": "2026-08-03T06:15:21.598Z",
+    "source": "0001213900-25-068049",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/74e5cec1ba22b9ef21c9a32231fa7c93fbda481ab1d276886a8b0a07b7658f08",
+    "verify": "https://origin.rootz.global/api/verify/2e3d1b2ad17338fadbe021e195e1174736b94274f2f2a4e554c48f46dd7e563e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.786Z",
+    "exported_at": "2026-08-03T06:15:21.598Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

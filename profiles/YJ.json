@@ -1,0 +1,68 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YJ",
+  "name": "Yunji Inc.",
+  "cik": "0001759614",
+  "summary": "Yunji Inc. is a membership-based social e-commerce platform in China. Members purchase memberships to access products at discounted prices and earn commissions by promoting products through social networks including WeChat, QQ, and Weibo. The company operates a direct sales model and a marketplace model where third-party merchants sell products on the platform. Yunji also facilitates live streaming product promotions via its Yunji app and Yunji Endorsement app.",
+  "products": [
+    {
+      "name": "Yunji App",
+      "type": "platform",
+      "description": "Mobile app enabling members to shop, promote products, and host live streaming sessions."
+    },
+    {
+      "name": "Yunji Endorsement App",
+      "type": "platform",
+      "description": "App allowing members to promote and endorse products to their social networks."
+    },
+    {
+      "name": "Marketplace Business",
+      "type": "platform",
+      "description": "Third-party merchant marketplace launched Q1 2019 where merchants sell products and pay commissions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "WeChat",
+      "partnership_type": "strategic",
+      "description": "Leveraged for member product sharing and user acquisition via social network links.",
+      "start_date": null
+    },
+    {
+      "partner_name": "QQ",
+      "partnership_type": "strategic",
+      "description": "Used as a social network channel for member and user acquisition and engagement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Weibo",
+      "partnership_type": "strategic",
+      "description": "Used as a social network channel for member product promotion and sharing.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Han Kun Law Offices",
+      "partnership_type": "strategic",
+      "description": "PRC legal counsel consulted on regulatory compliance including pyramid selling regulations.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YJ/profile",
+  "origin": {
+    "leaf": "45efdb9851d48c8fa917af7a0171e2a8f56e28e24da4bc8d5d9760e786bb0d29",
+    "parent": "2bc7d411056255494ae5161d95ebc1758f13de92402166eb9580bd228a895f78",
+    "timestamp": "2026-08-03T06:16:00.199Z",
+    "source": "profile:0001759614",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/45efdb9851d48c8fa917af7a0171e2a8f56e28e24da4bc8d5d9760e786bb0d29",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:00.199Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

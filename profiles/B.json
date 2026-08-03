@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "B",
+  "name": "BARRICK MINING CORP",
+  "cik": "0000756894",
+  "summary": "Barrick Gold Corp (formerly Barrick Resources Corp) is a gold and silver ore mining company headquartered in Toronto, Ontario, Canada. The company is engaged in the exploration, development, and production of gold and silver ores. It is listed on exchanges and files with the SEC under the 20-F form as a foreign private issuer. Specific operational details are not available in this filing excerpt.",
+  "products": [
+    {
+      "name": "Gold and Silver Ores",
+      "type": "hardware",
+      "description": "Mining and production of gold and silver ores, classified under SIC code 1040."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/B/profile",
+  "origin": {
+    "leaf": "5c3eecd5ce736b0e943dce3380ac9a135f73091761a3d0124fbb686d1ca8bdde",
+    "parent": "7c8d1cc1036309d3798241615e5518ab308bfa656bb20d96ae6f6795f9d03872",
+    "timestamp": "2026-08-03T06:15:31.655Z",
+    "source": "profile:0000756894",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5c3eecd5ce736b0e943dce3380ac9a135f73091761a3d0124fbb686d1ca8bdde",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:31.655Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

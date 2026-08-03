@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "JX Luxventure Group Inc. is a Marshall Islands holding company that conducts operations through subsidiaries based in China and Hong Kong. It operates through a direct holding structure, owning Flower Crown Holding (Cayman Islands), which owns Flower Crown HK (Hong Kong), JX Hainan (PRC), and Billion Place Limited (Hong Kong). The company does not describe specific products or services in the extracted section of the filing.",
+  "tags": [
+    "china",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JXG",
   "origin": {
-    "leaf": "2e9cafe4a2c10c0aa51c24c36adf2b039a5f52e8c5ae80c7ed35360d25b02b2d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.931Z",
-    "source": null,
+    "leaf": "da22d49f2e30235be71fc911fbc6ddc7fda24d8aeeb08922b236e102032cf1bb",
+    "parent": "637888f53da2531b9c018290574646111846e82c2288f2da5ef7246c44a4e5b3",
+    "timestamp": "2026-08-03T06:15:22.708Z",
+    "source": "0001213900-25-043744",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2e9cafe4a2c10c0aa51c24c36adf2b039a5f52e8c5ae80c7ed35360d25b02b2d",
+    "verify": "https://origin.rootz.global/api/verify/da22d49f2e30235be71fc911fbc6ddc7fda24d8aeeb08922b236e102032cf1bb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.931Z",
+    "exported_at": "2026-08-03T06:15:22.708Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

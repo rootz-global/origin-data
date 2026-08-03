@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EJH",
+  "name": "E-Home Household Service Holdings Ltd",
+  "cik": "0001769768",
+  "summary": "E-Home Household Service Holdings Limited is a Cayman Islands holding company that conducts business in mainland China through its subsidiaries, primarily E-Home (Pingtan) Home Service Co., Ltd. and Fuzhou Bangchang Technology Co. Ltd. The company provides home appliance services and housekeeping services to customers in China, generating revenue through these operating subsidiaries and their respective sub-subsidiaries across Fujian province and related regions.",
+  "products": [
+    {
+      "name": "Home Appliance Services",
+      "type": "service",
+      "description": "Repair and maintenance services for home appliances provided through PRC subsidiaries."
+    },
+    {
+      "name": "Housekeeping Services",
+      "type": "service",
+      "description": "Domestic housekeeping and household services offered to customers in mainland China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EJH/profile",
+  "origin": {
+    "leaf": "c6d509517587c936ce90e1de76d2fdce5e24cc29f9366811735cca3705996b0f",
+    "parent": "7dd4e3e8ab9ba059dfab48ed3c4f80cd9e9c68b33c221d0ce52224899d1b8a63",
+    "timestamp": "2026-08-03T06:16:00.998Z",
+    "source": "profile:0001769768",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c6d509517587c936ce90e1de76d2fdce5e24cc29f9366811735cca3705996b0f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:00.998Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

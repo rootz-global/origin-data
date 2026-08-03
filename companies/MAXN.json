@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Maxeon Solar Technologies, Ltd. is a solar panel manufacturer focused on high-efficiency solar products including Maxeon 3, Maxeon 6, and Performance 6 solar panels. The company is restructuring toward an exclusive U.S. market focus and intends to develop a U.S.-based manufacturing facility. It has sold its Philippines operations and rest-of-world distributed generation business, and operates under a National Security Agreement with CFIUS oversight.",
+  "tags": [
+    "u.s.-solar-energy-market",
+    "distributed-generation",
+    "residential-and-commercial-solar"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MAXN",
   "origin": {
-    "leaf": "acce353b7938f8c2339ad44a9608b003eab98160c7755ef464d17c9c480e8c9c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.793Z",
-    "source": null,
+    "leaf": "037da0148235d401bf0f5be78b48146587373f4e9e38c4c4936c421dadf9dd1f",
+    "parent": "66ae1b4121fe947b28459a8a63d33e1ec343ab326b3eeb5d9cb8d58f2671bf55",
+    "timestamp": "2026-08-03T06:15:21.625Z",
+    "source": "0001796898-25-000031",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/acce353b7938f8c2339ad44a9608b003eab98160c7755ef464d17c9c480e8c9c",
+    "verify": "https://origin.rootz.global/api/verify/037da0148235d401bf0f5be78b48146587373f4e9e38c4c4936c421dadf9dd1f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.793Z",
+    "exported_at": "2026-08-03T06:15:21.625Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

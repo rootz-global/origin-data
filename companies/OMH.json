@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ohmyhome Ltd operates a one-stop-shop property technology platform in Singapore and Malaysia, offering end-to-end property transaction services including brokerage (via in-house Super Agents), mortgage solutions, legal and conveyancing services, renovation, moving, and relocation services. Brokerage is the core business, generating S$3,906,953 (36% of total revenue) in 2024. The platform serves home buyers and sellers through an integrated online platform and mobile application.",
+  "tags": [
+    "residential-real-estate-brokerage",
+    "property-technology-(proptech)",
+    "mortgage-referral",
+    "legal-and-conveyancing-services",
+    "home-renovation",
+    "moving-and-relocation-services",
+    "singapore",
+    "malaysia"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/OMH",
   "origin": {
-    "leaf": "0b0a673768acc74df55936aa43ef52337a5c53be141fc1a243b1f598d4903da3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.706Z",
-    "source": null,
+    "leaf": "be004c2e9858dccde4e216fac500dae929ab37a32b46344569b5ba9a1119de19",
+    "parent": "ae3dfebe68801decc9548586b9e9e10a33d05e91bb14996a1960affab9d44b22",
+    "timestamp": "2026-08-03T06:15:21.343Z",
+    "source": "0001641172-25-006592",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0b0a673768acc74df55936aa43ef52337a5c53be141fc1a243b1f598d4903da3",
+    "verify": "https://origin.rootz.global/api/verify/be004c2e9858dccde4e216fac500dae929ab37a32b46344569b5ba9a1119de19",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.706Z",
+    "exported_at": "2026-08-03T06:15:21.343Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

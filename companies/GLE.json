@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Global Engine Group Holding Ltd (GLE) is a holding company with substantially all operations conducted through its subsidiaries GEL and Ace Vision in Hong Kong. The company provides professional practice offerings and services, including merger and acquisition advisory and related consulting services. It operates in capital markets and M&A advisory sectors, serving a concentrated customer base with a limited number of key clients.",
+  "tags": [
+    "capital-markets",
+    "merger-and-acquisition-advisory",
+    "hong-kong-financial-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GLE",
   "origin": {
-    "leaf": "13ae3837483962ccc61d279d3ff927656c7bd381fc1f89aa0bf2f9edb5fe9ddb",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.193Z",
-    "source": null,
+    "leaf": "ae15884e01e1b60b1b6ef0d83dddad0089a8ceb13ab6a959eea42ee63328f5b1",
+    "parent": "04ff12ffedbe684d821ae27efb90f0affce671cc43ed60b145e425c81d5192e2",
+    "timestamp": "2026-08-03T06:15:24.217Z",
+    "source": "0001213900-25-100480",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/13ae3837483962ccc61d279d3ff927656c7bd381fc1f89aa0bf2f9edb5fe9ddb",
+    "verify": "https://origin.rootz.global/api/verify/ae15884e01e1b60b1b6ef0d83dddad0089a8ceb13ab6a959eea42ee63328f5b1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.193Z",
+    "exported_at": "2026-08-03T06:15:24.217Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

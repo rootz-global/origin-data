@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "SciSparc Ltd. is a specialty clinical-stage pharmaceutical company focused on developing product candidates in late preclinical and early clinical stages. The company has not commercialized any pharmaceutical products but has begun early commercialization of CannAmide, a proprietary Palmitoylethanolamide (PEA) oral tablets formulation marketed to pharmacies and retail outlets in Canada. SciSparc is also pursuing a merger with AutoMax Motors Ltd. and has a subsidiary with eCommerce operations.",
+  "tags": [
+    "specialty-pharmaceuticals",
+    "clinical-stage-drug-development",
+    "ecommerce",
+    "automotive-(via-automax-merger)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SPRC",
   "origin": {
-    "leaf": "87439acc30e55055f067eb92ee7147a2418f1198b1603fd115dc94deed042921",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.571Z",
-    "source": null,
+    "leaf": "34f24ad3ad62674a0d1602c0bdb752336d129a12ba09b465d65da563a3bb43de",
+    "parent": "8a51aa8404608754c3dc7e3883f62592f5ffc886da54c00c6896533e6a027bbf",
+    "timestamp": "2026-08-03T06:15:25.785Z",
+    "source": "0001213900-25-035115",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/87439acc30e55055f067eb92ee7147a2418f1198b1603fd115dc94deed042921",
+    "verify": "https://origin.rootz.global/api/verify/34f24ad3ad62674a0d1602c0bdb752336d129a12ba09b465d65da563a3bb43de",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.571Z",
+    "exported_at": "2026-08-03T06:15:25.785Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

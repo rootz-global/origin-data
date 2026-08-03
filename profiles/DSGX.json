@@ -1,0 +1,95 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DSGX",
+  "name": "DESCARTES SYSTEMS GROUP INC",
+  "cik": "0001050140",
+  "summary": "Descartes Systems Group develops, markets, operates, implements, and supports software and services for supply chain management. Products include connectivity and business document exchange, route planning and wireless dispatch, inventory and asset visibility, transportation management, carrier contract management, and warehouse optimization. The company also provides support, maintenance, consulting, implementation, and training services, primarily targeting retail, consumer product goods, and discrete manufacturing industries.",
+  "products": [
+    {
+      "name": "Global Messaging Gateway",
+      "type": "platform",
+      "description": "Network service for business document exchange and connectivity across supply chains."
+    },
+    {
+      "name": "Ocean RateBuilder",
+      "type": "software",
+      "description": "Ocean rate management product for managing carrier contract rates."
+    },
+    {
+      "name": "Real-time Routing and Scheduling",
+      "type": "software",
+      "description": "Solution for real-time route planning and wireless dispatch for field operations."
+    },
+    {
+      "name": "Ocean Contract Management",
+      "type": "software",
+      "description": "Software for managing ocean carrier contracts."
+    },
+    {
+      "name": "Global Air Messaging",
+      "type": "service",
+      "description": "Messaging services for air cargo logistics and management."
+    },
+    {
+      "name": "RFID Supply Chain Program",
+      "type": "service",
+      "description": "Program enabling companies to measure costs and benefits of RFID across their supply chain."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "British Airways World Cargo",
+      "partnership_type": "strategic",
+      "description": "Three-year global messaging gateway deal signed with the air cargo carrier.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Exel",
+      "partnership_type": "strategic",
+      "description": "Expanded customer relationship for Ocean Contract Management.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hanjin",
+      "partnership_type": "strategic",
+      "description": "Expanded customer relationship for Ocean Contract Management.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kuehne & Nagel",
+      "partnership_type": "strategic",
+      "description": "Expanded customer relationship for Global Air Messaging.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tomra Recycling",
+      "partnership_type": "strategic",
+      "description": "Expanded real-time routing and scheduling relationship including Nextel Nationwide Network.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nextel",
+      "partnership_type": "strategic",
+      "description": "Used Nextel Nationwide Network in routing and scheduling deployment with Tomra Recycling.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DSGX/profile",
+  "origin": {
+    "leaf": "ba128c7cb06877b7caad24c879915f691b67637b00ad9d68960a989c2e6bd551",
+    "parent": "3592d6fd34e2230e4939c56ce0069387e1731b2dc0477907131a50084b796b74",
+    "timestamp": "2026-08-03T06:15:34.332Z",
+    "source": "profile:0001050140",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ba128c7cb06877b7caad24c879915f691b67637b00ad9d68960a989c2e6bd551",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:34.332Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

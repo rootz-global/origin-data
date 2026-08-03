@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PSHG",
+  "name": "Performance Shipping Inc.",
+  "cik": "0001481241",
+  "summary": "Performance Shipping Inc. is a Marshall Islands-incorporated shipping company that operates tanker vessels in the international seaborne transportation market. The company charters its vessels to customers transporting crude oil and petroleum products worldwide. It manages its fleet through in-house management and is subject to international maritime regulations, including IMO 2020 sulfur regulations and ballast water discharge requirements.",
+  "products": [
+    {
+      "name": "Tanker Vessel Charter Services",
+      "type": "service",
+      "description": "Chartering of tanker vessels for the seaborne transportation of crude oil and refined petroleum products worldwide."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PSHG/profile",
+  "origin": {
+    "leaf": "77c63d3b7425670fb5bd4992eaff2c5ee469e954f092550627dac477fa8ad63d",
+    "parent": "4b5068bf209b71da710ddc0570ff363b26af7e97e448659ac50795d1685eab5d",
+    "timestamp": "2026-08-03T06:15:56.364Z",
+    "source": "profile:0001481241",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/77c63d3b7425670fb5bd4992eaff2c5ee469e954f092550627dac477fa8ad63d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.364Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

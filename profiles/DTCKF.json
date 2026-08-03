@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DTCKF",
+  "name": "DAVIS COMMODITIES Ltd",
+  "cik": "0001949478",
+  "summary": "Davis Commodities Ltd is a Singapore-based distributor of agricultural commodity products, primarily sugar, rice, and oil and fat products (including palm oil, palm olein, and coconut oil). The company sources finished packaged commodities from global suppliers in Brazil, India, Malaysia, Thailand, Indonesia, Vietnam, and Pakistan, then distributes them to customers in Asia, Africa, and the Middle East. It does not engage in milling, processing, or refining of raw materials.",
+  "products": [
+    {
+      "name": "Sugar Products",
+      "type": "service",
+      "description": "Finished packaged sugar sourced from Brazil, India, Malaysia, Thailand, and Indonesia for distribution to customers."
+    },
+    {
+      "name": "Rice Products",
+      "type": "service",
+      "description": "Finished packaged rice sourced from Thailand, India, Vietnam, and Pakistan for distribution to customers."
+    },
+    {
+      "name": "Oil and Fat Products",
+      "type": "service",
+      "description": "Palm oil, palm olein, and coconut oil sourced from Indonesia and Malaysia for distribution to customers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DTCKF/profile",
+  "origin": {
+    "leaf": "565826469b7d7f6a8598e5f2442e2759f85f0ec0ee35784a93014ceec4bf9612",
+    "parent": "af7db3259236187634e56e0cb5bee2d8cc5b6b0670fcfaac55a3dfcf350abb9d",
+    "timestamp": "2026-08-03T06:16:04.790Z",
+    "source": "profile:0001949478",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/565826469b7d7f6a8598e5f2442e2759f85f0ec0ee35784a93014ceec4bf9612",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.790Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

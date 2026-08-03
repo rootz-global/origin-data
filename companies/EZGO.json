@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "EZGO Technologies Ltd. is a China-based company that develops and sells electric vehicles and related products, primarily in the Chinese market. The company holds 16 registered patents relating to various aspects of its operations. EZGO is listed on a U.S. stock exchange and files reports with the SEC as an emerging growth company.",
+  "tags": [
+    "china-electric-vehicle-market",
+    "chinese-consumer-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EZGO",
   "origin": {
-    "leaf": "fa4dc56147e7f9054926472d1a1e04b6a8e5070b238fad61204ed01c5f093c8c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.800Z",
-    "source": null,
+    "leaf": "38de8dd5049e9331fea292557c056a8354ba0906fa965fbc65ff0236ac95e7f3",
+    "parent": "87b4eedb8dbe653caf1a6d039aff8cee52b6ad720ce576c9281d409db54240c3",
+    "timestamp": "2026-08-03T06:15:21.649Z",
+    "source": "0001213900-25-126219",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fa4dc56147e7f9054926472d1a1e04b6a8e5070b238fad61204ed01c5f093c8c",
+    "verify": "https://origin.rootz.global/api/verify/38de8dd5049e9331fea292557c056a8354ba0906fa965fbc65ff0236ac95e7f3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.800Z",
+    "exported_at": "2026-08-03T06:15:21.649Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

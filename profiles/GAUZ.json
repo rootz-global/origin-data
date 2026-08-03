@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GAUZ",
+  "name": "Gauzy Ltd.",
+  "cik": "0001781446",
+  "summary": "Gauzy Ltd. is an early-stage Israeli company that develops and commercializes light and vision control technologies and products. The company targets aeronautics and automobile OEMs and Tier 1 suppliers, seeking design wins for integration into vehicles, trains, commercial jets, and helicopters. Gauzy has incurred accumulated losses of approximately $225.0 million since inception in 2009, financing operations primarily through equity and debt securities.",
+  "products": [
+    {
+      "name": "Light and Vision Control Products",
+      "type": "hardware",
+      "description": "Technologically complex products incorporating innovations for controlling light and vision, subject to rigorous OEM testing and certification for integration into vehicles, trains, jets, and helicopters."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "OEMs (unspecified)",
+      "partnership_type": "OEM",
+      "description": "Gauzy seeks design wins with OEMs who acquire light and vision control products directly or through Tier 1 suppliers for integration into end products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tier 1 suppliers (unspecified)",
+      "partnership_type": "OEM",
+      "description": "Tier 1 suppliers integrate Gauzy's light and vision control products into complete products manufactured for OEMs.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GAUZ/profile",
+  "origin": {
+    "leaf": "8b133154f2ba927127c7f0b17cb1412027ce276f27c87a2be79e191dbc420179",
+    "parent": "9d6e24b6532762bf56e300a4b5caed410f916affba724cfac80a02a1d74d78d3",
+    "timestamp": "2026-08-03T06:15:57.579Z",
+    "source": "profile:0001781446",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8b133154f2ba927127c7f0b17cb1412027ce276f27c87a2be79e191dbc420179",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.579Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WXM",
+  "name": "WF International Ltd.",
+  "cik": "0001979610",
+  "summary": "WF International Ltd. is a PRC-based company operating through subsidiaries Shanyou HVAC and Wufang Boyuan. The company generates revenues denominated in Renminbi and is subject to PRC regulations. The filing discusses tax obligations, currency exchange restrictions, social insurance requirements, and regulatory compliance risks associated with its China-based operations, but does not provide specific product or service descriptions in the excerpted section.",
+  "live_api": "https://origin.rootz.global/api/company/WXM/profile",
+  "origin": {
+    "leaf": "5fb5e562ca827650f1558b9eccc9ff4af516403c270abd8e632db46ba0ed658a",
+    "parent": "4471a8f2104729c001a9cf544cdb5e3646d61a0248a56f115145c9205bf0bead",
+    "timestamp": "2026-08-03T06:16:03.515Z",
+    "source": "profile:0001979610",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5fb5e562ca827650f1558b9eccc9ff4af516403c270abd8e632db46ba0ed658a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.515Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

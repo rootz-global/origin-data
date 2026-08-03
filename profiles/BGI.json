@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BGI",
+  "name": "BIRKS GROUP INC.",
+  "cik": "0001179821",
+  "summary": "Birks Group Inc. is a luxury retailer specializing in fine jewelry and timepieces, operating under the Birks brand in Canada and Graff, Patek Philippe, and other luxury brands. The company sells through retail stores and e-commerce, offering products including engagement rings, diamonds, gemstone jewelry, watches, and luxury gifts. Birks also operates its own design and manufacturing capabilities and recently completed a European acquisition.",
+  "products": [
+    {
+      "name": "Fine Jewelry",
+      "type": "hardware",
+      "description": "Rings, necklaces, bracelets, earrings including engagement rings and diamond jewelry sold under the Birks brand."
+    },
+    {
+      "name": "Timepieces",
+      "type": "hardware",
+      "description": "Luxury watches from third-party brands and proprietary collections sold in Birks retail stores."
+    },
+    {
+      "name": "Luxury Gifts",
+      "type": "hardware",
+      "description": "Premium gift items including silverware and accessories sold through Birks retail and e-commerce channels."
+    },
+    {
+      "name": "Private Label Credit Cards",
+      "type": "service",
+      "description": "Proprietary and private label credit cards offered to customers to finance jewelry and timepiece purchases."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Wells Fargo Capital Finance Corporation Canada",
+      "partnership_type": "strategic",
+      "description": "Provider of the Amended Credit Facility, a senior secured revolving credit facility up to $90.0 million maturing December 2026.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BGI/profile",
+  "origin": {
+    "leaf": "68afa15d0d4480bec77595dca588fe87110f09fb34bc60b6a0e18e0cbcd72172",
+    "parent": "bf642e48018a5e179b41d9af33956bd1489bf28b4ed4d516b93fad730a956f6d",
+    "timestamp": "2026-08-03T06:15:57.900Z",
+    "source": "profile:0001179821",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/68afa15d0d4480bec77595dca588fe87110f09fb34bc60b6a0e18e0cbcd72172",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.900Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

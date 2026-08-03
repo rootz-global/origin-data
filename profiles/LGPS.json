@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LGPS",
+  "name": "LOGPROSTYLE INC.",
+  "cik": "0002040290",
+  "summary": "LogProstyle Inc. is a Japanese holding company operating through subsidiaries in real estate renovation and resale, real estate development, hotel management, and restaurant management. Key offerings include renovated condominium units sold under the 'Log Mansion' brand featuring natural solid wood interiors, development of residential condominiums, and operation of ryokan-style urban hotels ('Machinaka Ryokan') in Tokyo, Yokohama, and Okinawa targeting families and international tourists.",
+  "products": [
+    {
+      "name": "Log Mansion",
+      "type": "service",
+      "description": "Renovated condominium units featuring natural solid wood interiors, sold primarily in central Tokyo."
+    },
+    {
+      "name": "Machinaka Ryokan",
+      "type": "service",
+      "description": "Ryokan-style urban hotels with tatami flooring, private saunas, and open-air baths in city locations."
+    },
+    {
+      "name": "LogRenove",
+      "type": "platform",
+      "description": "Proprietary online media platform used to market and sell renovated condominium units."
+    },
+    {
+      "name": "Residential Condominium Development",
+      "type": "service",
+      "description": "Development of new residential condominiums from land acquisition through design and sales."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Spartan Capital Securities, LLC",
+      "partnership_type": "strategic",
+      "description": "Lead underwriter for the Company's IPO on NYSE American, raising $10 million gross proceeds in March 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cogency Global Inc.",
+      "partnership_type": "strategic",
+      "description": "U.S. agent for service of process, located in New York.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LGPS/profile",
+  "origin": {
+    "leaf": "22208aec34a69850fe7c8845fd398216fa5494f3bb5bea4003229ab040418295",
+    "parent": "23772e302733559cdbc8064f360d0188fe543c3699124266f619a2d8ce9bb497",
+    "timestamp": "2026-08-03T06:15:57.363Z",
+    "source": "profile:0002040290",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/22208aec34a69850fe7c8845fd398216fa5494f3bb5bea4003229ab040418295",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.363Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -8,12 +8,15 @@
   "sic_description": "Pharmaceutical Preparations",
   "state_of_incorporation": null,
   "headquarters": null,
-  "founded": null,
+  "founded": "2015",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Apollomics Inc. is a development-stage biotechnology company founded in May 2015, focused on discovering and developing oncology drug candidates. Its most advanced product candidate is vebreltinib, a MET inhibitor requiring additional clinical development and regulatory approval. The company has no approved products or product sales revenue and is pursuing partnerships for development and commercialization, including a collaboration with LaunXP for vebreltinib in Asia.",
+  "tags": [
+    "oncology",
+    "biotechnology/pharmaceutical"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/APLM",
   "origin": {
-    "leaf": "ec0c073ae75b3dcc9730b1b506b251fdd2d7e6ba9dbcc4030d26b3896e78f1cc",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.670Z",
-    "source": null,
+    "leaf": "0b39b93afff6d0062eb4f8b91b919783b1b64eb1cece752c70a643b83d87558c",
+    "parent": "e9b4393bd608994fd88e0f66b3b7305c51b208ebd764ada3b8efa8f2c5314d55",
+    "timestamp": "2026-08-03T06:15:21.168Z",
+    "source": "0000950170-25-050531",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ec0c073ae75b3dcc9730b1b506b251fdd2d7e6ba9dbcc4030d26b3896e78f1cc",
+    "verify": "https://origin.rootz.global/api/verify/0b39b93afff6d0062eb4f8b91b919783b1b64eb1cece752c70a643b83d87558c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.670Z",
+    "exported_at": "2026-08-03T06:15:21.168Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

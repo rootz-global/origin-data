@@ -1,0 +1,25 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TARSF",
+  "name": "Silver North Resources Ltd.",
+  "cik": "0001409036",
+  "summary": "Silver North Resources Ltd. is a Canadian mineral exploration company engaged in the acquisition and exploration of mineral properties. Formerly known as Alianza Minerals Ltd. and Tarsis Resources Ltd., the company holds exploration-stage properties with no proven mineral reserves, no producing mines, and no revenue from operations since incorporation. It is classified as an exploration-stage company focused primarily on silver and other mineral exploration in Canada.",
+  "live_api": "https://origin.rootz.global/api/company/TARSF/profile",
+  "origin": {
+    "leaf": "bd8354911ce02b64ce87bbc404af39d9104fa85a66c036c2cd28c5afa21cf244",
+    "parent": "a9a960c781daac59bcd66de3c1f8b5f79c562cb8fff9ecc50dfd45849c8c8133",
+    "timestamp": "2026-08-03T06:15:56.611Z",
+    "source": "profile:0001409036",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/bd8354911ce02b64ce87bbc404af39d9104fa85a66c036c2cd28c5afa21cf244",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.611Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

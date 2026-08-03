@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "TOP Ships Inc. is a Marshall Islands-incorporated company engaged in the ownership and operation of tanker vessels. The company is listed on NYSE American and operates through subsidiaries in the Marshall Islands and other offshore jurisdictions. It has issued Series G Preferred Shares to Central Mare as part of a Tanker SPA transaction and maintains an active shelf registration for securities offerings.",
+  "tags": [
+    "marine-shipping",
+    "tanker-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TOPS",
   "origin": {
-    "leaf": "8dcd2dd437490e8241349d05997de02527389456ea3939149e31e2fc4025de72",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.992Z",
-    "source": null,
+    "leaf": "4424c6d059b519e7e9997d4149cb8868948d6ccf727f12c53bf9d76cd91153ac",
+    "parent": "4c26acddd0a320bc309d3b661d8b696f4805a9271d110943ef3de754cab590dc",
+    "timestamp": "2026-08-03T06:15:23.129Z",
+    "source": "0001140361-26-012456",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8dcd2dd437490e8241349d05997de02527389456ea3939149e31e2fc4025de72",
+    "verify": "https://origin.rootz.global/api/verify/4424c6d059b519e7e9997d4149cb8868948d6ccf727f12c53bf9d76cd91153ac",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.992Z",
+    "exported_at": "2026-08-03T06:15:23.129Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

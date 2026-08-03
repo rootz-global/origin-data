@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Quantum Biopharma Ltd. is a biotechnology corporation focused on developing Lucid-MS, a patented new chemical entity targeting the treatment of multiple sclerosis (MS). The company holds an exclusive license from the University Health Network (UHN) for intellectual property associated with Lucid-MS. It has no approved products or product revenue. The company also licenses proprietary intellectual property related to its 'unbuzzd' brand to Unbuzzd and Celly U.S. under an Amended and Restated Exclusive License Agreement.",
+  "tags": [
+    "biotechnology/biopharmaceuticals",
+    "multiple-sclerosis-treatment",
+    "consumer-health-products"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/QNTM",
   "origin": {
-    "leaf": "bb3273e24c482eef84f974dcf0483e149a79868f8c9de7a6f1b95fe94aec642f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.879Z",
-    "source": null,
+    "leaf": "766c1eea3509ebe5ffeb3c90839cf8098de0e0121d6b3da4578870f020069b95",
+    "parent": "4e5e02533781733c2219b620e3a3e0bf1a23b003eff4dcdd85f9efa08ddfd689",
+    "timestamp": "2026-08-03T06:15:22.269Z",
+    "source": "0001185185-26-001069",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bb3273e24c482eef84f974dcf0483e149a79868f8c9de7a6f1b95fe94aec642f",
+    "verify": "https://origin.rootz.global/api/verify/766c1eea3509ebe5ffeb3c90839cf8098de0e0121d6b3da4578870f020069b95",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.879Z",
+    "exported_at": "2026-08-03T06:15:22.269Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

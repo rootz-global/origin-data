@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Mogo Inc. (operating under Orion Digital Corp. ticker ORIO) is a Canadian fintech company offering a suite of financial products and services including consumer loans, investment management, and digital payments. Key subsidiaries include MogoTrade (registered investment platform), Mogo Asset Management Inc. (portfolio and fund management), and Carta (payment industry solutions). The company also holds an investment in WonderFi, a cryptocurrency-related entity.",
+  "tags": [
+    "consumer-lending",
+    "digital-payments",
+    "investment-management",
+    "cryptocurrency",
+    "open-banking-frameworks",
+    "artificial-intelligence-and-machine-learning",
+    "open-source-software"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ORIO",
   "origin": {
-    "leaf": "17ac44ea473b54d3f32043a06461f545c4fd8e9753a40259a2bf77845e5e8000",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.845Z",
-    "source": null,
+    "leaf": "c11acb10f129f7fdbb25a242af49a4e9d888fad53d47772c78048aa098f84e33",
+    "parent": "42dfd3cdb2a3a612a02ddaf9781af411c7313fe0a3604cf4a3f81c9f516c362f",
+    "timestamp": "2026-08-03T06:15:21.835Z",
+    "source": "0000950170-25-060208",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/17ac44ea473b54d3f32043a06461f545c4fd8e9753a40259a2bf77845e5e8000",
+    "verify": "https://origin.rootz.global/api/verify/c11acb10f129f7fdbb25a242af49a4e9d888fad53d47772c78048aa098f84e33",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.845Z",
+    "exported_at": "2026-08-03T06:15:21.835Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

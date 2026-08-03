@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "YXT",
+  "name": "YXT.COM GROUP HOLDING Ltd",
+  "cik": "0001872090",
+  "summary": "YXT.COM GROUP HOLDING Ltd (rebranded as Radnova) is a China-based provider of AI-enabled enterprise productivity solutions. The company offers a SaaS model integrating software and content for corporate learning and digital transformation. Its platform covers assessment, learning, practice, testing, and evaluation. As of December 31, 2024, it served 2,405 subscription customers across approximately 20 industries, offering over 8,700 courses with 21,500+ learning hours.",
+  "products": [
+    {
+      "name": "Cloud-based Learning Platform",
+      "type": "platform",
+      "description": "SaaS platform supporting assessment, learning, practice, test and evaluation for enterprise corporate training, available in lite, standard, professional and flagship versions."
+    },
+    {
+      "name": "Corporate Learning Content",
+      "type": "service",
+      "description": "Over 8,700 courses covering ~20 industries with 21,500+ learning hours, including 7,000+ hours of proprietary courses for corporate training."
+    },
+    {
+      "name": "AI Copilot Tools",
+      "type": "software",
+      "description": "AI-augmented task copilots including speech recognition, adaptive learning, intelligent practice partner, anti-cheating for exams, and simulation training."
+    },
+    {
+      "name": "Personalized Recommendation Engine",
+      "type": "software",
+      "description": "Designs personalized learning paths for employees based on position and required skills using knowledge maps and industry insights."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Tencent WeCom",
+      "partnership_type": "strategic",
+      "description": "Third-party platform collaboration allowing users to access YXT software through WeCom.",
+      "start_date": null
+    },
+    {
+      "partner_name": "AliDingTalk",
+      "partnership_type": "strategic",
+      "description": "Third-party platform collaboration allowing users to access YXT software through DingTalk.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Lark",
+      "partnership_type": "strategic",
+      "description": "Third-party platform collaboration allowing users to access YXT software through Lark.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CEIBS Publishing Group Limited",
+      "partnership_type": "strategic",
+      "description": "YXT acquired 60% equity interest in CEIBS PG in June 2020; later deconsolidated in January 2024 following arbitration award.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/YXT/profile",
+  "origin": {
+    "leaf": "957a877f5d9763485694c5b18f630a24e8119e9a2e4bba9a585b0a525b1f3819",
+    "parent": "3f0005ff064efe2181258d4a3f7e4b27d595b0c98f0dee28e81c33f262c15e14",
+    "timestamp": "2026-08-03T06:15:56.532Z",
+    "source": "profile:0001872090",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/957a877f5d9763485694c5b18f630a24e8119e9a2e4bba9a585b0a525b1f3819",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.532Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

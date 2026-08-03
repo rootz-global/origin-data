@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "AGM Group Holdings Inc. is a BVI-incorporated holding company conducting operations primarily through subsidiaries in China. The company is involved in cryptocurrency-related business, including bitcoin network operations and blockchain technology. It operates through direct subsidiaries in PRC, Hong Kong, Singapore, Canada, and the British Virgin Islands, with no variable interest entity structure.",
+  "tags": [
+    "cryptocurrency-mining",
+    "blockchain-technology",
+    "china",
+    "bitcoin-network-protocols"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AGMH",
   "origin": {
-    "leaf": "b8828a15278ff24a35e6623b0721015c05a3265198b895a901067b796e19d703",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.565Z",
-    "source": null,
+    "leaf": "6917c2cf874b93b2b63cda8e7d799c9325850f2f0d70f32ab0b93e0624f5381b",
+    "parent": "a58a924598f8d7bf71b12334638673ad4a618a6d29d26c630983c0dde9f73442",
+    "timestamp": "2026-08-03T06:15:25.762Z",
+    "source": "0001213900-25-042324",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b8828a15278ff24a35e6623b0721015c05a3265198b895a901067b796e19d703",
+    "verify": "https://origin.rootz.global/api/verify/6917c2cf874b93b2b63cda8e7d799c9325850f2f0d70f32ab0b93e0624f5381b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.565Z",
+    "exported_at": "2026-08-03T06:15:25.762Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

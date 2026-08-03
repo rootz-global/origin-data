@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Genenta Science S.p.A. is an Italian clinical-stage biotechnology company developing lentiviral-based gene therapy product candidates, primarily Temferon for glioblastoma multiforme. The company has never generated revenue and is evolving into a next-generation strategic industrial consolidator focused on acquiring privately held businesses in national-security regulated sectors under Italy's Golden Power legislation, spanning Biotechnology, Defense, Aerospace, and National Security.",
+  "tags": [
+    "oncology-/-immuno-oncology",
+    "gene-therapy",
+    "defense-and-aerospace",
+    "national-security-regulated-sectors",
+    "biological-license-application-(bla)",
+    "marketing-authorization-application-(maa)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GNTA",
   "origin": {
-    "leaf": "26efc3288bd01b86ca170bc03be2077f07b0f258fd1c0b71d4413e1eea26ea2e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.962Z",
-    "source": null,
+    "leaf": "69ce7643003c866c69d7140367c71fcd66febd7b7b42eadad90e2d353d654a6a",
+    "parent": "72fa6188f12126f6cb9e3bdbe7bfab06034d1ec2d152cf3f73ac31662b5b4c07",
+    "timestamp": "2026-08-03T06:15:23.000Z",
+    "source": "0001493152-26-014387",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/26efc3288bd01b86ca170bc03be2077f07b0f258fd1c0b71d4413e1eea26ea2e",
+    "verify": "https://origin.rootz.global/api/verify/69ce7643003c866c69d7140367c71fcd66febd7b7b42eadad90e2d353d654a6a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.962Z",
+    "exported_at": "2026-08-03T06:15:23.000Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

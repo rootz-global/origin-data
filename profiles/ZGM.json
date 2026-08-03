@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZGM",
+  "name": "Zenta Group Co Ltd",
+  "cik": "0002011458",
+  "summary": "Zenta Group Company Limited is a Cayman Islands holding company incorporated on March 20, 2023, operating through Macau subsidiaries: Lason Investment Consulting Company Limited, Lason Management Service Limited, and Lapis Financial Technology Limited. The company provides investment consulting, management services, and financial technology services in Macau. It has no operations or subsidiaries in mainland China.",
+  "products": [
+    {
+      "name": "Investment Consulting Services",
+      "type": "service",
+      "description": "Investment consulting services provided through Lason Investment Consulting Company Limited in Macau."
+    },
+    {
+      "name": "Management Services",
+      "type": "service",
+      "description": "Management services provided through Lason Management Service Limited in Macau."
+    },
+    {
+      "name": "Financial Technology Services",
+      "type": "platform",
+      "description": "Financial technology services provided through Lapis Financial Technology Limited in Macau."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Unnamed Consultant",
+      "partnership_type": "strategic",
+      "description": "Consultancy agreement signed June 24, 2024, consultant to receive 4.60% of Zenta Group issued share capital prior to registration statement effectiveness.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unnamed Consulting Company",
+      "partnership_type": "strategic",
+      "description": "Consultancy agreement signed July 2, 2024, consulting company to receive 1.15% of Zenta Group issued share capital prior to registration statement effectiveness.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZGM/profile",
+  "origin": {
+    "leaf": "b59d0098b721e7d12b070acb9edb944ab134750a0e1cf375f53db37c00e9864c",
+    "parent": "0e7c092bd831fffa38c1a2fba9be54c19f5052b72136ecadb60d108db9351015",
+    "timestamp": "2026-08-03T06:15:56.625Z",
+    "source": "profile:0002011458",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b59d0098b721e7d12b070acb9edb944ab134750a0e1cf375f53db37c00e9864c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.625Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

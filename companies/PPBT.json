@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Purple Biotech Ltd. is a clinical-stage biotechnology company focused on developing oncology therapeutic candidates. Its pipeline includes IM1240, IM1305, CM24, and NT219. The company acquires and develops combination products and novel therapeutic candidates, relying on third-party manufacturers and collaborators. It operates under licenses from Yissum Research and Development Company and Tel Hashomer Medical Research Infrastructure and Services Ltd.",
+  "tags": [
+    "oncology",
+    "clinical-stage-biopharmaceuticals",
+    "international-conference-of-harmonization-q7-guidance"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PPBT",
   "origin": {
-    "leaf": "016f612ba17eff2c97c58d6cecee8bcb4f5899cc5f39927aaa9f94a9717d1fec",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.305Z",
-    "source": null,
+    "leaf": "3fd11d7d0c10af73929fca319c26654d93d04c3d3f0e2c194a1653cf1f2c6064",
+    "parent": "301e02a8d11db605b890928ef7356cc4923d0cab9e69da624d0b9678df650861",
+    "timestamp": "2026-08-03T06:15:24.874Z",
+    "source": "0001213900-26-031365",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/016f612ba17eff2c97c58d6cecee8bcb4f5899cc5f39927aaa9f94a9717d1fec",
+    "verify": "https://origin.rootz.global/api/verify/3fd11d7d0c10af73929fca319c26654d93d04c3d3f0e2c194a1653cf1f2c6064",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.305Z",
+    "exported_at": "2026-08-03T06:15:24.874Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

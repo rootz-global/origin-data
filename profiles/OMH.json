@@ -1,0 +1,83 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "OMH",
+  "name": "Ohmyhome Ltd",
+  "cik": "0001944902",
+  "summary": "Ohmyhome Ltd operates a one-stop-shop property technology platform in Singapore and Malaysia, offering end-to-end property transaction services including brokerage (via in-house Super Agents), mortgage solutions, legal and conveyancing services, renovation, moving, and relocation services. Brokerage is the core business, generating S$3,906,953 (36% of total revenue) in 2024. The platform serves home buyers and sellers through an integrated online platform and mobile application.",
+  "products": [
+    {
+      "name": "Ohmyhome Platform",
+      "type": "platform",
+      "description": "Integrated online property platform offering end-to-end property transaction services including brokerage, mortgage, legal, renovation, and moving services."
+    },
+    {
+      "name": "Brokerage Services",
+      "type": "service",
+      "description": "In-house Super Agent-led property brokerage services for home buyers and sellers in Singapore and Malaysia."
+    },
+    {
+      "name": "Mortgage Solutions",
+      "type": "service",
+      "description": "Mortgage referral and advisory services provided in partnership with banks."
+    },
+    {
+      "name": "Legal and Conveyancing Services",
+      "type": "service",
+      "description": "Legal advice and conveyancing services offered through partner law firms."
+    },
+    {
+      "name": "Renovation Services",
+      "type": "service",
+      "description": "Renovation works subcontracted to third-party contractors via the platform."
+    },
+    {
+      "name": "Moving and Relocation Services",
+      "type": "service",
+      "description": "Professional moving and housing-related services offered through third-party movers on the platform."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Partner banks",
+      "partnership_type": "strategic",
+      "description": "Banks partnered to provide mortgage solutions to platform customers.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Partner law firms",
+      "partnership_type": "strategic",
+      "description": "Law firms providing legal advice and conveyancing services through the platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Professional movers",
+      "partnership_type": "strategic",
+      "description": "Third-party moving companies offering relocation services on the platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Contractors",
+      "partnership_type": "strategic",
+      "description": "Third-party contractors subcontracted to perform renovation works for customers.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/OMH/profile",
+  "origin": {
+    "leaf": "dbf224ddf11ad3c14ff2ef4dc6fccf3994cca08a8963a94e38c23170b1e91b1c",
+    "parent": "9d0cd151ac9968a9d785e06b4ce1d7fb63e63363777ceffb0095006d42e37276",
+    "timestamp": "2026-08-03T06:15:55.484Z",
+    "source": "profile:0001944902",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/dbf224ddf11ad3c14ff2ef4dc6fccf3994cca08a8963a94e38c23170b1e91b1c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.484Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

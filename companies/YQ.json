@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "17 Education & Technology Group Inc. (YQ) is a China-based educational technology company. After ceasing K-12 academic after-school tutoring services in mainland China at end of 2021 due to regulatory changes, the company pivoted to teaching and learning SaaS offerings launched in September 2021, targeting regional educational authorities, public and private schools with digital tools covering in-class interaction, class preparation, homework, academic assessment, and school-parent communication.",
+  "tags": [
+    "k-12-education-technology",
+    "teaching-and-learning-saas-for-schools-and-educational-authorities",
+    "china-private-education-industry",
+    "after-school-tutoring-(discontinued)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YQ",
   "origin": {
-    "leaf": "92ed3cfa6d0996ab2e3cbf407dd03dcb269f2415b3af3d45f9dbb23b8a766402",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.955Z",
-    "source": null,
+    "leaf": "5a52b868940c0523ea6388395a8e10e788339ce72da9c5e539f3d51f9d7651b7",
+    "parent": "0a2e7129df74e20b7f5e8bf541287f5182a121715587f0f41742945487e784d2",
+    "timestamp": "2026-08-03T06:15:22.922Z",
+    "source": "0000950170-25-058824",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/92ed3cfa6d0996ab2e3cbf407dd03dcb269f2415b3af3d45f9dbb23b8a766402",
+    "verify": "https://origin.rootz.global/api/verify/5a52b868940c0523ea6388395a8e10e788339ce72da9c5e539f3d51f9d7651b7",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.955Z",
+    "exported_at": "2026-08-03T06:15:22.922Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

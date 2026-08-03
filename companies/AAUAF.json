@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Almaden Minerals Ltd is a mineral exploration company focused on the discovery and development of mineral deposits. The company engages in the acquisition, exploration, and development of mineral properties, primarily targeting gold and silver deposits. Almaden conducts exploration activities on various mineral properties and generates royalty interests from its exploration work.",
+  "tags": [
+    "mineral-exploration",
+    "gold-and-silver-mining"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AAUAF",
   "origin": {
-    "leaf": "b6c9b898bc346b337b042b5929fc166a5f723a293e2e350f9219e865e0b8f72b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.841Z",
-    "source": null,
+    "leaf": "25f2d806a69266364035a99ff630a0f3aa176d60c2e399e4737cb79bf4c492a0",
+    "parent": "ef48f57fc597997156a78b505b81bc92522f45654a6b3e804ebaaf79953555e5",
+    "timestamp": "2026-08-03T06:15:21.800Z",
+    "source": "0001171843-26-001802",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b6c9b898bc346b337b042b5929fc166a5f723a293e2e350f9219e865e0b8f72b",
+    "verify": "https://origin.rootz.global/api/verify/25f2d806a69266364035a99ff630a0f3aa176d60c2e399e4737cb79bf4c492a0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.841Z",
+    "exported_at": "2026-08-03T06:15:21.800Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EHLD",
+  "name": "Euroholdings Ltd.",
+  "cik": "0002032779",
+  "summary": "Euroholdings Ltd. is an independent publicly traded shipping company focused on managing elder container vessels (older than twenty-five years) and other maritime opportunities. Formed via a spin-off from Euroseas Ltd., the company operates vintage containerships including the 1999-built M/V Joanna and the 1997-built M/V Aegean Express, chartering vessels in the international container shipping industry.",
+  "products": [
+    {
+      "name": "M/V Joanna",
+      "type": "service",
+      "description": "1999-built containership operated under time charter in international container shipping markets."
+    },
+    {
+      "name": "M/V Aegean Express",
+      "type": "service",
+      "description": "1997-built containership operated under time charter in international container shipping markets."
+    },
+    {
+      "name": "M/V Diamantis P",
+      "type": "service",
+      "description": "1998-built containership, recently sold, contributed to Euroholdings as part of spin-off from Euroseas Ltd."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Euroseas Ltd.",
+      "partnership_type": "strategic",
+      "description": "Parent company that contributed three vessel subsidiaries to Euroholdings via spin-off and distributed Euroholdings shares to its shareholders.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EHLD/profile",
+  "origin": {
+    "leaf": "249c6cfe95634a916f1aaeeb907b0fb90975dc89e303b97cc376b55cd7ce665d",
+    "parent": "0314d719017c1955b076ab2057fe7579f9b83dae2c4f6bca6e6a8b999e3f0ddb",
+    "timestamp": "2026-08-03T06:15:56.520Z",
+    "source": "profile:0002032779",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/249c6cfe95634a916f1aaeeb907b0fb90975dc89e303b97cc376b55cd7ce665d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.520Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

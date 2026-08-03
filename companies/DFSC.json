@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "DEFSEC Technologies Inc. is an early-stage defense and security company focused on less-lethal and counter-threat products for military and homeland security markets. Its product lines include the ARWEN launcher and ammunition (less-lethal), and counter-threat systems under development. The company also provides government service contracts including software engineering and Land C4ISR (command, control, communications, computers, intelligence, surveillance and reconnaissance) services through the DSEF program.",
+  "tags": [
+    "military",
+    "homeland-security",
+    "less-lethal-weapons",
+    "counter-threat-systems",
+    "government-service-contracts"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DFSC",
   "origin": {
-    "leaf": "4e4fa5d37bf487eefc74b8c1945ed444de0735852faf026def33e87836ff2b1f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.432Z",
-    "source": null,
+    "leaf": "5d271c56713b60ff902fe20ec6976e9bf1c73f458d4fbbb6d6940afc76532d12",
+    "parent": "53c606629138cabfb362ee48729ae624f3626950651b9194280448640b3ecba7",
+    "timestamp": "2026-08-03T06:15:25.312Z",
+    "source": "0001104659-25-124926",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4e4fa5d37bf487eefc74b8c1945ed444de0735852faf026def33e87836ff2b1f",
+    "verify": "https://origin.rootz.global/api/verify/5d271c56713b60ff902fe20ec6976e9bf1c73f458d4fbbb6d6940afc76532d12",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.432Z",
+    "exported_at": "2026-08-03T06:15:25.312Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

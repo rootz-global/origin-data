@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "EPWK Holdings Ltd. operates an online freelance marketplace platform that connects buyers (business customers) with sellers (freelancers). The platform facilitates transactions for services including software development, logo design, brand marketing, copywriting, video editing, and 3D modeling. The company charges transaction fees and service fees on completed engagements and has experienced growing user numbers, though it has incurred net losses of $10.44 million, $1.20 million, and $1.08 million for fiscal years 2025, 2024, and 2023 respectively.",
+  "tags": [
+    "freelance-services-marketplace",
+    "business-to-freelancer-services",
+    "software-development-services",
+    "creative-and-design-services",
+    "digital-marketing-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EPWKF",
   "origin": {
-    "leaf": "6941f255c1acca0b76b228d0709fc659a261e11f0ffa689634748eac1de58f64",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.511Z",
-    "source": null,
+    "leaf": "d2608400f6f461405e5dec720681ae283789996e0c2b96af3d0ef040a1ec8dcb",
+    "parent": "48b42050755c1ad2821ff7b03b985f9b52a621e56ac95f67e959b8504917e94e",
+    "timestamp": "2026-08-03T06:15:25.579Z",
+    "source": "0001213900-26-004153",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6941f255c1acca0b76b228d0709fc659a261e11f0ffa689634748eac1de58f64",
+    "verify": "https://origin.rootz.global/api/verify/d2608400f6f461405e5dec720681ae283789996e0c2b96af3d0ef040a1ec8dcb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.511Z",
+    "exported_at": "2026-08-03T06:15:25.580Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

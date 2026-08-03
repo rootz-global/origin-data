@@ -7,13 +7,16 @@
   "sic": "6531",
   "sic_description": "Real Estate Agents & Managers (For Others)",
   "state_of_incorporation": "D8",
-  "headquarters": null,
+  "headquarters": "Missouri, United States (also operates in Beijing)",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "TDH Holdings, Inc. (PETZ) is a commercial real estate management company focused on managing, acquiring, and leasing commercial properties. The company previously operated a restaurant business segment, which was fully discontinued in June 2024 when it sold its equity interests in Far Lings Inc. and Bo Lings Chinese Restaurant, Inc. Current revenue is substantially generated from its commercial real estate management business, with properties concentrated in Missouri, United States and Beijing.",
+  "tags": [
+    "commercial-real-estate-management",
+    "restaurant-industry-(discontinued)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PETZ",
   "origin": {
-    "leaf": "c5d69905316a086286adee48347db7ea36e2c7273d26158cb6f4ddcfe41c1244",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.032Z",
-    "source": null,
+    "leaf": "86d8cc1a6baab6f17495b155b8232b2cef876407ab5c578934761785c24fdb78",
+    "parent": "5e6892de9cff2b3eb6ea8c271cbddddfd2078335b10cafcf5975f7376e6c9755",
+    "timestamp": "2026-08-03T06:15:23.465Z",
+    "source": "0001213900-25-035775",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c5d69905316a086286adee48347db7ea36e2c7273d26158cb6f4ddcfe41c1244",
+    "verify": "https://origin.rootz.global/api/verify/86d8cc1a6baab6f17495b155b8232b2cef876407ab5c578934761785c24fdb78",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.033Z",
+    "exported_at": "2026-08-03T06:15:23.465Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

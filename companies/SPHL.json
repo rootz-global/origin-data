@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Springview Holdings Ltd is a Singapore-based building and construction company providing interior fitting-out, construction, and building projects, including Addition and Alteration (A&A) work. The company serves private sector customers, securing contracts through invited tenders. It relies on foreign workers, subcontractors, and suppliers of materials such as sand, cement, solid wood, and plywood to fulfill its contractual obligations.",
+  "tags": [
+    "construction-industry-in-singapore",
+    "private-sector-building-and-construction-clients",
+    "building-control-act-1989-of-singapore",
+    "builders-licensing-scheme-(commissioner-of-building-control)",
+    "building-and-construction-authority-(bca)-regulations",
+    "employment-of-foreign-manpower-act-1990-of-singapore"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SPHL",
   "origin": {
-    "leaf": "9e2a57a31a93e3415f64afa0a7a2210e471d6d7a366ee8681584a84e22c5589d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.347Z",
-    "source": null,
+    "leaf": "33faab7c23870c2e31f8cdedb0d0404772fa44f6a2ca0a6057a828b3c22ff5fc",
+    "parent": "fb77b54f14f35691929efd993636e4cfc9ba63de98251ad2016581e6a9944455",
+    "timestamp": "2026-08-03T06:15:25.025Z",
+    "source": "0001213900-25-036079",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9e2a57a31a93e3415f64afa0a7a2210e471d6d7a366ee8681584a84e22c5589d",
+    "verify": "https://origin.rootz.global/api/verify/33faab7c23870c2e31f8cdedb0d0404772fa44f6a2ca0a6057a828b3c22ff5fc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.347Z",
+    "exported_at": "2026-08-03T06:15:25.025Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

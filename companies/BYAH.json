@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
-  "tags": [],
+  "summary": "Park Ha Biological Technology Co., Ltd. is a PRC-based holding company operating through its subsidiaries, including Xinzhan, which conducts franchise business and holds a medical device operation permit. The company operates stores in China. It is incorporated offshore but conducts its main business domestically in the PRC. Specific biological technology products or services are not detailed in the provided section.",
+  "tags": [
+    "prc-domestic-market",
+    "franchise-business"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/BYAH",
   "origin": {
-    "leaf": "735a141ce83e885c0472937c6fa9a802a0b6b61266c26dc313509575c5636268",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.482Z",
-    "source": null,
+    "leaf": "6f35ca341e359ebcd77da71e6432bf58c5f8f71b1d626c2d8546d475f4b2a35d",
+    "parent": "f95bb4ba76340d00c6d8b0438d0dbc141e5b86db598030b864c0091cf10f247c",
+    "timestamp": "2026-08-03T06:15:25.480Z",
+    "source": "0001213900-26-021984",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/735a141ce83e885c0472937c6fa9a802a0b6b61266c26dc313509575c5636268",
+    "verify": "https://origin.rootz.global/api/verify/6f35ca341e359ebcd77da71e6432bf58c5f8f71b1d626c2d8546d475f4b2a35d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.482Z",
+    "exported_at": "2026-08-03T06:15:25.480Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

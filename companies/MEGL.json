@@ -8,12 +8,16 @@
   "sic_description": "Finance Services",
   "state_of_incorporation": "D8",
   "headquarters": null,
-  "founded": null,
+  "founded": "2017",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Magic Empire Global Ltd (MEGL) is a Hong Kong-based holding company providing corporate finance advisory services. The company offers sponsor services, financial advisory, and corporate finance services to clients seeking listings on the Hong Kong Stock Exchange. MEGL began providing corporate finance advisory services in February 2017 and operates exclusively in Hong Kong through licensed subsidiaries regulated by the Securities and Futures Commission (SFC).",
+  "tags": [
+    "hong-kong-corporate-finance-market",
+    "hong-kong-capital-markets",
+    "ipo-and-listing-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MEGL",
   "origin": {
-    "leaf": "2e4cbd5fae25c9fd4e6d4c3e116691c9783f235649c0f31928b8f04ea24b6b0d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.362Z",
-    "source": null,
+    "leaf": "e5b1f3a3702731b727189b46f5ddc3a548d9289e379e3e636fe47152a21f53b9",
+    "parent": "717f03d67fb57678548bde6b4cdefecede27701ca885bef071ff0415f2bff70e",
+    "timestamp": "2026-08-03T06:15:25.082Z",
+    "source": "0001641172-25-004566",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2e4cbd5fae25c9fd4e6d4c3e116691c9783f235649c0f31928b8f04ea24b6b0d",
+    "verify": "https://origin.rootz.global/api/verify/e5b1f3a3702731b727189b46f5ddc3a548d9289e379e3e636fe47152a21f53b9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.362Z",
+    "exported_at": "2026-08-03T06:15:25.082Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

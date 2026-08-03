@@ -8,12 +8,16 @@
   "sic_description": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
   "state_of_incorporation": "L3",
   "headquarters": null,
-  "founded": null,
+  "founded": "2004",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "CollPlant Biotechnologies Ltd is a regenerative and aesthetic medicine company focused on medical aesthetics and 3D bioprinting of tissues and organs. The company develops and produces recombinant human collagen (rhCollagen) derived from tobacco plants, used in products including 3D-bioprinted breast implants and bioinks. It finances operations through product sales, technology licensing, development milestone payments, and public offerings, and has incurred significant losses since its 2004 inception.",
+  "tags": [
+    "medical-aesthetics",
+    "3d-bioprinting-of-tissues-and-organs",
+    "regenerative-medicine"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CLGN",
   "origin": {
-    "leaf": "63a7f905727b677d388616aa78b99f0feea7a5382b34c750632997a857fc0eae",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.274Z",
-    "source": null,
+    "leaf": "88c115134888072dd8bca7e1523d53df1e5d47493c0fe8a7769a7b38efa04e48",
+    "parent": "7243b58e40f27c9ac24a0aed7f0821aabcae903423684a14c7ed61eb0d049671",
+    "timestamp": "2026-08-03T06:15:24.702Z",
+    "source": "0001213900-26-034393",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/63a7f905727b677d388616aa78b99f0feea7a5382b34c750632997a857fc0eae",
+    "verify": "https://origin.rootz.global/api/verify/88c115134888072dd8bca7e1523d53df1e5d47493c0fe8a7769a7b38efa04e48",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.274Z",
+    "exported_at": "2026-08-03T06:15:24.702Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

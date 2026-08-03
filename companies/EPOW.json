@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Sunrise New Energy Co., Ltd. (formerly E-Power Inc.) is a Cayman Islands holding company operating in China through two main entities: Sunrise Guizhou, a joint venture manufacturing and selling graphite anode materials, and SDH (Global Mentor Board (Zibo) Information Technology Co., Ltd.), a VIE operating a knowledge sharing and enterprise service platform in China.",
+  "tags": [
+    "graphite-anode-materials-manufacturing",
+    "knowledge-sharing-and-enterprise-services",
+    "china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EPOW",
   "origin": {
-    "leaf": "bb30c441f33a8384be715dd6e5f9614310d262ad6d1fe034bbd75df00b3e569b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.725Z",
-    "source": null,
+    "leaf": "a09eee1107a528cf263518e75fd9e7c98efcc352dee61e13a9f958956dd6af3f",
+    "parent": "6877fa2cc13d0c4cb96c0b3fa82f8537085a085cc559bc6cad89257a9a0bc3cb",
+    "timestamp": "2026-08-03T06:15:21.400Z",
+    "source": "0001213900-25-044226",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bb30c441f33a8384be715dd6e5f9614310d262ad6d1fe034bbd75df00b3e569b",
+    "verify": "https://origin.rootz.global/api/verify/a09eee1107a528cf263518e75fd9e7c98efcc352dee61e13a9f958956dd6af3f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.725Z",
+    "exported_at": "2026-08-03T06:15:21.400Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NFT Ltd (formerly Takung Art) is transitioning from a PRC-based artwork unit trading platform to an internationally operated business focused on NFT and blockchain-related services. The company provides blockchain-based consulting services to companies engaged in NFT and related businesses, operates an NFT marketplace, and develops blockchain-based online games. Its Tianjin Takung artwork trading platform was suspended by local authorities in November 2021 due to PRC regulatory scrutiny on digital asset businesses.",
+  "tags": [
+    "nft-and-digital-asset-market",
+    "blockchain-consulting",
+    "art-trading-market",
+    "hong-kong",
+    "mainland-china",
+    "international-markets",
+    "blockchain",
+    "nft-(non-fungible-token)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MI",
   "origin": {
-    "leaf": "62c56b6a296c92c2df2e51f6b913d5b82a9d32cf71ad3c5676aef8b5fb51ab2a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.401Z",
-    "source": null,
+    "leaf": "49008aa36f3ec6902cbc0ce7379784dc481c4a872572028068936fe2c0c62bc2",
+    "parent": "ff39aafbed5b43d572dcea4e4f460e0ec06d07746a21700fd41f18b59c7b898c",
+    "timestamp": "2026-08-03T06:15:25.225Z",
+    "source": "0001213900-25-037682",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/62c56b6a296c92c2df2e51f6b913d5b82a9d32cf71ad3c5676aef8b5fb51ab2a",
+    "verify": "https://origin.rootz.global/api/verify/49008aa36f3ec6902cbc0ce7379784dc481c4a872572028068936fe2c0c62bc2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.401Z",
+    "exported_at": "2026-08-03T06:15:25.225Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

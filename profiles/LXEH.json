@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LXEH",
+  "name": "Lixiang Education Holding Co. Ltd.",
+  "cik": "0001814067",
+  "summary": "Lixiang Education Holding Co. Ltd. (LXEH) is a China-based private education company operating K-12 schools. Its operations include Lishui International School, Langfang School, Hainan Jiangcai, and formerly Lianwai School, offering tuition and boarding services. The company uses contractual (VIE) arrangements to generate service revenue from affiliated schools, primarily in Zhejiang and Hebei provinces.",
+  "products": [
+    {
+      "name": "Lishui International School",
+      "type": "service",
+      "description": "K-12 private school in Zhejiang Province offering tuition and boarding services."
+    },
+    {
+      "name": "Langfang School",
+      "type": "service",
+      "description": "Private school in Hebei Province offering tuition and boarding services."
+    },
+    {
+      "name": "Hainan Jiangcai",
+      "type": "service",
+      "description": "Private school entity operated by the company in Hainan, China."
+    },
+    {
+      "name": "Lianwai School",
+      "type": "service",
+      "description": "Formerly consolidated private school; deconsolidated as discontinued operation from September 1, 2021."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LXEH/profile",
+  "origin": {
+    "leaf": "f578c04a92258996e27a6e42feef478fa01367644d611ab6ace30af9e48fbab7",
+    "parent": "585cc6b4cb9957b08014218b0cec07caa424ad5eabefb64a14b59162dd703f4f",
+    "timestamp": "2026-08-03T06:16:03.744Z",
+    "source": "profile:0001814067",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f578c04a92258996e27a6e42feef478fa01367644d611ab6ace30af9e48fbab7",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.744Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

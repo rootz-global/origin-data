@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "HKPD",
+  "name": "Cellyan Biotechnology Co., Ltd",
+  "cik": "0002007702",
+  "summary": "Cellyan Biotechnology Co., Ltd (operating as Hong Kong Pharma) provides OTC pharmaceutical cross-border procurement and distribution services, along with supply chain services including warehousing and logistics, primarily in Hong Kong with customers in Mainland China. The company operates logistics networks, warehousing facilities, and packaging services, serving customers in the international commerce and e-commerce industries.",
+  "products": [
+    {
+      "name": "OTC Pharmaceutical Cross-Border Procurement and Distribution",
+      "type": "service",
+      "description": "Procurement and distribution of over-the-counter pharmaceutical products across borders, primarily between Hong Kong and Mainland China."
+    },
+    {
+      "name": "Supply Chain Services",
+      "type": "service",
+      "description": "End-to-end supply chain solutions including warehousing, logistics, and packaging services for OTC pharmaceutical products."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/HKPD/profile",
+  "origin": {
+    "leaf": "d505f403887dbf3ad696394ba91f2ef2a6800c0ac7a01e3b6a71e809146e43f9",
+    "parent": "8e97ea120a2dd934733dc34eac11ace5d40dd269594c9901ed6e8a737fb24443",
+    "timestamp": "2026-08-03T06:16:01.681Z",
+    "source": "profile:0002007702",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/d505f403887dbf3ad696394ba91f2ef2a6800c0ac7a01e3b6a71e809146e43f9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.681Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

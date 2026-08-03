@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Lixiang Education Holding Co. Ltd. (LXEH) is a China-based private education company operating K-12 schools. Its operations include Lishui International School, Langfang School, Hainan Jiangcai, and formerly Lianwai School, offering tuition and boarding services. The company uses contractual (VIE) arrangements to generate service revenue from affiliated schools, primarily in Zhejiang and Hebei provinces.",
+  "tags": [
+    "private-k-12-education-in-china",
+    "boarding-school-services",
+    "international-school-education"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LXEH",
   "origin": {
-    "leaf": "cf20cdfef7ecb96638eb70373300cd16904c1d0dbf1f2913c74859a87c342270",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.439Z",
-    "source": null,
+    "leaf": "d891492fa2d1ec517fba686c4f5ae4f2f11ab97b3d0c1ea8b4abb80b0dff93ad",
+    "parent": "97a7b94fbf4e4662d215923cbb958a7f3c0f1cbd79e1f33ff8e094f4361a4f73",
+    "timestamp": "2026-08-03T06:15:25.335Z",
+    "source": "0001213900-25-037081",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cf20cdfef7ecb96638eb70373300cd16904c1d0dbf1f2913c74859a87c342270",
+    "verify": "https://origin.rootz.global/api/verify/d891492fa2d1ec517fba686c4f5ae4f2f11ab97b3d0c1ea8b4abb80b0dff93ad",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.439Z",
+    "exported_at": "2026-08-03T06:15:25.335Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

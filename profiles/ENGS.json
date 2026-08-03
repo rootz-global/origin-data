@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ENGS",
+  "name": "Energys Group Ltd",
+  "cik": "0001971828",
+  "summary": "Energys Group Ltd is an energy management company that designs and markets LED lighting retrofit products and smart building systems. Key offerings include LED fixtures, the IntelliMesh WiFi/Bluetooth mesh lighting control system, IntelliDim power optimizers, energy meters, valve wraps, circadian lighting systems, and IAQ sensors. The company also pursues Lighting as a Service (LaaS) offerings and leverages smart lighting for big data applications, with products manufactured to specification by third-party manufacturers in China.",
+  "products": [
+    {
+      "name": "LED Retrofit Systems",
+      "type": "hardware",
+      "description": "LED lighting fixtures and components for energy-efficient retrofit projects for commercial customers."
+    },
+    {
+      "name": "IntelliMesh",
+      "type": "platform",
+      "description": "WiFi and Bluetooth mesh system for high-speed data transfer and smart lighting control."
+    },
+    {
+      "name": "IntelliDim",
+      "type": "hardware",
+      "description": "Power optimizer for LED lighting systems with dimming capabilities."
+    },
+    {
+      "name": "Energy Meters",
+      "type": "hardware",
+      "description": "Meters for monitoring and managing energy consumption in buildings."
+    },
+    {
+      "name": "Valve Wraps",
+      "type": "hardware",
+      "description": "Energy management hardware component for building systems."
+    },
+    {
+      "name": "Circadian Lighting Systems",
+      "type": "hardware",
+      "description": "Lighting systems designed to support circadian rhythm-based illumination schedules."
+    },
+    {
+      "name": "IAQ Sensors and Controls",
+      "type": "hardware",
+      "description": "Indoor air quality sensors monitoring air flow, CO2, particulates, humidity, VOCs, and other environmental factors."
+    },
+    {
+      "name": "Lighting as a Service (LaaS)",
+      "type": "service",
+      "description": "Service-based model for delivering LED lighting solutions to customers without upfront capital expenditure."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ENGS/profile",
+  "origin": {
+    "leaf": "5220e0f6da88ccb8929464cd72e6b9d06f227bab3d5a03fd7db7ada5f2c4b99b",
+    "parent": "1b03b518a7213662b25237040cea8fb8fab4a4ff381d9b9f43708a9d591fbd0b",
+    "timestamp": "2026-08-03T06:15:55.188Z",
+    "source": "profile:0001971828",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5220e0f6da88ccb8929464cd72e6b9d06f227bab3d5a03fd7db7ada5f2c4b99b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.189Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

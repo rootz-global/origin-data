@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CXXIF",
+  "name": "C21 Investments Inc.",
+  "cik": "0000831609",
+  "summary": "C21 Investments Inc. is a cannabis company operating in Nevada through its Silver State Relief and Silver State Cultivation subsidiaries. The company operates indoor cannabis cultivation and processing in Sparks, Nevada, producing approximately 8,100 pounds of flower annually, and runs four retail cannabis dispensaries in Sparks, Reno (South Reno), and Fernley, Nevada. Excess production is sold into the wholesale market. The company previously operated in Oregon but has fully exited that market.",
+  "products": [
+    {
+      "name": "Cannabis Flower",
+      "type": "hardware",
+      "description": "Indoor-grown cannabis flower produced at Sparks, Nevada cultivation facility, approximately 8,100 pounds annually."
+    },
+    {
+      "name": "Cannabis Trim",
+      "type": "hardware",
+      "description": "Cannabis trim produced at Sparks, Nevada facility, approximately 3,300 pounds annually."
+    },
+    {
+      "name": "Cannabis Retail (Silver State Relief)",
+      "type": "service",
+      "description": "Retail cannabis dispensaries in Sparks, Fernley, and South Reno, Nevada selling medical and recreational cannabis."
+    },
+    {
+      "name": "Cannabis Extraction/Processing",
+      "type": "service",
+      "description": "Cannabis extraction and processing operations at the licensed Sparks, Nevada facility."
+    },
+    {
+      "name": "Cannabis Wholesale",
+      "type": "service",
+      "description": "Wholesale distribution of excess cannabis production into the Nevada wholesale market."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CXXIF/profile",
+  "origin": {
+    "leaf": "da530570c137edf41d0a9c36fd83c0371b658e8875a54008782ba95029fe4dab",
+    "parent": "fa6080a6bbffcf1eebf481cd7ef837fb04fbf2748f661c63dfdd9ddd0c1f7ec3",
+    "timestamp": "2026-08-03T06:15:55.785Z",
+    "source": "profile:0000831609",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/da530570c137edf41d0a9c36fd83c0371b658e8875a54008782ba95029fe4dab",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.785Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

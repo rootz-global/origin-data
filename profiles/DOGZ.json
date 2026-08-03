@@ -1,0 +1,67 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "DOGZ",
+  "name": "Dogness (International) Corp",
+  "cik": "0001707303",
+  "summary": "Dogness (International) Corporation designs and manufactures pet products including traditional leashes, retractable leashes, collars, harnesses, and smart connected products such as smart feeders, fountains, treat dispensers, and robots. Products are manufactured in China and primarily exported to the U.S. and Europe, sold through pet store chains. The company also develops a mobile app platform enabling remote pet interaction via Wi-Fi or cellular connectivity.",
+  "products": [
+    {
+      "name": "Smart Wearable Collars and Harnesses",
+      "type": "hardware",
+      "description": "Integrated electronics with LED lights, pet location tracking, bark feedback, and biodata monitoring."
+    },
+    {
+      "name": "Dogness Smart iPet Robot",
+      "type": "hardware",
+      "description": "Mobile robot with camera, microphone, treat dispenser, and laser pointer for remote pet interaction."
+    },
+    {
+      "name": "Smart Feeder",
+      "type": "hardware",
+      "description": "App-controlled automatic pet feeder enabling remote feeding."
+    },
+    {
+      "name": "Smart Fountain",
+      "type": "hardware",
+      "description": "Connected pet water fountain controllable via Dogness mobile app."
+    },
+    {
+      "name": "Smart Treat Dispenser",
+      "type": "hardware",
+      "description": "Remote-controlled device dispensing treats to pets via mobile app."
+    },
+    {
+      "name": "Traditional and Retractable Leashes",
+      "type": "hardware",
+      "description": "High-quality pet leashes featuring stylish design and rugged engineering, manufactured since 2003."
+    },
+    {
+      "name": "Dogness Mobile App",
+      "type": "platform",
+      "description": "iOS and Android app connecting pet owners to smart products via Wi-Fi or cellular service."
+    },
+    {
+      "name": "Lanyards",
+      "type": "hardware",
+      "description": "Lanyard products manufactured and exported primarily to U.S. and Europe."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/DOGZ/profile",
+  "origin": {
+    "leaf": "aa17e12defad3ab282b86d1653bd71e05e61580e907477be3c27259dbe4f953c",
+    "parent": "0049def194f42ea73f65a2d72404c3fff7ec6faa1017d9391d443650fb4abfd9",
+    "timestamp": "2026-08-03T06:15:56.566Z",
+    "source": "profile:0001707303",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/aa17e12defad3ab282b86d1653bd71e05e61580e907477be3c27259dbe4f953c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.566Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

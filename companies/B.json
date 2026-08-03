@@ -7,13 +7,16 @@
   "sic": "1040",
   "sic_description": "Gold and Silver Ores",
   "state_of_incorporation": "A1",
-  "headquarters": null,
+  "headquarters": "Toronto, Ontario",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Barrick Gold Corp (formerly Barrick Resources Corp) is a gold and silver ore mining company headquartered in Toronto, Ontario, Canada. The company is engaged in the exploration, development, and production of gold and silver ores. It is listed on exchanges and files with the SEC under the 20-F form as a foreign private issuer. Specific operational details are not available in this filing excerpt.",
+  "tags": [
+    "gold-mining",
+    "silver-mining"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/B",
   "origin": {
-    "leaf": "4f0e48e20e8e1ad7b0201f47022d4508c75abcc757bb3dd17ca0dea9078bd869",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.331Z",
-    "source": null,
+    "leaf": "e19702771d0aa7fc118dee4c6d3d8e84ed8cfebb8a0b22555e70dffefd740ef3",
+    "parent": "d9425d47461eab3b1ad7080fd694d94ceb57c2454be44e33cb5d07272cac68c7",
+    "timestamp": "2026-08-03T06:15:03.065Z",
+    "source": "9999999997-02-026337",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4f0e48e20e8e1ad7b0201f47022d4508c75abcc757bb3dd17ca0dea9078bd869",
+    "verify": "https://origin.rootz.global/api/verify/e19702771d0aa7fc118dee4c6d3d8e84ed8cfebb8a0b22555e70dffefd740ef3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.331Z",
+    "exported_at": "2026-08-03T06:15:03.065Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

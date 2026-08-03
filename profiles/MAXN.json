@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MAXN",
+  "name": "Maxeon Solar Technologies, Ltd.",
+  "cik": "0001796898",
+  "summary": "Maxeon Solar Technologies, Ltd. is a solar panel manufacturer focused on high-efficiency solar products including Maxeon 3, Maxeon 6, and Performance 6 solar panels. The company is restructuring toward an exclusive U.S. market focus and intends to develop a U.S.-based manufacturing facility. It has sold its Philippines operations and rest-of-world distributed generation business, and operates under a National Security Agreement with CFIUS oversight.",
+  "products": [
+    {
+      "name": "Maxeon 3",
+      "type": "hardware",
+      "description": "High-efficiency solar panel currently detained and denied entry by U.S. Customs and Border Protection."
+    },
+    {
+      "name": "Maxeon 6",
+      "type": "hardware",
+      "description": "Solar panel product currently detained and denied entry by U.S. Customs and Border Protection."
+    },
+    {
+      "name": "Performance 6",
+      "type": "hardware",
+      "description": "Solar panel product currently detained and denied entry by U.S. Customs and Border Protection."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "TZE",
+      "partnership_type": "strategic",
+      "description": "Services agreements entered in connection with sale of Philippines and rest-of-world distributed generation business.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MAXN/profile",
+  "origin": {
+    "leaf": "07ef60119f032fd678d102c9252a3a6f8d899fbc871b4d092c6ca5ef0f01fe0a",
+    "parent": "d22a9834363cf9e4d781710f732affeb5052549cb0d409074d77ee46ab1cab84",
+    "timestamp": "2026-08-03T06:15:56.112Z",
+    "source": "profile:0001796898",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/07ef60119f032fd678d102c9252a3a6f8d899fbc871b4d092c6ca5ef0f01fe0a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.112Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

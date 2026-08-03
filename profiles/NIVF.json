@@ -1,0 +1,96 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NIVF",
+  "name": "NewGenIvf Group Ltd",
+  "cik": "0001981662",
+  "summary": "NewGenIvf Group Ltd is a fertility services company operating in the Asia Pacific region, offering a broad range of fertility services through subsidiaries including First Fertility PGS Center Limited, which launched fertility services in 2014. The company is undergoing a significant business transformation, expanding into real estate development, digital asset management, and cryptocurrency mining, including a planned investment of up to US$30 million in staking Solana (SOL) tokens.",
+  "products": [
+    {
+      "name": "Fertility Services",
+      "type": "service",
+      "description": "Broad range of fertility services offered in Asia Pacific through First Fertility PGS Center Limited and related subsidiaries."
+    },
+    {
+      "name": "SOL Staking Strategy",
+      "type": "platform",
+      "description": "Planned investment of up to US$30 million in staking SOL tokens on the Solana network over 18 months."
+    },
+    {
+      "name": "Digital Asset Management",
+      "type": "service",
+      "description": "New strategic initiative involving digital asset tokenization and management as part of business diversification."
+    },
+    {
+      "name": "Real Estate Development",
+      "type": "service",
+      "description": "New strategic initiative into large-scale real estate development as part of business transformation."
+    },
+    {
+      "name": "Cryptocurrency Mining",
+      "type": "service",
+      "description": "New strategic initiative into digital asset mining as part of the company's diversification strategy."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "White Lion Capital, LLC",
+      "partnership_type": "strategic",
+      "description": "Equity line of credit facility of up to US$100 million, expandable to US$500 million under certain conditions; approximately US$15.55 million drawn to date.",
+      "start_date": null
+    },
+    {
+      "partner_name": "JAK Opportunities VI LLC",
+      "partnership_type": "strategic",
+      "description": "Securities purchase agreements for senior convertible notes up to $1.1 million initially and additional notes up to $9.5 million; a second agreement for notes up to $3.2 million plus $25.6 million additional.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Vanquish Funding Group Inc.",
+      "partnership_type": "strategic",
+      "description": "Three convertible promissory notes issued in principal amounts of $257,000, $157,000, and $107,000 respectively.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Labrys Fund II, L.P.",
+      "partnership_type": "strategic",
+      "description": "Convertible promissory note issued in the principal amount of $250,000.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Boot Capital LLC",
+      "partnership_type": "strategic",
+      "description": "Convertible note in the aggregate principal amount of $50,000, convertible into Class A Ordinary Shares.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CFI Capital LLC",
+      "partnership_type": "strategic",
+      "description": "Convertible note in the aggregate principal amount of $200,000, convertible into Class A Ordinary Shares.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Firstfire Global Opportunities Fund, LLC",
+      "partnership_type": "strategic",
+      "description": "Convertible note in the aggregate principal amount of $220,000, convertible into Class A Ordinary Shares.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NIVF/profile",
+  "origin": {
+    "leaf": "cf9a13bcba27fb5898225f5f101396cbb4525c32da5547238ebe402365fe3233",
+    "parent": "87ff82fb7dab6d20b6c9a80af7eb1d4cb1b15357d2047476eee22d79241eacf8",
+    "timestamp": "2026-08-03T06:16:06.211Z",
+    "source": "profile:0001981662",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/cf9a13bcba27fb5898225f5f101396cbb4525c32da5547238ebe402365fe3233",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:06.211Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

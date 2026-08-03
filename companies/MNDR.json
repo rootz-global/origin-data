@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Mobile-health Network Solutions (MNDR) is a Singapore-based digital health company operating the MaNaDr platform, which provides teleconsultation services connecting patients with in-house and external doctors. The company also operates MaNaShop and MaNaPharma, which sell health supplements and medicines. Co-founded by Dr. Siaw Tung Yeng and Dr. Teoh Pui Pui, the company manages inventory for medicines and health supplements and serves customers including clinics.",
+  "tags": [
+    "telehealth-and-teleconsultation",
+    "digital-health-platforms",
+    "online-pharmacy-and-health-supplements-retail",
+    "singapore-healthcare-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MNDR",
   "origin": {
-    "leaf": "5f8ea770c7ea0f7487aab4316d7a5ba836f14e9a29acdb1cfac7970d83928b5b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.483Z",
-    "source": null,
+    "leaf": "1b1cd6b6e5e9b4f8a667710bdfe099d02e8623e0dc918379c5dda0890c7c2095",
+    "parent": "7ea5bf9d840dce32454db0bf27cdfdc607ae5b7e93e036da43a7e81cb97b3401",
+    "timestamp": "2026-08-03T06:15:25.484Z",
+    "source": "0001493152-25-020325",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5f8ea770c7ea0f7487aab4316d7a5ba836f14e9a29acdb1cfac7970d83928b5b",
+    "verify": "https://origin.rootz.global/api/verify/1b1cd6b6e5e9b4f8a667710bdfe099d02e8623e0dc918379c5dda0890c7c2095",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.483Z",
+    "exported_at": "2026-08-03T06:15:25.484Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

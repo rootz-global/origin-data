@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Ucommune International Ltd is a China-based co-working space and flexible workspace solutions provider. The company operates shared office spaces and related services under its brand. It is listed on the Nasdaq Capital Market under the ticker symbol 'UK' and conducts operations in China through subsidiaries and VIE structures.",
+  "tags": [
+    "co-working-and-flexible-workspace",
+    "china-commercial-real-estate-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/UK",
   "origin": {
-    "leaf": "dea8cf6e96fef5a1e218eb3347369635cca4872018e4689159b668839888839e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.487Z",
-    "source": null,
+    "leaf": "cefb7a9f336c0cbf597924a5a1e30c106d5e912b1834c4fa04d27b19bc0e5e27",
+    "parent": "445d574c4fbfc316e3f5b7ea34ed4706fd89b924d76d6242499190ed1a188b30",
+    "timestamp": "2026-08-03T06:15:25.497Z",
+    "source": "0001213900-26-033208",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/dea8cf6e96fef5a1e218eb3347369635cca4872018e4689159b668839888839e",
+    "verify": "https://origin.rootz.global/api/verify/cefb7a9f336c0cbf597924a5a1e30c106d5e912b1834c4fa04d27b19bc0e5e27",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.487Z",
+    "exported_at": "2026-08-03T06:15:25.497Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

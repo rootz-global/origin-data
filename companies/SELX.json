@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Semilux International Ltd. is a Taiwan-based company specializing in research, development, and production of optical components, Adaptive Driving Beam (ADB) products, and LiDAR products for autonomous driving systems. The company has been focused on ADB and LiDAR development since 2019 and has been selected as a supplier of ADB and LiDAR solutions to Foxconn's MIH open electric vehicle platform. It also provides integrated circuit design services.",
+  "tags": [
+    "autonomous-driving-systems",
+    "automotive-lighting-(adb)",
+    "electric-vehicles",
+    "lidar-sensing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SELX",
   "origin": {
-    "leaf": "3461a383b30715bbaaa55479441f40d052cc3e42e5b1e0d5ac572e69d653eb9f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.085Z",
-    "source": null,
+    "leaf": "82941c73d374f2c7d264defbbaf9ff7e53e1ddfbe9c619321e4f3f05e6bae5ac",
+    "parent": "760688509248295456d041760fc9654093e7b84e1e47ab82be05b9a964e8ee1d",
+    "timestamp": "2026-08-03T06:15:23.826Z",
+    "source": "0001213900-25-108334",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3461a383b30715bbaaa55479441f40d052cc3e42e5b1e0d5ac572e69d653eb9f",
+    "verify": "https://origin.rootz.global/api/verify/82941c73d374f2c7d264defbbaf9ff7e53e1ddfbe9c619321e4f3f05e6bae5ac",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.085Z",
+    "exported_at": "2026-08-03T06:15:23.826Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

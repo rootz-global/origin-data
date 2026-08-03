@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Fusion Fuel Green PLC (HTOO) is an Irish public limited company that historically developed and sold green hydrogen technology solutions. Following discontinuation of its hydrogen business in 2024 due to lack of capital, the company acquired a majority stake in QIND, shifting focus to gas distribution services in the UAE and Middle East, while also planning hydrogen engineering and advisory services.",
+  "tags": [
+    "green-hydrogen-technology",
+    "gas-distribution",
+    "hydrogen-engineering-and-advisory-services",
+    "middle-east-and-uae-energy-markets"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HTOO",
   "origin": {
-    "leaf": "381791d39936519f3ca2047a59ab73ae5d059ef4227a343b1a3e706a5530bd26",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.204Z",
-    "source": null,
+    "leaf": "c9e9699fd7275ab055b1d73b878a7244bd1c5cb0434809dccf7a603a79e469ba",
+    "parent": "fd8d840cf7db0cd87640b6f9b6362eba335361602d35750e687e84770cd7e8fc",
+    "timestamp": "2026-08-03T06:15:24.257Z",
+    "source": "0001213900-25-041617",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/381791d39936519f3ca2047a59ab73ae5d059ef4227a343b1a3e706a5530bd26",
+    "verify": "https://origin.rootz.global/api/verify/c9e9699fd7275ab055b1d73b878a7244bd1c5cb0434809dccf7a603a79e469ba",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.204Z",
+    "exported_at": "2026-08-03T06:15:24.257Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

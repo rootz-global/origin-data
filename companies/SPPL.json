@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Simpple Ltd. is a Singapore-based facilities management company offering integrated robotic and technology solutions through its SIMPPLE Ecosystem and SIMPPLE.AI platform. Its products include cleaning robots, security robots, and android robots, primarily the Gaussian Robots manufactured by Shanghai Gaoxian. The company serves customers in Singapore and has expanded operations into Australia and New Zealand, with plans for further geographic expansion.",
+  "tags": [
+    "facilities-management",
+    "robotics-distribution",
+    "security-services",
+    "cleaning-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SPPL",
   "origin": {
-    "leaf": "82641018dd68baab671a037b4accb83e75347d8533f048cc6c63a2a6b33fedf6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.093Z",
-    "source": null,
+    "leaf": "ddbb0344dfd2745491c0270c7ff83de9364f6910647996030c80308b11ec5055",
+    "parent": "183eb59447a98cc4be29b3a37eb9880ae122fc0eb77ff7d8158454c9772b3c8e",
+    "timestamp": "2026-08-03T06:15:23.853Z",
+    "source": "0001641172-25-003217",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/82641018dd68baab671a037b4accb83e75347d8533f048cc6c63a2a6b33fedf6",
+    "verify": "https://origin.rootz.global/api/verify/ddbb0344dfd2745491c0270c7ff83de9364f6910647996030c80308b11ec5055",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.093Z",
+    "exported_at": "2026-08-03T06:15:23.853Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

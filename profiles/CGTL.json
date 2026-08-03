@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CGTL",
+  "name": "Creative Global Technology Holdings Ltd",
+  "cik": "0001967822",
+  "summary": "Creative Global Technology Holdings Ltd is a Hong Kong-based wholesaler and retailer of pre-owned consumer electronic devices, primarily smartphones. The company sources used devices from supplier networks, inspects, grades, and prices them using proprietary processes, then resells to wholesalers, retailers, and end consumers via brick-and-mortar and online channels. It also operates a device rental business launched in 2022. Revenues were approximately US$50.2M, US$35.5M, and US$21.1M for fiscal years 2023, 2024, and 2025 respectively.",
+  "products": [
+    {
+      "name": "Pre-owned Consumer Electronic Devices Wholesale/Retail",
+      "type": "service",
+      "description": "Sourcing, inspecting, grading, pricing, and reselling pre-owned consumer electronics to wholesalers, retailers, and end consumers."
+    },
+    {
+      "name": "Online Retail Business",
+      "type": "platform",
+      "description": "Online marketplace for buying and selling pre-owned consumer electronic devices, launched in 2021."
+    },
+    {
+      "name": "Device Rental Business",
+      "type": "service",
+      "description": "Rental service for consumer electronic devices, launched in 2022."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CGTL/profile",
+  "origin": {
+    "leaf": "f963e78d3eadf04301f2be0d82b6c1f6ff2b32172607ef933887f72fc96a1b86",
+    "parent": "52edc23ba6f776b02bcd967a7c9851f00c83ac097bc65d0038b436576d119679",
+    "timestamp": "2026-08-03T06:15:55.848Z",
+    "source": "profile:0001967822",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f963e78d3eadf04301f2be0d82b6c1f6ff2b32172607ef933887f72fc96a1b86",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.848Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

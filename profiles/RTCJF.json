@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RTCJF",
+  "name": "Baijiayun Group Ltd",
+  "cik": "0001381074",
+  "summary": "Baijiayun Group Ltd is a China-based cloud video technology company that provides video-centric cloud products and services. The company operates through a VIE structure and offers a platform integrating video communications, cloud services, and data processing activities primarily to enterprise customers in China. It is listed on the OTC market under ticker RTCJF after being delisted from Nasdaq in 2025.",
+  "products": [
+    {
+      "name": "Cloud Video Platform",
+      "type": "platform",
+      "description": "Video-centric cloud platform providing video communications and data processing services to enterprise customers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RTCJF/profile",
+  "origin": {
+    "leaf": "15043cf2601206d7b810313d9e3dbf3886512ba160a2d6c1d6a6680c909cc76c",
+    "parent": "eed1f4317bf8bc951662f14519676e0f254d9fce5a2be6c82508d2eaea972822",
+    "timestamp": "2026-08-03T06:16:01.727Z",
+    "source": "profile:0001381074",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/15043cf2601206d7b810313d9e3dbf3886512ba160a2d6c1d6a6680c909cc76c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.727Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

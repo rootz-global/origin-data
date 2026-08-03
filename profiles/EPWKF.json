@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EPWKF",
+  "name": "EPWK Holdings Ltd.",
+  "cik": "0001900720",
+  "summary": "EPWK Holdings Ltd. operates an online freelance marketplace platform that connects buyers (business customers) with sellers (freelancers). The platform facilitates transactions for services including software development, logo design, brand marketing, copywriting, video editing, and 3D modeling. The company charges transaction fees and service fees on completed engagements and has experienced growing user numbers, though it has incurred net losses of $10.44 million, $1.20 million, and $1.08 million for fiscal years 2025, 2024, and 2023 respectively.",
+  "products": [
+    {
+      "name": "EPWK Freelance Marketplace Platform",
+      "type": "platform",
+      "description": "Online platform connecting business buyers with freelance sellers for services including software development, logo design, brand marketing, copywriting, video editing, and 3D modeling."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EPWKF/profile",
+  "origin": {
+    "leaf": "1c933d9a542273d23834ddfe659086395f5db1e7b15f4203f7e78002c33d7045",
+    "parent": "c82701f5b711ec50328daccf7d860959cd727242b1d2ed0ff819a8fa2fabc0bb",
+    "timestamp": "2026-08-03T06:16:04.773Z",
+    "source": "profile:0001900720",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1c933d9a542273d23834ddfe659086395f5db1e7b15f4203f7e78002c33d7045",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.773Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

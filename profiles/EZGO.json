@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EZGO",
+  "name": "EZGO Technologies Ltd.",
+  "cik": "0001806904",
+  "summary": "EZGO Technologies Ltd. is a China-based company that develops and sells electric vehicles and related products, primarily in the Chinese market. The company holds 16 registered patents relating to various aspects of its operations. EZGO is listed on a U.S. stock exchange and files reports with the SEC as an emerging growth company.",
+  "products": [
+    {
+      "name": "Electric Vehicles",
+      "type": "hardware",
+      "description": "Electric vehicle products sold primarily in the Chinese market, covered by 16 registered patents."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EZGO/profile",
+  "origin": {
+    "leaf": "a6085109baa60eee55c2ded7cf17b6030d0df7ead71ed11dd3c712515695f4d5",
+    "parent": "7ae1b421e19202250d0e5e573b5d17c46a11907e10203abd4d617be9d141a229",
+    "timestamp": "2026-08-03T06:15:56.167Z",
+    "source": "profile:0001806904",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a6085109baa60eee55c2ded7cf17b6030d0df7ead71ed11dd3c712515695f4d5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.168Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

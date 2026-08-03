@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Premium Catering (Holdings) Ltd, operating through its subsidiary Premium Catering, prepares and supplies meals primarily to foreign workers residing in dormitories in Singapore's construction, marine, and manufacturing industries. The company operates a Central Kitchen in Singapore for centralized food preparation and storage, serving as the hub for ingredient processing and meal delivery operations.",
+  "tags": [
+    "foreign-worker-dormitory-catering",
+    "construction-industry-food-services",
+    "marine-industry-food-services",
+    "manufacturing-industry-food-services",
+    "singapore-food-agency-(sfa)-food-safety-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PC",
   "origin": {
-    "leaf": "f7b1fe140ba73f48b929650ac821796e00d60d4393cb0bba22b5b933fb98fdd3",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.717Z",
-    "source": null,
+    "leaf": "c8ec1776b448610e74f0f62719fd6253605b106ec71cd67294dd8f99826cae91",
+    "parent": "b782f937c62393b85b7bf3db9598974274d57cbbf640b25d3f26f13f307407b1",
+    "timestamp": "2026-08-03T06:15:21.381Z",
+    "source": "0001493152-25-020330",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f7b1fe140ba73f48b929650ac821796e00d60d4393cb0bba22b5b933fb98fdd3",
+    "verify": "https://origin.rootz.global/api/verify/c8ec1776b448610e74f0f62719fd6253605b106ec71cd67294dd8f99826cae91",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.717Z",
+    "exported_at": "2026-08-03T06:15:21.381Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

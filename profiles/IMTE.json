@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMTE",
+  "name": "Integrated Media Technology Ltd",
+  "cik": "0001668438",
+  "summary": "Integrated Media Technology Ltd (IMTE) is a multi-segment company pursuing businesses in nano-coated plate filters, lamination operations for switchable glass, halal certification and sale of halal products, distribution of new energy products, and operating a digital assets exchange. As of the filing, the company has suspended its energy products distribution and digital assets exchange operations pending sufficient resources, while focusing on switchable glass lamination, halal products, and nano-coated plate filters.",
+  "products": [
+    {
+      "name": "Nano-coated plate filters",
+      "type": "hardware",
+      "description": "Filtration products utilizing nano-coating technology."
+    },
+    {
+      "name": "Switchable glass lamination",
+      "type": "hardware",
+      "description": "Lamination operation producing switchable glass products."
+    },
+    {
+      "name": "Halal certified products",
+      "type": "service",
+      "description": "Halal certification services and sale of halal products."
+    },
+    {
+      "name": "New energy products",
+      "type": "hardware",
+      "description": "Distribution of new energy products, currently suspended."
+    },
+    {
+      "name": "Digital assets exchange",
+      "type": "platform",
+      "description": "Operation of a digital assets exchange, currently suspended."
+    },
+    {
+      "name": "Air purifiers",
+      "type": "hardware",
+      "description": "Air purifier products sold through distributor network."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMTE/profile",
+  "origin": {
+    "leaf": "8f34dd256628ad59d236d985ae6a4e2686b3e0d34d57dacd522e4d5f4e24b5d0",
+    "parent": "f72ce73e84cc7f310394ef4e5185ff052993cfdac42511ffa49304350f1d6c5f",
+    "timestamp": "2026-08-03T06:16:05.470Z",
+    "source": "profile:0001668438",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8f34dd256628ad59d236d985ae6a4e2686b3e0d34d57dacd522e4d5f4e24b5d0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:05.470Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

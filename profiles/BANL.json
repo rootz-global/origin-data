@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BANL",
+  "name": "CBL International Ltd",
+  "cik": "0001914805",
+  "summary": "CBL International Limited (BANL) is a marine fuel logistics company incorporated in the Cayman Islands, operating as a bunkering facilitator. The company purchases marine fuel—including fossil fuels (VLSFO) and alternative fuels (LNG, biofuel, methanol, hydrogen, ammonia)—from suppliers and arranges delivery to ship operators across 60+ ports in Asia Pacific and Europe. It serves container liner operators, bulk carriers, and oil/gas tanker operators, providing trade credit, coordinated delivery, and contingency solutions.",
+  "products": [
+    {
+      "name": "Very Low Sulphur Fuel Oil (VLSFO)",
+      "type": "service",
+      "description": "Primary marine fuel product supplied to vessel operators at designated ports globally."
+    },
+    {
+      "name": "Alternative Fuels (LNG, biofuel, methanol, hydrogen, ammonia)",
+      "type": "service",
+      "description": "Sustainable marine fuels explored and offered to support shipping decarbonization goals."
+    },
+    {
+      "name": "Vessel Refueling (Bunkering Facilitation)",
+      "type": "service",
+      "description": "One-stop bunkering service including fuel sourcing, delivery coordination, trade credit, and dispute handling."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BANL/profile",
+  "origin": {
+    "leaf": "fa8d36edd815c188d1cb4885fc029df2a444b850c742b83ad511da9a7a9455e4",
+    "parent": "244f721ff7f25e9ce59cfc0d3186f2ad72ca2fa7d10fe04fd6e4d879e539b66e",
+    "timestamp": "2026-08-03T06:15:56.009Z",
+    "source": "profile:0001914805",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fa8d36edd815c188d1cb4885fc029df2a444b850c742b83ad511da9a7a9455e4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.009Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "DDC Enterprise Ltd is a China-based food company operating in the ready-to-heat (RTH), ready-to-cook (RTC), ready-to-eat (RTE), and plant-based meal product markets in China and the United States. The company sells food products through multiple sales channels, conducts consumer-centric market research, and is expanding into Southeast Asia. For fiscal year 2024, total revenues were RMB 273,333,957 (approximately USD 37.4 million).",
+  "tags": [
+    "china-food-and-meal-products-market",
+    "united-states-food-and-meal-products-market",
+    "southeast-asia-food-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DDC",
   "origin": {
-    "leaf": "2f98470871c9930b64067183f8401e4d31745a35ca44a2ad026f4e858579ad0b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.473Z",
-    "source": null,
+    "leaf": "de438cfbdb02c6a2c8491a53a86792d89d489dde29508fde728ac09e662a1f09",
+    "parent": "b1c3a724a3264bc6e6bf3fdc21ddd45d9e55c7856f6376a98e570297600504b7",
+    "timestamp": "2026-08-03T06:15:20.384Z",
+    "source": "0001213900-25-043916",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2f98470871c9930b64067183f8401e4d31745a35ca44a2ad026f4e858579ad0b",
+    "verify": "https://origin.rootz.global/api/verify/de438cfbdb02c6a2c8491a53a86792d89d489dde29508fde728ac09e662a1f09",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.473Z",
+    "exported_at": "2026-08-03T06:15:20.384Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

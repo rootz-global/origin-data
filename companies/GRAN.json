@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Grande Group Ltd/HK is a Hong Kong-based specialized corporate financial advisory services provider operating through its subsidiary Grande Capital. The company serves companies seeking to go public, listed companies, institutional investors, and other private or public companies. Services include listing sponsorship, Type 6 (advising on corporate finance) and Type 1 (dealing in securities) regulated activities under the Hong Kong Securities and Futures Commission (HKSFC).",
+  "tags": [
+    "hong-kong-capital-markets",
+    "mainland-china-companies-seeking-overseas-listings",
+    "singapore-based-clients",
+    "institutional-investors",
+    "listed-companies-advisory"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GRAN",
   "origin": {
-    "leaf": "9446079cac0b41af5b36ed917f74e7b5561c21647c94f76da05bf32942fe9223",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.767Z",
-    "source": null,
+    "leaf": "99d8499fa3f40d5cfe52af94ebae7453a719d3843bdf9d0f2e740e09a2e6beac",
+    "parent": "15f86b24e0ef2ac94216919078dee351a8657b0aa28100de49692ba5247e9622",
+    "timestamp": "2026-08-03T06:15:21.538Z",
+    "source": "0001213900-25-069627",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9446079cac0b41af5b36ed917f74e7b5561c21647c94f76da05bf32942fe9223",
+    "verify": "https://origin.rootz.global/api/verify/99d8499fa3f40d5cfe52af94ebae7453a719d3843bdf9d0f2e740e09a2e6beac",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.767Z",
+    "exported_at": "2026-08-03T06:15:21.538Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

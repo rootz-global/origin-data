@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ORKT",
+  "name": "ORANGEKLOUD TECHNOLOGY INC.",
+  "cik": "0001979407",
+  "summary": "OrangeKloud Technology Inc. is a Singapore-based technology company providing digital transformation solutions to businesses. Its subsidiaries have been operating since 2018, offering software products and services including HRMetro (HR and payroll software), OrangeHRM, and IT project management services. The company primarily serves the Singapore market, helping businesses adopt cloud-based HR, payroll, and enterprise software solutions through subscription and project-based engagements.",
+  "products": [
+    {
+      "name": "HRMetro",
+      "type": "software",
+      "description": "Cloud-based HR and payroll software solution for businesses in Singapore."
+    },
+    {
+      "name": "OrangeHRM",
+      "type": "software",
+      "description": "Human resource management software offered as part of the company's HR solutions suite."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ORKT/profile",
+  "origin": {
+    "leaf": "117ded29baebcc57691462562275d8510391bda57a6ff6aedc6b925ac29df5f1",
+    "parent": "0351ccb3437d55a59c4768ff5425921e44ae47c23082a197a63f5b5474afa3d4",
+    "timestamp": "2026-08-03T06:16:01.589Z",
+    "source": "profile:0001979407",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/117ded29baebcc57691462562275d8510391bda57a6ff6aedc6b925ac29df5f1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.589Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

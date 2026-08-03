@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1031",
-  "summary": null,
-  "tags": [],
+  "summary": "TIAN RUIXIANG Holdings Ltd (TRX) is a Cayman Islands holding company that operates through its VIE, Zhejiang Tianruixiang Insurance Broker Co. Ltd. (TRX ZJ), in China. The company provides insurance brokerage services in the PRC through TRX ZJ and its subsidiaries, including Hebei Hengbang Insurance Co. Ltd and technology subsidiaries NDB Technology and TYDW Technology, along with multiple branch offices across China.",
+  "tags": [
+    "chinese-insurance-industry",
+    "professional-insurance-intermediary-sector",
+    "insurance-brokerage"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TIRXF",
   "origin": {
-    "leaf": "030652681263a7742dc77dea6e4a54be55b0fa01757f49fd03487d9c5038d69b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.683Z",
-    "source": null,
+    "leaf": "0ae3152f43b72ec281a772236b0b416d336cda9bb2d3f73a70132ec8e5fbb763",
+    "parent": "7321d83efad2fce478451be77cb33cadc72640ecfe0d251f6335490d730bad26",
+    "timestamp": "2026-08-03T06:15:26.233Z",
+    "source": "0001410578-25-000068",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/030652681263a7742dc77dea6e4a54be55b0fa01757f49fd03487d9c5038d69b",
+    "verify": "https://origin.rootz.global/api/verify/0ae3152f43b72ec281a772236b0b416d336cda9bb2d3f73a70132ec8e5fbb763",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.683Z",
+    "exported_at": "2026-08-03T06:15:26.233Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

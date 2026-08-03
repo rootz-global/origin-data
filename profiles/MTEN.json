@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MTEN",
+  "name": "Mingteng International Corp Inc.",
+  "cik": "0001948099",
+  "summary": "Mingteng International Corp Inc. is a Cayman Islands holding company that conducts all business through its PRC subsidiary, Wuxi Mingteng Mould, established in 2015 in Wuxi, China. Wuxi Mingteng Mould is the sole operating entity engaged in the mould manufacturing business for over 8 years. The parent company and intermediate holding entities (Mingteng HK and Ningteng WFOE) do not actively engage in any business operations.",
+  "products": [
+    {
+      "name": "Moulds",
+      "type": "hardware",
+      "description": "Mould manufacturing products produced by Wuxi Mingteng Mould, the sole operating subsidiary in the PRC."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MTEN/profile",
+  "origin": {
+    "leaf": "9717718286186016db6b4035f90370e5b8ff164f6a13bf396585a2f981cac20c",
+    "parent": "d27d671a01288a8bbc6e74ec42e7eca3a5b07ab51519d9aa4cd23b85a6b3a225",
+    "timestamp": "2026-08-03T06:16:06.153Z",
+    "source": "profile:0001948099",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9717718286186016db6b4035f90370e5b8ff164f6a13bf396585a2f981cac20c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:06.153Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

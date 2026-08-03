@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CNEY",
+  "name": "CN ENERGY GROUP. INC.",
+  "cik": "0001780785",
+  "summary": "CN Energy Group Inc. is a British Virgin Islands holding company conducting operations primarily in China and North America. Through subsidiaries, it manufactures and supplies wood-based activated carbon for pharmaceutical, industrial, water purification, and food/beverage industries; manages forest and natural ecosystems; engages in sales of minerals and construction materials; and develops customizable robotics, automation tools, and software solutions for small and medium-sized businesses in North America via PATHENBOT Group Inc.",
+  "products": [
+    {
+      "name": "Wood-based Activated Carbon",
+      "type": "hardware",
+      "description": "Activated carbon used in pharmaceutical manufacturing, industrial manufacturing, water purification, environmental protection, and food and beverage production."
+    },
+    {
+      "name": "Robotics and Automation Products",
+      "type": "hardware",
+      "description": "Customizable robotics products and automation tools for small and medium-sized industrial, logistics, and service businesses in North America."
+    },
+    {
+      "name": "Automation Software Solutions",
+      "type": "software",
+      "description": "Related software solutions bundled with robotics and automation products offered by PATHENBOT Group Inc."
+    },
+    {
+      "name": "Forest and Ecosystem Management Services",
+      "type": "service",
+      "description": "Management and conversion of forest and natural ecosystems conducted through Yunnan Yuemu."
+    },
+    {
+      "name": "Materials Sales",
+      "type": "service",
+      "description": "Sales of minerals, stone, metal materials, construction materials, wood, chemical materials, rubber products, and paper products via MZ Pintai."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Streeterville Capital, LLC",
+      "partnership_type": "strategic",
+      "description": "Multiple financing agreements including secured promissory notes, unsecured convertible notes, and pre-paid purchase securities agreements totaling tens of millions of dollars.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CNEY/profile",
+  "origin": {
+    "leaf": "695bc886b4ac4792d05405f5671624fb37052429d8751ee7b63fa8adf0f44975",
+    "parent": "4654b9db3994cf5a4c295de26ded0918cb3950a6693c59ed4e889ede9af6a35c",
+    "timestamp": "2026-08-03T06:16:04.256Z",
+    "source": "profile:0001780785",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/695bc886b4ac4792d05405f5671624fb37052429d8751ee7b63fa8adf0f44975",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.256Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

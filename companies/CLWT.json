@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Euro Tech Holdings Co Ltd distributes advanced water treatment equipment, laboratory instruments, analyzers, test kits, related supplies, and power generation equipment (including recorders and power quality analyzers) to corporate customers in mainland China and Hong Kong. It operates through subsidiaries including Far East and Euro Tech Trading (Shanghai) Limited. The company does not sell to individual end-customers and focuses on business-to-business distribution.",
+  "tags": [
+    "water-treatment",
+    "laboratory-instruments",
+    "power-generation-equipment",
+    "mainland-china",
+    "hong-kong",
+    "prc-accounting-standards",
+    "china-cybersecurity-review-measures"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CLWT",
   "origin": {
-    "leaf": "a4273aaeb0cde3b94a15ec0b2b248dade6aabdbbf424cb41b82ec059b0baab5c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.185Z",
-    "source": null,
+    "leaf": "3036b1d91f29c72157ad7f2ee0a34b628ed41457eae0baa8130a606531935034",
+    "parent": "69e0dc6e14c7ad0792fb688f1572f39c3320fe2b12db819a6d9c4929abb53c07",
+    "timestamp": "2026-08-03T06:15:24.189Z",
+    "source": "0001654954-25-004888",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a4273aaeb0cde3b94a15ec0b2b248dade6aabdbbf424cb41b82ec059b0baab5c",
+    "verify": "https://origin.rootz.global/api/verify/3036b1d91f29c72157ad7f2ee0a34b628ed41457eae0baa8130a606531935034",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.185Z",
+    "exported_at": "2026-08-03T06:15:24.189Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

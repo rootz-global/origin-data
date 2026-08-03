@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "WeRide Inc. is a Cayman Islands holding company operating autonomous driving technology businesses primarily through its mainland China subsidiaries. The company develops autonomous vehicle technology and services, including robotaxi, robobus, and robovan solutions. WeRide conducts operations in China and is subject to PRC regulations governing foreign-invested enterprises, labor, data security, and autonomous driving.",
+  "tags": [
+    "autonomous-driving",
+    "mobility-services",
+    "mainland-china-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WRD",
   "origin": {
-    "leaf": "6a57ecd8b0f57efe0072668ec8a312fd37acf10210f5a968af0be9b9577d77df",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:50.803Z",
-    "source": null,
+    "leaf": "00e7725abf860ac329900892b9bac07cb305f4195198923d41d2ccaf15d731e0",
+    "parent": "6899256b2089968b0adcd1bbcfb14c81284479467348b3ee752ef9bf6e3d22ac",
+    "timestamp": "2026-08-03T06:15:10.280Z",
+    "source": "0001193125-25-062519",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6a57ecd8b0f57efe0072668ec8a312fd37acf10210f5a968af0be9b9577d77df",
+    "verify": "https://origin.rootz.global/api/verify/00e7725abf860ac329900892b9bac07cb305f4195198923d41d2ccaf15d731e0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.803Z",
+    "exported_at": "2026-08-03T06:15:10.280Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

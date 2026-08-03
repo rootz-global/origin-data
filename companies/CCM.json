@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Concord Medical Services Holdings Ltd operates a network of cancer hospitals, cooperative centers, and clinics in China, providing radiotherapy and diagnostic imaging services. As of December 31, 2024, the company operated eight cooperative centers, four self-owned cancer hospitals and clinics, and an internet hospital. It leases medical equipment including linear accelerators and gamma knife systems to hospital partners under revenue-sharing arrangements.",
+  "tags": [
+    "cancer-treatment-and-radiotherapy",
+    "diagnostic-imaging",
+    "hospital-management-services",
+    "outpatient-cancer-care",
+    "china-healthcare-market",
+    "three-dimensional-conformal-radiation-therapy",
+    "linear-accelerator-based-radiotherapy",
+    "head-gamma-knife-systems"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CCM",
   "origin": {
-    "leaf": "04c55e3b0083d7d8b08ed8dd78fc296a13c18e4991e13c6cb187fe740d7ac038",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.942Z",
-    "source": null,
+    "leaf": "d13c36214e17cde2980a8b017c97d3c88cc537a32d4af408d828ba0cde93fc2c",
+    "parent": "ca91c7953c4ebc2d1149f802a4109c9ab181a74edd0d5188dc55fa2f70f2015c",
+    "timestamp": "2026-08-03T06:15:22.817Z",
+    "source": "0001410578-25-000907",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/04c55e3b0083d7d8b08ed8dd78fc296a13c18e4991e13c6cb187fe740d7ac038",
+    "verify": "https://origin.rootz.global/api/verify/d13c36214e17cde2980a8b017c97d3c88cc537a32d4af408d828ba0cde93fc2c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.942Z",
+    "exported_at": "2026-08-03T06:15:22.817Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

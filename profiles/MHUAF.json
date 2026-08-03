@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MHUAF",
+  "name": "Meihua International Medical Technologies Co., Ltd.",
+  "cik": "0001835615",
+  "summary": "Meihua International Medical Technologies Co., Ltd. is a Cayman Islands holding company operating through PRC subsidiaries that manufacture, sell, and distribute Class I, II, and III disposable medical devices. Products include brushes, ID bracelets, eye drop bottles, and tablet bottles. Subsidiaries Yangzhou Huada, Jiangsu Yada, Jiangsu Huadong, and Hainan Ruiying serve both domestic Chinese and overseas customers under the company's own brands.",
+  "products": [
+    {
+      "name": "Disposable Brushes",
+      "type": "hardware",
+      "description": "Class I disposable medical brushes manufactured and sold domestically by Yangzhou Huada."
+    },
+    {
+      "name": "ID Bracelets",
+      "type": "hardware",
+      "description": "Class I disposable medical ID bracelets manufactured and distributed for domestic sales."
+    },
+    {
+      "name": "Eye Drop Bottles",
+      "type": "hardware",
+      "description": "Polyethylene bottled eye drop bottles manufactured by Jiangsu Huadong for domestic and overseas customers."
+    },
+    {
+      "name": "Tablet Bottles",
+      "type": "hardware",
+      "description": "Polyethylene tablet bottles manufactured by Jiangsu Huadong for domestic and overseas customers."
+    },
+    {
+      "name": "Class I and II Disposable Medical Devices",
+      "type": "hardware",
+      "description": "Range of disposable medical devices manufactured and distributed by Jiangsu Yada for overseas sales."
+    },
+    {
+      "name": "Class III Disposable Medical Devices",
+      "type": "hardware",
+      "description": "Manufactured and distributed by Jiangsu Huadong to domestic and overseas customers."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MHUAF/profile",
+  "origin": {
+    "leaf": "f4069c7be4f369e49fb5d51b3b7e92c3a60a42eaafa49222b6ac0bc29475100d",
+    "parent": "a299a17192def39407b21f223749daaec0e5246e257a9cccfa2ce667aec02f0b",
+    "timestamp": "2026-08-03T06:16:02.139Z",
+    "source": "profile:0001835615",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/f4069c7be4f369e49fb5d51b3b7e92c3a60a42eaafa49222b6ac0bc29475100d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.139Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

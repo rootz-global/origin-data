@@ -1,0 +1,62 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TAOP",
+  "name": "Taoping Inc.",
+  "cik": "0001552670",
+  "summary": "Taoping Inc. is a China-based provider of cloud-app technologies for Smart City IoT platforms, digital advertising delivery, and internet-based information distribution systems. The company offers software, hardware, and fully integrated solutions including IT infrastructure, internet-enabled display technologies, and IoT platforms to customers in government, education, residential community management, media, transportation, and private sectors. It operates networked smart digital advertising display terminals with AI and big data technologies across China.",
+  "products": [
+    {
+      "name": "Cloud-App Technology (CAT) Platform",
+      "type": "platform",
+      "description": "Cloud-based platform for digital advertising distribution and IoT-enabled Smart City applications."
+    },
+    {
+      "name": "Smart Digital Advertising Display Terminals",
+      "type": "hardware",
+      "description": "Networked out-of-home advertising terminals with AI and big data capabilities."
+    },
+    {
+      "name": "SaaS Offering",
+      "type": "software",
+      "description": "Cloud-based software as a service for recurring monthly revenue from ad display terminal network."
+    },
+    {
+      "name": "IoT Platform",
+      "type": "platform",
+      "description": "Internet of Things platform for smart city and digital new media businesses."
+    },
+    {
+      "name": "Smart Charging Pile",
+      "type": "hardware",
+      "description": "Smart charging pile solutions offered through subsidiary ZJIOT in East China."
+    },
+    {
+      "name": "Information Technology Infrastructure",
+      "type": "hardware",
+      "description": "IT infrastructure solutions sold to government and private sector customers."
+    },
+    {
+      "name": "System Integration Services",
+      "type": "service",
+      "description": "End-to-end system integration and related maintenance and support services."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TAOP/profile",
+  "origin": {
+    "leaf": "e5c0fb7356b24f24fd393c49ac8f74ed86cb8b2cfc674b4523577c9bb602a78b",
+    "parent": "e00d5a7a17a924fe07a6cb5199a4419766f5ea2e3c2e3569173b48b97b09bda8",
+    "timestamp": "2026-08-03T06:15:58.016Z",
+    "source": "profile:0001552670",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e5c0fb7356b24f24fd393c49ac8f74ed86cb8b2cfc674b4523577c9bb602a78b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.016Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

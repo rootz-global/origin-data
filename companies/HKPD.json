@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Cellyan Biotechnology Co., Ltd (operating as Hong Kong Pharma) provides OTC pharmaceutical cross-border procurement and distribution services, along with supply chain services including warehousing and logistics, primarily in Hong Kong with customers in Mainland China. The company operates logistics networks, warehousing facilities, and packaging services, serving customers in the international commerce and e-commerce industries.",
+  "tags": [
+    "otc-pharmaceutical-supply-chain",
+    "cross-border-e-commerce-logistics",
+    "hong-kong-retail-and-distribution",
+    "mainland-china-import-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/HKPD",
   "origin": {
-    "leaf": "1122ea86d8573ac828b2942c1f40f00bb0c5c9891a7003ed8eca18108d69edce",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.323Z",
-    "source": null,
+    "leaf": "46eca9973324588d6d0235192c6b0d7111d80e45948ca846d870749f73786119",
+    "parent": "d213be689faea3f5025a0a1abfba47ff86b237beb445586caa0760ac34546efb",
+    "timestamp": "2026-08-03T06:15:24.926Z",
+    "source": "0001213900-25-076725",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1122ea86d8573ac828b2942c1f40f00bb0c5c9891a7003ed8eca18108d69edce",
+    "verify": "https://origin.rootz.global/api/verify/46eca9973324588d6d0235192c6b0d7111d80e45948ca846d870749f73786119",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.323Z",
+    "exported_at": "2026-08-03T06:15:24.926Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

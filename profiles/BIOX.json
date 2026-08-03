@@ -1,0 +1,170 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BIOX",
+  "name": "Bioceres Crop Solutions Corp.",
+  "cik": "0001769484",
+  "summary": "Bioceres Crop Solutions Corp. is an agricultural biotechnology company operating across three segments: crop protection, seed and integrated products, and crop nutrition. Key products include high-tech adjuvants (Silwet), biopesticides, HB4 drought-tolerant seed traits for soybean and wheat, inoculants, biofertilizers, micro-beaded fertilizers (Microstar PZ, CMB Bio), and biostimulants (Emergen, Pacesetter, UBP 110). The company holds approximately 20% global market share in soybean inoculants and sells to partners including Corteva, Syngenta, and Yara.",
+  "products": [
+    {
+      "name": "Silwet",
+      "type": "hardware",
+      "description": "High-end silicone-based adjuvant distributed for tank mixes to improve agrochemical application effectiveness."
+    },
+    {
+      "name": "HB4 Technology",
+      "type": "platform",
+      "description": "Seed trait providing 10-20% yield improvement under drought and salinity stress in soybean and wheat."
+    },
+    {
+      "name": "Ultra High Concentrate (UHC) Inoculants",
+      "type": "hardware",
+      "description": "Next-generation biological nitrogen-fixing inoculants for professional seed treatment of leguminous crops."
+    },
+    {
+      "name": "Microstar PZ",
+      "type": "hardware",
+      "description": "Micro-beaded fertilizer providing nitrogen, phosphorus, sulfur and zinc with lower application doses than conventional fertilizers."
+    },
+    {
+      "name": "CMB Bio",
+      "type": "hardware",
+      "description": "First micro-beaded fertilizer formulated with four different bacteria for enhanced nutrient delivery."
+    },
+    {
+      "name": "Emergen",
+      "type": "hardware",
+      "description": "Biostimulant optimizing plant nutrition and abiotic stress resistance by providing additional nutrients."
+    },
+    {
+      "name": "Pacesetter",
+      "type": "hardware",
+      "description": "Bio-based plant health product improving chlorophyll production and increasing yield."
+    },
+    {
+      "name": "UBP 110",
+      "type": "hardware",
+      "description": "Complex micronutrient fertilizer enhancing conditions for increased yield and improved crop quality."
+    },
+    {
+      "name": "Seed Treatment Packs",
+      "type": "hardware",
+      "description": "High value-added soybean inoculants and biofungicides produced with Syngenta Seedcare via subsidiary Rizobacter."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Corteva",
+      "partnership_type": "strategic",
+      "description": "Commercial partner across crop protection, seed & integrated products, and crop nutrition segments.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Syngenta",
+      "partnership_type": "strategic",
+      "description": "Commercial partner across multiple segments; Syngenta Seedcare partners with Rizobacter on seed treatment packs.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Florimond Desprez",
+      "partnership_type": "development",
+      "description": "Global wheat genetics partner; wheat breeding program being transferred to Florimond Desprez as part of new seed strategy.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Yara",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop protection segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "DOW",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop protection segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nufarm",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop protection segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Croda",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop protection segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Zschimmer & Schwarz",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop protection segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Momentive",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop protection segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "GDM Seeds",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the seed and integrated products segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "TMG",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the seed and integrated products segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "De Sangosse",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop nutrition segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Valent BioSciences",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop nutrition segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Biowish",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop nutrition segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Spraytec",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop nutrition segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Stoller",
+      "partnership_type": "strategic",
+      "description": "Selected commercial partner in the crop nutrition segment.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BIOX/profile",
+  "origin": {
+    "leaf": "2580ffbe12fc085aefd89a896903aa07151eaf63e78acc1622fd86cfa59ac2a9",
+    "parent": "7cd131bd596488db839407f4c6fd29137bab8b5bc4bf7ce91346943c595f14b2",
+    "timestamp": "2026-08-03T06:15:55.777Z",
+    "source": "profile:0001769484",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2580ffbe12fc085aefd89a896903aa07151eaf63e78acc1622fd86cfa59ac2a9",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.777Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

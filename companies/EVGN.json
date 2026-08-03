@@ -12,8 +12,14 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Evogene Ltd. is a computational biology company leveraging AI-driven platforms to develop products across agriculture, human health, and industrial applications. Its subsidiaries include AgPlenus (ag-chemical crop protection), Casterra (castor bean production), and an Ag-Seeds division (seed traits). Evogene also develops its ChemPass AI platform for small molecule-based drug discovery, seeking partnerships with pharmaceutical and biotechnology organizations for co-development.",
+  "tags": [
+    "agriculture---seed-traits",
+    "agriculture---crop-protection-/-ag-chemicals",
+    "human-health-/-pharmaceutical-drug-discovery",
+    "industrial-applications",
+    "castor-bean-production"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +31,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EVGN",
   "origin": {
-    "leaf": "db580e71c71c8831307cccac37448c72d2e4f1ebbbb250ba54a16fcf26247f67",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.261Z",
-    "source": null,
+    "leaf": "037cb94de0b71d4d5e4751b0b17a525a6eacda65e1f2c91e4accd9946744be34",
+    "parent": "6efa33444949d5899c0e4fd69ffa269fbfe0d8c7d188a0c8b39686b01d099f15",
+    "timestamp": "2026-08-03T06:15:24.612Z",
+    "source": "0001178913-26-001767",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/db580e71c71c8831307cccac37448c72d2e4f1ebbbb250ba54a16fcf26247f67",
+    "verify": "https://origin.rootz.global/api/verify/037cb94de0b71d4d5e4751b0b17a525a6eacda65e1f2c91e4accd9946744be34",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.261Z",
+    "exported_at": "2026-08-03T06:15:24.612Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

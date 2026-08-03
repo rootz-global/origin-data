@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sagtec Global Ltd is a British Virgin Islands-incorporated holding company that conducts all operations through majority-owned subsidiaries in Malaysia. The company has no direct operations at the holding company level. Specific products and services offered by its Malaysian subsidiaries are not described in the provided filing excerpt. It is listed on Nasdaq and qualifies as an emerging growth company and foreign private issuer.",
+  "tags": [
+    "malaysia"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SAGT",
   "origin": {
-    "leaf": "8d36064245cf12d8017f58383a02d6fc8094365f8b57a3ca0a70de0b1fe9dd80",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.742Z",
-    "source": null,
+    "leaf": "a48cf978bb8e221e748d99959e7e3e00775b72ea5b415285d4c40dc790e40523",
+    "parent": "6aafb3f5a04974e8a63e60c49e006a3b29632fd9e2c8a2c5222ca526379daf46",
+    "timestamp": "2026-08-03T06:15:21.460Z",
+    "source": "0001213900-25-037092",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8d36064245cf12d8017f58383a02d6fc8094365f8b57a3ca0a70de0b1fe9dd80",
+    "verify": "https://origin.rootz.global/api/verify/a48cf978bb8e221e748d99959e7e3e00775b72ea5b415285d4c40dc790e40523",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.742Z",
+    "exported_at": "2026-08-03T06:15:21.460Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

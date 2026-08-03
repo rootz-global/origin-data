@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Moolec Science SA is a molecular farming company that engineers plants to produce animal proteins and specialty oils within seeds. Key products include GLASO (a soybean-derived product) and porcine/bovine proteins expressed in plant hosts. The company targets the food ingredient market, offering science-based ingredients combining both plant and animal proteins from a single biological source.",
+  "tags": [
+    "food-ingredients",
+    "plant-based-protein-market",
+    "science-based-food-ingredients",
+    "nuclear-stable-transformation",
+    "wet-concentration-process-for-protein-recovery",
+    "molecular-farming/bio-engineering"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MLEC",
   "origin": {
-    "leaf": "4d99fa5267b0ecbe0ab10af51edcbf809a40aad52103812eff97e72ffb1ced8f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.413Z",
-    "source": null,
+    "leaf": "f113a0e20662f1d398be182941d4c83349c1bc9545671cf73477267b66f96da5",
+    "parent": "d881b8ef451a4b85f406ade0247e0262f38b1988f0d4c0cf44f8ad97fc7eab0d",
+    "timestamp": "2026-08-03T06:15:25.262Z",
+    "source": "0001213900-25-125820",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4d99fa5267b0ecbe0ab10af51edcbf809a40aad52103812eff97e72ffb1ced8f",
+    "verify": "https://origin.rootz.global/api/verify/f113a0e20662f1d398be182941d4c83349c1bc9545671cf73477267b66f96da5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.413Z",
+    "exported_at": "2026-08-03T06:15:25.262Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

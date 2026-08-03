@@ -7,13 +7,16 @@
   "sic": "8200",
   "sic_description": "Services-Educational Services",
   "state_of_incorporation": "E9",
-  "headquarters": null,
+  "headquarters": "Beijing, China",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "JIADE Ltd (JDZG) operates through its PRC subsidiaries to provide one-stop comprehensive education supporting services to adult education institutions in China. Core offerings include the self-developed Kebiao Technology Educational Administration Platform (KB Platform), which manages information and data throughout the teaching cycle, along with 36 software systems covering enrollment, academic administration, live streaming, video replay, and document downloads.",
+  "tags": [
+    "adult-education-supporting-services",
+    "education-technology-(edtech)-in-china"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JDZG",
   "origin": {
-    "leaf": "d1843a6245c6d0ebbda68fe576beb7f3e6177ee4210149b786e7415c2cec4d43",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.583Z",
-    "source": null,
+    "leaf": "49ee466ce6112d7653c4c4edabcc28a17dd653912fe241e34af86b7eb9bb2d34",
+    "parent": "c26a11cd70c8447f18f80d3532dcb14d7dd25599445e65f1583f5ccfbdc1b904",
+    "timestamp": "2026-08-03T06:15:25.822Z",
+    "source": "0001410578-25-000919",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d1843a6245c6d0ebbda68fe576beb7f3e6177ee4210149b786e7415c2cec4d43",
+    "verify": "https://origin.rootz.global/api/verify/49ee466ce6112d7653c4c4edabcc28a17dd653912fe241e34af86b7eb9bb2d34",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.583Z",
+    "exported_at": "2026-08-03T06:15:25.822Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

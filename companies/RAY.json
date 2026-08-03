@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Raytech Holding Ltd is a Hong Kong-based company operating through its subsidiary Pure Beauty, which sells beauty and personal care products. The company relies on a limited number of customers and manufacturers, some affiliated entities, with major manufacturing operations in mainland China. It distributes products in Hong Kong and is listed on Nasdaq under the ticker RAY.",
+  "tags": [
+    "hong-kong-beauty-and-personal-care-market",
+    "consumer-goods"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RAY",
   "origin": {
-    "leaf": "7c176300dbe803db0f19af8907fa9cc5c68a20556e29d1f472976d0db730f8c8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.097Z",
-    "source": null,
+    "leaf": "0dab91bd94975f6e0f261e7fba3e9eeb59a6ef89a52532201071e8984bd9dc8a",
+    "parent": "c23d5854741ff1cef9c49d38850180883dfa5d4c81321990cd2c0ac89b76d206",
+    "timestamp": "2026-08-03T06:15:23.866Z",
+    "source": "0001213900-25-067464",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7c176300dbe803db0f19af8907fa9cc5c68a20556e29d1f472976d0db730f8c8",
+    "verify": "https://origin.rootz.global/api/verify/0dab91bd94975f6e0f261e7fba3e9eeb59a6ef89a52532201071e8984bd9dc8a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.097Z",
+    "exported_at": "2026-08-03T06:15:23.866Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

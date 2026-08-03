@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "NYMXF",
+  "name": "NYMOX PHARMACEUTICAL CORP",
+  "cik": "0001018735",
+  "summary": "Nymox Pharmaceutical Corporation is a biopharmaceutical company focused on developing therapeutic products, primarily Fexapotide Triflutate (NX-1207), an injectable treatment for benign prostatic hyperplasia (BPH). The company has conducted Phase 3 clinical trials for NX-1207 and filed Marketing Authorization Applications (MAAs) in Denmark and the UK. Nymox has never generated significant revenue, has accumulated a deficit of approximately $212.5 million as of December 31, 2024, and has not yet commercialized any product.",
+  "products": [
+    {
+      "name": "Fexapotide Triflutate (NX-1207)",
+      "type": "service",
+      "description": "Injectable therapeutic candidate for benign prostatic hyperplasia (BPH), currently seeking regulatory approval in the UK and previously in Denmark."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/NYMXF/profile",
+  "origin": {
+    "leaf": "68fa84acb1c50604d350d1da8744fb746d42676c5daa8632fee4e92270e2dec4",
+    "parent": "a8e7a16c5d282d6d81938e2e4fc0f3b0c0af6422d21c4119aadaa35ab4b9c66e",
+    "timestamp": "2026-08-03T06:16:01.290Z",
+    "source": "profile:0001018735",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/68fa84acb1c50604d350d1da8744fb746d42676c5daa8632fee4e92270e2dec4",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.290Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

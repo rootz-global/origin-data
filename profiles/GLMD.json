@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GLMD",
+  "name": "Galmed Pharmaceuticals Ltd.",
+  "cik": "0001595353",
+  "summary": "Galmed Pharmaceuticals Ltd. is a biopharmaceutical company focused on drug development, with no approved products. Its lead candidate, Aramchol, was historically developed for NASH and liver fibrosis treatment and is now being advanced for oncological indications. The company has generated limited revenue through a licensing agreement with Samil Pharm. Co., Ltd., and is actively seeking to expand its pipeline targeting cardiometabolic indications.",
+  "products": [
+    {
+      "name": "Aramchol",
+      "type": "platform",
+      "description": "Lead drug candidate previously developed for NASH and fibrosis, now being advanced for oncological indications and evaluated in combination therapies."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Samil Pharm. Co., Ltd.",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement generating royalties and milestone payments for Aramchol.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GLMD/profile",
+  "origin": {
+    "leaf": "018eb7b3ed5a28d7b1eebb35900bf84acfdbb32b5e18c1c41034f6310595825c",
+    "parent": "e2681517877cf5de5f72a9807d971f2f9ce7ed8acd7ce5c2e899692532a3f0dd",
+    "timestamp": "2026-08-03T06:16:04.346Z",
+    "source": "profile:0001595353",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/018eb7b3ed5a28d7b1eebb35900bf84acfdbb32b5e18c1c41034f6310595825c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.346Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

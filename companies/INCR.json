@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Intercure Ltd. is an Israeli pharmaceutical-grade cannabis company engaged in breeding, cultivation, manufacturing, and distribution of medical cannabis products. The company operates pharmacies (via Cannolam Ltd. and Leon Pharm Ltd.), holds IMC-GAP, IMC-GMP, IMC-GDP, and IMC-GSP licenses, and pursues international exports to Germany, the United Kingdom, and other EU member states through strategic partnerships with leading cannabis brands.",
+  "tags": [
+    "medical-use-cannabis-in-israel",
+    "international-pharmaceutical-grade-cannabis-export-(germany,-uk,-eu)",
+    "pharmacy-and-patient-distribution-services",
+    "imc-gap-(israel-medical-cannabis-good-agriculture-practices)",
+    "imc-gmp-(israel-medical-cannabis-good-manufacturing-practices)",
+    "imc-gdp-(israel-medical-cannabis-good-distribution-practices)",
+    "imc-gsp-(israel-medical-cannabis-good-security-practices)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/INCR",
   "origin": {
-    "leaf": "9df141abfe481adae0e7b8e9e25571ebffae5ef05e9dee000dd80160ece4631b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.614Z",
-    "source": null,
+    "leaf": "c2c5576beb945e3d18b88ebc491a83e7f335b5966367e31e338033173385826b",
+    "parent": "ed58cd30ed46ca8948d7a52b080e95a0072b2fd7af1f21c938f7f635462735b4",
+    "timestamp": "2026-08-03T06:15:20.847Z",
+    "source": "0001641172-25-007971",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9df141abfe481adae0e7b8e9e25571ebffae5ef05e9dee000dd80160ece4631b",
+    "verify": "https://origin.rootz.global/api/verify/c2c5576beb945e3d18b88ebc491a83e7f335b5966367e31e338033173385826b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.614Z",
+    "exported_at": "2026-08-03T06:15:20.847Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

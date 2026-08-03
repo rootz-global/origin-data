@@ -1,0 +1,83 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PFAI",
+  "name": "Pinnacle Food Group Ltd",
+  "cik": "0002032755",
+  "summary": "Pinnacle Food Group Ltd is a Canada-based provider of smart farming solutions focused on vertical and hydroponic farming. The company sells hydroponic growing systems (PFAI Model S, M, A, and R) to households, community groups, and urban farms, along with Farming as a Service (FaaS) subscription packages. Its systems incorporate off-the-shelf sensors, big data structures, and machine learning models to monitor and optimize vegetable growing conditions via a mobile application.",
+  "products": [
+    {
+      "name": "PFAI Model S",
+      "type": "hardware",
+      "description": "Compact single-basket hydroponic growing system for home users, sold in Canada and New Zealand for CAD180."
+    },
+    {
+      "name": "PFAI Model M",
+      "type": "hardware",
+      "description": "Intelligent multi-shelf hydroponic growing system for households with automated environment adjustment, sold for CAD1,980."
+    },
+    {
+      "name": "PFAI Model A",
+      "type": "hardware",
+      "description": "Modular, scalable hydroponic growing system designed for community groups with customizable configurations."
+    },
+    {
+      "name": "PFAI Model R",
+      "type": "hardware",
+      "description": "AI-integrated hydroponic growing system for larger urban farms with automated control of lighting, water, humidity and nutrients."
+    },
+    {
+      "name": "FaaS Plus",
+      "type": "service",
+      "description": "Subscription service providing agricultural data intelligence, remote monitoring, and technical support via mobile application."
+    },
+    {
+      "name": "Mobile Application",
+      "type": "platform",
+      "description": "App providing real-time sensor data, historical records, anomaly alerts, and personalized growing recommendations to customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Ganghua Weijia Investment Limited",
+      "partnership_type": "development",
+      "description": "Engaged to develop big data structures and machine learning models over a three-year period.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Shanghai E-shine Tel Limited",
+      "partnership_type": "development",
+      "description": "Co-engaged with Ganghua to develop big data structures and machine learning models in three phases.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Banjia",
+      "partnership_type": "OEM",
+      "description": "OEM manufacturer producing PFAI Model S components; holds Chinese design patent on company's behalf.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Seonwo",
+      "partnership_type": "OEM",
+      "description": "OEM manufacturer engaged to produce components for the PFAI Model M hydroponic growing system.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PFAI/profile",
+  "origin": {
+    "leaf": "e2f4ad3e03bc0366b894a88517323e44d1bbe1ca581398964afb4735b7be1f93",
+    "parent": "a54515ca6abbe8f1ee5aea0ccf37906b8b6f283e857ff0206ee76436a3951d97",
+    "timestamp": "2026-08-03T06:15:55.353Z",
+    "source": "profile:0002032755",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e2f4ad3e03bc0366b894a88517323e44d1bbe1ca581398964afb4735b7be1f93",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.353Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "BLRX",
+  "name": "BioLineRx Ltd.",
+  "cik": "0001498403",
+  "summary": "BioLineRx Ltd. is an Israeli biopharmaceutical company focused on oncology and rare diseases. Its first approved product is APHEXDA (motixafortide), an FDA-approved peptide for hematopoietic stem cell mobilization in multiple myeloma patients. The company has out-licensed motixafortide rights to partners in Asia and globally, and in September 2025 entered a collaboration with Hemispherian to develop GLIX1, a first-in-class oral small molecule targeting DNA damage response in glioblastoma and other solid tumors.",
+  "products": [
+    {
+      "name": "APHEXDA (motixafortide)",
+      "type": "service",
+      "description": "FDA-approved novel peptide used with filgrastim to mobilize hematopoietic stem cells for autologous transplantation in multiple myeloma patients; also being studied in solid tumors."
+    },
+    {
+      "name": "GLIX1",
+      "type": "platform",
+      "description": "First-in-class, oral, small molecule targeting DNA damage response in glioblastoma and other solid tumors; in early-stage collaboration development."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Hemispherian",
+      "partnership_type": "development",
+      "description": "Collaboration for development, clinical evaluation, and commercialization of GLIX1 in glioblastoma and other solid tumors, entered September 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ayrmid",
+      "partnership_type": "licensing",
+      "description": "Out-licensing agreement for global rights (other than Asia) to motixafortide for all indications other than solid tumors, executed November 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Gloria",
+      "partnership_type": "licensing",
+      "description": "Out-licensing agreement for motixafortide rights for all indications in substantially all of Asia, executed October 2023.",
+      "start_date": null
+    },
+    {
+      "partner_name": "BlackRock (formerly Kreos Capital VII Aggregator SCSP)",
+      "partnership_type": "strategic",
+      "description": "Secured loan agreement providing up to $40 million in term loans; amended November 2024 to restructure repayment terms over three years ending December 2027.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/BLRX/profile",
+  "origin": {
+    "leaf": "2dd5d0d6d80bdc14cbbf53f0a9597325ca208bfab966e325b57ecc317f6f961a",
+    "parent": "137897159a9379aa44dd7d5f8517c0aca6e9812506d1c408866fef50cea2d7a0",
+    "timestamp": "2026-08-03T06:15:58.940Z",
+    "source": "profile:0001498403",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2dd5d0d6d80bdc14cbbf53f0a9597325ca208bfab966e325b57ecc317f6f961a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.940Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

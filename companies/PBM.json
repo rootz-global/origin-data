@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Psyence Biomedical Ltd. is a clinical-stage biotechnology company focused on developing psilocybin-based therapies. The company has an approved Phase IIb clinical study in Australia and received MHRA approval for a Phase IIa study in the UK (not initiated). No products have been approved for commercial sale, and the company has not generated any revenue since inception, financing operations through equity and convertible debt.",
+  "tags": [
+    "psychedelic-assisted-therapy",
+    "clinical-stage-biopharmaceuticals",
+    "mental-health-therapeutics"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PBM",
   "origin": {
-    "leaf": "5587b63fb19bf083a621442842f715714858484a073dc13a3bae3a7dc1649e94",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.342Z",
-    "source": null,
+    "leaf": "7550fd939b3ac3bc39e69cedf56d71561fa4ccc2e3af2cf6903eea443f289b6a",
+    "parent": "32ba2aa6adc5ff9d7276c4ab77ee12e6cd92269b27d00218d806e994f848ee9b",
+    "timestamp": "2026-08-03T06:15:24.995Z",
+    "source": "0001213900-25-057893",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5587b63fb19bf083a621442842f715714858484a073dc13a3bae3a7dc1649e94",
+    "verify": "https://origin.rootz.global/api/verify/7550fd939b3ac3bc39e69cedf56d71561fa4ccc2e3af2cf6903eea443f289b6a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.342Z",
+    "exported_at": "2026-08-03T06:15:24.995Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

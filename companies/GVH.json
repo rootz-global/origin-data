@@ -12,8 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Globavend Holdings Ltd, operating through Globavend HK, provides integrated cross-border logistics and freight forwarding services primarily from Hong Kong to international destinations. The company obtains cargo space from air freight carriers via block space agreements and direct booking, consolidates cargo, and coordinates customs clearance, ground transportation, and local delivery. Its customers are primarily e-commerce platform operators and merchants in Hong Kong and China.",
+  "tags": [
+    "e-commerce-logistics",
+    "cross-border-freight-forwarding",
+    "air-cargo-services",
+    "hong-kong-and-china-e-commerce-merchants",
+    "european-civil-aviation-conference-(ecac)-certified-screening-equipment",
+    "transportation-security-administration-(tsa)-certified-screening-equipment",
+    "department-for-transport-(dot)-australia-certified-screening-equipment",
+    "hong-kong-civil-aviation-department-(cad)-air-cargo-security-regime"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/GVH",
   "origin": {
-    "leaf": "129f1be4f9dfec307beb559b7d3f57beac596c605540eddf551b121d5e56994b",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.373Z",
-    "source": null,
+    "leaf": "88ca4936c81ecffb694f409f4ff173a2c8b4d1a87787b9cd52f9526bf18cdc7a",
+    "parent": "2f4a253bf78e790f13efb10b848ce7920dfff3321b1dbb5da8215442029db292",
+    "timestamp": "2026-08-03T06:15:25.123Z",
+    "source": "0001213900-26-016589",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/129f1be4f9dfec307beb559b7d3f57beac596c605540eddf551b121d5e56994b",
+    "verify": "https://origin.rootz.global/api/verify/88ca4936c81ecffb694f409f4ff173a2c8b4d1a87787b9cd52f9526bf18cdc7a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.373Z",
+    "exported_at": "2026-08-03T06:15:25.123Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

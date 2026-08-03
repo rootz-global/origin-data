@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Sentage Holdings Inc. is a Cayman Islands holding company that conducts operations in China through Variable Interest Entity (VIE) contractual arrangements with its operating entities, the Sentage Operating Companies. The company operates via a wholly foreign-owned enterprise (WFOE) structure and relies on exclusive business cooperation agreements with the Sentage Operating Companies to generate revenue, primarily in financial services sectors within the PRC.",
+  "tags": [
+    "china-financial-services",
+    "prc-domestic-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SNTG",
   "origin": {
-    "leaf": "c8dd0059934d3cc5910e26e3a4779fab3f856d56b64be3f375dad98700301540",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.382Z",
-    "source": null,
+    "leaf": "e18f01688bc53d5090b5d69902a6cfdfcf3fd87055d0521ea812af8ac8bedbf1",
+    "parent": "ce2ca85bae90075a246ce33ebc06f3e05b9c34542f14c5bfe75834c6bf69ef47",
+    "timestamp": "2026-08-03T06:15:25.152Z",
+    "source": "0001213900-25-042842",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c8dd0059934d3cc5910e26e3a4779fab3f856d56b64be3f375dad98700301540",
+    "verify": "https://origin.rootz.global/api/verify/e18f01688bc53d5090b5d69902a6cfdfcf3fd87055d0521ea812af8ac8bedbf1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.382Z",
+    "exported_at": "2026-08-03T06:15:25.152Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

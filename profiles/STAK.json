@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "STAK",
+  "name": "STAK Inc.",
+  "cik": "0002002453",
+  "summary": "STAK Inc. is a Cayman Islands holding company that conducts operations through PRC subsidiaries in mainland China. The company operates in the special vehicle sector, using a collaborative outsourcing model to provide final products to customers, as it does not hold a special vehicle production permission from China's Ministry of Industry and Information Technology. Its main operating subsidiary is YLAN.",
+  "products": [
+    {
+      "name": "Special Vehicles",
+      "type": "hardware",
+      "description": "Special vehicles produced via collaborative outsourcing model, as STAK lacks direct special vehicle production permission from China's Ministry of Industry and Information Technology."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Outsourcing factories",
+      "partnership_type": "strategic",
+      "description": "STAK relies on a collaborative outsourcing model with third-party factories to produce final special vehicle products for customers.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/STAK/profile",
+  "origin": {
+    "leaf": "8e779cc9b5dce6a8c9fcc9e3348d616a9ce780adb3215452c3c19499dc3d5408",
+    "parent": "f709a08aefb96fc29aa78b35dd725bf7dd2ee6ba3cc5c3f016a6a3afe8a2f78b",
+    "timestamp": "2026-08-03T06:15:56.685Z",
+    "source": "profile:0002002453",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/8e779cc9b5dce6a8c9fcc9e3348d616a9ce780adb3215452c3c19499dc3d5408",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.685Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "SRIVARU Holding Ltd (SVH) is an electric two-wheeled vehicle (E2W) company focused on designing, assembling, and selling premium electric motorcycles in India. Its primary products are the Prana Grand and Prana Elite models. SVH has assembled and delivered more than 199 units as of March 31, 2025, has received approximately 12,000 reservations, and commenced volume production in the first half of 2024.",
+  "tags": [
+    "electric-two-wheeled-vehicle-(e2w)-market",
+    "india-twv-(two-wheeled-vehicle)-market",
+    "global-twv-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SVUHF",
   "origin": {
-    "leaf": "723ac9d2ff4305551f706dba2386eaf9841612be8f460cace3926bdfb19f554d",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.359Z",
-    "source": null,
+    "leaf": "3f7a6b5c0a743f15fdec6d18f944ff7c3cd16871ad6ff1548b4bba0a8521e1ee",
+    "parent": "a2a72b25a87c406e4ba734072d049a4777b49ea5476fae750288a77c11498cf2",
+    "timestamp": "2026-08-03T06:15:25.063Z",
+    "source": "0001641172-25-022759",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/723ac9d2ff4305551f706dba2386eaf9841612be8f460cace3926bdfb19f554d",
+    "verify": "https://origin.rootz.global/api/verify/3f7a6b5c0a743f15fdec6d18f944ff7c3cd16871ad6ff1548b4bba0a8521e1ee",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.359Z",
+    "exported_at": "2026-08-03T06:15:25.063Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "Paranovus Entertainment Technology Ltd. is a Cayman Islands holding company with operations in China and the United States. It operates an AI entertainment business through 2lab3 and a TikTok-driven e-commerce business through BW, which operates via Bomie US LLC in New Jersey and WooKoo LLC in Texas, providing e-commerce solutions and TikTok-based commerce services to customers.",
+  "tags": [
+    "ai-entertainment",
+    "tiktok-driven-e-commerce",
+    "e-commerce-solutions",
+    "internet-media"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PAVS",
   "origin": {
-    "leaf": "d3d4e57a8c073d770eb530408bbe548af4be238e80f167fba2cb026fb2231981",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.674Z",
-    "source": null,
+    "leaf": "5911f9db587b7cff7737339d7ac6f44b19e4f42233a2f2cc669aaf9d8f19279d",
+    "parent": "a0ba77abdd55d8ec3c5ce553a2d68d968d965580cebbb446dfb2d5df3a9350c0",
+    "timestamp": "2026-08-03T06:15:26.201Z",
+    "source": "0001929980-25-000590",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d3d4e57a8c073d770eb530408bbe548af4be238e80f167fba2cb026fb2231981",
+    "verify": "https://origin.rootz.global/api/verify/5911f9db587b7cff7737339d7ac6f44b19e4f42233a2f2cc669aaf9d8f19279d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.674Z",
+    "exported_at": "2026-08-03T06:15:26.201Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

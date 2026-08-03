@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MEGL",
+  "name": "Magic Empire Global Ltd",
+  "cik": "0001881472",
+  "summary": "Magic Empire Global Ltd (MEGL) is a Hong Kong-based holding company providing corporate finance advisory services. The company offers sponsor services, financial advisory, and corporate finance services to clients seeking listings on the Hong Kong Stock Exchange. MEGL began providing corporate finance advisory services in February 2017 and operates exclusively in Hong Kong through licensed subsidiaries regulated by the Securities and Futures Commission (SFC).",
+  "products": [
+    {
+      "name": "Corporate Finance Advisory Services",
+      "type": "service",
+      "description": "Advisory services for companies seeking listings and transactions on the Hong Kong Stock Exchange."
+    },
+    {
+      "name": "Sponsor Services",
+      "type": "service",
+      "description": "Sponsor work for IPO applicants on the Stock Exchange of Hong Kong, subject to SFC regulation."
+    },
+    {
+      "name": "Financial Advisory Services",
+      "type": "service",
+      "description": "Financial advisory services related to capital markets and corporate transactions in Hong Kong."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MEGL/profile",
+  "origin": {
+    "leaf": "b025f47a341203091870623568d528289a6702e2c0a42074b301ebe078e864f6",
+    "parent": "5f505716b0d2ae34bb22e655559ce92e229cae5e05570e17c9ae235012ef3214",
+    "timestamp": "2026-08-03T06:16:02.231Z",
+    "source": "profile:0001881472",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b025f47a341203091870623568d528289a6702e2c0a42074b301ebe078e864f6",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.231Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

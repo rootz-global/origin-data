@@ -1,0 +1,61 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FGL",
+  "name": "Founder Group Ltd",
+  "cik": "0001989930",
+  "summary": "Founder Group Ltd is a Malaysia-based solar energy company that commenced operations in April 2021 through its subsidiary Founder Energy (Malaysia). The company provides Engineering, Procurement, Construction, and Commissioning (EPCC) services for large-scale solar projects and commercial & industrial (C&I) solar installations. It also invests in renewable energy assets via subsidiary Founder Assets, which owns and operates solar PV systems under Power Purchase Agreements (PPAs).",
+  "products": [
+    {
+      "name": "Large-Scale Solar EPCC Services",
+      "type": "service",
+      "description": "Engineering, procurement, construction, and commissioning services for large-scale solar projects with 13-19 month development cycles."
+    },
+    {
+      "name": "Commercial & Industrial Solar EPCC Services",
+      "type": "service",
+      "description": "EPCC services for commercial and industrial solar PV installations."
+    },
+    {
+      "name": "Solar PV System Investment & Operation",
+      "type": "service",
+      "description": "Ownership and operation of solar PV systems supplying electricity under long-term Power Purchase Agreements."
+    },
+    {
+      "name": "Solar Mounting Systems Distribution",
+      "type": "hardware",
+      "description": "Exclusive distribution of solar mounting systems in Malaysia sourced from Xiamen Solar First Energy Technology Co. Ltd."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Xiamen Solar First Energy Technology Co. Ltd.",
+      "partnership_type": "OEM",
+      "description": "Exclusive distributorship agreement for solar mounting systems in Malaysia, effective until January 1, 2025; purchases continue on as-needed basis.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Solar First Energy Technology Co. Ltd.",
+      "partnership_type": "strategic",
+      "description": "Affiliate of Xiamen Solar First; source of solar mounting systems for projects.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FGL/profile",
+  "origin": {
+    "leaf": "c99a2c1d48b01142d2079acd3c8bbc63dd1fe755d968e48225513857cf57feed",
+    "parent": "39fa7c5455e111c5bf211f154be8d7f12be5004d81941ffc32660d0c3a73a8a6",
+    "timestamp": "2026-08-03T06:16:06.259Z",
+    "source": "profile:0001989930",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/c99a2c1d48b01142d2079acd3c8bbc63dd1fe755d968e48225513857cf57feed",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:06.259Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

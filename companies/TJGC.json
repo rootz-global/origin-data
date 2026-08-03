@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "TJGC Group Ltd is a Hong Kong-based company operating in online marketing and advertising services, with a focus on the mobile gaming industry. The company provides project-based advertising services, develops and outsources mobile games, and holds exhibitions and marketing events. It targets clients in Hong Kong and is exploring expansion into Taiwan and overseas markets.",
+  "tags": [
+    "mobile-gaming",
+    "online-marketing-and-advertising",
+    "hong-kong",
+    "taiwan-(proposed-expansion)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/TJGC",
   "origin": {
-    "leaf": "e56bbc8bbd54c88148a95a946f51781f26031ce0024fd8b356f0a3c4dbe5336c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.075Z",
-    "source": null,
+    "leaf": "f74f6724adbd1a40b65191039fbfb80cb1db8c0766acb029134934a02bb7d5ff",
+    "parent": "4a87fd8c2aa01d4372c5e14cdf16b018ea6b44df442a10ef5e1b0d3d02d6094e",
+    "timestamp": "2026-08-03T06:15:23.725Z",
+    "source": "0001213900-25-076877",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e56bbc8bbd54c88148a95a946f51781f26031ce0024fd8b356f0a3c4dbe5336c",
+    "verify": "https://origin.rootz.global/api/verify/f74f6724adbd1a40b65191039fbfb80cb1db8c0766acb029134934a02bb7d5ff",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.075Z",
+    "exported_at": "2026-08-03T06:15:23.725Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

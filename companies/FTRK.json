@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Fast Track Group is a Singapore-based live entertainment and agency company that organizes and manages concerts and events. The company operates two segments: Live Entertainment (staging and organizing concerts/events) and Agency (talent representation and booking). It works with artiste management companies, music labels, and audio-visual technical companies, leveraging key personnel relationships to secure event rights and venues.",
+  "tags": [
+    "live-entertainment-and-concerts",
+    "talent-agency-and-artiste-management",
+    "entertainment-events-management"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FTRK",
   "origin": {
-    "leaf": "9888564e8b79718a35a369c258b4dabf140e17f3e2653ed2dcc88e23a756bc2a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.172Z",
-    "source": null,
+    "leaf": "31910b57226af0ee9411e02c2bd8c75ad51a7bb3f1d38cdc4b2eecb8a957ca80",
+    "parent": "00a2c04e86c65178b5b2067161e61b0c7b755078e67f4d025329acfa7a2f6bc8",
+    "timestamp": "2026-08-03T06:15:24.162Z",
+    "source": "0001641172-25-018907",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9888564e8b79718a35a369c258b4dabf140e17f3e2653ed2dcc88e23a756bc2a",
+    "verify": "https://origin.rootz.global/api/verify/31910b57226af0ee9411e02c2bd8c75ad51a7bb3f1d38cdc4b2eecb8a957ca80",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.172Z",
+    "exported_at": "2026-08-03T06:15:24.162Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

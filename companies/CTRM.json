@@ -12,8 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Castor Maritime Inc. is an international shipping company providing dry bulk and container shipping services. Following a March 2023 spin-off of its Aframax/LR2 and Handysize segments to Toro, the company refocused on dry bulk shipping and expanded into container shipping. In December 2024, it acquired a 74.09% stake in MPC Capital, adding an asset management segment. The company operates secondhand vessels and manages its fleet through related-party manager Castor Ships.",
+  "tags": [
+    "dry-bulk-shipping",
+    "container-shipping",
+    "asset-management",
+    "imo-2020-low-sulfur-fuel-requirements",
+    "international-ballast-water-convention",
+    "imo-greenhouse-gas-(ghg)-decarbonization-measures",
+    "eu-emissions-and-environmental-regulations"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +33,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CTRM",
   "origin": {
-    "leaf": "f62fb402a715a54845f18a5cb255c89b4c1f4f2dc024a3d5008dc640ded4cb67",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.915Z",
-    "source": null,
+    "leaf": "e593c39ba849929001b726c49c7e71b6f25485e2e52cae6078a058867d3d2c5c",
+    "parent": "8184b6a9fb571ad3d884659fec1e712f48e9bb3971c3fcd1a646cf2c4157cc2f",
+    "timestamp": "2026-08-03T06:15:22.638Z",
+    "source": "0001140361-25-018945",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f62fb402a715a54845f18a5cb255c89b4c1f4f2dc024a3d5008dc640ded4cb67",
+    "verify": "https://origin.rootz.global/api/verify/e593c39ba849929001b726c49c7e71b6f25485e2e52cae6078a058867d3d2c5c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.915Z",
+    "exported_at": "2026-08-03T06:15:22.638Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

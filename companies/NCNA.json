@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NuCana plc is a clinical-stage biopharmaceutical company developing cancer treatments using its ProTide technology platform. Its lead product candidates are NUC-7738, currently in a Phase 1/2 clinical trial (NuTide:701) for advanced solid tumors and melanoma, and NUC-3373, evaluated in a Phase 1b/2 trial (NuTide:303) for advanced solid tumors and lung cancer. The company has no approved products and finances operations through equity placements.",
+  "tags": [
+    "oncology",
+    "advanced-solid-tumors",
+    "melanoma",
+    "lung-cancer",
+    "protide-technology-platform",
+    "current-good-manufacturing-practice-(cgmp)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NCNA",
   "origin": {
-    "leaf": "04684dbb613eb6580fe43e2bbc76b60f4eaf7c0ec8d7cd67a8043576d00f3666",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.329Z",
-    "source": null,
+    "leaf": "eac8c5cdaa5b097b2ed7cc53901347111243c959313766fb6e3abb14ced6bd11",
+    "parent": "b7666e8e4e096750a973d1ce21b3053edf3374d6e4cf70fc728317f05e7d471a",
+    "timestamp": "2026-08-03T06:15:24.949Z",
+    "source": "0001193125-26-116030",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/04684dbb613eb6580fe43e2bbc76b60f4eaf7c0ec8d7cd67a8043576d00f3666",
+    "verify": "https://origin.rootz.global/api/verify/eac8c5cdaa5b097b2ed7cc53901347111243c959313766fb6e3abb14ced6bd11",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.329Z",
+    "exported_at": "2026-08-03T06:15:24.949Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

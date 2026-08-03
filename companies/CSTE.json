@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Caesarstone Ltd. is an Israeli manufacturer of engineered stone surfaces, primarily quartz-based countertops and surfaces used in kitchen and bathroom applications. The company sells products through distributors, large retailers, and third-party Production Business Partners (PBPs) across multiple geographies including the United States, Australia, Israel, and other international markets. Its products are used in residential renovation, new construction, and commercial applications.",
+  "tags": [
+    "home-renovation",
+    "new-residential-construction",
+    "commercial-construction",
+    "united-states-retail",
+    "australian-market",
+    "israeli-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CSTE",
   "origin": {
-    "leaf": "9002d0e594435541e72fa78aa401ddfab3dc21cb94634789568a08baa63d6020",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.647Z",
-    "source": null,
+    "leaf": "5a65d131ce54422bd77a0b1436ec12b7cfc77ccc5f8adeac74511ab62bf2e4cd",
+    "parent": "49cc552997779528795e9743827a60bfebc14e2cedca653bd1b07b1f1ffc455b",
+    "timestamp": "2026-08-03T06:15:21.075Z",
+    "source": "0001178913-26-000732",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9002d0e594435541e72fa78aa401ddfab3dc21cb94634789568a08baa63d6020",
+    "verify": "https://origin.rootz.global/api/verify/5a65d131ce54422bd77a0b1436ec12b7cfc77ccc5f8adeac74511ab62bf2e4cd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.647Z",
+    "exported_at": "2026-08-03T06:15:21.075Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

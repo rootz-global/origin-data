@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Able View Global Inc. is a Cayman Islands holding company that operates through PRC and Hong Kong subsidiaries as a brand management partner. It generates revenue by distributing and selling cross-border products from global brand owners to Chinese consumers through e-commerce platforms. The company does not operate directly but relies on its subsidiaries to conduct business in China and Hong Kong.",
+  "tags": [
+    "china-e-commerce",
+    "cross-border-consumer-products",
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ABLV",
   "origin": {
-    "leaf": "30f5d0935ff78d06b143971891e74b8ce68cc3d35c710478f4ce03673d18d7d6",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.703Z",
-    "source": null,
+    "leaf": "4e8199d195a2ae3dd9c26a954a08a18cdbddad0546cb268f05f5658db1d814f5",
+    "parent": "903d4f6d46c0359643e502ff905b1f0cbae79de6d772682099af7649c09b010b",
+    "timestamp": "2026-08-03T06:15:21.332Z",
+    "source": "0001213900-25-034677",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/30f5d0935ff78d06b143971891e74b8ce68cc3d35c710478f4ce03673d18d7d6",
+    "verify": "https://origin.rootz.global/api/verify/4e8199d195a2ae3dd9c26a954a08a18cdbddad0546cb268f05f5658db1d814f5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.703Z",
+    "exported_at": "2026-08-03T06:15:21.332Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

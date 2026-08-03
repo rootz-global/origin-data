@@ -1,0 +1,57 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RVSN",
+  "name": "Rail Vision Ltd.",
+  "cik": "0001743905",
+  "summary": "Rail Vision Ltd. is an early commercialization stage technology company focused on railway safety through AI-integrated sensing systems. Founded in Israel in 2016, it develops multi-spectral electro-optic platforms including the MainLine system (obstacle detection up to 2,000 meters) and ShuntingYard system, using machine learning algorithms to detect and classify hazards in real time for train drivers and autonomous rail operations.",
+  "products": [
+    {
+      "name": "MainLine System",
+      "type": "hardware",
+      "description": "High-resolution electro-optic obstacle detection system for mainline trains, identifying hazards up to 2,000 meters using AI and machine learning."
+    },
+    {
+      "name": "ShuntingYard System",
+      "type": "hardware",
+      "description": "AI-based detection system for shunting yard operations, enhancing safety and operational efficiency in rail yard environments."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Israel Railways",
+      "partnership_type": "strategic",
+      "description": "Long-term pilot and commercial deployment of MainLine systems; evaluation pilot of ShuntingYard system at cargo division.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Loram",
+      "partnership_type": "strategic",
+      "description": "Order and deployment of ShuntingYard System to enhance rail track maintenance operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sujan Ventures",
+      "partnership_type": "strategic",
+      "description": "MOU signed January 2025 to expand activities in India, including MainLine POC for Indian Railways stakeholders.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RVSN/profile",
+  "origin": {
+    "leaf": "fb6e19965976cb77cfff4b41c119387b099d1516314e12852681ea9b2869c798",
+    "parent": "b313a4b56620ec968e254b3e7f8678122980de23d8e16c0a4c4056f5fd583efb",
+    "timestamp": "2026-08-03T06:15:56.809Z",
+    "source": "profile:0001743905",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/fb6e19965976cb77cfff4b41c119387b099d1516314e12852681ea9b2869c798",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.809Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

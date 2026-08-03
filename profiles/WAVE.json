@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WAVE",
+  "name": "Eco Wave Power Global AB (publ)",
+  "cik": "0001846715",
+  "summary": "Eco Wave Power Global AB (publ) develops wave energy conversion (WEC) technology that generates electricity from ocean and sea waves. The company installs wave energy power stations on existing marine structures such as breakwaters and jetties. It has generated revenue from wave energy projects and feasibility studies but has not yet achieved significant revenue from the sale of its WEC technology or power stations.",
+  "products": [
+    {
+      "name": "Wave Energy Converter (WEC) Technology",
+      "type": "hardware",
+      "description": "Wave energy conversion technology installed on existing marine structures to generate electricity from ocean waves."
+    },
+    {
+      "name": "Wave Energy Power Stations",
+      "type": "hardware",
+      "description": "Complete power station units utilizing WEC technology to produce and deliver electricity to national grids or micro grids."
+    },
+    {
+      "name": "Feasibility Studies",
+      "type": "service",
+      "description": "Technical and commercial feasibility studies performed for wave energy project deployments."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WAVE/profile",
+  "origin": {
+    "leaf": "788d7f133d86c4f911ba95ea07f906f19f3a7662badfaebde8c67afcbd5e4e7e",
+    "parent": "6120d07b18f9f0baffef9fc0abc099963bc52a5a354f82f70c69935735a6c117",
+    "timestamp": "2026-08-03T06:15:55.173Z",
+    "source": "profile:0001846715",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/788d7f133d86c4f911ba95ea07f906f19f3a7662badfaebde8c67afcbd5e4e7e",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.173Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

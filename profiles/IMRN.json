@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "IMRN",
+  "name": "Immuron Ltd",
+  "cik": "0001660046",
+  "summary": "Immuron Ltd is an Australian clinical-stage biopharmaceutical company focused on developing and commercializing hyper-immune colostrum-based products for the prevention and treatment of gut-mediated infectious diseases. Its commercial products include Travelan, an over-the-counter product, and Protectyn. Its lead prescription drug candidates are IMM-124E for Travelers Diarrhea and IMM-529 for Clostridioides difficile infection, both in clinical trials. The company has incurred operating losses since inception in 1994.",
+  "products": [
+    {
+      "name": "Travelan",
+      "type": "service",
+      "description": "Flagship commercial over-the-counter hyper-immune colostrum product for travelers diarrhea prevention."
+    },
+    {
+      "name": "Protectyn",
+      "type": "service",
+      "description": "Commercial hyper-immune colostrum-based product sold by Immuron."
+    },
+    {
+      "name": "IMM-124E",
+      "type": "platform",
+      "description": "Lead prescription drug candidate based on hyper-immune colostrum technology for Travelers Diarrhea, in clinical trials."
+    },
+    {
+      "name": "IMM-529",
+      "type": "platform",
+      "description": "Prescription drug candidate based on hyper-immune colostrum technology for C. difficile infection, in clinical trials."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/IMRN/profile",
+  "origin": {
+    "leaf": "9962d6b6ba60e2e97d0a6ba91c1c8fc8b0764c2b6552bd5904cd057da6c16596",
+    "parent": "c7b5b2d7aa7282005a189b779502c2326424061fee1ddec26319831824e3e081",
+    "timestamp": "2026-08-03T06:15:59.743Z",
+    "source": "profile:0001660046",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9962d6b6ba60e2e97d0a6ba91c1c8fc8b0764c2b6552bd5904cd057da6c16596",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.743Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

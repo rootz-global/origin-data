@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Murano Global Investments Plc is an early-stage, emerging growth company operating in the hotel industry. The company invests in and develops hotel properties, generating revenues indirectly through hotel management agreements. Key projects include the GIC I Hotel in Cancun, financed in part through 2031 Notes. The company faces significant going concern doubts due to debt covenant breaches and insufficient current assets relative to current liabilities as of December 31, 2024.",
+  "tags": [
+    "hotel-and-hospitality-industry",
+    "resort-and-leisure-travel"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MRNO",
   "origin": {
-    "leaf": "86a72331268a25a82e59326abdfad358822d310d4b5cba8206d5ede43eb27570",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.700Z",
-    "source": null,
+    "leaf": "4f28eb6bf7f49705787173b89fec2e67b4aab8046f789fe6bab6f32d51ac0292",
+    "parent": "a7b821010d754b9a2df077e977798f633c601bb2929783ae6a0cb0e9849bcc5e",
+    "timestamp": "2026-08-03T06:15:21.322Z",
+    "source": "0001140361-25-019335",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/86a72331268a25a82e59326abdfad358822d310d4b5cba8206d5ede43eb27570",
+    "verify": "https://origin.rootz.global/api/verify/4f28eb6bf7f49705787173b89fec2e67b4aab8046f789fe6bab6f32d51ac0292",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.700Z",
+    "exported_at": "2026-08-03T06:15:21.322Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

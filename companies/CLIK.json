@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Click Holdings Ltd. is a BVI-incorporated holding company that conducts its majority of business operations through Hong Kong subsidiaries: JFY Corporate, Click Services, and Care U. The company provides services primarily to clients based in Hong Kong. Specific products and services are not detailed in the provided filing excerpt, which focuses largely on regulatory risk disclosures related to operating in Hong Kong and PRC.",
+  "tags": [
+    "hong-kong",
+    "corporate-and-professional-services"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CLIK",
   "origin": {
-    "leaf": "da9fb5711ae97a7a9d25c1299cb43adbfd62781695c851b68b3ec9864d35a392",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.335Z",
-    "source": null,
+    "leaf": "62e5d90e7a9a96a38a5cc19df53b40fdd59d62e56753e38c5cdd1e92d2f6c182",
+    "parent": "ecabcb4783b58396faf4bdd18381c07fff4ae6d6a8c82e0c7a9a245938d26eb1",
+    "timestamp": "2026-08-03T06:15:24.970Z",
+    "source": "0001493152-25-019286",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/da9fb5711ae97a7a9d25c1299cb43adbfd62781695c851b68b3ec9864d35a392",
+    "verify": "https://origin.rootz.global/api/verify/62e5d90e7a9a96a38a5cc19df53b40fdd59d62e56753e38c5cdd1e92d2f6c182",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.335Z",
+    "exported_at": "2026-08-03T06:15:24.970Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

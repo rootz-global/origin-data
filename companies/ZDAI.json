@@ -8,12 +8,16 @@
   "sic_description": "General Bldg Contractors - Nonresidential Bldgs",
   "state_of_incorporation": "E9",
   "headquarters": null,
-  "founded": null,
+  "founded": "2018",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0331",
-  "summary": null,
-  "tags": [],
+  "summary": "DirectBooking Technology Co., Ltd. (ZDAI) is a Cayman Islands holding company operating through Primega Construction, a Hong Kong subsidiary incorporated in 2018. Primega Construction provides soil and rock transportation services and construction works (including ELS works and bored piling) as a subcontractor in Hong Kong's construction industry. It operates a fleet of 45 tipper trucks, handles C&D materials from excavation sites, and transports materials to government waste disposal or public fill reception facilities.",
+  "tags": [
+    "hong-kong-construction-industry",
+    "construction-waste-transportation-and-disposal",
+    "foundation-construction-subcontracting"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/ZDAI",
   "origin": {
-    "leaf": "784d5b4cb4b617b2cffdad5bfe61365401df59cc77ba7940614fe982f177e0db",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.744Z",
-    "source": null,
+    "leaf": "fce7af2002513350487b4653526549b176c1436b009ae8dab52b72218e3a896a",
+    "parent": "790c94f7e77e810b145e8745591e2af47106d909994b9d6248f7dfc6a37a3830",
+    "timestamp": "2026-08-03T06:15:21.466Z",
+    "source": "0001641172-25-023752",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/784d5b4cb4b617b2cffdad5bfe61365401df59cc77ba7940614fe982f177e0db",
+    "verify": "https://origin.rootz.global/api/verify/fce7af2002513350487b4653526549b176c1436b009ae8dab52b72218e3a896a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.744Z",
+    "exported_at": "2026-08-03T06:15:21.466Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

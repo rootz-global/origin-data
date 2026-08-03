@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RYOJ",
+  "name": "rYojbaba Co., Ltd.",
+  "cik": "0002012600",
+  "summary": "rYojbaba Co., Ltd. (now rYojbaba Co., Ltd.) is a Japan-based company operating osteopathic clinics through its wholly owned subsidiary Sakai Seikotsuin Nishi Co., Ltd., which runs 29 Sakai Seikotsuin osteopathic clinics. The company also engages in consulting business operations. Its principal place of business is in Fukuoka City, Japan, with the oldest clinic dating back to 1989.",
+  "products": [
+    {
+      "name": "Osteopathic Clinic Services",
+      "type": "service",
+      "description": "Operation of 29 Sakai Seikotsuin osteopathic clinics through subsidiary Sakai Seikotsuin Nishi Co., Ltd. in Japan."
+    },
+    {
+      "name": "Consulting Services",
+      "type": "service",
+      "description": "Consulting business operations commenced October 2021 following acquisition by Ryoji Baba and existing shareholders."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RYOJ/profile",
+  "origin": {
+    "leaf": "4b44f133b0061a35e0f3fb1313108b1aa2fdac2da05d1f2e5c0d0e938407bde0",
+    "parent": "3989479052145f14c69da3e6469bc1f83085edf74597ed4df7d1a65c05b6c1a1",
+    "timestamp": "2026-08-03T06:15:56.005Z",
+    "source": "profile:0002012600",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4b44f133b0061a35e0f3fb1313108b1aa2fdac2da05d1f2e5c0d0e938407bde0",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.005Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

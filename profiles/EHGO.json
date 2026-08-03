@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "EHGO",
+  "name": "EShallGo Inc.",
+  "cik": "0001879754",
+  "summary": "EShallGo Inc. is a Cayman Islands holding company that conducts operations in China through variable interest entities (VIEs) Junzhang Digital Technology (Beijing) Co., Ltd. and Junzhang Digital Technology (Shanghai) Co., Ltd. The VIEs are engaged in value-added telecommunication services. Operations commenced in 2015 through Junzhang Shanghai. The company also established a U.S. subsidiary, ESHALLGO USA, INC., in May 2025.",
+  "products": [
+    {
+      "name": "Value-Added Telecommunication Services",
+      "type": "service",
+      "description": "Telecommunication-related value-added services provided through VIEs Junzhang Beijing and Junzhang Shanghai in China."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/EHGO/profile",
+  "origin": {
+    "leaf": "9cd6c11c8eda825bfa72ec2c930af4c0306e872eb7b03be17466a75b5775b5fe",
+    "parent": "7539f6cfbe8a28726b76708cc5f7a0268e06697140ef97097b5c5c99d3ea0aca",
+    "timestamp": "2026-08-03T06:16:01.895Z",
+    "source": "profile:0001879754",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9cd6c11c8eda825bfa72ec2c930af4c0306e872eb7b03be17466a75b5775b5fe",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.895Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

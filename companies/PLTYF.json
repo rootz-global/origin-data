@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Plastec Technologies, Ltd. is a shell company with limited operations following the divestment of its ownership interest in Plastec. Post-divestment activities included completing construction of a manufacturing plant in Kai Ping, China, collecting rental income from leased property, and collecting payments based on Plastec's performance targets for 2016-2018. The company currently has no operating revenues and is exploring other investment opportunities.",
+  "tags": [
+    "manufacturing",
+    "investment-opportunities"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PLTYF",
   "origin": {
-    "leaf": "6dd9fa775a504feef61c0c0477f65dc7b6bfb77675a7a80a111fd2848ebc8cb7",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.486Z",
-    "source": null,
+    "leaf": "435bbeb83671957fe039a97c4584bd5756e6906f28f56e8d159b799b6b6334dd",
+    "parent": "6e6d4bc0590ce5cf222834dae3ea4c6779c10bcb37e96169fd7962f4d95df5e2",
+    "timestamp": "2026-08-03T06:15:25.495Z",
+    "source": "0001410578-25-001338",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6dd9fa775a504feef61c0c0477f65dc7b6bfb77675a7a80a111fd2848ebc8cb7",
+    "verify": "https://origin.rootz.global/api/verify/435bbeb83671957fe039a97c4584bd5756e6906f28f56e8d159b799b6b6334dd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.486Z",
+    "exported_at": "2026-08-03T06:15:25.495Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

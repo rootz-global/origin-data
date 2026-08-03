@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GFAI",
+  "name": "Guardforce AI Co., Ltd.",
+  "cik": "0001804469",
+  "summary": "Guardforce AI Co., Ltd. is a security and AI solutions company primarily operating in Thailand and China. It provides secured logistics (cash-in-transit via armored vehicles), general security solutions (alarm installation), and AI & Robotics Solutions offered via a robotics-as-a-service (RaaS) model. The company also conducts AI technology R&D, integrating foundational AI models into robotic platforms, and has subsidiaries including Shenzhen GFAI, Guangzhou GFAI, Beijing Wanjia, and InnoAI.",
+  "products": [
+    {
+      "name": "Secured Logistics (Cash-in-Transit)",
+      "type": "service",
+      "description": "Armored vehicle fleet-based cash-in-transit and cash management solutions primarily in Thailand."
+    },
+    {
+      "name": "General Security Solutions",
+      "type": "service",
+      "description": "Security alarm installation services in China, subcontracted to local service providers."
+    },
+    {
+      "name": "AI & Robotics Solution (RaaS)",
+      "type": "platform",
+      "description": "Robotics-as-a-service model deploying robots from related-party manufacturers, with AI integration across Thailand and China."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Related-party robotics manufacturers",
+      "partnership_type": "OEM",
+      "description": "Guardforce AI utilizes robots manufactured by related-party companies for its RaaS business model.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GFAI/profile",
+  "origin": {
+    "leaf": "89e21164ddd7c624be3397e1a6940ebefa5b36dfe6a6c24612a1dafb865566eb",
+    "parent": "95ec8b5a5e314f0c82858c43df6b72c8d39b030627a52c7dbf7c01e90ceac110",
+    "timestamp": "2026-08-03T06:15:58.316Z",
+    "source": "profile:0001804469",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/89e21164ddd7c624be3397e1a6940ebefa5b36dfe6a6c24612a1dafb865566eb",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.316Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

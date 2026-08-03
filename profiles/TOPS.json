@@ -1,0 +1,40 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TOPS",
+  "name": "TOP SHIPS INC.",
+  "cik": "0001296484",
+  "summary": "TOP Ships Inc. is a Marshall Islands-incorporated company engaged in the ownership and operation of tanker vessels. The company is listed on NYSE American and operates through subsidiaries in the Marshall Islands and other offshore jurisdictions. It has issued Series G Preferred Shares to Central Mare as part of a Tanker SPA transaction and maintains an active shelf registration for securities offerings.",
+  "products": [
+    {
+      "name": "Tanker Vessel Operations",
+      "type": "service",
+      "description": "Ownership and operation of tanker vessels for marine transportation."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Central Mare",
+      "partnership_type": "strategic",
+      "description": "Central Mare received 14,000 Series G Preferred Shares under the Tanker SPA; may receive additional Series G Preferred Shares for outstanding consideration of $19.6 million.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TOPS/profile",
+  "origin": {
+    "leaf": "2d05f83cb869ecf34588e2a476181e3050bf999cc8d7eadf0dfb068500ac3d36",
+    "parent": "39e6a1b3f3eb7a24fa5dd8da10c644c4d8d5edbe5696d33ac092f5e0de5d0781",
+    "timestamp": "2026-08-03T06:15:57.575Z",
+    "source": "profile:0001296484",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/2d05f83cb869ecf34588e2a476181e3050bf999cc8d7eadf0dfb068500ac3d36",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.575Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

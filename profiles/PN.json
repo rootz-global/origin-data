@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PN",
+  "name": "Skycorp Solar Group Ltd",
+  "cik": "0002001288",
+  "summary": "Skycorp Solar Group Ltd is a China-based holding company that conducts operations through its PRC subsidiaries, including Ningbo Skycorp and related entities. The company operates in solar and clean energy sectors, engaging in energy development, metal technology, electric power, freight forwarding, import/export trading, and information technology services across multiple Chinese provinces including Zhejiang, Jiangsu, and Hubei.",
+  "products": [
+    {
+      "name": "Solar/Clean Energy Development",
+      "type": "service",
+      "description": "Energy development and electric power services provided through subsidiaries like Ningbo Skycorp Electric Power and Jiaxing Lxi Energy Development."
+    },
+    {
+      "name": "Metal Technology Products",
+      "type": "hardware",
+      "description": "Metal technology manufacturing and trading conducted by Nanjing Skycorp Metal Technology Co., Ltd., including customs declaration for import/export."
+    },
+    {
+      "name": "International Freight Forwarding",
+      "type": "service",
+      "description": "Archival-filed international freight forwarding and centralized customs declaration services provided by Ningbo Dcloud Information."
+    },
+    {
+      "name": "Foreign Trade Services",
+      "type": "service",
+      "description": "Import/export trading and foreign trade operations conducted by Ningbo Skycorp, Ningbo Pntech, Zhejiang Pntech, and related entities."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PN/profile",
+  "origin": {
+    "leaf": "ae3ab52f99edb489ec256130ec63c7b6a482b5a0e7d3d784ddc7c99598366923",
+    "parent": "48d3479743ab3a0aa851a2ea53be52b6a0905232322dcad79605cccad8ac3d86",
+    "timestamp": "2026-08-03T06:16:01.314Z",
+    "source": "profile:0002001288",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ae3ab52f99edb489ec256130ec63c7b6a482b5a0e7d3d784ddc7c99598366923",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.314Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

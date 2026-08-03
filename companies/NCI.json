@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Neo-Concept International Group Holdings Ltd (NCI) is a holding company providing comprehensive apparel solution services, primarily in the UK, Europe, and North America. The company offers apparel sourcing, design, and production services to customers, utilizing contract manufacturers including affiliated company NCH. NCI serves approximately twenty customers and operates through subsidiaries, with its controlling shareholder also controlling NCH, a competing apparel solutions provider.",
+  "tags": [
+    "united-kingdom",
+    "europe",
+    "north-america"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NCI",
   "origin": {
-    "leaf": "502f63b2266885c7c084ec32ae21de3b4dc27e8ab6786f0d89006cc593887049",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.685Z",
-    "source": null,
+    "leaf": "b4d918fabf18c6c303b5401acb71dea809670fa71399afe9257b4b8d1bd7dedb",
+    "parent": "1c686ca04519aa6780f209c642b3ee8c37ced81c7194edd61d9a047fe110b1cf",
+    "timestamp": "2026-08-03T06:15:21.241Z",
+    "source": "0001213900-25-043533",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/502f63b2266885c7c084ec32ae21de3b4dc27e8ab6786f0d89006cc593887049",
+    "verify": "https://origin.rootz.global/api/verify/b4d918fabf18c6c303b5401acb71dea809670fa71399afe9257b4b8d1bd7dedb",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.685Z",
+    "exported_at": "2026-08-03T06:15:21.244Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

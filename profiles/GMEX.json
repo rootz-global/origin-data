@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "GMEX",
+  "name": "GMEX Robotics Corp",
+  "cik": "0001928581",
+  "summary": "GMEX Robotics Corp (operating under the Fitell brand) is an online retailer of gym and fitness equipment, selling both proprietary brands and third-party brand names primarily to Australian and Asian consumers. Approximately 81% of its products are manufactured in China. Fitell aims to build a fitness and wellness ecosystem powered by technology. The company holds intangible assets including brand names and goodwill valued at approximately $337,504 as of June 30, 2025.",
+  "products": [
+    {
+      "name": "Gym and Fitness Equipment",
+      "type": "hardware",
+      "description": "Online retail of gym and fitness equipment under proprietary and third-party brand names, targeting Australian and Asian markets."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/GMEX/profile",
+  "origin": {
+    "leaf": "4986890d7e9e286868dad2d7640c2bc160fdd9323e603090e36675d4d46edf05",
+    "parent": "a3f772d7dfb3bbd6664a96975e511b39ef7beb99dfecfa985f40ad6111f3eef0",
+    "timestamp": "2026-08-03T06:16:06.619Z",
+    "source": "profile:0001928581",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4986890d7e9e286868dad2d7640c2bc160fdd9323e603090e36675d4d46edf05",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:06.619Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

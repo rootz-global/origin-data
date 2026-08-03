@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "TryHard Holdings Ltd is a Japan-headquartered company operating across four core business segments: event curation (self-produced and subcontracted events), club management (nightlife venues subject to Japanese regulatory requirements), sub-leasing (securing long-term tenants for properties subleased to clubs), and restaurant and food & beverage operations. The company is led by CEO Rakuyo Otsuki, who brings experience across all four segments.",
+  "tags": [
+    "nightlife-and-club-industry-(japan)",
+    "event-production-and-entertainment",
+    "commercial-real-estate-sub-leasing",
+    "restaurant-and-food-&-beverage"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/THH",
   "origin": {
-    "leaf": "b964bb93f5cfba72b6732b6d09154c0e4788fcd8ed08d37b88de6fe6f17634e8",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.933Z",
-    "source": null,
+    "leaf": "c8b9953d7dda5292ff5a2ea1a49ee2707831da28d7cc40085b394f60541a8915",
+    "parent": "861c1c6836de1a6d552a4ff961c7cd859075618c6dacaca361429384fcc8c92a",
+    "timestamp": "2026-08-03T06:15:22.728Z",
+    "source": "0001493152-25-020356",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b964bb93f5cfba72b6732b6d09154c0e4788fcd8ed08d37b88de6fe6f17634e8",
+    "verify": "https://origin.rootz.global/api/verify/c8b9953d7dda5292ff5a2ea1a49ee2707831da28d7cc40085b394f60541a8915",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.933Z",
+    "exported_at": "2026-08-03T06:15:22.728Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

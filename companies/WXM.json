@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "WF International Ltd. is a PRC-based company operating through subsidiaries Shanyou HVAC and Wufang Boyuan. The company generates revenues denominated in Renminbi and is subject to PRC regulations. The filing discusses tax obligations, currency exchange restrictions, social insurance requirements, and regulatory compliance risks associated with its China-based operations, but does not provide specific product or service descriptions in the excerpted section.",
+  "tags": [
+    "hvac-(heating,-ventilation,-and-air-conditioning)",
+    "china-domestic-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WXM",
   "origin": {
-    "leaf": "c3187075a5435f41cf136644ef462bca6f5dde4f0848e3543830e616daeb034c",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.419Z",
-    "source": null,
+    "leaf": "da21612dbbf97eca2dce06783c9574bd1d5e0f9bd2953d36c4e905fe33c33659",
+    "parent": "d5494610ec980f9d87c294829fe4aedc5aa3fe8e982a32b8cd6955d761095f84",
+    "timestamp": "2026-08-03T06:15:25.276Z",
+    "source": "0001731122-26-000158",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c3187075a5435f41cf136644ef462bca6f5dde4f0848e3543830e616daeb034c",
+    "verify": "https://origin.rootz.global/api/verify/da21612dbbf97eca2dce06783c9574bd1d5e0f9bd2953d36c4e905fe33c33659",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.419Z",
+    "exported_at": "2026-08-03T06:15:25.276Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "LNKS",
+  "name": "Linkers Industries Ltd",
+  "cik": "0001972074",
+  "summary": "Linkers Industries Ltd (LNKS) is a BVI holding company operating through Malaysian subsidiaries. The company manufactures wire harnesses and cable assemblies, using raw materials including copper wires, connectors, terminals, and plastic materials. It operates a production facility in Malaysia and sells products to customers, with operations subject to Malaysian regulations on business licenses, employment, and cybersecurity.",
+  "products": [
+    {
+      "name": "Wire Harnesses",
+      "type": "hardware",
+      "description": "Manufactured wire harnesses using copper wires, connectors, terminals, and plastic materials for industrial customers."
+    },
+    {
+      "name": "Cable Assemblies",
+      "type": "hardware",
+      "description": "Cable assembly products produced at Malaysian production facility using metal and plastic raw materials."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/LNKS/profile",
+  "origin": {
+    "leaf": "6d3d58bff4700d0353f131501b955983a275c7ee873943311f603d1c164ac026",
+    "parent": "eac42317fe7ac27c5a0b48cf8754fb030f978700c9d987bb2009640afacae014",
+    "timestamp": "2026-08-03T06:16:07.541Z",
+    "source": "profile:0001972074",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/6d3d58bff4700d0353f131501b955983a275c7ee873943311f603d1c164ac026",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:07.541Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

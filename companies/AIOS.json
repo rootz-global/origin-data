@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Nisun International Enterprise Development Group Co., Ltd. is a BVI holding company operating primarily through PRC subsidiaries and VIEs in China. The company conducts internet-based, value-added telecommunication services, mobile application services, and related businesses in China. Operations are structured through contractual arrangements with consolidated affiliated entities due to PRC restrictions on foreign investment in these sectors.",
+  "tags": [
+    "internet-based-value-added-telecommunication-services",
+    "mobile-application-services",
+    "finance-related-businesses",
+    "internet-content-provision-(icp)-licensing",
+    "prc-data-security-law-compliance",
+    "cybersecurity-review-by-cyberspace-administration-of-china-(cac)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/AIOS",
   "origin": {
-    "leaf": "a785de04d0139128eb7100a8bca6cecc630fcc2a58be11626a3cf8fbc0308f36",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.521Z",
-    "source": null,
+    "leaf": "d9bca5d355ac1afa598d2a71fa9611da16e817d8cf55551afd45f4ecbbaa2faf",
+    "parent": "7bb9c56bb68db868539584b9ab2337aa87b5bde0625eca99b7e799c859ed630e",
+    "timestamp": "2026-08-03T06:15:25.612Z",
+    "source": "0001213900-25-036787",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a785de04d0139128eb7100a8bca6cecc630fcc2a58be11626a3cf8fbc0308f36",
+    "verify": "https://origin.rootz.global/api/verify/d9bca5d355ac1afa598d2a71fa9611da16e817d8cf55551afd45f4ecbbaa2faf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.521Z",
+    "exported_at": "2026-08-03T06:15:25.612Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

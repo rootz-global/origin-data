@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SELX",
+  "name": "Semilux International Ltd.",
+  "cik": "0001990950",
+  "summary": "Semilux International Ltd. is a Taiwan-based company specializing in research, development, and production of optical components, Adaptive Driving Beam (ADB) products, and LiDAR products for autonomous driving systems. The company has been focused on ADB and LiDAR development since 2019 and has been selected as a supplier of ADB and LiDAR solutions to Foxconn's MIH open electric vehicle platform. It also provides integrated circuit design services.",
+  "products": [
+    {
+      "name": "Adaptive Driving Beam (ADB) Solution",
+      "type": "hardware",
+      "description": "ADB lighting solution designed for autonomous driving systems, currently in testing and validation phase with MIH Platform."
+    },
+    {
+      "name": "LiDAR Solution",
+      "type": "hardware",
+      "description": "LiDAR sensing product for autonomous driving systems, designed for integration with Foxconn's MIH open electric vehicle platform."
+    },
+    {
+      "name": "Optical Components",
+      "type": "hardware",
+      "description": "Optical components historically produced by the company as its core business prior to ADB and LiDAR focus."
+    },
+    {
+      "name": "Integrated Circuit (IC) Design Services",
+      "type": "service",
+      "description": "IC design services provided to manufacturing partners who then assemble ADB or LiDAR solutions for OEMs."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Foxconn (MIH Platform)",
+      "partnership_type": "OEM",
+      "description": "Semilux selected as supplier of ADB and LiDAR solutions to Foxconn's Mobility In Harmony (MIH) open electric vehicle platform.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SELX/profile",
+  "origin": {
+    "leaf": "e733d9490b99cd1d197efbb94d4ab1563f84ac0e507c49cabf750cb30d009e86",
+    "parent": "7e2866fda468e2bec0841f8ce6f40bff771a31c873860d50c51aede7f8963c58",
+    "timestamp": "2026-08-03T06:15:58.836Z",
+    "source": "profile:0001990950",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/e733d9490b99cd1d197efbb94d4ab1563f84ac0e507c49cabf750cb30d009e86",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.836Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

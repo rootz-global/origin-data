@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "REE",
+  "name": "REE Automotive Ltd.",
+  "cik": "0001843588",
+  "summary": "REE Automotive Ltd. is an early-stage electric vehicle company developing software-defined vehicles (SDVs) and electric vehicles (EVs). REE's core technology integrates vehicle components into the wheel arch (REEcorner), enabling flat, modular platforms. The company targets commercial fleet operators and works with OEM partners, operating an Integration Center in the UK for vehicle assembly and validation.",
+  "products": [
+    {
+      "name": "REEcorner",
+      "type": "hardware",
+      "description": "Proprietary technology integrating drivetrain, braking, steering, and suspension components into the wheel arch for modular EV platforms."
+    },
+    {
+      "name": "SDV Platform",
+      "type": "platform",
+      "description": "Software-defined vehicle platform targeting commercial fleet customers, enabling flexible vehicle configurations."
+    },
+    {
+      "name": "EV Products",
+      "type": "hardware",
+      "description": "Electric vehicles built on REE's modular flat-floor platform for commercial applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "March MOU customer",
+      "partnership_type": "strategic",
+      "description": "Unnamed customer representing the majority of REE's reservation value under a March memorandum of understanding.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/REE/profile",
+  "origin": {
+    "leaf": "1d823637d65abb162e98fa727b7c7235baee45995902c37bcc300f0e1237f4a5",
+    "parent": "8a4ffd21c324eb6544ec748218fd58db17109578b1e87bcde8e14e89ee351087",
+    "timestamp": "2026-08-03T06:15:57.012Z",
+    "source": "profile:0001843588",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1d823637d65abb162e98fa727b7c7235baee45995902c37bcc300f0e1237f4a5",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.012Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

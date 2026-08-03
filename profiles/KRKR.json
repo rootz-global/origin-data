@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "KRKR",
+  "name": "36Kr Holdings Inc.",
+  "cik": "0001779476",
+  "summary": "36Kr Holdings Inc. is a Cayman Islands holding company that operates a New Economy media platform in China through its VIE, Beijing Duoke Information Technology Co. Ltd. The company provides online media content, online advertising services, and enterprise value-added services focused on China's New Economy sectors. It generates revenues primarily through online advertising and content services delivered via its platform and third-party distribution channels.",
+  "products": [
+    {
+      "name": "36Kr Online Media Platform",
+      "type": "platform",
+      "description": "Digital media platform delivering news, analysis, and content focused on China's New Economy sectors to users and enterprises."
+    },
+    {
+      "name": "Online Advertising Services",
+      "type": "service",
+      "description": "Advertising solutions offered to customers seeking exposure on 36Kr's media platform and affiliated third-party platforms."
+    },
+    {
+      "name": "Enterprise Value-Added Services",
+      "type": "service",
+      "description": "Services provided to enterprises operating in or targeting China's New Economy, including content and information services."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/KRKR/profile",
+  "origin": {
+    "leaf": "623f1afd68397f651b070f092da51b4bd82f7e11078b4c1a409a4204943a4718",
+    "parent": "8786b19e83a29783f9a3748080f3fd27783e42ad5589132d0022bfac706c4c51",
+    "timestamp": "2026-08-03T06:15:59.611Z",
+    "source": "profile:0001779476",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/623f1afd68397f651b070f092da51b4bd82f7e11078b4c1a409a4204943a4718",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.611Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

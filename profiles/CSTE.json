@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CSTE",
+  "name": "Caesarstone Ltd.",
+  "cik": "0001504379",
+  "summary": "Caesarstone Ltd. is an Israeli manufacturer of engineered stone surfaces, primarily quartz-based countertops and surfaces used in kitchen and bathroom applications. The company sells products through distributors, large retailers, and third-party Production Business Partners (PBPs) across multiple geographies including the United States, Australia, Israel, and other international markets. Its products are used in residential renovation, new construction, and commercial applications.",
+  "products": [
+    {
+      "name": "Engineered Stone Surfaces",
+      "type": "hardware",
+      "description": "Quartz-based engineered stone slabs used primarily as countertops in kitchens and bathrooms for residential and commercial applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Kibbutz Sdot-Yam",
+      "partnership_type": "strategic",
+      "description": "Kibbutz Sdot-Yam is a significant shareholder and leases manufacturing facility buildings and areas to Caesarstone in Israel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party Production Business Partners (PBPs)",
+      "partnership_type": "OEM",
+      "description": "Network of third-party PBPs used for manufacturing and supply of certain products across various geographic regions.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CSTE/profile",
+  "origin": {
+    "leaf": "5e57708e8ef56f38754561b18d6d07625c76df5d531e5ee9b6e74cc6046958e2",
+    "parent": "d2bcdbc7ab7e78441ed71b7ac28e33ce8d2c9f44cf60149bddfd0e650ae137d7",
+    "timestamp": "2026-08-03T06:15:55.169Z",
+    "source": "profile:0001504379",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5e57708e8ef56f38754561b18d6d07625c76df5d531e5ee9b6e74cc6046958e2",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.169Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

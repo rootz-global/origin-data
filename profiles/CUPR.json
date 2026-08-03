@@ -1,0 +1,50 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CUPR",
+  "name": "Cuprina Holdings (Cayman) LTD",
+  "cik": "0001995704",
+  "summary": "Cuprina Holdings (Cayman) Ltd is an early-stage Singapore-based life sciences company founded in 2019. It develops and commercializes medical and cosmeceutical products, including MEDIFLY, a line of medical grade sterile blowfly larvae bio-dressing products for wound care introduced in 2020, and three cosmeceutical products introduced in 2023. The company also has bullfrog collagen sponge dressings in its development pipeline and is pursuing FDA 510(k) clearance for its MEDIFLY products.",
+  "products": [
+    {
+      "name": "MEDIFLY",
+      "type": "hardware",
+      "description": "Medical grade sterile blowfly larvae bio-dressing products for wound care, introduced in 2020 and marketed under the MEDIFLY brand."
+    },
+    {
+      "name": "Cosmeceutical Products",
+      "type": "hardware",
+      "description": "Three cosmeceutical products introduced in 2023 targeting consumer skincare markets."
+    },
+    {
+      "name": "Bullfrog Collagen Sponge Dressings",
+      "type": "hardware",
+      "description": "Pipeline wound care product with planned FDA 510(k) submission in 2025."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Cuprina Holding Pte. Ltd.",
+      "partnership_type": "strategic",
+      "description": "One of the company's shareholders providing financial assistance to fund working capital and R&D activities.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CUPR/profile",
+  "origin": {
+    "leaf": "b0a67cc6e671a13d4af40c4037d199de4ebb5083c9b65eba2a4fc7b02518da68",
+    "parent": "3e4d9736b3d6b3d0e84a8c5730c5beb9cffff1dad46ee8eeba044553fb89b220",
+    "timestamp": "2026-08-03T06:16:01.450Z",
+    "source": "profile:0001995704",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/b0a67cc6e671a13d4af40c4037d199de4ebb5083c9b65eba2a4fc7b02518da68",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.450Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

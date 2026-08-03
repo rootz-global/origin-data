@@ -7,13 +7,16 @@
   "sic": "4950",
   "sic_description": "Sanitary Services",
   "state_of_incorporation": "E9",
-  "headquarters": null,
+  "headquarters": "Shenzhen, China",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "CDT Environmental Technology Investment Holdings Ltd (CDTG) is a Cayman Islands holding company that operates through a VIE structure in China. Its Chinese operating subsidiaries, including Shenzhen CDT Environmental Technology Co., Ltd., conduct environmental technology operations in the PRC. The company conducts business through contractual arrangements with its VIE and subsidiaries, with functional currency in RMB and reporting currency in U.S. dollars.",
+  "tags": [
+    "environmental-technology",
+    "china-(prc)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CDTG",
   "origin": {
-    "leaf": "49cc14a64e0942ec319aa10d01eca638eaddc2910c061ae3c0eefd371e5a285e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.431Z",
-    "source": null,
+    "leaf": "ec28ab915b25721623ff9fe437462b0cdd8d2d54543180aab07fd1c5bd2b4ed8",
+    "parent": "f45ad60310948c61ff0f64e0f64c5d1db35adc2d203beb2f05be03aed060141b",
+    "timestamp": "2026-08-03T06:15:25.310Z",
+    "source": "0001731122-25-000746",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/49cc14a64e0942ec319aa10d01eca638eaddc2910c061ae3c0eefd371e5a285e",
+    "verify": "https://origin.rootz.global/api/verify/ec28ab915b25721623ff9fe437462b0cdd8d2d54543180aab07fd1c5bd2b4ed8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.431Z",
+    "exported_at": "2026-08-03T06:15:25.310Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

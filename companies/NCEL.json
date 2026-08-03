@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "NLS (NewcelX Ltd.) is a company pursuing a merger with Kadimastem, an Israeli cell therapy company. Following the merger, NLS intends to shift its business focus to developing and manufacturing off-the-shelf, allogeneic, proprietary cell products. The filing primarily discusses merger-related risks, conditions, and terms rather than detailing current commercial products or services.",
+  "tags": [
+    "cell-therapy",
+    "biotechnology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NCEL",
   "origin": {
-    "leaf": "b6144b3af82dc13c97d00a691db31f8a984e4bbbd4b72d310fd3e2a87996e2ef",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.121Z",
-    "source": null,
+    "leaf": "64f9fd61806eb846473376fd11a26f23427b96c1ac857512f2274d1993aa0648",
+    "parent": "1dd6aedd0603796525aa76b52ca8e8b266e4973e811f4b66435f715c4815afa8",
+    "timestamp": "2026-08-03T06:15:23.997Z",
+    "source": "0001213900-25-044868",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b6144b3af82dc13c97d00a691db31f8a984e4bbbd4b72d310fd3e2a87996e2ef",
+    "verify": "https://origin.rootz.global/api/verify/64f9fd61806eb846473376fd11a26f23427b96c1ac857512f2274d1993aa0648",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.121Z",
+    "exported_at": "2026-08-03T06:15:23.997Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

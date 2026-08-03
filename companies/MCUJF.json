@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Medicure Inc. is a Canadian pharmaceutical company focused on cardiovascular products. Its key products include AGGRASTAT (tirofiban hydrochloride), an in-hospital cardiovascular drug accounting for approximately 28% of revenue, and ZYPITAMAG (pitavastatin), a statin acquired from Zydus in 2019. The company also operates Marley Drug, a pharmacy business with an e-commerce platform serving all 50 U.S. states, Washington D.C., and Puerto Rico.",
+  "tags": [
+    "cardiovascular-pharmaceuticals",
+    "retail-and-online-pharmacy",
+    "statin/cholesterol-management",
+    "u.s.-prescription-drug-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/MCUJF",
   "origin": {
-    "leaf": "468f92d6d91f9eebbc7c05fcf18c845b3f9da37bf80a14f532e8e68976641661",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.177Z",
-    "source": null,
+    "leaf": "64682fce37103b82e27fc8f0d605b0b7d978e9db3f16fc18299b8f1fe018f92b",
+    "parent": "4a5a10eee6d7be12cd5e0840063c9f4d82b855eb9e937e1840d8dcea2af73f30",
+    "timestamp": "2026-08-03T06:15:24.167Z",
+    "source": "0001654954-25-004655",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/468f92d6d91f9eebbc7c05fcf18c845b3f9da37bf80a14f532e8e68976641661",
+    "verify": "https://origin.rootz.global/api/verify/64682fce37103b82e27fc8f0d605b0b7d978e9db3f16fc18299b8f1fe018f92b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.177Z",
+    "exported_at": "2026-08-03T06:15:24.167Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

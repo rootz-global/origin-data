@@ -1,0 +1,52 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ZNB",
+  "name": "Zeta Network Group",
+  "cik": "0001747661",
+  "summary": "Zeta Network Group (ZNB) is a Singapore-based holding company providing online entertainment performances, online education services, metaverse services and products, and cryptocurrency mining. The company transitioned from a concrete business into online entertainment and education in 2020, expanded into the metaverse industry in January 2022, and began cryptocurrency mining in April 2025. It also maintains a Bitcoin treasury strategy as a significant component of its asset holdings.",
+  "products": [
+    {
+      "name": "Online Entertainment Performances",
+      "type": "platform",
+      "description": "Live and recorded online entertainment content delivered to users digitally."
+    },
+    {
+      "name": "Online Education Services",
+      "type": "service",
+      "description": "Digital education offerings provided through the company's online platform."
+    },
+    {
+      "name": "Metaverse Services and Products",
+      "type": "platform",
+      "description": "Metaverse-related services and products launched beginning January 2022."
+    },
+    {
+      "name": "Cryptocurrency Mining",
+      "type": "service",
+      "description": "Bitcoin cryptocurrency mining operations commenced in April 2025."
+    },
+    {
+      "name": "Bitcoin Treasury",
+      "type": "service",
+      "description": "Strategic holding of Bitcoin as a treasury asset stored with institutional-grade custodians."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ZNB/profile",
+  "origin": {
+    "leaf": "185c123a842238112c857da21bab5aff4f996c9be3eb07ab86796457592ac4bf",
+    "parent": "07dfddd2ee41f8eafef006cd5931578c5ae20b7d5465fa49a497d05f4dbe618c",
+    "timestamp": "2026-08-03T06:16:04.066Z",
+    "source": "profile:0001747661",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/185c123a842238112c857da21bab5aff4f996c9be3eb07ab86796457592ac4bf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:04.066Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

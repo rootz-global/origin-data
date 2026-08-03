@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CLIK",
+  "name": "Click Holdings Ltd.",
+  "cik": "0002020027",
+  "summary": "Click Holdings Ltd. is a BVI-incorporated holding company that conducts its majority of business operations through Hong Kong subsidiaries: JFY Corporate, Click Services, and Care U. The company provides services primarily to clients based in Hong Kong. Specific products and services are not detailed in the provided filing excerpt, which focuses largely on regulatory risk disclosures related to operating in Hong Kong and PRC.",
+  "products": [
+    {
+      "name": "JFY Corporate services",
+      "type": "service",
+      "description": "Services provided through Hong Kong subsidiary JFY Corporate; specific nature not described in excerpt."
+    },
+    {
+      "name": "Click Services",
+      "type": "service",
+      "description": "Services provided through Hong Kong subsidiary Click Services; specific nature not described in excerpt."
+    },
+    {
+      "name": "Care U",
+      "type": "service",
+      "description": "Services provided through Hong Kong subsidiary Care U; specific nature not described in excerpt."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CLIK/profile",
+  "origin": {
+    "leaf": "5b70944d23dc34443f0a6eef33960f042b9f86ff654d9d87db0e78e31549846b",
+    "parent": "c4bc7ce5a2014e787f666ef0db55d3f5968f012236beb2349ec6626bd2e788ca",
+    "timestamp": "2026-08-03T06:16:01.805Z",
+    "source": "profile:0002020027",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5b70944d23dc34443f0a6eef33960f042b9f86ff654d9d87db0e78e31549846b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.805Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

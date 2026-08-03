@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Pintec Technology Holdings Limited is a Cayman Islands holding company that conducts business in Mainland China through wholly foreign-owned entities (WFOEs) and variable interest entities (VIEs). The company operates in financial technology, providing services including financing receivables, fund distribution through Beijing Hongdian Fund Distributor Co., Ltd., and technology consulting services through its VIE structures.",
+  "tags": [
+    "financial-technology",
+    "fund-distribution",
+    "technology-consulting"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/JF",
   "origin": {
-    "leaf": "b4ad72fb2d99db192be6a3489fdbbd8cb2db83863946baa68f101a47ed472bda",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.986Z",
-    "source": null,
+    "leaf": "bb6979bb28bec98eb216badf693a971a0adc67da0f01ad73c502267baeb40034",
+    "parent": "6ab0ec70d282a7148b957891845cce77ead8f7d857d00a8bdc35382416cacfc9",
+    "timestamp": "2026-08-03T06:15:23.110Z",
+    "source": "0001410578-25-000773",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b4ad72fb2d99db192be6a3489fdbbd8cb2db83863946baa68f101a47ed472bda",
+    "verify": "https://origin.rootz.global/api/verify/bb6979bb28bec98eb216badf693a971a0adc67da0f01ad73c502267baeb40034",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.986Z",
+    "exported_at": "2026-08-03T06:15:23.110Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

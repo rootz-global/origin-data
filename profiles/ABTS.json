@@ -1,0 +1,63 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "ABTS",
+  "name": "Abits Group Inc",
+  "cik": "0001864055",
+  "summary": "Abits Group Inc (formerly Moxian BVI Inc) is a British Virgin Islands-incorporated company engaged in bitcoin mining operations through its U.S. subsidiaries, Abit USA Inc and Abits Inc. The company operates ASIC mining hardware, including Bitmain S19 XP miners, at hosted facilities and participates in mining pools to earn bitcoin rewards. It previously operated mobile app and digital advertising businesses in China, which were divested by July 2022.",
+  "products": [
+    {
+      "name": "Bitcoin Mining Operations",
+      "type": "service",
+      "description": "Bitcoin mining using ASIC hardware including Bitmain S19 XP miners at hosted facilities in the U.S."
+    },
+    {
+      "name": "Antminer S19XP",
+      "type": "hardware",
+      "description": "ASIC mining hardware purchased from Bitmain Technologies for cryptocurrency mining operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "4545 S Mendenhall LLC",
+      "partnership_type": "strategic",
+      "description": "Hosting agreement for electricity, network services, facility maintenance and technical support at Memphis, Tennessee mining facility.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Bitmain Technologies Delaware Limited",
+      "partnership_type": "OEM",
+      "description": "Asset purchase agreement for HASH super computing servers (Antminer S19XP) for bitcoin mining operations.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Jizhez Holdings Limited",
+      "partnership_type": "strategic",
+      "description": "Loan agreement for $3,000,000 to fund acquisition of bitcoin mining assets.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Xinhua New Media",
+      "partnership_type": "strategic",
+      "description": "Former digital advertising partnership through the official app of the New China News Agency, divested July 2022.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/ABTS/profile",
+  "origin": {
+    "leaf": "a6825380d488ef6438b47a9b6fca9b994a4e1b376141787d9d936e1b50656040",
+    "parent": "38b316715525ce1cd7a16aeabc988b7764f722df086badea36f868aa6c56eecd",
+    "timestamp": "2026-08-03T06:16:02.862Z",
+    "source": "profile:0001864055",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/a6825380d488ef6438b47a9b6fca9b994a4e1b376141787d9d936e1b50656040",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.862Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

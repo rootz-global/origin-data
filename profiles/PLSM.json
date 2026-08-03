@@ -1,0 +1,73 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "PLSM",
+  "name": "Pulsenmore Ltd.",
+  "cik": "0002064764",
+  "summary": "Pulsenmore Ltd. is an Israeli medical device company focused on non-invasive portable ultrasound solutions for home use. Its primary products include the Pulsenmore ES (FDA-cleared prenatal home ultrasound), the Pulsenmore FC (for IVF/fertility monitoring), and the Pulsenmore MC (in development for pulmonary/cardiac fluid monitoring). Products connect to smartphones and enable telehealth-guided scans, with over 220,000 home scans performed globally. The company markets in the US, Israel, Europe, Australia, South America, and Korea.",
+  "products": [
+    {
+      "name": "Pulsenmore ES",
+      "type": "hardware",
+      "description": "FDA-cleared non-invasive home ultrasound device for prenatal self-scanning and telehealth-guided scans, approved in US, Europe, Australia, Brazil, Colombia, Switzerland, and Israel."
+    },
+    {
+      "name": "Pulsenmore FC",
+      "type": "hardware",
+      "description": "Home ultrasound device for self-examination of ovarian follicles and endometrial tissue in women undergoing IVF or fertility preservation; approved in Israel."
+    },
+    {
+      "name": "Pulsenmore MC",
+      "type": "hardware",
+      "description": "Portable ultrasound device in early development for daily monitoring of lung fluids in patients with pulmonary conditions, end-stage renal disease, or congestive heart failure."
+    },
+    {
+      "name": "Pulsenmore Mobile App",
+      "type": "software",
+      "description": "Smartphone application enabling ultrasound image capture and direct transfer to physicians, medical staff, or call center clinics for remote consultation."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Clalit",
+      "partnership_type": "strategic",
+      "description": "Israeli healthcare provider partnership contributing to Pulsenmore ES sales in Israel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sheba Medical Center",
+      "partnership_type": "strategic",
+      "description": "Partnership with Israel's largest hospital for Pulsenmore ES, contributing to NIS 9.1 million in Israel sales for 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unnamed Italian distributor",
+      "partnership_type": "strategic",
+      "description": "Distribution agreement signed in 2024 for Pulsenmore ES sales in Italy.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Unnamed Australian health provider",
+      "partnership_type": "strategic",
+      "description": "Partnership with an Australia-based health provider commenced in Q3 2025 for Pulsenmore ES.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/PLSM/profile",
+  "origin": {
+    "leaf": "11d90c8cba53d83e60fc2193e0f705e3bb742ae486f68006be19566f77c713c8",
+    "parent": "ff119eaa8a321b3e32fab885ebcc394dfcbe16c96acc9ed1df93a50f73f57515",
+    "timestamp": "2026-08-03T06:15:56.286Z",
+    "source": "profile:0002064764",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/11d90c8cba53d83e60fc2193e0f705e3bb742ae486f68006be19566f77c713c8",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.286Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FAMI",
+  "name": "Farmmi, Inc.",
+  "cik": "0001701261",
+  "summary": "Farmmi, Inc. (FAMI) is a Cayman Islands holding company that conducts operations in China through PRC subsidiaries. The company primarily engages in the edible fungi business, including processing and selling dried edible fungi products such as mushrooms. It also operates e-commerce platforms for agricultural products and has expanded into medical health services and agricultural supply chain operations.",
+  "products": [
+    {
+      "name": "Dried Edible Fungi",
+      "type": "hardware",
+      "description": "Processed and packaged dried mushrooms and edible fungi sold through retail and wholesale channels."
+    },
+    {
+      "name": "Farmmi Jicai (www.farmmi88.com)",
+      "type": "platform",
+      "description": "Online store targeting centralized procurement of agricultural products; closed in 2023."
+    },
+    {
+      "name": "Farmmi Liangpin Market (www.farmmi.com)",
+      "type": "platform",
+      "description": "Online retail store for direct consumer sales of agricultural products; closed in 2020."
+    },
+    {
+      "name": "Agricultural Supply Chain Services",
+      "type": "service",
+      "description": "Supply chain services for agricultural products operated through Zhejiang Farmmi Agricultural Supply Chain Co., Ltd."
+    },
+    {
+      "name": "Medical Health Services",
+      "type": "service",
+      "description": "Medical and health services provided through subsidiaries including Zhejiang Yitang Medical Service Co., Ltd."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Aegis Capital Corp.",
+      "partnership_type": "strategic",
+      "description": "Served as underwriter for multiple public offerings in 2021, raising hundreds of millions in proceeds.",
+      "start_date": null
+    },
+    {
+      "partner_name": "TranShare Corporation",
+      "partnership_type": "strategic",
+      "description": "Served as warrant agent under the Warrant Agent Agreement for pre-funded warrants issued in September 2021.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FAMI/profile",
+  "origin": {
+    "leaf": "4b4bf6991c0343277a983714ee1d5b5ee121148466692e9623d67762b27ac016",
+    "parent": "183766ba5c3277ca865b6a06d7f70cf4102de04bd0519f86eef790ff9bb47be6",
+    "timestamp": "2026-08-03T06:15:57.033Z",
+    "source": "profile:0001701261",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4b4bf6991c0343277a983714ee1d5b5ee121148466692e9623d67762b27ac016",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.033Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

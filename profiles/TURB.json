@@ -1,0 +1,60 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "TURB",
+  "name": "Turbo Energy, S.A.",
+  "cik": "0001963439",
+  "summary": "Turbo Energy, S.A. is a Spain-based solar energy storage company that designs, develops, and distributes proprietary AI-managed solar energy storage systems and software. Its flagship product, SUNBOX, is an all-in-one modular energy storage system for residential, commercial, industrial, and utility customers. The company also offers the cloud-based Turbo Energy App for energy management and optimization, and serves markets across Europe, North America, and Latin America.",
+  "products": [
+    {
+      "name": "SUNBOX Home",
+      "type": "hardware",
+      "description": "All-in-one solar energy storage system designed for residential installations."
+    },
+    {
+      "name": "SUNBOX Home Lite",
+      "type": "hardware",
+      "description": "Lighter residential variant of the SUNBOX solar energy storage system."
+    },
+    {
+      "name": "SUNBOX Industry",
+      "type": "hardware",
+      "description": "Scalable solar energy storage system for commercial and industrial installations."
+    },
+    {
+      "name": "SUNBOX Utility",
+      "type": "hardware",
+      "description": "Solar energy storage solution designed for utility companies."
+    },
+    {
+      "name": "Turbo Energy App",
+      "type": "software",
+      "description": "Cloud-based AI-powered mobile app for SUNBOX energy management, predictive analytics, and optimization."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Smart Solar Solutions, SPA",
+      "partnership_type": "strategic",
+      "description": "50%-owned Chile joint venture established September 2024 for storage solutions and Energy as a Service (EaaS) products.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/TURB/profile",
+  "origin": {
+    "leaf": "312f64aa14f04209b3ac9377a68c284c2a0b8a7cebe59556cb8c570086cf257a",
+    "parent": "f43b1abb97dab97357053ed22587b639a9ee88d3a07314ff6557796bf1248ef4",
+    "timestamp": "2026-08-03T06:15:55.423Z",
+    "source": "profile:0001963439",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/312f64aa14f04209b3ac9377a68c284c2a0b8a7cebe59556cb8c570086cf257a",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:55.423Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

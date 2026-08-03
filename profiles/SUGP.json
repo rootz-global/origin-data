@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "SUGP",
+  "name": "SU Group Holdings Ltd",
+  "cik": "0001969863",
+  "summary": "SU Group Holdings Ltd is a Hong Kong-based company providing security-related engineering services and security guarding and screening services, along with related vocational training services. The company serves both private and public sector clients, including residential properties and infrastructure facilities. For fiscal year 2025, revenues were HK$192.4 million (US$24.7 million), with approximately 81.8% from private sector and 18.2% from public sector projects.",
+  "products": [
+    {
+      "name": "Security-Related Engineering Services",
+      "type": "service",
+      "description": "Installation and engineering of security systems, parts and components for residential and infrastructure projects."
+    },
+    {
+      "name": "Security Guarding and Screening Services",
+      "type": "service",
+      "description": "On-site security guarding and screening services for private and public sector clients in Hong Kong."
+    },
+    {
+      "name": "Vocational Training Services",
+      "type": "service",
+      "description": "Security-related vocational training courses offered to industry personnel."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/SUGP/profile",
+  "origin": {
+    "leaf": "9d7804e0ad05a8f71f9eb11b2c6355b1dea48b2d9a194b61a2842b31e8e6fe88",
+    "parent": "3e30f43800079fb3fa597707cc6a777ef0af320546fe2e56c0f12a2ef607231a",
+    "timestamp": "2026-08-03T06:15:58.435Z",
+    "source": "profile:0001969863",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9d7804e0ad05a8f71f9eb11b2c6355b1dea48b2d9a194b61a2842b31e8e6fe88",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.435Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

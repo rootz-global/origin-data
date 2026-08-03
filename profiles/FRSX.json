@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FRSX",
+  "name": "Foresight Autonomous Holdings Ltd.",
+  "cik": "0001691221",
+  "summary": "Foresight Autonomous Holdings Ltd. is an Israeli development-stage company focused on autonomous vehicle and ADAS technologies. It develops stereo-camera-based perception systems, including the QuadSight platform for automotive safety, and the Eye-Net Mobile solution for vehicle-to-everything (V2X) collision prevention. The company operates through subsidiaries Foresight Automotive Ltd., Eye-Net Mobile Ltd., and Foresight Changzhou Automotive Ltd. It has not yet commercialized its products and has incurred net losses of approximately $142.9 million since inception.",
+  "products": [
+    {
+      "name": "QuadSight",
+      "type": "hardware",
+      "description": "Stereo-camera-based perception platform designed for automotive safety and autonomous driving applications."
+    },
+    {
+      "name": "Eye-Net",
+      "type": "platform",
+      "description": "Vehicle-to-everything (V2X) mobile solution aimed at collision prevention for vehicles and pedestrians."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FRSX/profile",
+  "origin": {
+    "leaf": "93ca9669271200180239c17281017f159efc904080159c81848a063f35417a08",
+    "parent": "8754eef62f2ea84721935eb8bba8f5e087df4209ad4d20399a7c5b2ec1f38554",
+    "timestamp": "2026-08-03T06:16:03.928Z",
+    "source": "profile:0001691221",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/93ca9669271200180239c17281017f159efc904080159c81848a063f35417a08",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:03.928Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

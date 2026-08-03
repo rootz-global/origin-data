@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "WAFU",
+  "name": "Wah Fu Education Group Ltd",
+  "cik": "0001716770",
+  "summary": "Wah Fu Education Group Ltd is a China-based online education company operating since 1999. It provides online training for self-taught higher education examinations and exam preparation services across multiple Chinese provinces through its subsidiaries and VIE structure. Its platform (www.edu-edu.com) offers platform development, upgrading, maintenance, and related services. The company operates through subsidiaries in Beijing, Shanghai, Hubei, Jiangsu, Guizhou, Fujian, Guangzhou, Sichuan, Hunan, and Gansu.",
+  "products": [
+    {
+      "name": "edu-edu.com Platform",
+      "type": "platform",
+      "description": "Online education platform for self-taught higher education exam preparation and training in China."
+    },
+    {
+      "name": "Exam Preparation Services",
+      "type": "service",
+      "description": "Regional exam preparation services provided through subsidiaries across multiple Chinese provinces."
+    },
+    {
+      "name": "Long-Distance Education Software",
+      "type": "software",
+      "description": "Research and development of software and resources for long-distance education."
+    },
+    {
+      "name": "Online Mobile Platform",
+      "type": "platform",
+      "description": "Online and mobile platforms for preparation of various examinations, including services in Hunan."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/WAFU/profile",
+  "origin": {
+    "leaf": "897f27194394ecec6d8dacb40e0ffc1d70b3bf1ce756b52e23449f18705ff4bf",
+    "parent": "462a2ab909f933028047d9a7f74d59301c02a99d990ec69469535f27b19b2897",
+    "timestamp": "2026-08-03T06:16:01.140Z",
+    "source": "profile:0001716770",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/897f27194394ecec6d8dacb40e0ffc1d70b3bf1ce756b52e23449f18705ff4bf",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:01.140Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

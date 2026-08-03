@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CHAI",
+  "name": "Core AI Holdings, Inc.",
+  "cik": "0001649009",
+  "summary": "Core AI Holdings, Inc. (formerly Siyata Mobile) develops and sells Push to Talk over Cellular (PoC) devices and related accessories, distributed primarily through cellular carrier channel partners. The company serves public safety and public sector end customers. It is pursuing a merger with Core Gaming Inc., which develops AI-powered mobile gaming apps and has strategic partnerships with mobile gaming developers.",
+  "products": [
+    {
+      "name": "Push to Talk over Cellular Devices",
+      "type": "hardware",
+      "description": "PoC communication devices sold through cellular carrier channel partners targeting public safety and public sector customers."
+    },
+    {
+      "name": "Related Accessories",
+      "type": "hardware",
+      "description": "Accessories accompanying the company's cellular Push to Talk devices."
+    },
+    {
+      "name": "Core Gaming Apps",
+      "type": "platform",
+      "description": "AI-powered mobile gaming applications developed and monetized by Core Gaming Inc., the merger target."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Cellular carrier channel partners",
+      "partnership_type": "strategic",
+      "description": "Primary distribution channel for Push to Talk over Cellular products; key to business revenue generation.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mobile gaming developers",
+      "partnership_type": "strategic",
+      "description": "Core Gaming has entered into strategic partnerships with mobile gaming developers to launch new apps.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CHAI/profile",
+  "origin": {
+    "leaf": "83dd4efaa342106ed06771a69d363f4fc156b7b248ae6f886904c81d0bf8f488",
+    "parent": "dc8c6d33484583f2b21dedffe7a0459557b543765df539c04ac9bcc3bd978e9a",
+    "timestamp": "2026-08-03T06:15:56.575Z",
+    "source": "profile:0001649009",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/83dd4efaa342106ed06771a69d363f4fc156b7b248ae6f886904c81d0bf8f488",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.575Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

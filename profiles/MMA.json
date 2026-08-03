@@ -1,0 +1,55 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "MMA",
+  "name": "MIXED MARTIAL ARTS GROUP LTD",
+  "cik": "0001981519",
+  "summary": "Mixed Martial Arts Group Ltd is a martial arts and combat sports company operating a gym membership platform, content distribution services, and live events under the 'MMA Final Fight Night' brand. The company partners with gyms to offer in-gym products and services, runs a media/forum platform with user-generated content, and is developing crypto/Web3 initiatives. It reported a loss after tax of A$26,016,967 for fiscal year 2025.",
+  "products": [
+    {
+      "name": "MMA Gym Membership Platform",
+      "type": "platform",
+      "description": "A platform connecting members to partner gyms offering in-gym martial arts products and services."
+    },
+    {
+      "name": "MMA Final Fight Night",
+      "type": "service",
+      "description": "Live MMA events regulated by government bodies and state athletic commissions."
+    },
+    {
+      "name": "Content Distribution Platform",
+      "type": "platform",
+      "description": "Media and forum platform distributing martial arts and combat sports content, including user-generated content."
+    },
+    {
+      "name": "Crypto/Web3 Initiatives",
+      "type": "platform",
+      "description": "Planned cryptocurrency and Web3 offerings subject to volatile asset prices and evolving regulation."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Partner Gyms (unnamed)",
+      "partnership_type": "strategic",
+      "description": "Company depends on partner gyms to deliver in-gym products, services, and membership programs to consumers.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/MMA/profile",
+  "origin": {
+    "leaf": "9ea2eea151652435b351af98774b25a7ef074b2ac5fb391195800bcee025d96c",
+    "parent": "157848a29e245a6b3befaa52e7f32541ff53127556d82ba4532e91fbf163ead3",
+    "timestamp": "2026-08-03T06:15:58.256Z",
+    "source": "profile:0001981519",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/9ea2eea151652435b351af98774b25a7ef074b2ac5fb391195800bcee025d96c",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.256Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

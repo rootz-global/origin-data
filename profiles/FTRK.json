@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FTRK",
+  "name": "Fast Track Group",
+  "cik": "0002027262",
+  "summary": "Fast Track Group is a Singapore-based live entertainment and agency company that organizes and manages concerts and events. The company operates two segments: Live Entertainment (staging and organizing concerts/events) and Agency (talent representation and booking). It works with artiste management companies, music labels, and audio-visual technical companies, leveraging key personnel relationships to secure event rights and venues.",
+  "products": [
+    {
+      "name": "Live Entertainment",
+      "type": "service",
+      "description": "Organization and management of live concerts and events, including venue leasing and project management."
+    },
+    {
+      "name": "Agency",
+      "type": "service",
+      "description": "Talent agency services connecting artistes, managers, and event organizers for live entertainment bookings."
+    },
+    {
+      "name": "Event Consultancy",
+      "type": "service",
+      "description": "Event consulting services provided to corporate and related-party clients such as Fast Steel Construction Pte Ltd."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Fast Steel Construction Pte Ltd",
+      "partnership_type": "strategic",
+      "description": "Related-party client that engaged Fast Track Group as event consultant, contributing S$965,005 in revenue for year ended February 29, 2024.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fast Track Events Sdn Bhd",
+      "partnership_type": "strategic",
+      "description": "Related-party client that engaged Fast Track Group as event consultant, contributing S$205,946 in revenue for year ended February 29, 2024.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FTRK/profile",
+  "origin": {
+    "leaf": "4ae749498b2cb2c9d7033b35ede8f9c18249ac69eaa38857218844b7cae74bc1",
+    "parent": "651fcb6655b706d80cca07f2c66cb8eb46960de3dcbe984b624b4145939c5863",
+    "timestamp": "2026-08-03T06:15:59.412Z",
+    "source": "profile:0002027262",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/4ae749498b2cb2c9d7033b35ede8f9c18249ac69eaa38857218844b7cae74bc1",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:59.412Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "IM Cannabis Corp. (IMCC) is a cannabis company operating in Israel and Germany. The company imports and markets cannabis products in Israel and Germany, and maintains a pharmacy business in Israel. It has received regulatory approvals in these markets but has yet to generate significant revenues, and is evaluating divesting cannabis operations while retaining its Israeli pharmacy business and potentially diversifying into new business lines.",
+  "tags": [
+    "medical-cannabis---israel",
+    "medical-cannabis---germany",
+    "pharmacy-retail---israel"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/IMCC",
   "origin": {
-    "leaf": "26bb498a683be4301b7403d57afb0d9cb8dbe5fd799857a97f1c31d876a7f941",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.560Z",
-    "source": null,
+    "leaf": "d24ca5c0f8f4785b5a792cd4be96131ca612dafe5805cc9ad5712797584dc734",
+    "parent": "26aae3f476e933bcbd41640772456c6f059c51a3eae47a00e04c143a2d6046da",
+    "timestamp": "2026-08-03T06:15:25.745Z",
+    "source": "0001178913-26-001877",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/26bb498a683be4301b7403d57afb0d9cb8dbe5fd799857a97f1c31d876a7f941",
+    "verify": "https://origin.rootz.global/api/verify/d24ca5c0f8f4785b5a792cd4be96131ca612dafe5805cc9ad5712797584dc734",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.560Z",
+    "exported_at": "2026-08-03T06:15:25.745Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

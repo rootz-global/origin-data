@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0930",
-  "summary": null,
-  "tags": [],
+  "summary": "Origin Agritech Limited is a China-based agricultural biotechnology company focused on corn seed research and development, including genetically modified (GM) seed traits and germplasm. The company distributes seeds through regional joint venture companies, licenses seed traits, and performs contract R&D. It collaborates with Chinese academic institutions and holds stock positions of 50-65% in regional joint ventures. Revenue for fiscal year 2025 was RMB 91.3 million (approximately US$12.8 million).",
+  "tags": [
+    "china-agricultural-seed-market",
+    "genetically-modified-corn-seed-market",
+    "agricultural-biotechnology"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SEED",
   "origin": {
-    "leaf": "0941c1cf6723846c5ea0fc67d130758adf4ca724eb81b4fc2c026fc0b63f8ca9",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.964Z",
-    "source": null,
+    "leaf": "cd7a15f9167a9e49f2e18e73220d510dcd6ff5a59b9ce978f4c832fe2ab46619",
+    "parent": "c16ae7b709180be8d3c5bf5478e9b164929a458ff693cb2f3e181e50f5026356",
+    "timestamp": "2026-08-03T06:15:23.008Z",
+    "source": "0001104659-26-008700",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0941c1cf6723846c5ea0fc67d130758adf4ca724eb81b4fc2c026fc0b63f8ca9",
+    "verify": "https://origin.rootz.global/api/verify/cd7a15f9167a9e49f2e18e73220d510dcd6ff5a59b9ce978f4c832fe2ab46619",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.964Z",
+    "exported_at": "2026-08-03T06:15:23.008Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

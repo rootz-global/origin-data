@@ -1,0 +1,56 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AZI",
+  "name": "Autozi Internet Technology (Global) Ltd.",
+  "cik": "0001959726",
+  "summary": "Autozi Internet Technology (Global) Ltd. is a Cayman Islands holding company that conducts operations through its subsidiaries in China. The company operates in the automotive aftermarket and auto services sector in China, providing services through entities including Autozi Internet Technology Co., Ltd., Autozi Chifu Auto Services, Autozi Supply Chain Management, and Autozi Baofu Auto Services.",
+  "products": [
+    {
+      "name": "Auto Supply Chain Management",
+      "type": "service",
+      "description": "Supply chain management services for the automotive sector through Autozi Supply Chain Management (Beijing) Co., Ltd."
+    },
+    {
+      "name": "Auto Services",
+      "type": "service",
+      "description": "Automotive aftermarket and auto services provided through Autozi Chifu Auto Services and Autozi Baofu Auto Services."
+    },
+    {
+      "name": "Internet Technology Platform",
+      "type": "platform",
+      "description": "Internet-based technology services for the automotive sector through Autozi Internet Technology Co., Ltd."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Beijing Autozi Chifu Management and Consulting Center",
+      "partnership_type": "strategic",
+      "description": "Holds 20% shareholding of Autozi Chifu Auto Services (Beijing) Co., Ltd.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Xinhao Sun",
+      "partnership_type": "strategic",
+      "description": "Holds 30% shares each in Autozi Supply Chain Management (Beijing) Co., Ltd. and Autozi Baofu Auto Services (Beijing) Co., Ltd.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AZI/profile",
+  "origin": {
+    "leaf": "27a80d46a31d0f59b3daee6608d07bb6386cc8b058fa0a9219820bc82d2dc447",
+    "parent": "40f6217ecebbec1de35f30c7553f4064b154ca7c7d318c2a1365397668a78b07",
+    "timestamp": "2026-08-03T06:15:58.883Z",
+    "source": "profile:0001959726",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/27a80d46a31d0f59b3daee6608d07bb6386cc8b058fa0a9219820bc82d2dc447",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:58.883Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

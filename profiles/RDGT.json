@@ -1,0 +1,37 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "RDGT",
+  "name": "Ridgetech Inc.",
+  "cik": "0001856084",
+  "summary": "Ridgetech Inc. (formerly China Jo-Jo Drugstores, Inc.) is a Cayman Islands holding company whose historical operations were conducted through PRC-based entities and VIEs engaged in pharmacy retail and medicine distribution in China, including Jiuzhou Pharmacy and Jiuxin Medicine. In February 2025, the company divested its Chinese VIE operations and acquired Ridgeline International Limited, restructuring away from the VIE model.",
+  "products": [
+    {
+      "name": "Pharmacy Retail",
+      "type": "service",
+      "description": "Retail pharmacy operations conducted through Jiuzhou Pharmacy in China."
+    },
+    {
+      "name": "Medicine Distribution",
+      "type": "service",
+      "description": "Wholesale medicine supply and distribution through Jiuxin Medicine to Jiuzhou Pharmacy."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/RDGT/profile",
+  "origin": {
+    "leaf": "5862ac200d770215d6db16b89ab3a02a10a6cbe68f537fcb5fd76aa10a30a1ea",
+    "parent": "34a6efd35ba4bdca1e060386541557f72e5aa13209f5def74a5ed1bf6b7c51da",
+    "timestamp": "2026-08-03T06:16:07.360Z",
+    "source": "profile:0001856084",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/5862ac200d770215d6db16b89ab3a02a10a6cbe68f537fcb5fd76aa10a30a1ea",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:07.360Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

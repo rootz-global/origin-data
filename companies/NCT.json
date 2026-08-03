@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": null,
-  "tags": [],
+  "summary": "Intercont (Cayman) Ltd is a Cayman Islands holding company that conducts operations through subsidiaries in Hong Kong and Singapore. The company operates in maritime shipping through its Shipping Subsidiaries and is developing a seaborne pulping business involving the trade of pulp and paper products. It relies on third-party intellectual property for its seaborne pulping operations and charters vessels in the global maritime shipping industry.",
+  "tags": [
+    "global-maritime-shipping-industry",
+    "seaborne-pulp-and-paper-products-industry"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/NCT",
   "origin": {
-    "leaf": "f74c3925a9bbedce51034f9a54d6f896ec4770317a5d81c9a0459cfff39e3b82",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.553Z",
-    "source": null,
+    "leaf": "801888bb3f7e83b53e261da1022f79f4eafbb221b80a3dfa9d55dcc80c68773d",
+    "parent": "9296a3d4887fcc371c0b2b19247fedc899778beb4bb1c355d088663c5e799f08",
+    "timestamp": "2026-08-03T06:15:25.718Z",
+    "source": "0001213900-25-104020",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f74c3925a9bbedce51034f9a54d6f896ec4770317a5d81c9a0459cfff39e3b82",
+    "verify": "https://origin.rootz.global/api/verify/801888bb3f7e83b53e261da1022f79f4eafbb221b80a3dfa9d55dcc80c68773d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.553Z",
+    "exported_at": "2026-08-03T06:15:25.718Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

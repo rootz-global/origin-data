@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "YY Group Holding Ltd. is a Malaysia-based company providing manpower outsourcing services, cleaning services, and an online platform connecting workers with employers. The company supplies contract workers to corporate clients, offers commercial cleaning services, and operates a digital platform for workforce recruitment. Its top five customers account for significant portions of revenue in both its manpower outsourcing and cleaning service segments.",
+  "tags": [
+    "manpower-outsourcing",
+    "commercial-cleaning-services",
+    "online-workforce-recruitment"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/YYGH",
   "origin": {
-    "leaf": "9e9a09c87d5fc8e84915e463a7ee1ddd3637e7adb3827a32dc01426f9578a674",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.403Z",
-    "source": null,
+    "leaf": "d14cf3c9e7b63aebaaa854bc08c5b9a60f5074aaa69950b34d5f8daf4f2f6028",
+    "parent": "b05ba2f0fb3ebe06901f2e6610524a61bb98dceab457e3ac5187bc5f8449bbd3",
+    "timestamp": "2026-08-03T06:15:25.232Z",
+    "source": "0001213900-25-029527",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9e9a09c87d5fc8e84915e463a7ee1ddd3637e7adb3827a32dc01426f9578a674",
+    "verify": "https://origin.rootz.global/api/verify/d14cf3c9e7b63aebaaa854bc08c5b9a60f5074aaa69950b34d5f8daf4f2f6028",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.403Z",
+    "exported_at": "2026-08-03T06:15:25.232Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

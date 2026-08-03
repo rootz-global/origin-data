@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Dynagas LNG Partners LP is a Marshall Islands-based master limited partnership that owns and operates a fleet of six liquefied natural gas (LNG) carriers. The partnership charters its vessels on long-term time charters to major energy companies including SEFE, Equinor, Yamal, and NextDecade. For fiscal year 2024, SEFE accounted for 39%, Yamal 34%, and Equinor 27% of total revenues.",
+  "tags": [
+    "lng-shipping-and-transportation",
+    "energy-logistics",
+    "marine-transportation"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/DLNG",
   "origin": {
-    "leaf": "59a32c28145cc3969ef8b4e7f5311f3db8a769085feec9acfe45b435d3a0ad7f",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.028Z",
-    "source": null,
+    "leaf": "73ad7da048028f365107bf85c6b5f879e5edfccb11db642d8e71b15da68bc4a3",
+    "parent": "d84eb40954f8dc447cca7cf9ab3957d183150d50ea6a37a9e3d35253cac61de3",
+    "timestamp": "2026-08-03T06:15:18.771Z",
+    "source": "0001104659-25-033744",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/59a32c28145cc3969ef8b4e7f5311f3db8a769085feec9acfe45b435d3a0ad7f",
+    "verify": "https://origin.rootz.global/api/verify/73ad7da048028f365107bf85c6b5f879e5edfccb11db642d8e71b15da68bc4a3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.028Z",
+    "exported_at": "2026-08-03T06:15:18.771Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

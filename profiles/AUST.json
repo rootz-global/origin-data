@@ -1,0 +1,42 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "AUST",
+  "name": "Austin Gold Corp.",
+  "cik": "0001817740",
+  "summary": "Austin Gold Corp. is a junior mineral exploration company focused on the acquisition, exploration, and evaluation of gold mineral properties in Nevada and Oregon, USA, with corporate operations in Canada. Its material properties include the Kelly Creek Project in Nevada and the Stockade Mountain Project in Malheur County, Oregon, as well as the Lone Mountain Project in Nevada. The company has no operating revenues, no mineral reserves, and no history of mineral production.",
+  "products": [
+    {
+      "name": "Kelly Creek Project",
+      "type": "service",
+      "description": "Gold mineral exploration property located in Nevada, USA; considered a material property."
+    },
+    {
+      "name": "Stockade Mountain Project",
+      "type": "service",
+      "description": "Gold mineral exploration property located in Malheur County, Oregon, USA; considered a material property."
+    },
+    {
+      "name": "Lone Mountain Project",
+      "type": "service",
+      "description": "Mineral exploration property located in Nevada, USA; currently considered immaterial."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/AUST/profile",
+  "origin": {
+    "leaf": "ac267240fc44eb2c3f1269b748f1c997f209d30f324150d204d4c193cac0b02b",
+    "parent": "dca66347158bac101c898103a3b35caf5cedcd282eba1add4f05b08f7e8668d6",
+    "timestamp": "2026-08-03T06:15:56.642Z",
+    "source": "profile:0001817740",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/ac267240fc44eb2c3f1269b748f1c997f209d30f324150d204d4c193cac0b02b",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:56.642Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

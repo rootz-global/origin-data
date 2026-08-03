@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Star Fashion Culture Holdings Limited is a Cayman Islands-incorporated company primarily operating in China's content marketing services industry. The company provides content marketing services to customers, with a focus on offline events, operating through sub-licensing arrangements from event organizers. It has a dual-class share structure and is listed on a U.S. exchange under ticker STFS.",
+  "tags": [
+    "china-content-marketing-services-industry",
+    "offline-events-marketing"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/STFS",
   "origin": {
-    "leaf": "6974a7443c6c55d3a0c57a2dc3e7af208f8c50a53482dab954b21fa951916854",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.388Z",
-    "source": null,
+    "leaf": "4dac7a0c28bd844b211889aaf79d9040e3c1201a6e800d3082979c296674ab1c",
+    "parent": "9287721af57bac194eb6452d482b6bafa84f9e94c31c1cbf34d3ce7c29acb1c8",
+    "timestamp": "2026-08-03T06:15:25.175Z",
+    "source": "0001213900-25-109038",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6974a7443c6c55d3a0c57a2dc3e7af208f8c50a53482dab954b21fa951916854",
+    "verify": "https://origin.rootz.global/api/verify/4dac7a0c28bd844b211889aaf79d9040e3c1201a6e800d3082979c296674ab1c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.388Z",
+    "exported_at": "2026-08-03T06:15:25.175Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

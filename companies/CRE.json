@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Cre8 Enterprise Limited is a British Virgin Islands-incorporated company operating in Hong Kong, providing services that generate revenue through selling and marketing activities. The company reported revenues of approximately HK$103.8 million for fiscal year 2024. It incurs costs from external and related-party sources and maintains operations at 1/F, China Building, 29 Queens Road Central, Hong Kong. The company filed a Form 20-F annual report under Rule 15d-2 following SEC registration effectiveness on March 31, 2025.",
+  "tags": [
+    "hong-kong",
+    "service-industry",
+    "us-gaap",
+    "pcaob-auditing-standards"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/CRE",
   "origin": {
-    "leaf": "021f032078e357ffdb53710cc5d687a7ec65200c03fe89769417888cc37e4f25",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.359Z",
-    "source": null,
+    "leaf": "fe9bfec7690514e1dc64ba8edab0892ba8098313ebd192ff1c303e6b58281218",
+    "parent": "fc4d81b4c24045b0a6778e50573f3354ad76a38a4f33782101ed3299b1173f31",
+    "timestamp": "2026-08-03T06:15:25.071Z",
+    "source": "0001213900-25-045469",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/021f032078e357ffdb53710cc5d687a7ec65200c03fe89769417888cc37e4f25",
+    "verify": "https://origin.rootz.global/api/verify/fe9bfec7690514e1dc64ba8edab0892ba8098313ebd192ff1c303e6b58281218",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.359Z",
+    "exported_at": "2026-08-03T06:15:25.071Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -12,8 +12,12 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Linkers Industries Ltd (LNKS) is a BVI holding company operating through Malaysian subsidiaries. The company manufactures wire harnesses and cable assemblies, using raw materials including copper wires, connectors, terminals, and plastic materials. It operates a production facility in Malaysia and sells products to customers, with operations subject to Malaysian regulations on business licenses, employment, and cybersecurity.",
+  "tags": [
+    "wire-harness-manufacturing",
+    "cable-assembly-manufacturing",
+    "malaysia-industrial-market"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/LNKS",
   "origin": {
-    "leaf": "42fe193d613d2e677bccf4d9aefea5cd5a25fbc1cf219e9ef903139dbf71bfa5",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.729Z",
-    "source": null,
+    "leaf": "4bf827c37e6fad3c481247b4f7bba672a3671975915a01c4b0c1188427af4cd4",
+    "parent": "82dbeb5b2ca921593bf3752d20def55afc43c9d71cb3c661e9f8a595139a225e",
+    "timestamp": "2026-08-03T06:15:26.440Z",
+    "source": "0001213900-25-097949",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/42fe193d613d2e677bccf4d9aefea5cd5a25fbc1cf219e9ef903139dbf71bfa5",
+    "verify": "https://origin.rootz.global/api/verify/4bf827c37e6fad3c481247b4f7bba672a3671975915a01c4b0c1188427af4cd4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.729Z",
+    "exported_at": "2026-08-03T06:15:26.440Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

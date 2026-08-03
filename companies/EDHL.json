@@ -12,8 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Everbright Digital Holding Ltd. (EDHL) is a Cayman Islands holding company that conducts operations in Hong Kong through its subsidiary HKUML (HongKong United Media Limited or similar). The filing is heavily focused on risk factors related to PRC regulatory oversight of Hong Kong operations. Specific products or services offered by HKUML are not described in the provided section of the filing.",
+  "tags": [
+    "hong-kong"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +27,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/EDHL",
   "origin": {
-    "leaf": "56cd6b21f40f1b34f1f4b72e36bc7f67f67212ee106be59ca6256dccd7249f0a",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.358Z",
-    "source": null,
+    "leaf": "11431114d317d7e4fab7f0c0c1a72890024a6937aa0a5908ca2f6d4f6e32dff9",
+    "parent": "dd12a3f25f59d580d5e535035b06d68ef89d6a77c0b16dbf3133238a38b5765d",
+    "timestamp": "2026-08-03T06:15:25.059Z",
+    "source": "0001213900-25-044501",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/56cd6b21f40f1b34f1f4b72e36bc7f67f67212ee106be59ca6256dccd7249f0a",
+    "verify": "https://origin.rootz.global/api/verify/11431114d317d7e4fab7f0c0c1a72890024a6937aa0a5908ca2f6d4f6e32dff9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.358Z",
+    "exported_at": "2026-08-03T06:15:25.059Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

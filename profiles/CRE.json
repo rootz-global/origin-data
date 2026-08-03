@@ -1,0 +1,32 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "CRE",
+  "name": "Cre8 Enterprise Ltd",
+  "cik": "0002003977",
+  "summary": "Cre8 Enterprise Limited is a British Virgin Islands-incorporated company operating in Hong Kong, providing services that generate revenue through selling and marketing activities. The company reported revenues of approximately HK$103.8 million for fiscal year 2024. It incurs costs from external and related-party sources and maintains operations at 1/F, China Building, 29 Queens Road Central, Hong Kong. The company filed a Form 20-F annual report under Rule 15d-2 following SEC registration effectiveness on March 31, 2025.",
+  "products": [
+    {
+      "name": "Service Revenue",
+      "type": "service",
+      "description": "Company provides services generating revenue with associated selling, marketing, and administrative expenses including employee compensation and commissions."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/CRE/profile",
+  "origin": {
+    "leaf": "faabcd6b2df97519b7bba1b32db21f8a907b46017a7196f958ebd19ed7547aae",
+    "parent": "851b04b4428561dd017ed37cfd99a2714a24282c74e1e5b27dd716cb995d81b7",
+    "timestamp": "2026-08-03T06:16:02.161Z",
+    "source": "profile:0002003977",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/faabcd6b2df97519b7bba1b32db21f8a907b46017a7196f958ebd19ed7547aae",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:16:02.161Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

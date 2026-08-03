@@ -1,0 +1,47 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "THH",
+  "name": "TryHard Holdings Ltd",
+  "cik": "0002044241",
+  "summary": "TryHard Holdings Ltd is a Japan-headquartered company operating across four core business segments: event curation (self-produced and subcontracted events), club management (nightlife venues subject to Japanese regulatory requirements), sub-leasing (securing long-term tenants for properties subleased to clubs), and restaurant and food & beverage operations. The company is led by CEO Rakuyo Otsuki, who brings experience across all four segments.",
+  "products": [
+    {
+      "name": "Event Curation",
+      "type": "service",
+      "description": "Production and subcontracting of live events for consumers."
+    },
+    {
+      "name": "Club Management",
+      "type": "service",
+      "description": "Operation of nightlife and club venues in Japan under strict licensing and regulatory requirements."
+    },
+    {
+      "name": "Sub-leasing",
+      "type": "service",
+      "description": "Securing and sub-leasing venue properties to club operators."
+    },
+    {
+      "name": "Restaurant and F&B Operations",
+      "type": "service",
+      "description": "Food and beverage restaurant locations with a focus on consistent quality and service."
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/THH/profile",
+  "origin": {
+    "leaf": "963bc88623da1e68c509f170118dd861f49dbb966556797c47853b09793a164d",
+    "parent": "ef0cd117d778dd30b03926561febc858be1bf456e421c1d9e6e62b04fdd1ae62",
+    "timestamp": "2026-08-03T06:15:57.055Z",
+    "source": "profile:0002044241",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/963bc88623da1e68c509f170118dd861f49dbb966556797c47853b09793a164d",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-03T06:15:57.055Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}

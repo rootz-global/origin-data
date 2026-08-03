@@ -12,8 +12,13 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": null,
-  "summary": null,
-  "tags": [],
+  "summary": "Real Messenger Corp (RMSG) is an early-stage company building a vertically integrated real estate technology platform. It operates a real estate portal and plans to acquire controlling stakes in revenue-generating real estate brokerages and proptech companies. The company leverages proprietary technology to create a global real estate technology ecosystem targeting agents, brokers, and consumers.",
+  "tags": [
+    "real-estate-brokerage",
+    "property-technology-(proptech)",
+    "real-estate-portal/listings",
+    "real-estate-m&a-and-vertical-integration"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/RMSG",
   "origin": {
-    "leaf": "b11b28c44aba67130c0f42bfabb5cfc574dcf2b0fb5a2ee3e1ced22c7ec2699e",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.311Z",
-    "source": null,
+    "leaf": "5c84e665c41500e2872ed8b99b341ce215b7df91162e38e8402ddb4c0b753fb4",
+    "parent": "1bc96e6e8f1cc37ae358b1ffd428a89a01ba3b27fddaf504535de239b6efe1b9",
+    "timestamp": "2026-08-03T06:15:24.888Z",
+    "source": "0001641172-25-021609",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b11b28c44aba67130c0f42bfabb5cfc574dcf2b0fb5a2ee3e1ced22c7ec2699e",
+    "verify": "https://origin.rootz.global/api/verify/5c84e665c41500e2872ed8b99b341ce215b7df91162e38e8402ddb4c0b753fb4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.311Z",
+    "exported_at": "2026-08-03T06:15:24.888Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

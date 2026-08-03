@@ -8,12 +8,16 @@
   "sic_description": "Services-Prepackaged Software",
   "state_of_incorporation": "L3",
   "headquarters": null,
-  "founded": null,
+  "founded": "2015",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "1231",
-  "summary": null,
-  "tags": [],
+  "summary": "Foresight Autonomous Holdings Ltd. is an Israeli development-stage company focused on autonomous vehicle and ADAS technologies. It develops stereo-camera-based perception systems, including the QuadSight platform for automotive safety, and the Eye-Net Mobile solution for vehicle-to-everything (V2X) collision prevention. The company operates through subsidiaries Foresight Automotive Ltd., Eye-Net Mobile Ltd., and Foresight Changzhou Automotive Ltd. It has not yet commercialized its products and has incurred net losses of approximately $142.9 million since inception.",
+  "tags": [
+    "autonomous-vehicles",
+    "advanced-driver-assistance-systems-(adas)",
+    "vehicle-to-everything-(v2x)-safety"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +29,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FRSX",
   "origin": {
-    "leaf": "2aa80325160bbb8a43fd3350f374f73076985c2c4d32cf6990e53a4ab2123a09",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:53.455Z",
-    "source": null,
+    "leaf": "06f4350f105f99afb2abb8d1f035506408ead1890ce53a6a77e61aef6cf4d915",
+    "parent": "b3bbe39e2ceddd77fb7b344674d99fa5fe247aea59983fcde4e0876f201bb31c",
+    "timestamp": "2026-08-03T06:15:25.385Z",
+    "source": "0001493152-26-012661",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2aa80325160bbb8a43fd3350f374f73076985c2c4d32cf6990e53a4ab2123a09",
+    "verify": "https://origin.rootz.global/api/verify/06f4350f105f99afb2abb8d1f035506408ead1890ce53a6a77e61aef6cf4d915",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.455Z",
+    "exported_at": "2026-08-03T06:15:25.385Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

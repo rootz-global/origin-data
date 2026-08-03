@@ -7,13 +7,16 @@
   "sic": "1000",
   "sic_description": "Metal Mining",
   "state_of_incorporation": "A1",
-  "headquarters": null,
+  "headquarters": "Vancouver, British Columbia",
   "founded": null,
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0131",
-  "summary": null,
-  "tags": [],
+  "summary": "Pacific Booker Minerals Inc. is a Canadian mineral exploration company focused on the exploration and development of mineral properties. The company is primarily associated with copper porphyry mineral exploration. Its principal activities involve geological surveys, diamond drilling, and resource estimation on its mineral properties in British Columbia, Canada.",
+  "tags": [
+    "mineral-exploration",
+    "copper-mining"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/PBMLF",
   "origin": {
-    "leaf": "ca06162d63f225fc91dd2d21cefa62e733d32fd082277dd98755bf8bbd616282",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:52.908Z",
-    "source": null,
+    "leaf": "9bb26e6f24d0310fe49fa63cc23b9f47e7a28130f9adee7d5f6e990ada1c3a5a",
+    "parent": "8ac68117b696eed3d453a67ebe138d5ae3e3d93920feab1b92671ac89fbfca7a",
+    "timestamp": "2026-08-03T06:15:22.609Z",
+    "source": "0001376474-25-000503",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ca06162d63f225fc91dd2d21cefa62e733d32fd082277dd98755bf8bbd616282",
+    "verify": "https://origin.rootz.global/api/verify/9bb26e6f24d0310fe49fa63cc23b9f47e7a28130f9adee7d5f6e990ada1c3a5a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.908Z",
+    "exported_at": "2026-08-03T06:15:22.609Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
