@@ -3,7 +3,7 @@
   "ticker": "RELL",
   "name": "RICHARDSON ELECTRONICS, LTD.",
   "cik": "0000355948",
-  "summary": "Richardson Electronics, Ltd. is a global manufacturer of engineered solutions, green energy products, power grid and microwave tubes, power conversion and RF/microwave components, and customized display solutions. More than 55% of products are manufactured in LaFox, Illinois, Marlborough, Massachusetts, or Donaueschingen, Germany. The company serves alternative energy, healthcare, aviation, broadcast, communications, industrial, marine, medical, military, scientific, and semiconductor markets through three segments: Power and Microwave Technologies (PMT), Green Energy Solutions (GES), and Canvys.",
+  "summary": "Richardson Electronics, Ltd. is a global manufacturer of engineered solutions, green energy products, power grid and microwave tubes, and related consumables. The company provides power conversion, RF and microwave components, tubes for diagnostic imaging, and customized display solutions. It serves alternative energy, healthcare, aviation, broadcast, communications, industrial, marine, medical, military, scientific, and semiconductor markets, with manufacturing in LaFox, Illinois; Marlborough, Massachusetts; and Donaueschingen, Germany.",
   "products": [
     {
       "name": "Power Grid and Microwave Tubes",
@@ -49,6 +49,51 @@
       "name": "RF and Microwave Components",
       "type": "hardware",
       "description": "Power conversion and RF/microwave components including green energy solutions for industrial and communications markets."
+    },
+    {
+      "name": "Power Grid and Microwave Tubes",
+      "type": "hardware",
+      "description": "Electron tubes and related components used to control, switch or amplify electrical power signals in industrial and communications applications."
+    },
+    {
+      "name": "Microwave Generators",
+      "type": "hardware",
+      "description": "Proprietary microwave generator products used in industrial and power applications."
+    },
+    {
+      "name": "Ultracapacitor Modules",
+      "type": "hardware",
+      "description": "Proprietary energy storage modules for power management and green energy applications."
+    },
+    {
+      "name": "RF and Microwave Components",
+      "type": "hardware",
+      "description": "Components for 5G, aviation, broadcast, communications, industrial, marine, military, and semiconductor markets."
+    },
+    {
+      "name": "Customized Display Solutions",
+      "type": "hardware",
+      "description": "Touch screens, protective panels, custom enclosures, All-In-One computers, and application-specific software for OEM markets."
+    },
+    {
+      "name": "CT X-ray Tubes (repaired)",
+      "type": "service",
+      "description": "Repaired Siemens CT X-ray tubes supplied exclusively to DirectMed Imaging under a 10-year supply agreement."
+    },
+    {
+      "name": "Thyratrons and Rectifiers",
+      "type": "hardware",
+      "description": "Proprietary power tubes sold under Amperex, Cetron, and National trade names."
+    },
+    {
+      "name": "Green Energy Solutions",
+      "type": "hardware",
+      "description": "Products for wind, solar, hydrogen, electric vehicles, and power management applications including synthetic diamond manufacturing."
+    },
+    {
+      "name": "Subsystems for Semiconductor Manufacturing",
+      "type": "hardware",
+      "description": "Subsystems used in semiconductor manufacturing equipment for RF, microwave, and industrial power applications."
     }
   ],
   "partnerships": [
@@ -111,21 +156,75 @@
       "partnership_type": "OEM",
       "description": "PMT represents L3 as a supplier of electron tubes and microwave components.",
       "start_date": null
+    },
+    {
+      "partner_name": "DirectMed Imaging, LLC",
+      "partnership_type": "strategic",
+      "description": "Exclusive 10-year global supply agreement for repaired Siemens CT X-ray tubes following sale of Healthcare assets.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Amperex",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor of Amperex electron tubes and RF/microwave components.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CPI",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor representing CPI as a leading manufacturer of electron tubes.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MACOM",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor of MACOM RF and microwave components.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Qorvo",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor of Qorvo RF components for industrial and communications applications.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Thales",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor representing Thales as a leading manufacturer of electron tubes.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Vishay",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor of Vishay electronic components.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Toshiba",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor of Toshiba electron tubes and components.",
+      "start_date": null
+    },
+    {
+      "partner_name": "L3",
+      "partnership_type": "OEM",
+      "description": "Authorized distributor of L3 electron tubes and components.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/RELL/profile",
   "origin": {
-    "leaf": "7949c16e93121f7bc1b3678f4618b045c470779e1e431e77575552e1b625e025",
+    "leaf": "e5e94b157d3257293a39c101d167b5ec0f9cc5d48917770a0d3b7f4248ac5ca9",
     "parent": "876d90257c640dfb13722479a8b2dbf895c5f72f134733058d4f34091ab3ea1d",
-    "timestamp": "2026-04-12T03:12:57.153Z",
+    "timestamp": "2026-08-04T06:16:08.702Z",
     "source": "profile:0000355948",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7949c16e93121f7bc1b3678f4618b045c470779e1e431e77575552e1b625e025",
+    "verify": "https://origin.rootz.global/api/verify/e5e94b157d3257293a39c101d167b5ec0f9cc5d48917770a0d3b7f4248ac5ca9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.153Z",
+    "exported_at": "2026-08-04T06:16:08.702Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
