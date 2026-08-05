@@ -3,20 +3,106 @@
   "ticker": "BR",
   "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
   "cik": "0001383312",
-  "summary": "The Broadridge Business Broadridge, a Delaware corporation, is a global financial technology leader powering investing, corporate governance, and communications. We deliver technology-driven solutions to banks, broker-dealers, asset and wealth managers, public companies, investors, and mutual funds, that enable our clients to operate, innovate and grow. Our trusted expertise and transformative technology solutions help financial services companies enhance investor engagement, optimize trading an...",
+  "summary": "Broadridge Financial Solutions is a global financial technology company serving banks, broker-dealers, asset and wealth managers, public companies, investors, and mutual funds. It operates two segments: Investor Communication Solutions (74% of revenue) and Global Technology and Operations. Key offerings include proxy distribution and voting, regulatory communications, fund solutions, transfer agency services, trading and settlement, wealth management platforms, and capital markets technology.",
+  "products": [
+    {
+      "name": "ProxyEdge",
+      "type": "platform",
+      "description": "Institutional voting platform for viewing, managing, and voting multi-custodial holdings with reporting and third-party vote recommendations."
+    },
+    {
+      "name": "Custom Policy Engine",
+      "type": "software",
+      "description": "AI-powered tool allowing institutional investors to create, manage, and execute custom voting policies."
+    },
+    {
+      "name": "Pass-Through Voting",
+      "type": "service",
+      "description": "Allows asset managers to vote shares based on policy or ballot preferences of their institutional and retail investors."
+    },
+    {
+      "name": "Proxy Disclosure",
+      "type": "service",
+      "description": "Enables institutional investors to create and file required vote disclosures for regulatory reporting obligations."
+    },
+    {
+      "name": "ShareLink",
+      "type": "platform",
+      "description": "Complete project management for annual meeting proxy distribution, vote processing, and tabulation for registered and beneficial holdings including tokenized equities."
+    },
+    {
+      "name": "Virtual Shareholder Meeting",
+      "type": "service",
+      "description": "Electronic annual meetings via webcast with shareholder validation, voting, and Q&A capabilities."
+    },
+    {
+      "name": "Standing Voting Instructions",
+      "type": "service",
+      "description": "Enables retail shareholders to pre-set and automate voting preferences for future eligible shareholder meetings."
+    },
+    {
+      "name": "Tailored Shareholder Reports",
+      "type": "service",
+      "description": "End-to-end solution for composing, filing, and distributing ADA-compliant, XBRL-embedded annual and semi-annual shareholder reports."
+    },
+    {
+      "name": "Fund Communication Solutions",
+      "type": "platform",
+      "description": "Integrated provider for fund managers to manage data, calculations, document composition, regulatory compliance, and multi-jurisdiction dissemination."
+    },
+    {
+      "name": "BPS (Broadridge Portfolio Management)",
+      "type": "platform",
+      "description": "Portfolio management and accounting platform for wealth managers and investment advisors."
+    },
+    {
+      "name": "BTCS (Broadridge Trading and Connectivity Solutions)",
+      "type": "platform",
+      "description": "Multi-asset trading, order management, and connectivity solutions for capital markets participants."
+    },
+    {
+      "name": "Broadridge Wealth Platform",
+      "type": "platform",
+      "description": "End-to-end wealth management platform supporting advisors with portfolio management, trading, and client reporting."
+    },
+    {
+      "name": "Global Post-Trade Management",
+      "type": "service",
+      "description": "Post-trade processing, reconciliation, and settlement services for capital markets clients globally."
+    },
+    {
+      "name": "Distributed Ledger Technology (DLT) Repo Platform",
+      "type": "platform",
+      "description": "Blockchain-based platform for processing repurchase agreement transactions between financial institutions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Depository Trust and Clearing Corporation (DTC)",
+      "partnership_type": "strategic",
+      "description": "DTC grants omnibus proxies to Nominees; Broadridge interfaces with DTC's participant broker-dealers and banks for proxy distribution and voting.",
+      "start_date": null
+    },
+    {
+      "partner_name": "New York Stock Exchange (NYSE)",
+      "partnership_type": "strategic",
+      "description": "NYSE SRO rules establish reimbursement rates and fees governing Broadridge's proxy distribution services for beneficial owners.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/BR/profile",
   "origin": {
-    "leaf": "5b2457d5a35a623cedc5fc51779bc78bbc770072709b0c78f954632279565078",
+    "leaf": "98645ea4e6f6f1ee7dc17b4d7fb9799415d93e836dfec9eb16f699b3ef83804b",
     "parent": "aca31f2899595248004320a41a2496b9f47a9c885bcf8b612e3007fa5545d6a9",
-    "timestamp": "2026-04-12T03:12:54.910Z",
+    "timestamp": "2026-08-05T06:15:51.709Z",
     "source": "profile:0001383312",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5b2457d5a35a623cedc5fc51779bc78bbc770072709b0c78f954632279565078",
+    "verify": "https://origin.rootz.global/api/verify/98645ea4e6f6f1ee7dc17b4d7fb9799415d93e836dfec9eb16f699b3ef83804b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.910Z",
+    "exported_at": "2026-08-05T06:15:51.709Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

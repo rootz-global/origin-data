@@ -3,20 +3,32 @@
   "ticker": "LSEB",
   "name": "LSEB Creative Corp.",
   "cik": "0001888740",
-  "summary": "PART I General LSEB Creative Corp., was incorporated in the State of Wyoming on April 3, 2019. On August 3, 2023, the Company incorporated its wholly-owned subsidiary 1000615000 Ontario Corp, an Ontario corporation, and on September 12, 2023 filed articles of amendment to changed its name to LSEB Creative Corp (Ontario). Our business office is located at 30 N. Gould St. #4000, Sheridan, WY 82801.Our telephone number is 1-800-701-8561. We were founded by Lauren Bentley, who serves as our Presiden...",
+  "summary": "LSEB Creative Corp. is a specialty retailer offering luxury swimwear for men and women under the brand Lauren Bentley Swim. Incorporated in Wyoming in 2019, the company sells gender-coordinating swimwear collections emphasizing superior fit, quality materials, and fashion-forward designs. Sales are conducted primarily through its eCommerce website www.laurenbentleyswim.com and wholesale partnerships globally. As of March 31, 2026, the company has incurred an accumulated deficit of $774,530.",
+  "products": [
+    {
+      "name": "Luxury Men's Swimwear",
+      "type": "hardware",
+      "description": "High-end men's swimwear featuring fine details, coordinating designs with women's collection, and premium fabrics."
+    },
+    {
+      "name": "Luxury Women's Swimwear",
+      "type": "hardware",
+      "description": "High-end women's swimwear with alluring silhouettes, fine finishings, and versatile ready-to-wear influenced designs."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/LSEB/profile",
   "origin": {
-    "leaf": "6f49e9bc701d5d169efe0e859aa0ca77ce823085b5d545785dcbf8fe77804a14",
+    "leaf": "6218e0596ed6867a828a91668215c1304a87af620fd19bd40e6f7882a88ac474",
     "parent": "5245fbbb903fd354aafc6fa22deb3440031f5626bb1022bb27027f0e895f615e",
-    "timestamp": "2026-04-12T03:13:00.177Z",
+    "timestamp": "2026-08-05T06:16:46.238Z",
     "source": "profile:0001888740",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6f49e9bc701d5d169efe0e859aa0ca77ce823085b5d545785dcbf8fe77804a14",
+    "verify": "https://origin.rootz.global/api/verify/6218e0596ed6867a828a91668215c1304a87af620fd19bd40e6f7882a88ac474",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:13:00.177Z",
+    "exported_at": "2026-08-05T06:16:46.238Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

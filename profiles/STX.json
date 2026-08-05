@@ -3,7 +3,7 @@
   "ticker": "STX",
   "name": "Seagate Technology Holdings plc",
   "cik": "0001137789",
-  "summary": "Seagate Technology Holdings plc is a leading provider of data storage technology and infrastructure solutions. Its principal products are hard disk drives (HDDs), along with solid state drives (SSDs), storage subsystems, and the Lyve platform—a scalable edge-to-cloud mass data platform offering data transfer shuttles and storage-as-a-service. Seagate designs and manufactures key HDD components including read/write heads and recording media, serving cloud, enterprise, and legacy consumer markets.",
+  "summary": "Seagate Technology Holdings plc is a leading provider of mass-capacity data storage solutions, offering hard disk drives (HDDs) up to 44TB and storage systems up to 3.5PB. Serving hyperscale cloud service providers, enterprises, OEMs, and consumers, Seagate's portfolio spans Data Center and Edge IoT markets. The company vertically integrates design and manufacturing of read/write heads, magnetic recording media, and other core components, leveraging HAMR-based Mozaic platform technology to advance areal density and storage capacity.",
   "products": [
     {
       "name": "Hard Disk Drives (HDDs)",
@@ -39,6 +39,26 @@
       "name": "MACH.2",
       "type": "hardware",
       "description": "Multi-actuator HDD technology designed to optimize throughput for high-capacity drives."
+    },
+    {
+      "name": "High-Capacity Data Center HDDs",
+      "type": "hardware",
+      "description": "Hard disk drives up to 44TB designed for hyperscale, CSP, OEM and enterprise cloud and AI-enabled workloads."
+    },
+    {
+      "name": "Data Center Storage Systems",
+      "type": "hardware",
+      "description": "Storage systems up to 3.5PB supporting cloud computing, backup, archive and large-scale data center deployments."
+    },
+    {
+      "name": "Edge IoT Storage Products",
+      "type": "hardware",
+      "description": "HDDs ranging from 1TB to 32TB for industrial, commercial and consumer edge applications including NAS and video."
+    },
+    {
+      "name": "Mozaic Platform",
+      "type": "platform",
+      "description": "HAMR-based recording platform with proprietary photonics enabling higher areal density and drive capacities."
     }
   ],
   "partnerships": [
@@ -52,6 +72,18 @@
       "partner_name": "Cloud Service Providers (CSPs)",
       "partnership_type": "strategic",
       "description": "CSPs use Seagate products for scale-out storage and cloud-based solutions for businesses.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hyperscale Cloud Operators",
+      "partnership_type": "OEM",
+      "description": "Longer-term demand forecasts and supply commitments established with hyperscale customers for high-capacity nearline drives.",
+      "start_date": null
+    },
+    {
+      "partner_name": "OEMs",
+      "partnership_type": "OEM",
+      "description": "Products sold to OEMs under master purchase agreements for Data Center and Edge IoT deployments.",
       "start_date": null
     }
   ],
@@ -136,17 +168,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/STX/profile",
   "origin": {
-    "leaf": "d40905fbff0392075691147051ff106ea4d7946d6701e84572ce96849a0b4112",
+    "leaf": "da57ef642ef829c81f9b8d8ad57ac3394093c9562c6d6376ca72008d5f514eb1",
     "parent": "dcc2d83121132914a0660697269d8a766a83b8244f3198afdd863a57490e3eb9",
-    "timestamp": "2026-05-01T06:15:09.606Z",
+    "timestamp": "2026-08-05T06:15:49.636Z",
     "source": "profile:0001137789",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d40905fbff0392075691147051ff106ea4d7946d6701e84572ce96849a0b4112",
+    "verify": "https://origin.rootz.global/api/verify/da57ef642ef829c81f9b8d8ad57ac3394093c9562c6d6376ca72008d5f514eb1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-05-01T06:15:09.606Z",
+    "exported_at": "2026-08-05T06:15:49.636Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

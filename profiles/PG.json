@@ -3,7 +3,7 @@
   "ticker": "PG",
   "name": "PROCTER & GAMBLE Co",
   "cik": "0000080424",
-  "summary": "Procter & Gamble is a multinational consumer goods company selling branded daily-use products in approximately 180 countries. Its portfolio spans beauty, grooming, health care, fabric care, home care, and baby/family care categories. Products are sold through mass merchandisers, grocery stores, e-commerce, club stores, drug stores, and direct-to-consumer channels. Walmart accounts for approximately 16% of total sales.",
+  "summary": "Procter & Gamble is a multinational consumer goods company selling branded daily-use products in approximately 180 countries. Founded in Cincinnati in 1837 by William Procter and James Gamble, P&G manufactures and markets products across personal care, beauty, household, and health categories. Products are distributed through mass merchandisers, grocery stores, membership clubs, drug stores, digital commerce, and direct-to-consumer channels. Walmart represents approximately 16% of total sales.",
   "products": [
     {
       "name": "Beauty products",
@@ -34,21 +34,34 @@
       "name": "Baby and family care products",
       "type": "hardware",
       "description": "Diapers, wipes, and family care consumer products."
+    },
+    {
+      "name": "Consumer Goods Portfolio",
+      "type": "hardware",
+      "description": "Diversified daily-use consumer products across personal care, beauty, household, and health categories sold in ~180 countries."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Walmart Inc.",
+      "partnership_type": "strategic",
+      "description": "Walmart and its affiliates represent approximately 16% of P&G's total sales in 2024, 2025, and 2026.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/PG/profile",
   "origin": {
-    "leaf": "ddbe86c75e6b9f70bb6efd0ffe8efc149af977a6278416c3ef48924ea2ef845a",
+    "leaf": "c6b65b2492468492cc6fde6301697f8b39b43b844550607287009e6d94a6ef44",
     "parent": "2ecd4cd49d9bbb1f26895fc2efb13c234127a041c45f8e57c287d742b2545db7",
-    "timestamp": "2026-04-12T02:42:22.995Z",
+    "timestamp": "2026-08-05T06:15:48.928Z",
     "source": "profile:0000080424",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ddbe86c75e6b9f70bb6efd0ffe8efc149af977a6278416c3ef48924ea2ef845a",
+    "verify": "https://origin.rootz.global/api/verify/c6b65b2492468492cc6fde6301697f8b39b43b844550607287009e6d94a6ef44",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:22.995Z",
+    "exported_at": "2026-08-05T06:15:48.928Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
