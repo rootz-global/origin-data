@@ -3,20 +3,62 @@
   "ticker": "LRN",
   "name": "Stride, Inc.",
   "cik": "0001157408",
-  "summary": "PART I Company Overview We are a technology company providing an educational platform to deliver online learning to students throughout the U.S. Our platform hosts products and services to attract, enroll, educate, track progress, and support students. These products and services, spanning curriculum, systems, instruction, and support services, are designed to help learners of all ages reach their full potential through inspired teaching and personalized learning. Our clients are primarily publi...",
+  "summary": "Stride, Inc. is a technology company providing an educational platform for online learning across K-12 General Education and Career Learning markets. It offers a school-as-a-service model including curriculum, learning management systems, instruction, and administrative support to public and private schools. It also provides adult learning programs in software engineering, healthcare, and technology through brands Galvanize, Tech Elevator, and MedCerts, serving consumers, employers, and government agencies.",
+  "products": [
+    {
+      "name": "General Education School-as-a-Service",
+      "type": "platform",
+      "description": "Integrated K-12 curriculum, technology systems, instruction, and support services for virtual public schools."
+    },
+    {
+      "name": "Career Learning School-as-a-Service",
+      "type": "platform",
+      "description": "Career-focused K-12 programs in IT, healthcare, and business with certifications and college credit opportunities."
+    },
+    {
+      "name": "MedCerts",
+      "type": "service",
+      "description": "Self-paced online allied health training programs leading to healthcare certifications for adult learners."
+    },
+    {
+      "name": "Tech Elevator",
+      "type": "service",
+      "description": "Immersive software engineering bootcamp programs for adult learners seeking technology careers."
+    },
+    {
+      "name": "Galvanize",
+      "type": "service",
+      "description": "Software engineering training programs for adult learners and enterprise upskilling."
+    },
+    {
+      "name": "Learning Management System (LMS)",
+      "type": "software",
+      "description": "Online learning platform supporting course delivery, assessments, and student-teacher interaction."
+    },
+    {
+      "name": "Online Private Schools",
+      "type": "service",
+      "description": "Tuition-based online private schools for credit recovery, college prep, and international students."
+    },
+    {
+      "name": "Consumer Curriculum Products",
+      "type": "platform",
+      "description": "Supplemental educational products including complete curriculum, individual courses, and tutoring sold directly to families."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/LRN/profile",
   "origin": {
-    "leaf": "b696b601f6499c97edfb54a4defe8164a8019e9177cdfca3c1a68c2065200cad",
+    "leaf": "10055bc0ba3203dd9c3a38a1fb1374614be609496f0e8dbb0d5dd61d3ffd14e4",
     "parent": "9bab9c6a847a6f835e258a314f4ea1f7b2343cadf58cac5256a17c4d22f524b7",
-    "timestamp": "2026-04-12T03:12:55.370Z",
+    "timestamp": "2026-08-06T06:16:12.949Z",
     "source": "profile:0001157408",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b696b601f6499c97edfb54a4defe8164a8019e9177cdfca3c1a68c2065200cad",
+    "verify": "https://origin.rootz.global/api/verify/10055bc0ba3203dd9c3a38a1fb1374614be609496f0e8dbb0d5dd61d3ffd14e4",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.370Z",
+    "exported_at": "2026-08-06T06:16:12.949Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

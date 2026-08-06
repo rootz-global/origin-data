@@ -12,8 +12,11 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0531",
-  "summary": null,
-  "tags": [],
+  "summary": "FedEx Freight Holding Company, Inc. operates in the less-than-truckload (LTL) freight transportation industry, primarily serving North American markets. The company transports shipments for customers across key verticals, focusing on freight logistics and delivery services. It operates under a license to use the FedEx brand and recently became an independent company through a spin-off from FedEx Corporation.",
+  "tags": [
+    "less-than-truckload-(ltl)-freight-transportation",
+    "north-american-transportation-and-logistics"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FDXF",
   "origin": {
-    "leaf": "7a5b20310a34cc94f8f0c13ab6dd2633fad2ed7808d998e76eb7243659b4c5bf",
-    "parent": null,
-    "timestamp": "2026-04-12T03:12:54.111Z",
-    "source": null,
+    "leaf": "7d7c601358e9bca11507cf4b70fd1b1574240a1fd9422deed384990381cf3110",
+    "parent": "43b348216bf3858e88d8ba2832d70194b96391a6dbf940d17be145bb652aee1a",
+    "timestamp": "2026-08-06T06:15:50.994Z",
+    "source": "0001628280-26-053359",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7a5b20310a34cc94f8f0c13ab6dd2633fad2ed7808d998e76eb7243659b4c5bf",
+    "verify": "https://origin.rootz.global/api/verify/7d7c601358e9bca11507cf4b70fd1b1574240a1fd9422deed384990381cf3110",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.111Z",
+    "exported_at": "2026-08-06T06:15:50.994Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

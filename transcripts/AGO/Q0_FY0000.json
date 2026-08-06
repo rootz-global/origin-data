@@ -123,17 +123,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AGO/transcripts",
   "origin": {
-    "leaf": "4204d9944eecdb74b4386a6c8daa5ee288dbfb0dde245116c2987c7049b05c96",
+    "leaf": "664e1e1a45544ca5285d0aaf557ac39785499fb0291dfb29eabebc201b28f319",
     "parent": "579515ca7ea2623d97fe49ec66fb8d5ce976a47090d19f2e86668b66470bf7c08562bf57e11f318425ef4df6b2194395",
-    "timestamp": "2026-08-05T06:16:46.960Z",
+    "timestamp": "2026-08-06T06:17:29.620Z",
     "source": "transcript:AGO_4Q25_Earnings_Call_Full_Transcript_.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4204d9944eecdb74b4386a6c8daa5ee288dbfb0dde245116c2987c7049b05c96",
+    "verify": "https://origin.rootz.global/api/verify/664e1e1a45544ca5285d0aaf557ac39785499fb0291dfb29eabebc201b28f319",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-05T06:16:46.960Z",
+    "exported_at": "2026-08-06T06:17:29.620Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

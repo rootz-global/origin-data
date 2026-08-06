@@ -3,20 +3,155 @@
   "ticker": "PCTY",
   "name": "Paylocity Holding Corp",
   "cik": "0001591698",
-  "summary": ". Overview We are a leading cloud-based provider of human capital management, or HCM, payroll and spend management software solutions that deliver a comprehensive platform for the modern workforce. Our platform offers an intuitive, easy-to-use product suite that helps businesses streamline and automate HR, payroll and spend management processes, attract and retain talent, and build culture and connection with their employees. Excluding clients acquired through acquisitions, as of June30, 2025, w...",
+  "summary": "Paylocity Holding Corp is a leading cloud-based provider of human capital management (HCM), finance, and IT software solutions serving approximately 44,400 U.S. clients as of June 30, 2026. Its unified SaaS platform covers payroll, tax services, human resources, time and labor, talent management, benefits administration, expense management, accounts payable, corporate cards, procurement, and IT provisioning, with AI embedded throughout via its Ignite AI platform.",
+  "products": [
+    {
+      "name": "Payroll and Tax Services",
+      "type": "software",
+      "description": "Automates payroll calculation, tax withholding, and filing for local, state, and federal jurisdictions."
+    },
+    {
+      "name": "Global Payroll",
+      "type": "software",
+      "description": "Manages payroll for U.S.-based companies with employees in over 100 countries."
+    },
+    {
+      "name": "On Demand Payment",
+      "type": "software",
+      "description": "Provides employees access to earned wages before scheduled payday without affecting standard payroll."
+    },
+    {
+      "name": "Garnishments",
+      "type": "software",
+      "description": "Handles calculation, setup, and maintenance of garnishment deductions with compliance validation."
+    },
+    {
+      "name": "Elevate Payroll",
+      "type": "service",
+      "description": "Dedicated specialists execute critical payroll processes on behalf of clients."
+    },
+    {
+      "name": "Human Resources",
+      "type": "software",
+      "description": "Streamlines HR administration including headcount tracking, compliance reporting, and employee data management."
+    },
+    {
+      "name": "Employee Self-Service (Home)",
+      "type": "software",
+      "description": "Mobile-enabled module giving employees 24/7 access to pay, time off, benefits, and collaboration tools."
+    },
+    {
+      "name": "Workflows & Documents",
+      "type": "software",
+      "description": "Process automation engine with configurable workflows and secure centralized employee document repository."
+    },
+    {
+      "name": "HR Compliance Dashboard",
+      "type": "software",
+      "description": "Keeps clients updated on employment laws and regulations including EEO and compensation compliance."
+    },
+    {
+      "name": "Elevate HR & HR Edge",
+      "type": "service",
+      "description": "In-house HR experts provide operational support, compliance guidance, and advisory best practices."
+    },
+    {
+      "name": "Time and Attendance",
+      "type": "software",
+      "description": "Tracks time and attendance, manages accruals, time-off requests, and supervisor dashboards."
+    },
+    {
+      "name": "Scheduling",
+      "type": "software",
+      "description": "AI-driven shift recommendations, budgeting advice, and flexible shift management via mobile app."
+    },
+    {
+      "name": "Time Collection",
+      "type": "hardware",
+      "description": "Kiosks, time clocks, mobile, web, and smartwatch applications for diverse time-capture needs."
+    },
+    {
+      "name": "Recruiting",
+      "type": "software",
+      "description": "End-to-end talent acquisition tools including job postings, candidate screening, scheduling, and AI-powered re-engagement."
+    },
+    {
+      "name": "Ignite AI",
+      "type": "platform",
+      "description": "Platform-wide AI with agents embedded throughout workflows for automation, insights, and decision support."
+    },
+    {
+      "name": "Ignite AI Hub",
+      "type": "software",
+      "description": "Centralized dashboard for managing, measuring, and controlling AI agents across the organization."
+    },
+    {
+      "name": "Integration Marketplace",
+      "type": "platform",
+      "description": "Automated data integration with hundreds of third-party partner systems including 401(k), benefits, and insurance providers."
+    },
+    {
+      "name": "Finance Tools",
+      "type": "software",
+      "description": "Centralizes payroll and non-payroll spend including expense management, accounts payable, corporate cards, and procurement."
+    },
+    {
+      "name": "IT Tools",
+      "type": "software",
+      "description": "Automates software and hardware provisioning, access, and updates connected directly to the employee record."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "401(k) advisors",
+      "partnership_type": "strategic",
+      "description": "Referral network partners recommending Paylocity solutions to clients.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Benefits administrators",
+      "partnership_type": "strategic",
+      "description": "Referral and integration partners providing benefits-related data connections.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Insurance brokers",
+      "partnership_type": "strategic",
+      "description": "Referral network partners directing clients to Paylocity platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Third-party administrators",
+      "partnership_type": "strategic",
+      "description": "Referral and data integration partners connected via Integration Marketplace.",
+      "start_date": null
+    },
+    {
+      "partner_name": "HR consultants",
+      "partnership_type": "strategic",
+      "description": "Referral network participants recommending Paylocity HCM solutions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Accountants",
+      "partnership_type": "strategic",
+      "description": "Referral network participants recommending Paylocity to business clients.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/PCTY/profile",
   "origin": {
-    "leaf": "78ac1ff3c0ea93da9275707d62ffca2b9249cea06e5e3eaa8b96f0a71e85a04c",
+    "leaf": "9c11387f4ae9e6228c5cf0e9797b7a0d7a024ed84e4451c3da73938a95caa559",
     "parent": "752e814c47911c37de6008888ae1bfce23dba6766d0dbe2d9f044b504ebe0628",
-    "timestamp": "2026-04-12T03:12:55.213Z",
+    "timestamp": "2026-08-06T06:16:10.071Z",
     "source": "profile:0001591698",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/78ac1ff3c0ea93da9275707d62ffca2b9249cea06e5e3eaa8b96f0a71e85a04c",
+    "verify": "https://origin.rootz.global/api/verify/9c11387f4ae9e6228c5cf0e9797b7a0d7a024ed84e4451c3da73938a95caa559",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.213Z",
+    "exported_at": "2026-08-06T06:16:10.071Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

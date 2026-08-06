@@ -3,7 +3,7 @@
   "ticker": "ADP",
   "name": "AUTOMATIC DATA PROCESSING INC",
   "cik": "0000008670",
-  "summary": "Automatic Data Processing, Inc. (ADP) is a global leader in Human Capital Management (HCM) solutions, serving over 1.1 million clients and paying over 42 million workers in over 140 countries and territories. ADP offers HR, payroll, time, benefits, talent, compliance, and retirement solutions spanning the full employee lifecycle. Key products include ADP Lyric HCM, ADP Assist (generative AI platform), ADP DataCloud, and ADP Marketplace, serving businesses from small local firms to large global enterprises.",
+  "summary": "Automatic Data Processing, Inc. (ADP) is a global leader in Human Capital Management (HCM) solutions, serving over 1.1 million clients and paying over 42 million workers in 140+ countries. ADP provides payroll services, HR management, benefits administration, talent management, workforce management, compliance solutions, and retirement services through cloud-based platforms including RUN Powered by ADP, ADP Workforce Now, and ADP Lyric HCM, as well as Professional Employer Organization (PEO) services via ADP TotalSource.",
   "products": [
     {
       "name": "ADP Lyric HCM",
@@ -39,6 +39,71 @@
       "name": "WorkForce Software",
       "type": "software",
       "description": "Workforce management solution for large global enterprises covering time and attendance, absence management, and scheduling acquired in October 2024."
+    },
+    {
+      "name": "RUN Powered by ADP",
+      "type": "platform",
+      "description": "All-in-one payroll, HR, and compliance platform serving over 980,000 small businesses with 24/7 support and AI automation."
+    },
+    {
+      "name": "ADP Workforce Now",
+      "type": "platform",
+      "description": "Flexible HCM solution used by over 90,000 mid-sized and large North American businesses, integrating payroll, HR, time, benefits, and compliance."
+    },
+    {
+      "name": "ADP Lyric HCM",
+      "type": "platform",
+      "description": "Global HCM platform for large enterprises unifying HR, payroll, workforce management, talent, and analytics with generative AI."
+    },
+    {
+      "name": "ADP TotalSource",
+      "type": "service",
+      "description": "Full-service Professional Employer Organization offering co-employment, benefits, HR expertise, and risk management solutions."
+    },
+    {
+      "name": "ADP Assist AI Agent",
+      "type": "software",
+      "description": "Persona-based AI agents for employees, managers, HR and payroll practitioners grounded in ADP's institutional data."
+    },
+    {
+      "name": "ADP Marketplace",
+      "type": "platform",
+      "description": "Online marketplace offering partner integrations and embedded payroll solutions to extend ADP's HCM ecosystem."
+    },
+    {
+      "name": "Payroll Services",
+      "type": "service",
+      "description": "Payroll processing, tax filing, and electronic wage payment services for employers of all sizes across the U.S. and globally."
+    },
+    {
+      "name": "Benefits Administration",
+      "type": "service",
+      "description": "Health and welfare administration, leave administration, insurance carrier enrollment, and employee communication services in the U.S."
+    },
+    {
+      "name": "Talent Management",
+      "type": "software",
+      "description": "Applicant tracking, recruitment outsourcing, performance, learning, succession, compensation management, and outplacement solutions."
+    },
+    {
+      "name": "Workforce Management Solutions",
+      "type": "software",
+      "description": "Tools for managing complex workforce requirements including scheduling and time management."
+    },
+    {
+      "name": "Retirement Services",
+      "type": "service",
+      "description": "Retirement plan administration and related services for employers."
+    },
+    {
+      "name": "Insurance Services",
+      "type": "service",
+      "description": "Insurance-related services offered as part of ADP's HCM solution suite."
+    },
+    {
+      "name": "Compliance Solutions",
+      "type": "service",
+      "description": "Tools and expertise to help clients navigate employment regulations and payroll tax compliance across jurisdictions."
     }
   ],
   "partnerships": [
@@ -47,21 +112,27 @@
       "partnership_type": "strategic",
       "description": "Over 800 partner solutions integrated via ADP Marketplace covering recruiting, onboarding, compliance, and learning management.",
       "start_date": null
+    },
+    {
+      "partner_name": "ADP Marketplace partners",
+      "partnership_type": "strategic",
+      "description": "Best-in-class third-party providers offering seamless integrations and customizations through the ADP Marketplace.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/ADP/profile",
   "origin": {
-    "leaf": "416c8e8037999ce2afb2e8e8b9568301c7b2b52ef9baff2222dd2cce4bb1fbef",
+    "leaf": "d42b8f58f0b492bc2b697c7c956f8089fd639d6a7f401fc873d7927fa3d4001e",
     "parent": "5a48883d2a8af70b485843b6e45613e0fd5554a16ea2153661e4a4c1cd159917",
-    "timestamp": "2026-04-12T03:12:54.739Z",
+    "timestamp": "2026-08-06T06:15:59.356Z",
     "source": "profile:0000008670",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/416c8e8037999ce2afb2e8e8b9568301c7b2b52ef9baff2222dd2cce4bb1fbef",
+    "verify": "https://origin.rootz.global/api/verify/d42b8f58f0b492bc2b697c7c956f8089fd639d6a7f401fc873d7927fa3d4001e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.739Z",
+    "exported_at": "2026-08-06T06:15:59.356Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

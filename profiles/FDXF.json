@@ -1,0 +1,46 @@
+{
+  "schema": "rootz.ai/sec-profile/v1",
+  "ticker": "FDXF",
+  "name": "FedEx Freight Holding Company, Inc.",
+  "cik": "0002082247",
+  "summary": "FedEx Freight Holding Company, Inc. operates in the less-than-truckload (LTL) freight transportation industry, primarily serving North American markets. The company transports shipments for customers across key verticals, focusing on freight logistics and delivery services. It operates under a license to use the FedEx brand and recently became an independent company through a spin-off from FedEx Corporation.",
+  "products": [
+    {
+      "name": "LTL Freight Transportation",
+      "type": "service",
+      "description": "Less-than-truckload freight transportation services across North America for various customer verticals."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "FedEx Corporation",
+      "partnership_type": "licensing",
+      "description": "Trademark License Agreement allowing use of FedEx brand name, and Intellectual Property Cross-License Agreement for specified IP.",
+      "start_date": null
+    },
+    {
+      "partner_name": "FedEx Corporation",
+      "partnership_type": "strategic",
+      "description": "Separation and Distribution Agreement covering insurance claims and other matters related to the Spin-Off.",
+      "start_date": null
+    }
+  ],
+  "live_api": "https://origin.rootz.global/api/company/FDXF/profile",
+  "origin": {
+    "leaf": "1e2d2b6b45ff3ce3a69dee0a3985b8cc1e37804a63c0047b814c12b47a076b3f",
+    "parent": "23240ba10d06b46c8c20abb3dfdd18f318dec5b59d4478feb94507a2bcd1edca",
+    "timestamp": "2026-08-06T06:17:20.369Z",
+    "source": "profile:0002082247",
+    "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
+    "registry": "origin.rootz.global",
+    "verify": "https://origin.rootz.global/api/verify/1e2d2b6b45ff3ce3a69dee0a3985b8cc1e37804a63c0047b814c12b47a076b3f",
+    "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
+  },
+  "_sync": {
+    "exported_at": "2026-08-06T06:17:20.369Z",
+    "server_version": "origin.rootz.global",
+    "mirror": "github.com/skswave/origin-data",
+    "live_api": "https://origin.rootz.global",
+    "note": "This is a daily snapshot. For real-time data, search, and MCP tools, use the live API."
+  }
+}
