@@ -448,17 +448,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/MRNA/transcripts",
   "origin": {
-    "leaf": "29a12725602879fcc69adf1dd55e8deaf26f3611c2c1c6478f9858b2b6310c90",
+    "leaf": "33f95207c3637386b3d65f3e893591b02708fe718be66894dcfcbae745eb9057",
     "parent": "8baa492ed7ce065bc9f3a17a76ebfdbc258611fe0a309ca45ee05fecc0a58d1befb3a5ab92a4c744d791ed5d98056c48",
-    "timestamp": "2026-08-06T06:17:36.134Z",
+    "timestamp": "2026-08-07T06:19:03.251Z",
     "source": "transcript:MRNA_MRNA-USQ_Transcript_2026-02-13.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/29a12725602879fcc69adf1dd55e8deaf26f3611c2c1c6478f9858b2b6310c90",
+    "verify": "https://origin.rootz.global/api/verify/33f95207c3637386b3d65f3e893591b02708fe718be66894dcfcbae745eb9057",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-06T06:17:36.134Z",
+    "exported_at": "2026-08-07T06:19:03.251Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

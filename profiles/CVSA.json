@@ -3,20 +3,27 @@
   "ticker": "CVSA",
   "name": "Covista Inc.",
   "cik": "0000730464",
-  "summary": "PART I Overview In this Annual Report on Form 10-K, Adtalem Global Education Inc., together with its subsidiaries, is collectively referred to as Adtalem, we, our, us, or similar references. Adtalem was incorporated under the laws of the State of Delaware in August 1987. Our executive offices are located at 233 South Wacker Drive, Chicago, Illinois, 60606, and the telephone number is (312)651-1400. Adtalem is the leading healthcare educator in the U.S. and a systemically important solution for p...",
+  "summary": "Covista Inc. (CVSA) operates postsecondary educational institutions that participate in federal Title IV student financial aid programs under the Higher Education Act. Its Title IV institutions collectively receive 78% of their revenue from federal Title IV programs. The company offers degree-granting programs and is subject to extensive regulation by state education agencies, accrediting bodies, and the U.S. Department of Education.",
+  "products": [
+    {
+      "name": "Postsecondary Education Programs",
+      "type": "service",
+      "description": "Degree-granting educational programs offered through Title IV-participating institutions, funded significantly by federal student financial aid."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CVSA/profile",
   "origin": {
-    "leaf": "abcf4c3dc24acc99452b70359c3048989711ed3aafb2fbfeb1806d5d01c7d722",
+    "leaf": "edefc9633d9e48ac78cddef744393ed9febf6612406932f7f96bf066068f5f57",
     "parent": "be8ee6b54978b0a78437139289ccede5cb34462d3a1908f7fbe4ca61196cb06f",
-    "timestamp": "2026-04-12T03:12:55.344Z",
+    "timestamp": "2026-08-07T06:16:51.083Z",
     "source": "profile:0000730464",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/abcf4c3dc24acc99452b70359c3048989711ed3aafb2fbfeb1806d5d01c7d722",
+    "verify": "https://origin.rootz.global/api/verify/edefc9633d9e48ac78cddef744393ed9febf6612406932f7f96bf066068f5f57",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.344Z",
+    "exported_at": "2026-08-07T06:16:51.083Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

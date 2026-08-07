@@ -3,20 +3,106 @@
   "ticker": "FOXA",
   "name": "Fox Corp",
   "cik": "0001754301",
-  "summary": "The provided text is Fox Corporation's Insider Trading and Confidentiality Policy (Exhibit 19), not a business description. It covers legal prohibitions on insider trading, tipping, short sales, derivatives, margin purchases, hedging, and pledging of FOX securities. It also outlines blackout periods and Rule 10b5-1 trading plan requirements for employees, directors, and Section 16 Reporting Persons. No business operations, products, or services are described in this section.",
+  "summary": "Fox Corporation is a news, sports, and entertainment company operating through four segments: Cable Network Programming, Television, Credible, and the FOX Studio Lot. Key brands include FOX News Media, FOX Sports, Tubi (AVOD service with 350,000+ titles), FOX Entertainment, and 29 owned-and-operated local TV stations. The Company distributes content via traditional MVPDs, virtual MVPDs, and digital platforms including FOX One, its direct-to-consumer subscription streaming service, primarily in the U.S.",
+  "products": [
+    {
+      "name": "FOX News Media",
+      "type": "service",
+      "description": "National cable news channel, top-rated for over 24 consecutive years in Monday-Friday primetime."
+    },
+    {
+      "name": "FOX Sports",
+      "type": "service",
+      "description": "Live sports programming including NFL, MLB, NASCAR, FIFA Men's World Cup, college football."
+    },
+    {
+      "name": "Tubi",
+      "type": "platform",
+      "description": "Free ad-supported (AVOD) streaming service with over 350,000 movies and TV episodes."
+    },
+    {
+      "name": "FOX One",
+      "type": "platform",
+      "description": "Wholly-owned direct-to-consumer subscription streaming service."
+    },
+    {
+      "name": "FOX Entertainment",
+      "type": "service",
+      "description": "Primetime entertainment including scripted dramas, unscripted programming, and Sunday animation block."
+    },
+    {
+      "name": "FOX Television Stations",
+      "type": "service",
+      "description": "29 owned-and-operated broadcast TV stations covering 18 DMAs, including 15 of the 16 largest."
+    },
+    {
+      "name": "Credible",
+      "type": "platform",
+      "description": "U.S. consumer finance marketplace."
+    },
+    {
+      "name": "FOX Studio Lot",
+      "type": "service",
+      "description": "Los Angeles facility providing TV and film production services, office space, and studio operations."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "National Football League (NFL)",
+      "partnership_type": "licensing",
+      "description": "Long-term rights to broadcast NFL games including America's Game of the Week and the Super Bowl.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Major League Baseball (MLB)",
+      "partnership_type": "licensing",
+      "description": "Rights to MLB Regular Season, All-Star Game, postseason, and exclusive World Series broadcast rights.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Big Ten Conference",
+      "partnership_type": "licensing",
+      "description": "College football broadcast rights under long-term contract with FOX Sports.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NASCAR",
+      "partnership_type": "licensing",
+      "description": "Broadcast rights to NASCAR racing events under long-term contract.",
+      "start_date": null
+    },
+    {
+      "partner_name": "FIFA",
+      "partnership_type": "licensing",
+      "description": "Broadcast rights to FIFA Men's World Cup.",
+      "start_date": null
+    },
+    {
+      "partner_name": "INDYCAR",
+      "partnership_type": "licensing",
+      "description": "Broadcast rights to INDYCAR racing events.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Roku",
+      "partnership_type": "strategic",
+      "description": "Definitive merger agreement signed June 14, 2026 for FOX to acquire Roku for cash and FOX Class A Common Stock.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/FOXA/profile",
   "origin": {
-    "leaf": "4b736306cd85ee3364a1e2cf8e753186f4f7b6f825bb3be868035bea10649167",
+    "leaf": "5f5c5442873059dd48a1f6e2118cfa093190f52fdc5d5fd85d2d6fc410922bfa",
     "parent": "dbf2706933f4993ddcc37d23100bdac8cde0296d7218c53841f8fda016e8c5f4",
-    "timestamp": "2026-04-12T03:12:54.870Z",
+    "timestamp": "2026-08-07T06:16:34.838Z",
     "source": "profile:0001754301",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4b736306cd85ee3364a1e2cf8e753186f4f7b6f825bb3be868035bea10649167",
+    "verify": "https://origin.rootz.global/api/verify/5f5c5442873059dd48a1f6e2118cfa093190f52fdc5d5fd85d2d6fc410922bfa",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.870Z",
+    "exported_at": "2026-08-07T06:16:34.838Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

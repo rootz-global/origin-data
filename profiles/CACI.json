@@ -3,20 +3,75 @@
   "ticker": "CACI",
   "name": "CACI INTERNATIONAL INC /DE/",
   "cik": "0000016058",
-  "summary": "PART I Overview CACI International Inc (CACI), a Delaware corporation, is a holding company whose operations are conducted through subsidiaries primarily located in the United States (U.S.) and Europe. CACI was founded in 1962 as a simulation technology company and has grown into a leading provider of distinctive Expertise and differentiated Technology to customers in support of national security in the intelligence, defense, and federal civilian sectors, both domestically and internationally. U...",
+  "summary": "CACI International Inc is a Delaware-based holding company founded in 1962 that provides differentiated Technology and distinctive Expertise to U.S. and international government customers in national security, intelligence, defense, and federal civilian sectors. Services include agile software development, DevSecOps, AI-augmented data analytics, electromagnetic spectrum capabilities, cyber operations, enterprise IT modernization, space domain awareness, and mission engineering support. As of fiscal 2026, the company generated approximately $9.8 billion in revenue with roughly 27,000 employees.",
+  "products": [
+    {
+      "name": "Software-Defined Signals Intelligence and Electronic Warfare Solutions",
+      "type": "software",
+      "description": "Multi-domain C3I technology enabling secure communication and actionable intelligence for national security operations."
+    },
+    {
+      "name": "Agile-at-Scale Business Process Automation Tools",
+      "type": "platform",
+      "description": "Tools for modernizing enterprise and agency-unique applications and business processes to enhance productivity."
+    },
+    {
+      "name": "Advanced Data Platforms and AI Analytics",
+      "type": "platform",
+      "description": "Data platforms augmented by Artificial Intelligence for decision-making and operational optimization."
+    },
+    {
+      "name": "Enterprise Resource Planning (ERP) Systems",
+      "type": "software",
+      "description": "ERP systems delivered to federal government customers for enterprise modernization."
+    },
+    {
+      "name": "Electromagnetic Spectrum Capabilities",
+      "type": "hardware",
+      "description": "Software-defined, hardware-enabled technologies for intelligence, surveillance, reconnaissance, and electronic warfare."
+    },
+    {
+      "name": "Space-Based Sensors and Ground Site Processors",
+      "type": "hardware",
+      "description": "Technology for space domain awareness, sensing, intelligence production, and decision support."
+    },
+    {
+      "name": "Photonics and Waveform Technologies",
+      "type": "hardware",
+      "description": "Specialized photonics and waveforms enabling secure battlefield communications across the radio-frequency spectrum."
+    },
+    {
+      "name": "CRADLE (Center for Research, Application, Development, Learning, and Engagement)",
+      "type": "platform",
+      "description": "State-of-the-art collaboration facility fostering innovation between customers, academia, industry partners, and CACI personnel."
+    },
+    {
+      "name": "Proprietary Data and Software Products (International)",
+      "type": "software",
+      "description": "Diverse IT consultancy services and proprietary data and software products for UK commercial and government customers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "General Services Administration (GSA)",
+      "partnership_type": "strategic",
+      "description": "CACI holds GSA schedule contracts (GWACs) enabling access to broad federal government procurement vehicles.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CACI/profile",
   "origin": {
-    "leaf": "998c243816d797c247ecf36accdfb39b2c83fdcf5ea2f8801ff163fd53472790",
+    "leaf": "64316724a8c8b526e66874a6e868528196cc375f3ddebfaa38c38cd8929b2a5c",
     "parent": "5f25c46ffee7458852419adb153378349636b6965054471b7c8138c22a01032b",
-    "timestamp": "2026-04-12T03:12:55.006Z",
+    "timestamp": "2026-08-07T06:16:39.377Z",
     "source": "profile:0000016058",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/998c243816d797c247ecf36accdfb39b2c83fdcf5ea2f8801ff163fd53472790",
+    "verify": "https://origin.rootz.global/api/verify/64316724a8c8b526e66874a6e868528196cc375f3ddebfaa38c38cd8929b2a5c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.006Z",
+    "exported_at": "2026-08-07T06:16:39.377Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

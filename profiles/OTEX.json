@@ -3,20 +3,122 @@
   "ticker": "OTEX",
   "name": "OPEN TEXT CORP",
   "cik": "0001002638",
-  "summary": "Open Text Corporation (OTEX) is an information management company that provides enterprise software and cloud services. The company offers solutions for content management, business network, security and protection, and digital experience. OpenText serves organizations globally, helping them manage, secure, and leverage information across their operations through cloud platforms, on-premises software, and managed services.",
+  "summary": "OpenText, incorporated in 1991, is a leading provider of data management for enterprise AI. The company offers seven product categories: Content, Business Network, IT Operations Management, Cybersecurity (Enterprise), Cybersecurity (SMB & Consumer), Application Delivery Management, and Analytics. OpenText serves global enterprises, SMBs, governments, and regulated industries including retail, financial services, healthcare, and manufacturing, enabling secure AI adoption through on-premise, cloud, and hybrid deployment options.",
+  "products": [
+    {
+      "name": "OpenText Content",
+      "type": "platform",
+      "description": "Content management, integration, and intelligent automation for managing structured and unstructured enterprise data lifecycle."
+    },
+    {
+      "name": "OpenText Business Network",
+      "type": "platform",
+      "description": "Digital supply chain and secure e-commerce ecosystem managing B2B data, e-invoicing, and trading partner connectivity."
+    },
+    {
+      "name": "OpenText ITOM",
+      "type": "software",
+      "description": "IT operations management including service management, asset management, network operations, and vulnerability management."
+    },
+    {
+      "name": "OpenText Cybersecurity (Enterprise)",
+      "type": "software",
+      "description": "Comprehensive cybersecurity platform for large organizations covering threat detection, identity management, and application security."
+    },
+    {
+      "name": "OpenText Cybersecurity (SMB & Consumer)",
+      "type": "software",
+      "description": "Simplified security solutions for SMBs, MSPs, and consumers including endpoint protection, backup, and DNS protection."
+    },
+    {
+      "name": "OpenText ADM",
+      "type": "software",
+      "description": "Application delivery management with low-code development, performance testing, and application lifecycle management tools."
+    },
+    {
+      "name": "Aviator AI",
+      "type": "platform",
+      "description": "Complementary AI agents enabling enterprise agentic AI and automated decision-making workflows."
+    },
+    {
+      "name": "Fortify",
+      "type": "software",
+      "description": "Application security solution within the Cybersecurity Enterprise portfolio."
+    },
+    {
+      "name": "NetIQ",
+      "type": "software",
+      "description": "Identity and access management solution within the Cybersecurity Enterprise portfolio."
+    },
+    {
+      "name": "ArcSight",
+      "type": "software",
+      "description": "Security Information and Event Management (SIEM) solution for threat detection and response."
+    },
+    {
+      "name": "Carbonite Endpoint",
+      "type": "software",
+      "description": "Endpoint data backup and protection solution for SMB clients."
+    },
+    {
+      "name": "Webroot Endpoint Protection",
+      "type": "software",
+      "description": "Endpoint security solution protecting against cyber-attacks for SMBs and consumers."
+    },
+    {
+      "name": "OpenText Service Management",
+      "type": "software",
+      "description": "IT service management and asset management offering for automating IT support processes."
+    },
+    {
+      "name": "OpsBridge",
+      "type": "software",
+      "description": "Connected data management and observability platform for AI operations management."
+    },
+    {
+      "name": "BrightCloud Threat Intelligence",
+      "type": "service",
+      "description": "Threat intelligence service integrated within the Cybersecurity Enterprise portfolio."
+    },
+    {
+      "name": "Voltage",
+      "type": "software",
+      "description": "Email encryption and data privacy solution within the Cybersecurity Enterprise portfolio."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "SAP",
+      "partnership_type": "strategic",
+      "description": "OpenText Content integrates with SAP S/4HANA and SAP SuccessFactors for business process automation.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Salesforce",
+      "partnership_type": "strategic",
+      "description": "OpenText Content integrates with Salesforce to connect content with critical business processes.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "OpenText Content integrates with Microsoft Office 365 for intelligent content workflow automation.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/OTEX/profile",
   "origin": {
-    "leaf": "32c18ddb171ee04939c5897cdd2f4c4423d9bb2cee07af470220705ea5c86c49",
+    "leaf": "9c8619b536330ecece46f55a6f4ade3406d287d5e0549860e6fbc00769181f27",
     "parent": "bc2d71de94fc145bee4f89155e81c8b754ef36c6a8ec9e8ebfb8e6852cfcfbc2",
-    "timestamp": "2026-04-12T03:12:55.225Z",
+    "timestamp": "2026-08-07T06:16:46.234Z",
     "source": "profile:0001002638",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/32c18ddb171ee04939c5897cdd2f4c4423d9bb2cee07af470220705ea5c86c49",
+    "verify": "https://origin.rootz.global/api/verify/9c8619b536330ecece46f55a6f4ade3406d287d5e0549860e6fbc00769181f27",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.225Z",
+    "exported_at": "2026-08-07T06:16:46.234Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

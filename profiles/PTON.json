@@ -3,20 +3,170 @@
   "ticker": "PTON",
   "name": "PELOTON INTERACTIVE, INC.",
   "cik": "0001639825",
-  "summary": "PART I Overview Peloton is a leading global fitness and wellness company that empowers its Members to live fit, strong, long, and happy by providing fitness and wellness products and services they can use anytime, anywhere. We have a highly engaged community of approximately 6 million Members as of June30, 2025, across the United States, United Kingdom, Canada, Germany, Australia, and Austria. As a category innovator at the nexus of fitness and wellness, technology, and media, we deliver experie...",
+  "summary": "Peloton Interactive is a global fitness and wellness company founded in 2012, offering Connected Fitness Products including bikes, treadmills, and rowing machines with integrated HD touchscreens, as well as software platforms and subscription memberships providing access to instructor-led content. Peloton serves approximately 5.5 million Members across the US, UK, Canada, Germany, Australia, and Austria, and commercial customers in over 60 countries through its Peloton and Precor branded hardware, mobile apps, and content library.",
+  "products": [
+    {
+      "name": "Original Bike",
+      "type": "hardware",
+      "description": "Connected fitness bike with HD touchscreen, live and on-demand instructor-led workouts, Entertainment, Scenic, and Lanebreak."
+    },
+    {
+      "name": "Original Bike+",
+      "type": "hardware",
+      "description": "Enhanced bike with rotating HD touchscreen, automatic resistance control, and electronic braking system."
+    },
+    {
+      "name": "Original Tread",
+      "type": "hardware",
+      "description": "Connected treadmill with dial controls, jump buttons, auto-incline, HD touchscreen, and instructor-led content."
+    },
+    {
+      "name": "Original Tread+",
+      "type": "hardware",
+      "description": "Premium treadmill with slat belt technology, Free Mode, upgraded touchscreen, and high-quality sound bar."
+    },
+    {
+      "name": "Original Row",
+      "type": "hardware",
+      "description": "Connected rowing machine with form assistance technology, personalized pace targets, and rotating HD touchscreen."
+    },
+    {
+      "name": "Cross Training Bike",
+      "type": "hardware",
+      "description": "Refreshed connected bike with rotating HD touchscreen for seamless transitions between Cycling, Strength, Yoga, and Pilates."
+    },
+    {
+      "name": "Cross Training Bike+",
+      "type": "hardware",
+      "description": "Premium connected bike with Peloton IQ movement-tracking camera, Sonos-tuned speakers, three-speed fan, and hands-free control."
+    },
+    {
+      "name": "Cross Training Tread",
+      "type": "hardware",
+      "description": "Refreshed treadmill with rotating HD touchscreen for improved off-treadmill workout experience."
+    },
+    {
+      "name": "Cross Training Tread+",
+      "type": "hardware",
+      "description": "Premium treadmill with Peloton IQ camera, rotating touchscreen, Sonos-tuned speakers, and hands-free control."
+    },
+    {
+      "name": "Cross Training Row+",
+      "type": "hardware",
+      "description": "Premium rowing machine with Peloton IQ camera, Sonos-tuned speakers, vertical storage, and hands-free control."
+    },
+    {
+      "name": "Bike+ Pro",
+      "type": "hardware",
+      "description": "Commercial-ready cycling product with ergonomic resistance knob, auto-resistance, and rotating HD touchscreen."
+    },
+    {
+      "name": "Tread+ Pro",
+      "type": "hardware",
+      "description": "Commercial-ready treadmill with cushioned slat belt, auto-incline, Free Mode, and rotating HD touchscreen."
+    },
+    {
+      "name": "Row+ Pro",
+      "type": "hardware",
+      "description": "Commercial-ready rowing machine with ergonomic design, magnetic resistance, and rotating HD touchscreen."
+    },
+    {
+      "name": "Precor Cardio",
+      "type": "hardware",
+      "description": "Commercial-grade cardio equipment including treadmills, ellipticals, stair climbers, adaptive motion trainers, and exercise bikes."
+    },
+    {
+      "name": "Precor Strength",
+      "type": "hardware",
+      "description": "Commercial strength equipment portfolio including selectorized, plate loaded, cable stations, and free weight options."
+    },
+    {
+      "name": "Connected Fitness Solutions",
+      "type": "software",
+      "description": "Software solutions for commercial equipment monitoring, remote updates, smartwatch integration, and media access."
+    },
+    {
+      "name": "Wellness Solutions",
+      "type": "hardware",
+      "description": "Commercial wellness technologies including sauna, red light products, and contrast therapy for recovery and performance."
+    },
+    {
+      "name": "All-Access Membership",
+      "type": "service",
+      "description": "Household subscription providing full content library access, advanced metrics, personalized recommendations, and Peloton Entertainment."
+    },
+    {
+      "name": "Rental Membership",
+      "type": "service",
+      "description": "Monthly rental program bundling Original Bike+ hardware with All-Access Membership for one monthly fee."
+    },
+    {
+      "name": "Peloton Pro Subscription",
+      "type": "service",
+      "description": "Commercial subscription for Pro Series equipment giving unlimited users personalized recommendations and performance insights."
+    },
+    {
+      "name": "App+ Membership",
+      "type": "service",
+      "description": "Standalone app subscription with unlimited access to Peloton's entire content library, excluding Lanebreak and Scenic."
+    },
+    {
+      "name": "App One Membership",
+      "type": "service",
+      "description": "Standalone app subscription with unlimited access to Strength, Yoga, Pilates, Outdoor Running, with limited equipment-based cardio classes."
+    },
+    {
+      "name": "Strength+ Membership",
+      "type": "service",
+      "description": "iOS app with self-paced strength training programs, customizable workout generator, and detailed progress tracking."
+    },
+    {
+      "name": "Breathwrk Membership",
+      "type": "service",
+      "description": "Mobile app with guided neuroscience-based breathing exercises, meditation, stress management, and sleep enhancement classes."
+    },
+    {
+      "name": "Peloton IQ",
+      "type": "software",
+      "description": "AI-powered platform offering Personalized Plans, Performance Estimates, Weekly Insights, form correction, and repetition tracking."
+    },
+    {
+      "name": "Lanebreak",
+      "type": "software",
+      "description": "Game-inspired animated workout experience available on Peloton hardware as an alternative to instructor-led programming."
+    },
+    {
+      "name": "Scenic Content",
+      "type": "service",
+      "description": "Instructor-guided and non-guided time/distance-based workout routes filmed in destinations around the world."
+    },
+    {
+      "name": "Peloton Entertainment",
+      "type": "service",
+      "description": "Video streaming service allowing Members to watch TV shows, movies, and sports during workouts on Peloton hardware."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Sonos",
+      "partnership_type": "OEM",
+      "description": "Sonos-tuned speakers integrated into Cross Training Bike+, Tread+, and Row+ products.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/PTON/profile",
   "origin": {
-    "leaf": "0d6ccc8e6d58e3806e18d78d1f0533bf35533401b26617de1d94dd994d18eb6c",
+    "leaf": "33dea889c47379f89bb5246ef260a31ca60968e32afd62e3f82f84608e10c753",
     "parent": "42b536de25a325aeeb84cada99e92b5e89b05fd060d71d4b38295fcc8339261b",
-    "timestamp": "2026-04-12T03:12:55.693Z",
+    "timestamp": "2026-08-07T06:16:58.188Z",
     "source": "profile:0001639825",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0d6ccc8e6d58e3806e18d78d1f0533bf35533401b26617de1d94dd994d18eb6c",
+    "verify": "https://origin.rootz.global/api/verify/33dea889c47379f89bb5246ef260a31ca60968e32afd62e3f82f84608e10c753",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.693Z",
+    "exported_at": "2026-08-07T06:16:58.188Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
