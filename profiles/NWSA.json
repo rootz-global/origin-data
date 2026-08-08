@@ -3,20 +3,60 @@
   "ticker": "NWSA",
   "name": "NEWS CORP",
   "cik": "0001564708",
-  "summary": "PART I OVERVIEW The Company News Corporation (the Company, News Corp, we, us, or our) is a global, diversified media and information services company focused on creating and distributing authoritative and engaging content and other products and services to consumers and businesses throughout the world.The Company comprises businesses across a range of media, including information services and news, digital real estate services and book publishing, that are distributed under some of the worlds mo...",
+  "summary": "News Corp (NWSA) is a global diversified media and information services company. Its operations include Dow Jones (publisher of The Wall Street Journal and financial data/analytics), News Media (newspapers including The Times and New York Post), Book Publishing (HarperCollins), Digital Real Estate Services (REA Group, Move/realtor.com), and Dow Jones Energy's OPIS business providing oil and commodities price reporting.",
+  "products": [
+    {
+      "name": "The Wall Street Journal",
+      "type": "service",
+      "description": "Major U.S. financial and news publication operated under Dow Jones."
+    },
+    {
+      "name": "OPIS (Oil Price Information Service)",
+      "type": "service",
+      "description": "Oil and commodities price reporting and benchmark administration service under Dow Jones Energy."
+    },
+    {
+      "name": "realtor.com",
+      "type": "platform",
+      "description": "Digital real estate services platform operated by Move, Inc."
+    },
+    {
+      "name": "REA Group",
+      "type": "platform",
+      "description": "Digital real estate services platform operating in multiple markets."
+    },
+    {
+      "name": "HarperCollins",
+      "type": "service",
+      "description": "Book publishing division producing and distributing books globally."
+    },
+    {
+      "name": "IPSO (Independent Press Standards Organisation)",
+      "type": "service",
+      "description": "UK self-regulatory organization overseeing press standards, of which News UK is a member."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Independent Press Standards Organisation (IPSO)",
+      "partnership_type": "strategic",
+      "description": "News UK entered binding contracts to form IPSO, a UK press self-regulatory organization, in September 2014.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/NWSA/profile",
   "origin": {
-    "leaf": "a0f900e0a1944f0b5365c75a78dedbe6fe9df6caf26d09b454b38bc88f66a652",
+    "leaf": "e1712403a7138c4bf55a89edcd70686be631cc9f736455f015b6db85d3599acc",
     "parent": "0d8b74a98d8ad2e47ac014f34b5b43a15dd58d38c2458e1a4b06f9affd872acb",
-    "timestamp": "2026-04-12T03:12:54.962Z",
+    "timestamp": "2026-08-08T06:15:24.492Z",
     "source": "profile:0001564708",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/a0f900e0a1944f0b5365c75a78dedbe6fe9df6caf26d09b454b38bc88f66a652",
+    "verify": "https://origin.rootz.global/api/verify/e1712403a7138c4bf55a89edcd70686be631cc9f736455f015b6db85d3599acc",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.962Z",
+    "exported_at": "2026-08-08T06:15:24.492Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

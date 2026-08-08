@@ -3,7 +3,7 @@
   "ticker": "LRCX",
   "name": "LAM RESEARCH CORP",
   "cik": "0000707549",
-  "summary": "Lam Research Corporation, incorporated in 1980 and headquartered in Fremont, California, is a global supplier of wafer fabrication equipment and services to the semiconductor industry. The company offers deposition, etch, and clean products including the ALTUS, SABRE, VECTOR, Kiyo, Flex, and EOS families, along with customer support services through its CSBG group, serving memory, foundry, and IDM customers worldwide.",
+  "summary": "Lam Research Corporation is a global supplier of wafer fabrication equipment and services to the semiconductor industry. Founded in 1980 and headquartered in Fremont, California, the company offers deposition, etch, and clean products including the ALTUS, SABRE, VECTOR, Striker, Flex, Kiyo, and EOS product families. It also provides customer support services through its CSBG group, serving memory, foundry, and IDM customers worldwide.",
   "products": [
     {
       "name": "SABRE family",
@@ -94,6 +94,121 @@
       "name": "Customer Support Business Group (CSBG)",
       "type": "service",
       "description": "Provides spares, upgrades, customer service, and lifecycle support for installed wafer fabrication equipment."
+    },
+    {
+      "name": "ALTUS",
+      "type": "hardware",
+      "description": "CVD and ALD systems for tungsten and molybdenum metallization in logic and memory devices."
+    },
+    {
+      "name": "SABRE",
+      "type": "hardware",
+      "description": "Electrochemical deposition systems for copper interconnect and advanced packaging applications including HBM."
+    },
+    {
+      "name": "Striker",
+      "type": "hardware",
+      "description": "Single-wafer ALD systems for dielectric film deposition in logic, memory, and imaging devices."
+    },
+    {
+      "name": "VECTOR",
+      "type": "hardware",
+      "description": "PECVD systems for dielectric film deposition in advanced transistor and 3D structures."
+    },
+    {
+      "name": "Kiyo",
+      "type": "hardware",
+      "description": "Reactive ion etch systems for conductor etch applications."
+    },
+    {
+      "name": "Versys Metal",
+      "type": "hardware",
+      "description": "Reactive ion etch systems for metal conductor etch applications."
+    },
+    {
+      "name": "Akara",
+      "type": "hardware",
+      "description": "Advanced conductor etch systems for next-generation logic and memory including gate-all-around architectures."
+    },
+    {
+      "name": "Flex",
+      "type": "hardware",
+      "description": "Dielectric etch systems with multi-frequency confined plasma design for critical dielectric etch applications."
+    },
+    {
+      "name": "Vantex",
+      "type": "hardware",
+      "description": "Reactive ion etch systems for dielectric etch applications."
+    },
+    {
+      "name": "Syndion",
+      "type": "hardware",
+      "description": "Deep reactive ion etch systems for through-silicon via etch applications."
+    },
+    {
+      "name": "Argos",
+      "type": "hardware",
+      "description": "Selective etch system for targeted material removal in advanced logic and memory devices."
+    },
+    {
+      "name": "Prevos",
+      "type": "hardware",
+      "description": "Selective etch system for precise material removal in advanced semiconductor devices."
+    },
+    {
+      "name": "Selis",
+      "type": "hardware",
+      "description": "Selective etch system for advanced logic and memory fabrication."
+    },
+    {
+      "name": "EOS",
+      "type": "hardware",
+      "description": "Wet clean system for wafer cleaning applications."
+    },
+    {
+      "name": "DV-Prime",
+      "type": "hardware",
+      "description": "Wet clean system for wafer cleaning applications."
+    },
+    {
+      "name": "Da Vinci",
+      "type": "hardware",
+      "description": "Wet clean system for wafer cleaning applications."
+    },
+    {
+      "name": "SP Series",
+      "type": "hardware",
+      "description": "Wet clean systems for wafer cleaning applications."
+    },
+    {
+      "name": "Coronus",
+      "type": "hardware",
+      "description": "Dry plasma clean system for bevel cleaning applications."
+    },
+    {
+      "name": "Aether",
+      "type": "hardware",
+      "description": "Dry resist system for EUV and Numerical Aperture EUV lithography patterning and pattern transfer."
+    },
+    {
+      "name": "Reliant",
+      "type": "hardware",
+      "description": "New and refurbished non-leading edge deposition, etch, and clean products for non-advanced applications."
+    },
+    {
+      "name": "Equipment Intelligence",
+      "type": "service",
+      "description": "Fleet-level solutions to maximize system uptime, throughput, and defect reduction for customers."
+    },
+    {
+      "name": "CSBG",
+      "type": "service",
+      "description": "Customer Support Business Group offering spares, upgrades, service, and refurbished equipment lifecycle support."
+    },
+    {
+      "name": "Sense.i platform",
+      "type": "platform",
+      "description": "Integrated platform supporting high-volume manufacturing, yield improvement, and cost of ownership reduction."
     }
   ],
   "partnerships": [
@@ -106,17 +221,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/LRCX/profile",
   "origin": {
-    "leaf": "06001c29db6f7f0a21c0cab48f4f9c000eb7aa499e125115bcd14ba0d8ad5968",
+    "leaf": "e8ddcbfe5646ad06888d1f00ec967a78d0106b6037512119e55a7be05c2726d6",
     "parent": "e81b2f2bf29c0da93ea746c24f7c2a7b3f7a4ca4161f550c0075a7b956a390ff",
-    "timestamp": "2026-04-12T02:42:23.007Z",
+    "timestamp": "2026-08-08T06:15:21.941Z",
     "source": "profile:0000707549",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/06001c29db6f7f0a21c0cab48f4f9c000eb7aa499e125115bcd14ba0d8ad5968",
+    "verify": "https://origin.rootz.global/api/verify/e8ddcbfe5646ad06888d1f00ec967a78d0106b6037512119e55a7be05c2726d6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:23.007Z",
+    "exported_at": "2026-08-08T06:15:21.941Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

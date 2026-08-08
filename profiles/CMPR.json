@@ -3,20 +3,92 @@
   "ticker": "CMPR",
   "name": "CIMPRESS plc",
   "cik": "0001262976",
-  "summary": "PARTI Overview & Strategy Cimpress is a strategically focused collection of businesses that specialize in print mass customization, through which we deliver large volumes of individually small-sized customized orders of printed materials and promotional products. Our products and services include a broad range of marketing materials, business cards, signage, promotional products, logo apparel, packaging, books and magazines, wall decor, photo merchandise, invitations and announcements, design an...",
+  "summary": "Cimpress plc is a global leader in web-to-print mass customization, helping millions of businesses build brands through customized physical marketing products and branded merchandise. Founded in 1995, the company operates brands including VistaPrint, WIRmachenDRUCK, Pixartprinting, Pens.com, BuildASign, Tradeprint, and others. Products include business cards, signage, promotional products, logo apparel, packaging, books, wall decor, and design services. Revenue grew from $0.2 billion in fiscal 2006 to $3.7 billion in fiscal 2026.",
+  "products": [
+    {
+      "name": "VistaPrint",
+      "type": "platform",
+      "description": "Web-to-print mass customization platform offering business cards, marketing materials, and promotional products primarily to small businesses."
+    },
+    {
+      "name": "WIRmachenDRUCK",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "Pixartprinting",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "Pens.com",
+      "type": "platform",
+      "description": "Promotional products brand operated by Cimpress."
+    },
+    {
+      "name": "BuildASign",
+      "type": "platform",
+      "description": "Custom signage brand operated by Cimpress."
+    },
+    {
+      "name": "Tradeprint",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "Drukwerkdeal",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "Exaprint",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "Printi",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "BoxUp",
+      "type": "platform",
+      "description": "Custom packaging brand operated by Cimpress."
+    },
+    {
+      "name": "Packstyle",
+      "type": "platform",
+      "description": "Custom packaging brand operated by Cimpress."
+    },
+    {
+      "name": "druck.at",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "easyflyer",
+      "type": "platform",
+      "description": "Print mass customization brand operated by Cimpress."
+    },
+    {
+      "name": "Mass Customization Platform (MCP)",
+      "type": "platform",
+      "description": "Shared strategic technology platform enabling aggregation and efficient production of customized print orders across Cimpress businesses."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CMPR/profile",
   "origin": {
-    "leaf": "4c28045faa124368a19416c7d868cb5810a522bd9bf0933d0aa78b3a145b1da8",
+    "leaf": "fb39c6297cba9b747f803386fba4787339da5d20c5c7cd6a971849323d5784be",
     "parent": "db12f8144c05c557fea8954da457e7d2f9be89f80330f26fa481479cf467b00c",
-    "timestamp": "2026-04-12T03:12:55.697Z",
+    "timestamp": "2026-08-08T06:15:27.541Z",
     "source": "profile:0001262976",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/4c28045faa124368a19416c7d868cb5810a522bd9bf0933d0aa78b3a145b1da8",
+    "verify": "https://origin.rootz.global/api/verify/fb39c6297cba9b747f803386fba4787339da5d20c5c7cd6a971849323d5784be",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.697Z",
+    "exported_at": "2026-08-08T06:15:27.541Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

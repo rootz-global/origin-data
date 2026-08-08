@@ -3,20 +3,120 @@
   "ticker": "CLX",
   "name": "CLOROX CO /DE/",
   "cik": "0000021076",
-  "summary": "1 Item 1.A. Risk Factors 6 Item 1.B. Unresolved Staff Comments 20 Item 1.C. Cybersecurity 21 Item 2. Properties 22 Item 3. Legal Proceedings 22 Item 4. Mine Safety Disclosures 22 Information About Our Executive Officers 23 Part II Item 5. Market for Registrants Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 26 Item 6. Reserved 26 Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations 26 Item 7.A. Quantitative and Qualita...",
+  "summary": "The Clorox Company is a multinational manufacturer and marketer of consumer and professional products with fiscal year 2026 net sales of $6.7 billion and approximately 9,200 employees. Clorox markets cleaning, disinfecting, grilling, food, water-filtration, cat litter, bags and wraps, and personal care products under brands including Clorox, Pine-Sol, Glad, Kingsford, Hidden Valley, Brita, Burt's Bees, Fresh Step, Liquid-Plumr, and Purell. Products are sold in approximately 95 markets through mass retailers, grocery outlets, e-commerce, and distributors.",
+  "products": [
+    {
+      "name": "Clorox cleaning and disinfecting products",
+      "type": "hardware",
+      "description": "Home care cleaning and disinfecting products sold in the U.S. and internationally."
+    },
+    {
+      "name": "Pine-Sol",
+      "type": "hardware",
+      "description": "Multi-surface cleaner sold domestically and internationally under the Health and Wellness and International segments."
+    },
+    {
+      "name": "Liquid-Plumr",
+      "type": "hardware",
+      "description": "Clog remover products marketed in the United States."
+    },
+    {
+      "name": "Glad bags and wraps",
+      "type": "hardware",
+      "description": "Bags and wraps products sold in the U.S. and internationally under the Household and International segments."
+    },
+    {
+      "name": "Fresh Step cat litter",
+      "type": "hardware",
+      "description": "Cat litter products marketed in the United States and internationally."
+    },
+    {
+      "name": "Kingsford grilling products",
+      "type": "hardware",
+      "description": "Grilling products sold primarily in the U.S. with seasonal sales from March through September."
+    },
+    {
+      "name": "Hidden Valley dressings, dips, seasonings and sauces",
+      "type": "hardware",
+      "description": "Food products including dressings, dips, seasonings and sauces sold domestically."
+    },
+    {
+      "name": "Brita water-filtration products",
+      "type": "hardware",
+      "description": "Water-filtration products sold in the United States and internationally."
+    },
+    {
+      "name": "Burt's Bees natural personal care products",
+      "type": "hardware",
+      "description": "Natural personal care products including lip and body care sold in the United States."
+    },
+    {
+      "name": "Purell",
+      "type": "hardware",
+      "description": "Skin sanitization and hand hygiene products acquired via GOJO acquisition, sold under Health and Wellness segment."
+    },
+    {
+      "name": "CloroxPro",
+      "type": "hardware",
+      "description": "Professional cleaning and disinfecting products marketed to institutional and janitorial customers."
+    },
+    {
+      "name": "Clorox Healthcare",
+      "type": "hardware",
+      "description": "Professional cleaning, disinfecting and hygiene products for healthcare customers."
+    },
+    {
+      "name": "Clorox PURE",
+      "type": "hardware",
+      "description": "New product launched in fiscal year 2026."
+    },
+    {
+      "name": "Clorox Screen+ Sanitizing Wipes",
+      "type": "hardware",
+      "description": "New sanitizing wipe product launched in fiscal year 2026."
+    },
+    {
+      "name": "Fresh Step Lightweight Litter",
+      "type": "hardware",
+      "description": "New lightweight cat litter product launched in fiscal year 2026."
+    },
+    {
+      "name": "Glad ForceFlex MaxStrength LeakGuard Trash Bags",
+      "type": "hardware",
+      "description": "New trash bag product launched in fiscal year 2026."
+    },
+    {
+      "name": "Poett home care products",
+      "type": "hardware",
+      "description": "Home care products sold internationally, primarily in Latin America."
+    },
+    {
+      "name": "Scoop Away cat litter",
+      "type": "hardware",
+      "description": "Cat litter product marketed in the United States."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Procter & Gamble Company",
+      "partnership_type": "strategic",
+      "description": "Venture Agreement for the Glad bags and wraps business expired January 31, 2026; Clorox purchased P&G's 20% interest at fair value and retained exclusive IP licenses royalty-free.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CLX/profile",
   "origin": {
-    "leaf": "629448e05f50c7cf733ce2c15970e865ab93e978eef9fd2d256d652fc40827f3",
+    "leaf": "4d34d84c0f3514489e9f7f630de802090ea0cfca48ffebc204b4f695a993e861",
     "parent": "86650254563adb036b9211caa58f77d55cacad564d81fc757f7061b14702e547",
-    "timestamp": "2026-04-12T03:12:54.991Z",
+    "timestamp": "2026-08-08T06:15:24.661Z",
     "source": "profile:0000021076",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/629448e05f50c7cf733ce2c15970e865ab93e978eef9fd2d256d652fc40827f3",
+    "verify": "https://origin.rootz.global/api/verify/4d34d84c0f3514489e9f7f630de802090ea0cfca48ffebc204b4f695a993e861",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.991Z",
+    "exported_at": "2026-08-08T06:15:24.661Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

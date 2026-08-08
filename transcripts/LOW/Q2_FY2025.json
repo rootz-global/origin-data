@@ -33,17 +33,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/LOW/transcripts",
   "origin": {
-    "leaf": "c499ba3c3f33296c5862ad7adc8ee9998882451eb0d987becad2b941d12905a2",
+    "leaf": "ead51058c2481ac9f5a6d1fca3d289d88b5fb802f1afc278aefdb8c83ce1db31",
     "parent": "251ec9c75968cc1a133c23fd75f3a895795c459caa82cc93c7e947130e09cb69fb5bd66bb7b62d0a189488c87f117c35",
-    "timestamp": "2026-08-07T06:19:03.027Z",
+    "timestamp": "2026-08-08T06:15:47.662Z",
     "source": "transcript:LOW_q2-2025-nongaap-ir-website.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c499ba3c3f33296c5862ad7adc8ee9998882451eb0d987becad2b941d12905a2",
+    "verify": "https://origin.rootz.global/api/verify/ead51058c2481ac9f5a6d1fca3d289d88b5fb802f1afc278aefdb8c83ce1db31",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-07T06:19:03.028Z",
+    "exported_at": "2026-08-08T06:15:47.662Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
