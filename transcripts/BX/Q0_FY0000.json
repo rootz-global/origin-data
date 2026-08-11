@@ -137,17 +137,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BX/transcripts",
   "origin": {
-    "leaf": "ba97d8ccef29705f54b09f0faa18357d686a7aa158ab2a54ed3198033fe6fa7d",
+    "leaf": "10b5f2c4904f47bfa04c02cbfef9f883d274eaa1b4e4e5bd5e462ccfa2695271",
     "parent": "5fe68ecb63dcaea961dd9aeee04f4fe76833959189f4d9e016a167531b864965fc7dbc15db32434a070b6dfd09740cf2",
-    "timestamp": "2026-08-10T06:15:45.734Z",
+    "timestamp": "2026-08-11T06:15:44.661Z",
     "source": "transcript:BX_Blackstone4Q25EarningsPressRelease.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ba97d8ccef29705f54b09f0faa18357d686a7aa158ab2a54ed3198033fe6fa7d",
+    "verify": "https://origin.rootz.global/api/verify/10b5f2c4904f47bfa04c02cbfef9f883d274eaa1b4e4e5bd5e462ccfa2695271",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-10T06:15:45.734Z",
+    "exported_at": "2026-08-11T06:15:44.661Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

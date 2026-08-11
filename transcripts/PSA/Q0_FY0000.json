@@ -141,17 +141,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/PSA/transcripts",
   "origin": {
-    "leaf": "8a8d33eaebc4c087899e2c82d1b08d7458445ddd8111a474f956ac263a9ef5db",
+    "leaf": "1afe1fb01fecd6d576b026e38f6b2f158275ab1a2834737a27055f58d8c22325",
     "parent": "dd9029476d0cdfd88d3d05ea5d05983fa5eb323e24e246e56fbc0f9b59cbed6fbeb920f65977c8d48bc953c3c64e004c",
-    "timestamp": "2026-08-10T06:15:46.690Z",
+    "timestamp": "2026-08-11T06:15:45.804Z",
     "source": "transcript:PSA_20260212-Public-Storage-Reports-Results-for-the-Fourth-Quarter-ended-December-31-2025-FINAL-with-links.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8a8d33eaebc4c087899e2c82d1b08d7458445ddd8111a474f956ac263a9ef5db",
+    "verify": "https://origin.rootz.global/api/verify/1afe1fb01fecd6d576b026e38f6b2f158275ab1a2834737a27055f58d8c22325",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-10T06:15:46.690Z",
+    "exported_at": "2026-08-11T06:15:45.804Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -183,17 +183,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CAH/transcripts",
   "origin": {
-    "leaf": "31886cc29002b7bf4bf0af22a786a9d918214b7849ebda27aac07d5558a5b213",
+    "leaf": "24b40d2c12b5b0dd24c362854abb932f71816c25e9aaf6c0005b2d6f8da85fbf",
     "parent": "6b71a402443bc58c12850f40eed5d36e69684d4384e1d79778351c43ffdfea4407bff6a05f89fb346e2e9c1e17bc1092",
-    "timestamp": "2026-08-10T06:15:45.746Z",
+    "timestamp": "2026-08-11T06:15:44.673Z",
     "source": "transcript:CAH_Q2-FY26-Earnings-Press-Release-FINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/31886cc29002b7bf4bf0af22a786a9d918214b7849ebda27aac07d5558a5b213",
+    "verify": "https://origin.rootz.global/api/verify/24b40d2c12b5b0dd24c362854abb932f71816c25e9aaf6c0005b2d6f8da85fbf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-10T06:15:45.746Z",
+    "exported_at": "2026-08-11T06:15:44.674Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

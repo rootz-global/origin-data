@@ -3,7 +3,7 @@
   "ticker": "SYNA",
   "name": "SYNAPTICS Inc",
   "cik": "0000817720",
-  "summary": "Synaptics Incorporated designs and delivers AI-enabled edge semiconductor solutions including touch, display, biometrics, wireless connectivity, and processor products. The company offers the Astra family of edge AI processors, Veros wireless connectivity solutions (Wi-Fi, Bluetooth, BLE, Zigbee, Thread, Matter, UWB, GPS/GNSS), Natural ID fingerprint products, DisplayLink/DisplayPort video interface solutions, and automotive touch/display technologies. Synaptics serves OEMs across IoT, PC, mobile, enterprise, and automotive markets operating as a fabless semiconductor company.",
+  "summary": "Synaptics designs AI-native edge semiconductor solutions including Edge AI processors (Astra family), wireless connectivity (Wi-Fi, Bluetooth, BLE, Zigbee, Thread, Matter, GPS/GNSS), touch controllers, biometric fingerprint sensors (Natural ID), video interface solutions (DisplayLink, DisplayPort), and audio/speech processing products. The company serves IoT, enterprise, automotive, PC, mobile, robotics, and Physical AI markets. Incorporated in Delaware in 2002, Synaptics operates as a fabless semiconductor company and entered a merger agreement with ON Semiconductor in June 2026.",
   "products": [
     {
       "name": "Synaptics Astra",
@@ -39,6 +39,51 @@
       "name": "Mobile Touch Solutions",
       "type": "hardware",
       "description": "Advanced touch solutions for smartphones and tablets with OLED support, backed by over 500 touch-related patents."
+    },
+    {
+      "name": "Synaptics Astra",
+      "type": "hardware",
+      "description": "Scalable family of AI-native edge processors including MPU and MCU architectures for IoT, robotics, and Physical AI applications."
+    },
+    {
+      "name": "Astra Machina Foundation Series",
+      "type": "hardware",
+      "description": "Modular development kits supporting SL-Series embedded processors and SR100 Series MCUs for rapid edge AI prototyping."
+    },
+    {
+      "name": "Natural ID",
+      "type": "hardware",
+      "description": "Capacitive-based fingerprint identification products for notebook PCs, peripherals, and automobiles in multiple form factors."
+    },
+    {
+      "name": "DisplayLink",
+      "type": "hardware",
+      "description": "Video interface solution simplifying connectivity to external displays with broad protocol and OS compatibility."
+    },
+    {
+      "name": "DisplayPort",
+      "type": "hardware",
+      "description": "Video interface portfolio supporting latest display protocols for PC peripherals, humanoids, robotics, and extended reality."
+    },
+    {
+      "name": "Wireless Connectivity Solutions",
+      "type": "hardware",
+      "description": "Wi-Fi, Bluetooth, BLE, Zigbee, Thread, Matter, GPS, GNSS, and ULE solutions for broad IoT applications."
+    },
+    {
+      "name": "Touch Controllers",
+      "type": "hardware",
+      "description": "High-sensitivity capacitive touch solutions for mobile, automotive, PC, and robotics/humanoid applications supporting OLED technologies."
+    },
+    {
+      "name": "Automotive Solutions",
+      "type": "hardware",
+      "description": "Integrated touch, display, local dimming, and driver sensing technologies for smarter automotive user experiences."
+    },
+    {
+      "name": "AI/ML Toolkits",
+      "type": "software",
+      "description": "Standards-based open software framework and AI/ML toolchains for edge AI development and integration."
     }
   ],
   "partnerships": [
@@ -47,21 +92,33 @@
       "partnership_type": "licensing",
       "description": "Acquired assets and non-exclusive licenses for Wi-Fi technology including Wi-Fi 8, UWB, GPS/GNSS products in January 2025.",
       "start_date": null
+    },
+    {
+      "partner_name": "ON Semiconductor Corporation (onsemi)",
+      "partnership_type": "strategic",
+      "description": "Pending merger agreement signed June 25, 2026; Synaptics to become wholly-owned subsidiary of onsemi, expected to close mid-2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Broadcom Inc.",
+      "partnership_type": "licensing",
+      "description": "Acquired certain Wi-Fi technology assets and non-exclusive licenses in January 2025 to accelerate Edge AI and IoT connectivity strategy.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/SYNA/profile",
   "origin": {
-    "leaf": "3d82b48b6104a84a2a7b25c7dc5e91ef113c9db8488608df4c175921b39d0a76",
+    "leaf": "d9d05d3708fe535605d80beaa3c362efe2a9b4cdadfa605531cc11ac51919f67",
     "parent": "d77b0b103bd8faf97ae2c62a62088ebab9644726f610675f084a0649e39d4c4f",
-    "timestamp": "2026-04-12T03:12:55.525Z",
+    "timestamp": "2026-08-11T06:15:28.968Z",
     "source": "profile:0000817720",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3d82b48b6104a84a2a7b25c7dc5e91ef113c9db8488608df4c175921b39d0a76",
+    "verify": "https://origin.rootz.global/api/verify/d9d05d3708fe535605d80beaa3c362efe2a9b4cdadfa605531cc11ac51919f67",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.525Z",
+    "exported_at": "2026-08-11T06:15:28.968Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
