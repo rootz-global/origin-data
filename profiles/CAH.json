@@ -3,7 +3,7 @@
   "ticker": "CAH",
   "name": "CARDINAL HEALTH INC",
   "cik": "0000721371",
-  "summary": "Cardinal Health, Inc. is a global healthcare services and products company founded in 1979 in Ohio. It distributes branded, generic, and specialty pharmaceuticals, and manufactures and distributes medical, surgical, and laboratory products. The company serves hospitals, healthcare systems, pharmacies, ambulatory surgery centers, clinical laboratories, and physician offices. It operates through two main segments: Pharmaceutical and Specialty Solutions and Global Medical Products and Distribution, plus nuclear pharmacies, at-home medical supplies, and logistics services.",
+  "summary": "Cardinal Health, Inc. is a global healthcare services and products company founded in 1979 in Ohio. It distributes branded and generic pharmaceuticals, specialty pharmaceuticals, and over-the-counter products, and manufactures and distributes medical, surgical, and laboratory products. It serves hospitals, healthcare systems, pharmacies, ambulatory surgery centers, clinical laboratories, and physician offices. Additional segments include nuclear pharmacies, radiopharmaceuticals, home medical supplies, and healthcare logistics solutions.",
   "products": [
     {
       "name": "Pharmaceutical Distribution",
@@ -49,6 +49,46 @@
       "name": "The Specialty Alliance (GIA/Urology America)",
       "type": "service",
       "description": "MSO platform serving gastroenterologists and urologists across hundreds of practice locations in multiple states."
+    },
+    {
+      "name": "Pharmaceutical and Specialty Solutions",
+      "type": "service",
+      "description": "Distribution of branded, generic, and specialty pharmaceuticals and OTC products in the United States."
+    },
+    {
+      "name": "Global Medical Products and Distribution",
+      "type": "service",
+      "description": "Manufactures and distributes Cardinal Health brand medical, surgical, and laboratory products globally."
+    },
+    {
+      "name": "Nuclear and Precision Health Solutions",
+      "type": "service",
+      "description": "Operates nuclear pharmacies and manufactures radiopharmaceuticals for imaging and theranostics procedures."
+    },
+    {
+      "name": "at-Home Solutions",
+      "type": "service",
+      "description": "Provides medical supplies directly to patients with chronic conditions and to home medical equipment providers."
+    },
+    {
+      "name": "OptiFreight Logistics",
+      "type": "platform",
+      "description": "Optimizes direct shipments for healthcare providers through integrated technology logistics solutions."
+    },
+    {
+      "name": "Xofigo",
+      "type": "service",
+      "description": "Contract-manufactured radiopharmaceutical treatment distributed by Cardinal Health."
+    },
+    {
+      "name": "Lymphoseek",
+      "type": "service",
+      "description": "Radiopharmaceutical diagnostic imaging agent manufactured and distributed by Cardinal Health."
+    },
+    {
+      "name": "Edgepark / Advanced Diabetes Supply Group (ADS)",
+      "type": "service",
+      "description": "Direct medical supply delivery to patients with chronic conditions in the home setting."
     }
   ],
   "partnerships": [
@@ -61,17 +101,17 @@
   ],
   "live_api": "https://origin.rootz.global/api/company/CAH/profile",
   "origin": {
-    "leaf": "793b798bd11065bcac20601fbb529b9551c3a90ea204fe0db89450672363a93b",
+    "leaf": "dcb10284b92b5a7e881c294e90b9df9c7db629de541d6c8677aefcbdf60b3cc5",
     "parent": "44fef4ffee4beb6b84c61543e6263aebf53492369bea6fa7feafb6a6456f10e3",
-    "timestamp": "2026-04-12T02:42:22.983Z",
+    "timestamp": "2026-08-12T06:17:11.906Z",
     "source": "profile:0000721371",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/793b798bd11065bcac20601fbb529b9551c3a90ea204fe0db89450672363a93b",
+    "verify": "https://origin.rootz.global/api/verify/dcb10284b92b5a7e881c294e90b9df9c7db629de541d6c8677aefcbdf60b3cc5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T02:42:22.983Z",
+    "exported_at": "2026-08-12T06:17:11.906Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

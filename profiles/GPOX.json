@@ -3,20 +3,45 @@
   "ticker": "GPOX",
   "name": "GPO Plus, Inc.",
   "cik": "0001673475",
-  "summary": "PART I General Overview History GPO Plus, Inc. (the Company) was incorporated in the State of Nevada on March 29, 2016, under the name Koldeck, Inc. for the purpose of operating a publishing business providing services of professional ghost writers, content writers, editors, and publishers. We have since changed our business model and are now operating as a publicly traded global holding company of industry specific group purchasing organizations (GPOs), presently trading under the stock symbol ...",
+  "summary": "GPO Plus, Inc. (GPOX) is a Direct Store Delivery (DSD) distribution company serving convenience stores and gas stations, primarily in the Midwest. The company delivers fast-moving consumer goods (FMCG) to retail partners on a weekly basis, manufactures select branded products, and uses its proprietary in-house technology platform PRISM+ to manage inventory, delivery routes, and analytics. GPOX targets the fragmented 15-20% of convenience store products handled by numerous regional vendors and distributors.",
+  "products": [
+    {
+      "name": "PRISM+",
+      "type": "platform",
+      "description": "Predictive Route, Inventory, and Service Management in-house technology platform for DSD operations, supporting delivery optimization, inventory management, and data analytics for gas station and convenience store distribution."
+    },
+    {
+      "name": "GPOX Private Label / Manufactured Products",
+      "type": "hardware",
+      "description": "Company-manufactured branded consumer goods sold to convenience stores and gas stations, achieving higher margins than third-party wholesale products."
+    },
+    {
+      "name": "DSD Distribution Service",
+      "type": "service",
+      "description": "Weekly direct store delivery service to convenience stores and gas stations, including inventory replenishment, shelf stocking, and planogram compliance."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Vendors and manufacturers (unnamed)",
+      "partnership_type": "strategic",
+      "description": "GPOX collaborates with best-in-class vendors and manufacturers to curate product lineups and negotiate volume discounts and favorable terms for distribution.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/GPOX/profile",
   "origin": {
-    "leaf": "5c7dd48ed5489d43943a60894f17bf551777e1562d6b88f549ad6c89f995356d",
+    "leaf": "a82588b49412815323bb7f816ba182b2589294267214404a0486f97f42a3568f",
     "parent": "9a97329a3e34aace52d0b5bb9479f8b29bda26e1b1df6006a5fccba03824eff2",
-    "timestamp": "2026-04-12T03:12:58.749Z",
+    "timestamp": "2026-08-12T06:18:48.102Z",
     "source": "profile:0001673475",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5c7dd48ed5489d43943a60894f17bf551777e1562d6b88f549ad6c89f995356d",
+    "verify": "https://origin.rootz.global/api/verify/a82588b49412815323bb7f816ba182b2589294267214404a0486f97f42a3568f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.749Z",
+    "exported_at": "2026-08-12T06:18:48.102Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

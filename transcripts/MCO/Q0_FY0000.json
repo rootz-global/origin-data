@@ -283,17 +283,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/MCO/transcripts",
   "origin": {
-    "leaf": "0458fb0102062498eb340dd39e1ede42f26972079c06a58b55557a4428cbbcef",
+    "leaf": "5468fa8d5b917183e18e7408bc31be525f45ed0e2baccc444ebe16dbd115525c",
     "parent": "e2af2c4acc1c55835b6ffbafb3cfd6b09a9b57395d9d879cff0d7b84eb1ea1e26eff70da7a23df58d5a40d82e1f2c0a2",
-    "timestamp": "2026-08-11T06:15:45.447Z",
+    "timestamp": "2026-08-12T06:19:27.130Z",
     "source": "transcript:MCO_4Q25-Earnings-Release-vFINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/0458fb0102062498eb340dd39e1ede42f26972079c06a58b55557a4428cbbcef",
+    "verify": "https://origin.rootz.global/api/verify/5468fa8d5b917183e18e7408bc31be525f45ed0e2baccc444ebe16dbd115525c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-11T06:15:45.447Z",
+    "exported_at": "2026-08-12T06:19:27.131Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
