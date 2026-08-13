@@ -3,20 +3,52 @@
   "ticker": "PFGC",
   "name": "Performance Food Group Co",
   "cik": "0001618673",
-  "summary": "PART I Item 1. B usiness Performance Food Group Company, through its subsidiaries, markets and distributes more than 250,000 food and food-related products to customers across North America, from our 155 distribution centers to over 300,000 customer locations in the food-away-from-home industry. Our approximately 43,000 employees serve a diverse mix of customers, from independent and chain restaurants to schools, business and industry locations, hospitals, vending distributors, office coffee ser...",
+  "summary": "Performance Food Group Company markets and distributes more than 300,000 food and food-related products to over 350,000 customer locations across North America from over 150 distribution centers. The company serves independent and chain restaurants, schools, convenience stores, vending distributors, office coffee service distributors, retailers, and theaters through three segments: Foodservice, Convenience, and Specialty. It offers proprietary Performance Brands, nationally branded products, custom-cut meat and seafood, candy, snacks, beverages, and related non-food items.",
+  "products": [
+    {
+      "name": "Performance Brands",
+      "type": "service",
+      "description": "Proprietary-branded food and food-related products offering higher gross profit margins than national brands."
+    },
+    {
+      "name": "Foodservice Distribution",
+      "type": "service",
+      "description": "Broadline food distribution including custom-cut meat, seafood, frozen, refrigerated, and dry grocery products to restaurants and institutions."
+    },
+    {
+      "name": "Convenience Distribution",
+      "type": "service",
+      "description": "Wholesale consumer products including cigarettes, alternative nicotine products, candy, snacks, beverages, dairy, and general merchandise."
+    },
+    {
+      "name": "Specialty Distribution",
+      "type": "service",
+      "description": "National distribution of candy, snacks, beverages, fresh and frozen perishables to vending, office coffee, retailers, and entertainment venues."
+    },
+    {
+      "name": "Small Parcel Pick and Pack",
+      "type": "service",
+      "description": "Fulfillment of ambient, frozen, fresh, and temperature-sensitive items via third-party carriers for direct-to-consumer delivery."
+    },
+    {
+      "name": "Technology Solutions",
+      "type": "platform",
+      "description": "Marketing programs and technology solutions offered to convenience retail customers."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/PFGC/profile",
   "origin": {
-    "leaf": "d93d11d7a056fb41a69b56f8adec15e604a5c965387d16cbad3bd40d0c0fdc79",
+    "leaf": "a87b8ee038b4ce93e5aa9fd24a3d38f97fdc791a93399b682a7f8240d3371064",
     "parent": "5a5a4a7d7fe0d0bd5c13a14d075ad9fc50b0ea911f5c960295c12f75dbfc18b6",
-    "timestamp": "2026-04-12T03:12:54.975Z",
+    "timestamp": "2026-08-13T06:15:29.564Z",
     "source": "profile:0001618673",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d93d11d7a056fb41a69b56f8adec15e604a5c965387d16cbad3bd40d0c0fdc79",
+    "verify": "https://origin.rootz.global/api/verify/a87b8ee038b4ce93e5aa9fd24a3d38f97fdc791a93399b682a7f8240d3371064",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.975Z",
+    "exported_at": "2026-08-13T06:15:29.564Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

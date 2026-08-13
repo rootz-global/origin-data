@@ -3,20 +3,100 @@
   "ticker": "MSGE",
   "name": "Madison Square Garden Entertainment Corp.",
   "cik": "0001952073",
-  "summary": "PART I Madison Square Garden Entertainment Corp. is a Nevada corporation with its principal executive offices at Two Pennsylvania Plaza, New York, NY, 10121. Unless the context otherwise requires, all references to we, us, our, MSG Entertainment or the Company refer collectively to Madison Square Garden Entertainment Corp., a holding company, and its direct and indirect subsidiaries. We conduct substantially all of our business activities discussed in this Annual Report on Form10-K through MSG E...",
+  "summary": "Madison Square Garden Entertainment Corp. is a live entertainment company operating iconic venues including Madison Square Garden, Radio City Music Hall, the Beacon Theatre, and The Chicago Theatre. The company produces and hosts concerts, sporting events, family shows, and the Christmas Spectacular Starring the Radio City Rockettes. It also manages bookings, sponsorships, and premium hospitality, hosting approximately 6.4 million guests at nearly 960 events in Fiscal Year 2026.",
+  "products": [
+    {
+      "name": "Madison Square Garden (The Garden)",
+      "type": "service",
+      "description": "Iconic arena with seating up to 21,000 hosting concerts, sports, and special events in New York City."
+    },
+    {
+      "name": "Radio City Music Hall",
+      "type": "service",
+      "description": "Historic New York venue hosting concerts, theatrical productions, and special events."
+    },
+    {
+      "name": "Beacon Theatre",
+      "type": "service",
+      "description": "New York venue hosting concerts and residencies with seating configurations for diverse performances."
+    },
+    {
+      "name": "The Chicago Theatre",
+      "type": "service",
+      "description": "Chicago-based venue hosting concerts, family shows, and live entertainment events."
+    },
+    {
+      "name": "Infosys Theater at Madison Square Garden",
+      "type": "service",
+      "description": "Smaller theater within the Madison Square Garden complex hosting family shows and productions."
+    },
+    {
+      "name": "Christmas Spectacular Starring the Radio City Rockettes",
+      "type": "service",
+      "description": "Wholly-owned original live entertainment production featuring the world-famous Radio City Rockettes."
+    },
+    {
+      "name": "Premium Hospitality Products",
+      "type": "service",
+      "description": "Suite and club offerings at The Garden including 22 event level suites, 58 Lexus Level suites, and 18 Infosys Level suites."
+    },
+    {
+      "name": "Entertainment and Sports Bookings Business",
+      "type": "service",
+      "description": "Business unit booking concerts, family shows, sporting events, and special events across Company venues."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Madison Square Garden Sports Corp. (MSG Sports)",
+      "partnership_type": "strategic",
+      "description": "Long-term Arena License Agreements requiring Knicks and Rangers to play home games at The Garden; sponsorship sales representation agreements.",
+      "start_date": null
+    },
+    {
+      "partner_name": "New York Knicks (NBA)",
+      "partnership_type": "strategic",
+      "description": "Long-term Arena License Agreement for Knicks home games at Madison Square Garden.",
+      "start_date": null
+    },
+    {
+      "partner_name": "New York Rangers (NHL)",
+      "partnership_type": "strategic",
+      "description": "Long-term Arena License Agreement for Rangers home games at Madison Square Garden.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Infosys",
+      "partnership_type": "strategic",
+      "description": "Naming rights partner for the Infosys Theater at Madison Square Garden and Infosys Level suites.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Lexus",
+      "partnership_type": "strategic",
+      "description": "Naming rights partner for the Lexus Level suites at Madison Square Garden.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Sphere Entertainment Co.",
+      "partnership_type": "strategic",
+      "description": "Former parent company; distributed approximately 67% of MSGE common stock to stockholders on April 20, 2023.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/MSGE/profile",
   "origin": {
-    "leaf": "86e45d84a6c699328687010fa717d0e501892a26471887143f802b1d4da9a189",
+    "leaf": "2f76649dd324f823939684aeae4b3a4e2ebb8bf7ea3fc9ca1e718ed0dadcde73",
     "parent": "f371ca88df7ef42b971808982daa827c2fbec0333823ad37f338356ddd81fd09",
-    "timestamp": "2026-04-12T03:12:55.515Z",
+    "timestamp": "2026-08-13T06:15:32.635Z",
     "source": "profile:0001952073",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/86e45d84a6c699328687010fa717d0e501892a26471887143f802b1d4da9a189",
+    "verify": "https://origin.rootz.global/api/verify/2f76649dd324f823939684aeae4b3a4e2ebb8bf7ea3fc9ca1e718ed0dadcde73",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.515Z",
+    "exported_at": "2026-08-13T06:15:32.635Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

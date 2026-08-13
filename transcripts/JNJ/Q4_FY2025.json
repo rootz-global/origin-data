@@ -12,17 +12,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/JNJ/transcripts",
   "origin": {
-    "leaf": "cf50caccb005da5addae9eb9f708f01f4b833166057df9912eea76dfc2890ece",
+    "leaf": "5c07e314efa95644b157b105f91a0add927f0de2e96d4ca34a05d98e04777b02",
     "parent": "d860607888f4072a8200e69d4580829b3f43d03e29fc23d0fe73d659584d4ea675806ba2fe39aa53014f0dcc8c9e9239",
-    "timestamp": "2026-08-12T06:19:24.544Z",
+    "timestamp": "2026-08-13T06:16:04.420Z",
     "source": "transcript:JNJ_Q4-2025-Infographic.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cf50caccb005da5addae9eb9f708f01f4b833166057df9912eea76dfc2890ece",
+    "verify": "https://origin.rootz.global/api/verify/5c07e314efa95644b157b105f91a0add927f0de2e96d4ca34a05d98e04777b02",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-12T06:19:24.544Z",
+    "exported_at": "2026-08-13T06:16:04.420Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

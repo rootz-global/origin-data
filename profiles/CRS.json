@@ -3,20 +3,62 @@
   "ticker": "CRS",
   "name": "CARPENTER TECHNOLOGY CORP",
   "cik": "0000017843",
-  "summary": "PARTI (a) General Development of Business: Carpenter Technology Corporation, founded in 1889, is engaged in the manufacturing, fabrication and distribution of specialty metals. As used throughout this report, unless the context requires otherwise, the terms \"Carpenter,\" \"Carpenter Technology,\" \"Company,\" \"Registrant,\" \"Issuer,\" \"we\" and \"our\" refer to Carpenter Technology Corporation. (b) Financial Information About Segments: We are organized in two reportable business segments: Specialty Alloys...",
+  "summary": "Carpenter Technology Corporation, founded in 1889, manufactures, fabricates, and distributes specialty metals including titanium alloys, powder metals, stainless steels, alloy steels, and tool steels. Operating through two segments—Specialty Alloys Operations (SAO) and Performance Engineered Products (PEP)—the company serves aerospace, defense, medical, transportation, energy, industrial, and consumer markets. It is a recognized leader in high-performance specialty alloy-based materials, including alloys engineered for additive manufacturing and soft magnetics applications.",
+  "products": [
+    {
+      "name": "Titanium Alloys",
+      "type": "hardware",
+      "description": "Premium titanium alloys for critical applications, produced via the Dynamet titanium business within the PEP segment."
+    },
+    {
+      "name": "Powder Metals",
+      "type": "hardware",
+      "description": "Specialty powder metals including alloys engineered for additive manufacturing processes."
+    },
+    {
+      "name": "Stainless Steels",
+      "type": "hardware",
+      "description": "Premium stainless steels manufactured primarily at mills in Pennsylvania, South Carolina, and Alabama."
+    },
+    {
+      "name": "Alloy Steels",
+      "type": "hardware",
+      "description": "High-performance alloy steels for demanding applications across multiple end-use market sectors."
+    },
+    {
+      "name": "Tool Steels",
+      "type": "hardware",
+      "description": "Specialty tool steels produced and distributed for industrial and manufacturing applications."
+    },
+    {
+      "name": "Nickel and Cobalt Alloys",
+      "type": "hardware",
+      "description": "Pioneer-grade nickel and cobalt-based specialty alloys for critical and high-performance applications."
+    },
+    {
+      "name": "Soft Magnetics Alloys",
+      "type": "hardware",
+      "description": "Alloys specifically engineered for soft magnetics applications."
+    },
+    {
+      "name": "Additive Manufacturing Alloys",
+      "type": "hardware",
+      "description": "Specialty alloys engineered specifically for additive manufacturing processes, managed under Carpenter Additive."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/CRS/profile",
   "origin": {
-    "leaf": "6746cddb95d774ae63e78d1f656e989d7bfc30cf530d23e8b0eaf6e1d10eeff0",
+    "leaf": "e530c00a17972ec1e6403e0de3f3cc59d77d23414a29475f1796d0cd1b538053",
     "parent": "9e9047e3213634604e0dad0bfd4b3f35b7bd4505c264586075eb111b694801e8",
-    "timestamp": "2026-04-12T03:12:54.904Z",
+    "timestamp": "2026-08-13T06:15:28.977Z",
     "source": "profile:0000017843",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6746cddb95d774ae63e78d1f656e989d7bfc30cf530d23e8b0eaf6e1d10eeff0",
+    "verify": "https://origin.rootz.global/api/verify/e530c00a17972ec1e6403e0de3f3cc59d77d23414a29475f1796d0cd1b538053",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.904Z",
+    "exported_at": "2026-08-13T06:15:28.977Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
