@@ -3,20 +3,77 @@
   "ticker": "BLIS",
   "name": "NAPC Defense, Inc.",
   "cik": "0001703625",
-  "summary": "PART I Item 1. Description of Business. 3 Item 1A. Risk Factors. 5 Item 1B. Unresolved Staff Comments. 5 Item 2. Description of Property. 5 Item 3. Legal Proceedings. 5 Item 4. Mine Safety Disclosures. 5 PART II Item 5. Market for Common Equity and Related Stockholder Matters. 6 Item 6. Selected Financial Data. 6 Item 7. Management&rsquo;s Discussion and Analysis of Financial Condition and Results of Operations. 6 Item 7A. Quantitative and Qualitative Disclosures About Market Risk. 9 Item 8. Fin...",
+  "summary": "NAPC Defense, Inc. (formerly Beliss Corp.) is a Nevada-incorporated defense and security company focused on weapons systems, tactical platforms, non-lethal solutions, protective equipment, and munitions brokering. Key products include the CornerShot firearm system licensed from Silver Shadow of Israel, personal ballistic protection equipment, small-caliber arms, armored vehicles, and large-scale overseas ammunition brokering for U.S. allies. The company also acts as subcontractor to manage U.S. Department of Defense contracts held by related party Native American Pride Constructors, LLC.",
+  "products": [
+    {
+      "name": "CornerShot",
+      "type": "hardware",
+      "description": "Firearms and surveillance tactical platform licensed from Silver Shadow of Israel, allowing operators to engage threats from protected positions."
+    },
+    {
+      "name": "Personal Ballistic Protection Equipment",
+      "type": "hardware",
+      "description": "Helmets, bullet-resistant vests, and shields for domestic and international clients."
+    },
+    {
+      "name": "Small-Caliber Arms",
+      "type": "hardware",
+      "description": "Rifles and pistols along with newly developing firearms technologies for distribution."
+    },
+    {
+      "name": "Large-Scale Ammunition and Artillery Brokering",
+      "type": "service",
+      "description": "Brokering overseas munitions sales to U.S. allies and approved purchasers via State Department DDTC registration."
+    },
+    {
+      "name": "Armored Vehicles",
+      "type": "hardware",
+      "description": "Brokering and distribution of armored vehicles for domestic and international markets."
+    },
+    {
+      "name": "Non-Lethal Weapons",
+      "type": "hardware",
+      "description": "Non-lethal weapons designed for law enforcement and crowd control as alternatives to traditional force."
+    },
+    {
+      "name": "DoD Contract Management (Subcontracting)",
+      "type": "service",
+      "description": "Acting as subcontractor to oversee and manage NAPC, LLC's U.S. Department of Defense contracts."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Silver Shadow of Israel",
+      "partnership_type": "licensing",
+      "description": "License to produce and supply CornerShot units for overseas militaries, governments, and U.S. law enforcement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Native American Pride Constructors, LLC",
+      "partnership_type": "strategic",
+      "description": "Related party; source of acquired defense rights including CornerShot, ATF licenses, and munitions brokering leads; also principal party for DoD contracts managed by NAPC Defense as subcontractor.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Saudi Ministry of Defense",
+      "partnership_type": "strategic",
+      "description": "Existing relationship and LOI for potential sale of approximately 37,000 CornerShot units to Saudi Arabia.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/BLIS/profile",
   "origin": {
-    "leaf": "fa2eb6a3675587aef48dcf9b1ad1cb5199e468399d1eb0a37718ed63d35d6b16",
+    "leaf": "8001e09bb489453c37ad0d24c9e6cf5b2302053f0167ed6e8ef725070500f160",
     "parent": "c39aa86f867167fb82b2b225930061c8c08d10aaf8e0df560d591428bb146c30",
-    "timestamp": "2026-04-12T03:12:58.835Z",
+    "timestamp": "2026-08-14T06:15:50.337Z",
     "source": "profile:0001703625",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fa2eb6a3675587aef48dcf9b1ad1cb5199e468399d1eb0a37718ed63d35d6b16",
+    "verify": "https://origin.rootz.global/api/verify/8001e09bb489453c37ad0d24c9e6cf5b2302053f0167ed6e8ef725070500f160",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.835Z",
+    "exported_at": "2026-08-14T06:15:50.337Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

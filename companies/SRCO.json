@@ -12,19 +12,10 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0430",
-  "summary": "Sparta Commercial Services, Inc. is a Nevada-based multi-disciplined corporation operating across four segments: FinTech Services (Agoge Global USA cross-border trade finance and blockchain platform EZBroker360), Financial Services (municipal and nonprofit equipment leasing), E-Commerce & Mobile Technology (iMobile Solutions mobile app development, website design, and specialty vehicle history reports via Cyclechex, RVchex, Truckchex), and Health and Wellness (New World Health Brands nutritional supplements sold via Amazon, Walmart, TikTok, eBay, and Etsy).",
+  "summary": "Sparta Commercial Services, Inc. (SRCO) operates NWHB, an e-commerce business selling products online via its website. The company focuses on building brand awareness, attracting and retaining clients, and managing online retail operations. It is dependent on third-party credit card processors and internet infrastructure. The company trades on the OTCQB under the symbol SRCO.",
   "tags": [
-    "cross-border-trade-finance-(us-brazil)",
-    "municipal-and-nonprofit-equipment-leasing",
-    "mobile-application-development-for-smbs",
-    "specialty-vehicle-history-reports",
-    "health-and-wellness-nutritional-supplements",
-    "website-design,-hosting,-and-seo-services",
-    "blockchain-/-distributed-ledger-technology",
-    "stablecoins",
-    "national-motor-vehicle-title-information-system-(nmvtis)",
-    "geo-fencing",
-    "crm-integration"
+    "e-commerce-/-online-retail",
+    "consumer-products"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -37,17 +28,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/SRCO",
   "origin": {
-    "leaf": "1d2f1530026414ac89ae8cd24c32e628bf7f8113d97bce92cdaf22ba6bd32679",
-    "parent": "5e59042e8ab8a0d43d5bb68ff378fb1f23042ae1fc4449470cfe520520e9a427",
-    "timestamp": "2026-04-12T03:12:53.433Z",
-    "source": "0001641172-25-023585",
+    "leaf": "42bf47223d89e9a119ef9be14f63736c6d2b16ed50e3f0c4d5594ac86202253e",
+    "parent": "9cf333a2b3ab47cdbcb96c102d17e15d3f53fa65a31464a37cb3df140833c725",
+    "timestamp": "2026-08-14T06:15:21.551Z",
+    "source": "0001641172-25-023585, 0001493152-26-037876",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1d2f1530026414ac89ae8cd24c32e628bf7f8113d97bce92cdaf22ba6bd32679",
+    "verify": "https://origin.rootz.global/api/verify/42bf47223d89e9a119ef9be14f63736c6d2b16ed50e3f0c4d5594ac86202253e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:53.433Z",
+    "exported_at": "2026-08-14T06:15:21.551Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

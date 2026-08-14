@@ -3,20 +3,78 @@
   "ticker": "MSGS",
   "name": "Madison Square Garden Sports Corp.",
   "cik": "0001636519",
-  "summary": "PART I Madison Square Garden Sports Corp., is a Nevada corporation with our principal executive offices at Two Pennsylvania Plaza, New York, NY 10121. Unless the context otherwise requires, all references to we, us, our, MSG Sports or the Company refer collectively to Madison Square Garden Sports Corp., a holding company, and its direct and indirect subsidiaries. We conduct substantially all of our business activities discussed in this Annual Report on Form10-K through MSG Sports, LLC and its di...",
+  "summary": "Madison Square Garden Sports Corp. owns and operates professional sports franchises including the New York Knicks (NBA) and New York Rangers (NHL), both playing home games at Madison Square Garden. The company also owns two development league teams—Hartford Wolf Pack (AHL) and Westchester Knicks (NBA G League)—and earns revenue from ticket sales, media rights, sponsorships, food and beverage sales, suite rentals, and merchandise.",
+  "products": [
+    {
+      "name": "Ticket Sales",
+      "type": "service",
+      "description": "Season, group, and single-game tickets for Knicks and Rangers home games at Madison Square Garden."
+    },
+    {
+      "name": "Local Media Rights",
+      "type": "service",
+      "description": "Licensing of local telecast rights for Knicks and Rangers games to MSG Networks."
+    },
+    {
+      "name": "Suite and Club Licenses",
+      "type": "service",
+      "description": "Multi-year premium suite and club licenses at The Garden sold to corporate customers."
+    },
+    {
+      "name": "Sponsorships and Signage",
+      "type": "service",
+      "description": "Team-specific and shared arena sponsorship and signage packages sold to corporate sponsors."
+    },
+    {
+      "name": "Food, Beverage and Merchandise",
+      "type": "service",
+      "description": "Concession, premium dining, catering, and merchandise sales during sports team games at The Garden."
+    },
+    {
+      "name": "Madison Square Garden Training Center",
+      "type": "service",
+      "description": "Professional sports team performance center located in Greenburgh, NY."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "MSG Networks",
+      "partnership_type": "licensing",
+      "description": "Local telecast rights agreements for Knicks and Rangers games; amended June 27, 2025.",
+      "start_date": null
+    },
+    {
+      "partner_name": "MSG Entertainment",
+      "partnership_type": "strategic",
+      "description": "Arena License Agreements through June 30, 2055 for Knicks and Rangers to play home games at The Garden; revenue sharing on suites, sponsorships, food, beverage, and merchandise.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NBA",
+      "partnership_type": "strategic",
+      "description": "Member of NBA; subject to CBA, revenue sharing, luxury tax, and league-wide media contracts.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NHL",
+      "partnership_type": "strategic",
+      "description": "Member of NHL; subject to CBA and league-wide media and revenue sharing arrangements.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/MSGS/profile",
   "origin": {
-    "leaf": "ed1dd13ddb80d6a867fb656da40950b30057e77e02cf5c823aac628c4db6e886",
+    "leaf": "770d81b5040ff2841e437acdff19aca5ce299ecc8841c9273f7aba5c7a2fafd6",
     "parent": "4a33445d1efdba2cccea8bf9fa60066693bc24a5c4015308d11583719543a5db",
-    "timestamp": "2026-04-12T03:12:55.125Z",
+    "timestamp": "2026-08-14T06:15:31.815Z",
     "source": "profile:0001636519",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ed1dd13ddb80d6a867fb656da40950b30057e77e02cf5c823aac628c4db6e886",
+    "verify": "https://origin.rootz.global/api/verify/770d81b5040ff2841e437acdff19aca5ce299ecc8841c9273f7aba5c7a2fafd6",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.125Z",
+    "exported_at": "2026-08-14T06:15:31.815Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

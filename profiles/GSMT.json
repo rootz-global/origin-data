@@ -3,20 +3,27 @@
   "ticker": "GSMT",
   "name": "Global-Smart.Tech Inc.",
   "cik": "0001940243",
-  "summary": "General information about our Company Global-Smart.Tech Inc.(the Company, we, us or our) was incorporatedon April 15, 2022 under the laws of the State of Wyoming United States of America. As part of our business evolution, we are focusing on expanding our operations in cloud rendering. Our primary objective is the development of an advanced platform dedicated to 3D interior designers and visualizers. Leveraging the power of graphic processing units (GPUs), our platform aims to transform the rend...",
+  "summary": "Global-Smart.Tech Inc. is a Wyoming-incorporated company providing cloud rendering services through an online platform designed for 3D interior designers and visualization professionals. The platform uses GPUs to accelerate rendering workflows. Clients submit project files, receive a customized pricing plan based on GPU count (10, 25, or 40 GPUs) and rendering time (minimum 5 hours), pay upfront, and receive completed renders via email.",
+  "products": [
+    {
+      "name": "Cloud Rendering Platform",
+      "type": "platform",
+      "description": "GPU-based cloud rendering service offering tiered plans (10, 25, or 40 GPUs) with a minimum 5-hour rendering time for 3D interior design projects."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/GSMT/profile",
   "origin": {
-    "leaf": "056bcee5fb882c1bd8c95b60a140f6bcca480c1875c200002094325ae96544fc",
+    "leaf": "6120b407eef18894c390791149d081be86869c801a3af29b5ec6d1f137a3d4e9",
     "parent": "84b1372d0bac1572761007fb2f0c332baa6e399f5b8b0e3b906fd3dba2482773",
-    "timestamp": "2026-04-13T06:15:11.741Z",
+    "timestamp": "2026-08-14T06:15:54.877Z",
     "source": "profile:0001940243",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/056bcee5fb882c1bd8c95b60a140f6bcca480c1875c200002094325ae96544fc",
+    "verify": "https://origin.rootz.global/api/verify/6120b407eef18894c390791149d081be86869c801a3af29b5ec6d1f137a3d4e9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-13T06:15:11.741Z",
+    "exported_at": "2026-08-14T06:15:54.877Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

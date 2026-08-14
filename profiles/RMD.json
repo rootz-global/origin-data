@@ -3,20 +3,87 @@
   "ticker": "RMD",
   "name": "RESMED INC",
   "cik": "0000943819",
-  "summary": "PART I Item 1 RESMED INC. AND SUBSIDIARIES PART I Cautionary Note Regarding Forward-Looking Statements This report contains or may contain certain forward-looking statements and information that are based on the beliefs of our management as well as estimates and assumptions made by, and information currently available to, our management. All statements other than statements regarding historical facts are forward-looking statements. The words believe, expect, intend, anticipate, will continue, wi...",
+  "summary": "ResMed Inc. is a global leader in digital health and cloud-connected medical devices, specializing in sleep and breathing health. The company designs CPAP, bilevel, and ventilation devices, diagnostic products, mask systems, and AI-powered software solutions. It also provides cloud-based care management software through Brightree, MatrixCare, and MEDIFOX DAN for DME/HME providers, senior living, skilled nursing, and residential care settings.",
+  "products": [
+    {
+      "name": "CPAP Systems",
+      "type": "hardware",
+      "description": "Continuous positive airway pressure devices delivering pressurized air to treat obstructive sleep apnea."
+    },
+    {
+      "name": "Bilevel Devices",
+      "type": "hardware",
+      "description": "Bilevel positive airway pressure devices for sleep and breathing disorders."
+    },
+    {
+      "name": "Life Support Ventilators",
+      "type": "hardware",
+      "description": "Ventilation devices for life support applications in hospital and home settings."
+    },
+    {
+      "name": "ApneaLink Air",
+      "type": "hardware",
+      "description": "Diagnostic device monitoring airflow during sleep to detect apneas and hypopneas."
+    },
+    {
+      "name": "NightOwl",
+      "type": "hardware",
+      "description": "Home sleep testing device for detecting sleep disturbances including apneas."
+    },
+    {
+      "name": "Mask Systems",
+      "type": "hardware",
+      "description": "Mask systems, headgear, and accessories for use in hospital and home PAP therapy."
+    },
+    {
+      "name": "Dental Devices",
+      "type": "hardware",
+      "description": "Dental devices for treatment of sleep and breathing disorders."
+    },
+    {
+      "name": "Brightree",
+      "type": "software",
+      "description": "Software solutions for DME/HME providers automating clinical workflows, billing, compliance, and patient engagement."
+    },
+    {
+      "name": "MatrixCare",
+      "type": "software",
+      "description": "Care management software for senior living, skilled nursing, home health, hospice, and adjacent providers in the U.S."
+    },
+    {
+      "name": "MEDIFOX DAN",
+      "type": "software",
+      "description": "Care management software platform for residential care providers in Germany offering integrated digital solutions."
+    },
+    {
+      "name": "AI-Powered Digital Health Solutions",
+      "type": "platform",
+      "description": "Cloud-connected AI solutions enabling personalized, remote home healthcare monitoring and management."
+    },
+    {
+      "name": "VirtuOx IDTF Platform",
+      "type": "software",
+      "description": "Software-enabled independent diagnostic testing facility providing in-home and remote testing for sleep, respiratory, and cardiac conditions."
+    },
+    {
+      "name": "Noctrix Device",
+      "type": "hardware",
+      "description": "FDA De Novo classified medical device treating restless legs syndrome, acquired June 2026."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/RMD/profile",
   "origin": {
-    "leaf": "8881e689f8b21e6c1c244cf1269d38527bf09e5946d0eb970bfbcd1dada05d15",
+    "leaf": "6f6c707f78f4a74f07c8cac0eb9b06919fc9e296acd6c8005a3e8aeadfb241c9",
     "parent": "cb0bcaebcda7e083e8d7fddbd87fe8bcb73ed16c6b7a332905f779416ba1f6f7",
-    "timestamp": "2026-04-12T03:12:54.830Z",
+    "timestamp": "2026-08-14T06:15:29.472Z",
     "source": "profile:0000943819",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8881e689f8b21e6c1c244cf1269d38527bf09e5946d0eb970bfbcd1dada05d15",
+    "verify": "https://origin.rootz.global/api/verify/6f6c707f78f4a74f07c8cac0eb9b06919fc9e296acd6c8005a3e8aeadfb241c9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.830Z",
+    "exported_at": "2026-08-14T06:15:29.472Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

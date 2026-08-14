@@ -93,17 +93,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/GOOGL/transcripts",
   "origin": {
-    "leaf": "cf1cdf915db094078142ec8ce46be0dc2562a69542c5022c13c89b26f3018801",
+    "leaf": "72e1f06eae28886d64edd004874da9c294a21e60f3cf9642dab19f4679508730",
     "parent": "4f580d647eda6e1b3ef44b881c508bc002fbcda6583e78627ec9600ecdc796261e1fa6af137071ee7cd2402a51fe8124",
-    "timestamp": "2026-08-13T06:16:04.272Z",
+    "timestamp": "2026-08-14T06:15:56.374Z",
     "source": "transcript:GOOGL_2025q4-alphabet-earnings-slides.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/cf1cdf915db094078142ec8ce46be0dc2562a69542c5022c13c89b26f3018801",
+    "verify": "https://origin.rootz.global/api/verify/72e1f06eae28886d64edd004874da9c294a21e60f3cf9642dab19f4679508730",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-13T06:16:04.272Z",
+    "exported_at": "2026-08-14T06:15:56.374Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

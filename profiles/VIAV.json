@@ -3,20 +3,57 @@
   "ticker": "VIAV",
   "name": "VIAVI SOLUTIONS INC.",
   "cik": "0000912093",
-  "summary": "PART I GENERAL Overview Viavi Solutions Inc. (VIAVI, also referred to as the Company, we, our and us) is a global provider of network test, monitoring and assurance solutions for telecommunications, cloud, enterprises, first responders, military, aerospace and critical infrastructure. VIAVI is also a leader in optical processing technologies for anti-counterfeiting, 3D sensing, aerospace, automotive and industrial applications. To serve our markets, we operate the following business segments: Ne...",
+  "summary": "Viavi Solutions Inc. is a global leader in test and measurement and optical technologies. The company provides test and measurement solutions for data center ecosystems, communication networks, and Next-gen wireless networks, as well as resilient Position, Navigation and Timing (PNT) solutions for military, aerospace, railway, and first responder communications. It also develops optical technologies for anti-counterfeiting, consumer electronics, aerospace, industrial, and automotive markets through two segments: Network and Service Enablement (NSE) and Optical Security and Performance Products (OSP).",
+  "products": [
+    {
+      "name": "Field Test Instruments",
+      "type": "hardware",
+      "description": "Test instruments for network field testing and service assurance solutions."
+    },
+    {
+      "name": "Service Assurance Solutions",
+      "type": "platform",
+      "description": "Solutions for monitoring and assuring performance of communication networks."
+    },
+    {
+      "name": "Resilient PNT Solutions",
+      "type": "hardware",
+      "description": "Position, Navigation and Timing solutions securing critical infrastructure including military and aerospace."
+    },
+    {
+      "name": "Anti-Counterfeiting Pigments",
+      "type": "hardware",
+      "description": "Optical security pigments used in high-volume anti-counterfeiting applications."
+    },
+    {
+      "name": "3D Sensing Solutions",
+      "type": "hardware",
+      "description": "Optical technologies for 3D sensing in consumer electronics and related markets."
+    },
+    {
+      "name": "AIOps and Automation Solutions",
+      "type": "software",
+      "description": "AI-driven operations, automation, and security solutions for service enablement transformation."
+    },
+    {
+      "name": "High Performance Communication and Computing Test Solutions",
+      "type": "hardware",
+      "description": "Test solutions for advanced semiconductors, optical modules, NEMs, hyperscalers, and enterprises."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/VIAV/profile",
   "origin": {
-    "leaf": "c4af2a658f88679a62579c5a5a57ff64c6eb98e451c52bd9abbdd1a88cac9abf",
+    "leaf": "73434d1773fae639debf32b0c76af34d250ff1d5bfe8d2c4a1f32e1f82de0f15",
     "parent": "54c9b8762561e7d7b00815e63b7817b4ad51f7ba5625888f11b99a0f5f5a76d3",
-    "timestamp": "2026-04-12T03:12:55.126Z",
+    "timestamp": "2026-08-14T06:15:31.823Z",
     "source": "profile:0000912093",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c4af2a658f88679a62579c5a5a57ff64c6eb98e451c52bd9abbdd1a88cac9abf",
+    "verify": "https://origin.rootz.global/api/verify/73434d1773fae639debf32b0c76af34d250ff1d5bfe8d2c4a1f32e1f82de0f15",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.126Z",
+    "exported_at": "2026-08-14T06:15:31.823Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

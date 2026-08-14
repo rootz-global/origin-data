@@ -3,20 +3,41 @@
   "ticker": "PLTM",
   "name": "GraniteShares Platinum Trust",
   "cik": "0001690842",
-  "summary": "PART I The purpose of the GraniteShares Platinum Trust (the Trust) is to own platinum transferred to the Trust in exchange for shares issued by the Trust (Shares). Each Share represents a fractional undivided beneficial interest in and ownership of the Trust. The assets of the Trust consist solely of platinum bullion. The Trust was formed on January 11, 2018 when an initial deposit of platinum was made in exchange for the issuance of two Baskets (a Basket consists of 50,000 Shares). The sponsor ...",
+  "summary": "GraniteShares Platinum Trust (PLTM) is a commodity trust formed on January 11, 2018, that owns physical platinum bullion. The Trust issues shares representing fractional undivided beneficial interests in its platinum holdings. Sponsored by GraniteShares LLC, with The Bank of New York Mellon as trustee and ICBC Standard Bank Plc as custodian, the Trust provides investors a cost-effective alternative to direct physical platinum investment without holding futures contracts or derivatives.",
+  "products": [
+    {
+      "name": "GraniteShares Platinum Trust Shares (PLTM)",
+      "type": "platform",
+      "description": "Exchange-traded shares each representing a fractional undivided beneficial interest in physical platinum bullion held by the Trust."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Bank of New York Mellon",
+      "partnership_type": "strategic",
+      "description": "Serves as the Trustee of the GraniteShares Platinum Trust.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ICBC Standard Bank Plc",
+      "partnership_type": "strategic",
+      "description": "Serves as the Custodian, holding physical platinum bullion on behalf of the Trust.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/PLTM/profile",
   "origin": {
-    "leaf": "b1d9b9033a9e1a9a995dfceeed2957e007534006940706de2d20926a6a389413",
+    "leaf": "a969d5b4b8ee417c27096cd7b36a66949e23630cbc308d4cdb03e98171ca5a13",
     "parent": "7061747944f909f737e18d3848beae55669041b7c0f30a3378c459bc9f97cf13",
-    "timestamp": "2026-04-13T06:15:10.685Z",
+    "timestamp": "2026-08-14T06:15:52.175Z",
     "source": "profile:0001690842",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b1d9b9033a9e1a9a995dfceeed2957e007534006940706de2d20926a6a389413",
+    "verify": "https://origin.rootz.global/api/verify/a969d5b4b8ee417c27096cd7b36a66949e23630cbc308d4cdb03e98171ca5a13",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-13T06:15:10.685Z",
+    "exported_at": "2026-08-14T06:15:52.175Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

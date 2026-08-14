@@ -233,17 +233,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/FDX/transcripts",
   "origin": {
-    "leaf": "8e3120791fd826306cc55ccbaabccb35a469a2bc99a9efe7d1645312fd85ee3c",
+    "leaf": "c9edcd1f1432a761d3286d723f63ebdc189868bb16fef82c3b27595e05417208",
     "parent": "da3b4a766711bebbcc8337de09f5948b8c5e72fb6ba9f45d36581ef20e701756ce67c7c1a666067b66108ceeaf00590f",
-    "timestamp": "2026-08-13T06:16:04.253Z",
+    "timestamp": "2026-08-14T06:15:56.342Z",
     "source": "transcript:FDX_FedEx-Q3-FY26-Earnings-Release.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8e3120791fd826306cc55ccbaabccb35a469a2bc99a9efe7d1645312fd85ee3c",
+    "verify": "https://origin.rootz.global/api/verify/c9edcd1f1432a761d3286d723f63ebdc189868bb16fef82c3b27595e05417208",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-13T06:16:04.253Z",
+    "exported_at": "2026-08-14T06:15:56.342Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,20 +3,112 @@
   "ticker": "TPR",
   "name": "TAPESTRY, INC.",
   "cik": "0001116132",
-  "summary": "PART I Tapestry, Inc. (the \"Company\") is a house of iconic accessories and lifestyle brands. Our global house of brands unites the magic of Coach and kate spade new york. Each of our brands are unique and independent, while sharing a commitment to innovation and authenticity defined by distinctive products and differentiated customer experiences across channels and geographies. We use our collective strengths to move our customers and empower our communities, to make the fashion industry more su...",
+  "summary": "Tapestry, Inc. is a global house of accessories and lifestyle brands operating Coach and kate spade new york. Coach, founded in 1941 in New York City, sells handbags, accessories, footwear, and lifestyle products. Kate Spade, launched in 1993, offers handbags, ready-to-wear, jewelry, footwear, and home décor. The company sells through direct-to-consumer retail, outlet, e-commerce, wholesale, and licensing channels, with DTC representing approximately 87% of total net sales in fiscal 2026.",
+  "products": [
+    {
+      "name": "Coach Handbags",
+      "type": "hardware",
+      "description": "Handbags including classic, fashion, business cases, backpacks, and totes under the Coach brand."
+    },
+    {
+      "name": "Coach Accessories",
+      "type": "hardware",
+      "description": "Small leather goods, wristlets, belts, key rings, tech accessories, straps, and charms."
+    },
+    {
+      "name": "Coach Footwear",
+      "type": "hardware",
+      "description": "Women's and men's footwear including casual shoes, boots, sneakers, and sandals."
+    },
+    {
+      "name": "Kate Spade Handbags",
+      "type": "hardware",
+      "description": "Handbags and fashion bags under the kate spade new york brand."
+    },
+    {
+      "name": "Kate Spade Accessories",
+      "type": "hardware",
+      "description": "Small leather goods, wristlets, pouches, cosmetic cases, and novelty accessories."
+    },
+    {
+      "name": "Kate Spade Ready-to-Wear",
+      "type": "hardware",
+      "description": "Seasonal apparel, jewelry, footwear, gifts, home décor under kate spade new york."
+    },
+    {
+      "name": "Coach Fragrance",
+      "type": "service",
+      "description": "Licensed fragrance products sold under the Coach brand through Interparfums."
+    },
+    {
+      "name": "Kate Spade Fragrance",
+      "type": "service",
+      "description": "Licensed fragrance products sold under the kate spade new york brand through Interparfums."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Luxottica",
+      "partnership_type": "licensing",
+      "description": "Licensed eyewear partner for the Coach brand; agreement expected to renew in fiscal 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Movado",
+      "partnership_type": "licensing",
+      "description": "Licensed watches partner for the Coach brand, expiring fiscal 2028.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Interparfums",
+      "partnership_type": "licensing",
+      "description": "Licensed fragrance partner for both Coach (expires 2031) and kate spade new york (expires 2030).",
+      "start_date": null
+    },
+    {
+      "partner_name": "Case-Mate",
+      "partnership_type": "licensing",
+      "description": "Licensed tech accessories partner for kate spade new york, expiring fiscal 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Komar",
+      "partnership_type": "licensing",
+      "description": "Licensed sleepwear partner for kate spade new york, expiring fiscal 2028.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Live Comfortably",
+      "partnership_type": "licensing",
+      "description": "Licensed fashion bedding partner for kate spade new york, expiring fiscal 2028.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Lifeguard Press",
+      "partnership_type": "licensing",
+      "description": "Licensed stationery and gift partner for kate spade new york, expiring fiscal 2030.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Safilo",
+      "partnership_type": "licensing",
+      "description": "Licensed eyewear partner for kate spade new york, expiring fiscal 2031.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/TPR/profile",
   "origin": {
-    "leaf": "823a7a7e3e94f7aee3fb2772f53a91b9279e487faac0b2161ea445c60b315795",
+    "leaf": "fbe6db5591b247b400643d6cb92a64f4f24d9c1790af59599b2577dffae5f03d",
     "parent": "dcfbc403348ff8f9cf79e80743d30684a9adbd93a5469791974f483b455f08a1",
-    "timestamp": "2026-04-12T03:12:54.847Z",
+    "timestamp": "2026-08-14T06:15:29.604Z",
     "source": "profile:0001116132",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/823a7a7e3e94f7aee3fb2772f53a91b9279e487faac0b2161ea445c60b315795",
+    "verify": "https://origin.rootz.global/api/verify/fbe6db5591b247b400643d6cb92a64f4f24d9c1790af59599b2577dffae5f03d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.847Z",
+    "exported_at": "2026-08-14T06:15:29.604Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

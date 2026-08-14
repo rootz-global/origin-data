@@ -3,20 +3,41 @@
   "ticker": "BAR",
   "name": "GraniteShares Gold Trust",
   "cik": "0001690437",
-  "summary": "PART I The purpose of the GraniteShares Gold Trust (the Trust) is to own gold transferred to the Trust in exchange for shares issued by the Trust (Shares). Each Share represents a fractional undivided beneficial interest in and ownership of the Trust. The assets of the Trust are anticipated to consist solely of gold bullion. The Trust was formed on August 24, 2017, when an initial deposit of gold was made in exchange for the issuance of two Baskets (a Basket consists of 50,000 Shares). The spons...",
+  "summary": "GraniteShares Gold Trust (BAR) is a trust formed on August 24, 2017, that owns physical gold bullion. Shares represent fractional undivided beneficial interests in the Trust's gold holdings. The Trust issues and redeems Shares in Baskets of 50,000 Shares through Authorized Participants. As of June 30, 2026, the Trust held assets valued at approximately $1.33 billion with 33,650,000 Shares outstanding.",
+  "products": [
+    {
+      "name": "GraniteShares Gold Trust Shares (BAR)",
+      "type": "service",
+      "description": "Exchange-traded shares representing fractional undivided beneficial interests in physical gold bullion held by the Trust."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "The Bank of New York Mellon",
+      "partnership_type": "strategic",
+      "description": "Serves as Trustee of the GraniteShares Gold Trust.",
+      "start_date": null
+    },
+    {
+      "partner_name": "ICBC Standard Bank",
+      "partnership_type": "strategic",
+      "description": "Serves as Custodian of the physical gold bullion held by the Trust.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/BAR/profile",
   "origin": {
-    "leaf": "c8cf43feb1c6b0c741269786e094aacb031448b5b8e387cf1e7978e7171eeae2",
+    "leaf": "1f66d2222ce4f141222c1e7985484db3733c9c5a26f73387fb798195e5203398",
     "parent": "c1c5f948e173d0250ba2643a9f54b1253647f0a0ddfa4203f454943e36fafd78",
-    "timestamp": "2026-04-13T06:15:10.684Z",
+    "timestamp": "2026-08-14T06:15:52.160Z",
     "source": "profile:0001690437",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c8cf43feb1c6b0c741269786e094aacb031448b5b8e387cf1e7978e7171eeae2",
+    "verify": "https://origin.rootz.global/api/verify/1f66d2222ce4f141222c1e7985484db3733c9c5a26f73387fb798195e5203398",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-13T06:15:10.684Z",
+    "exported_at": "2026-08-14T06:15:52.160Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
