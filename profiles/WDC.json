@@ -3,7 +3,7 @@
   "ticker": "WDC",
   "name": "WESTERN DIGITAL CORP",
   "cik": "0000106040",
-  "summary": "Western Digital Corporation, founded in 1970 and headquartered in San Jose, California, is a leading developer, manufacturer, and provider of data storage devices and solutions based on hard disk drive (HDD) technology. The company serves Cloud, Client, and Consumer end markets under the Western Digital and WD brands, offering enterprise HDDs for cloud data centers, high-performance HDDs for desktop and notebooks, and external storage products for consumers.",
+  "summary": "Western Digital, founded in 1970 and headquartered in San Jose, California, is a leading developer, manufacturer, and provider of data storage devices and solutions based on hard disk drive (HDD) technology. The company sells products under the Western Digital and WD brands across three end markets: Cloud (high-capacity enterprise HDDs), Client (desktop and notebook HDDs), and Consumer (external storage products), serving hyperscale cloud providers, OEMs, retailers, and distributors worldwide.",
   "products": [
     {
       "name": "Capacity Enterprise HDDs",
@@ -39,21 +39,56 @@
       "name": "Triple Stage Actuator Drives",
       "type": "hardware",
       "description": "HDDs featuring triple stage actuators for improved precision, part of the high-capacity product roadmap."
+    },
+    {
+      "name": "High-Capacity Enterprise HDDs",
+      "type": "hardware",
+      "description": "HDDs for cloud data centers and enterprise storage systems offering high reliability, scalability, and low total cost of ownership."
+    },
+    {
+      "name": "Client HDDs",
+      "type": "hardware",
+      "description": "High-performance HDD solutions for desktop and notebook devices targeting OEM and channel customers."
+    },
+    {
+      "name": "Consumer External Storage Products",
+      "type": "hardware",
+      "description": "HDD external storage products sold globally through retail and channel partners under the Western Digital and WD brands."
+    },
+    {
+      "name": "ePMR Drives",
+      "type": "hardware",
+      "description": "Energy-assisted perpendicular magnetic recording HDD technology for high-capacity storage."
+    },
+    {
+      "name": "OptiNAND Drives",
+      "type": "hardware",
+      "description": "HDD technology integrating NAND flash to enhance capacity and performance."
+    },
+    {
+      "name": "UltraSMR Drives",
+      "type": "hardware",
+      "description": "Shingled magnetic recording HDD technology for high-density storage applications."
+    },
+    {
+      "name": "HAMR Drives",
+      "type": "hardware",
+      "description": "Heat-assisted magnetic recording HDD technology enabling higher areal density and capacity."
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/WDC/profile",
   "origin": {
-    "leaf": "7e2ff1d0d33ea8f5d57c0e44a9de9fb32076a60dad99e22294534b2158e0a340",
+    "leaf": "4211e410f40c9089314203c74c861378a8efbf3c921e53e1374f02edac93935d",
     "parent": "256a1e118a732dc5dbc6a7f82e061c272d5de0d79cad38d8c14da5a390179cbd",
-    "timestamp": "2026-04-12T03:12:54.730Z",
+    "timestamp": "2026-08-15T06:15:26.522Z",
     "source": "profile:0000106040",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7e2ff1d0d33ea8f5d57c0e44a9de9fb32076a60dad99e22294534b2158e0a340",
+    "verify": "https://origin.rootz.global/api/verify/4211e410f40c9089314203c74c861378a8efbf3c921e53e1374f02edac93935d",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.730Z",
+    "exported_at": "2026-08-15T06:15:26.522Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

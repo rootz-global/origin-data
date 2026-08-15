@@ -12,8 +12,15 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": "Definitions Coherent Corp. (Coherent, the Company, we, us, or our), is a vertically integrated manufacturing company that develops, manufactures, and markets lasers, transceivers, and other optical and optoelectronic devices, modules, and systems, as well as engineered materials, for use in the communications, industrial, instrumentation and electronics markets. Our headquarters are located at 375 Saxonburg Boulevard, Saxonburg, Pennsylvania 16056, USA. Our telephone number is +1-724-352-4455. R...",
-  "tags": [],
+  "summary": "Coherent Corp. is a global leader in photonic technology, providing optical connectivity solutions foundational to AI datacenter infrastructure. The company manufactures datacenter transceivers, ZR/ZR+ transceivers, telecom transport products, indium phosphide components, and industrial lasers for semiconductor capital equipment. Coherent operates across Datacenter & Communications and Industrial segments, with manufacturing facilities including indium phosphide capacity expansion in Sherman, Texas.",
+  "tags": [
+    "datacenter-&-communications",
+    "industrial",
+    "semiconductor-capital-equipment",
+    "telecom",
+    "zr",
+    "zr+"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
@@ -25,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/COHR",
   "origin": {
-    "leaf": "7508aac35993380aa040f2282c7db9287eb94a34bb9e23473635da753c334a39",
-    "parent": "929a3b44cf4ceca31d66ef699a5512fca5d48b810ae4c47d76aaf6391e572c45",
-    "timestamp": "2026-04-12T03:12:50.351Z",
-    "source": "0000820318-25-000014",
+    "leaf": "bb9f76aa073546c8d03ef28b2c143efac75af6e85bf7999c96bbc5dc6d465199",
+    "parent": "84fe81a71ff396a7d4c97a9b4c3b3203b25ae2f1e8ab526563b8002af29bcea6",
+    "timestamp": "2026-08-15T06:15:03.736Z",
+    "source": "0000820318-25-000014, 0000820318-26-000020",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7508aac35993380aa040f2282c7db9287eb94a34bb9e23473635da753c334a39",
+    "verify": "https://origin.rootz.global/api/verify/bb9f76aa073546c8d03ef28b2c143efac75af6e85bf7999c96bbc5dc6d465199",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.351Z",
+    "exported_at": "2026-08-15T06:15:03.736Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

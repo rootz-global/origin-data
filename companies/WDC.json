@@ -12,18 +12,16 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0703",
-  "summary": "Western Digital Corporation, founded in 1970 and headquartered in San Jose, California, is a leading developer, manufacturer, and provider of data storage devices and solutions based on hard disk drive (HDD) technology. The company serves Cloud, Client, and Consumer end markets under the Western Digital and WD brands, offering enterprise HDDs for cloud data centers, high-performance HDDs for desktop and notebooks, and external storage products for consumers.",
+  "summary": "Western Digital, founded in 1970 and headquartered in San Jose, California, is a leading developer, manufacturer, and provider of data storage devices and solutions based on hard disk drive (HDD) technology. The company sells products under the Western Digital and WD brands across three end markets: Cloud (high-capacity enterprise HDDs), Client (desktop and notebook HDDs), and Consumer (external storage products), serving hyperscale cloud providers, OEMs, retailers, and distributors worldwide.",
   "tags": [
     "cloud",
     "client",
     "consumer",
-    "enterprise-storage",
-    "edge-computing",
-    "video-surveillance",
-    "epmr-(enhanced-perpendicular-magnetic-recording)",
+    "epmr-(energy-assisted-perpendicular-magnetic-recording)",
     "optinand",
     "ultrasmr",
-    "triple-stage-actuator"
+    "hamr-(heat-assisted-magnetic-recording)",
+    "triple-stage-actuators"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -36,17 +34,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/WDC",
   "origin": {
-    "leaf": "c3a21fe776f701d4fa85461570f8f742bedf73b03e2d48f469e6a0c8a32955c0",
-    "parent": "2f1c763f7e7fca235da7729d0f277ea6c902eb8421bf9afe5ca9e009ddf8317d",
-    "timestamp": "2026-04-12T03:12:50.317Z",
-    "source": "0000106040-25-000038",
+    "leaf": "368fb132e28b3e8d72933dce7bedb6a21f4d84fb19c8409ba1258b47eb3358c5",
+    "parent": "1ed86c7a4ba4fd9307ab77f1b8112e1332a9ea20a095e0d5e87de42da2a2836d",
+    "timestamp": "2026-08-15T06:15:03.348Z",
+    "source": "0000106040-25-000038, 0001628280-26-057139",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c3a21fe776f701d4fa85461570f8f742bedf73b03e2d48f469e6a0c8a32955c0",
+    "verify": "https://origin.rootz.global/api/verify/368fb132e28b3e8d72933dce7bedb6a21f4d84fb19c8409ba1258b47eb3358c5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:50.317Z",
+    "exported_at": "2026-08-15T06:15:03.348Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

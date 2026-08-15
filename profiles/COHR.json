@@ -3,20 +3,55 @@
   "ticker": "COHR",
   "name": "COHERENT CORP.",
   "cik": "0000820318",
-  "summary": "Definitions Coherent Corp. (Coherent, the Company, we, us, or our), is a vertically integrated manufacturing company that develops, manufactures, and markets lasers, transceivers, and other optical and optoelectronic devices, modules, and systems, as well as engineered materials, for use in the communications, industrial, instrumentation and electronics markets. Our headquarters are located at 375 Saxonburg Boulevard, Saxonburg, Pennsylvania 16056, USA. Our telephone number is +1-724-352-4455. R...",
+  "summary": "Coherent Corp. is a global leader in photonic technology, providing optical connectivity solutions foundational to AI datacenter infrastructure. The company manufactures datacenter transceivers, ZR/ZR+ transceivers, telecom transport products, indium phosphide components, and industrial lasers for semiconductor capital equipment. Coherent operates across Datacenter & Communications and Industrial segments, with manufacturing facilities including indium phosphide capacity expansion in Sherman, Texas.",
+  "products": [
+    {
+      "name": "Datacenter Transceivers",
+      "type": "hardware",
+      "description": "Optical transceivers for AI datacenter interconnects and hyperscale cloud provider infrastructure."
+    },
+    {
+      "name": "ZR/ZR+ Transceivers",
+      "type": "hardware",
+      "description": "High-capacity coherent optical transceivers for telecom and communications networks."
+    },
+    {
+      "name": "Telecom Transport Products",
+      "type": "hardware",
+      "description": "Traditional telecom transport optical solutions for communications networks."
+    },
+    {
+      "name": "Indium Phosphide Components",
+      "type": "hardware",
+      "description": "Advanced laser and optical components manufactured at Sherman, Texas facility."
+    },
+    {
+      "name": "Industrial Lasers",
+      "type": "hardware",
+      "description": "Laser products serving semiconductor capital equipment and industrial markets."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "NVIDIA",
+      "partnership_type": "strategic",
+      "description": "Multi-year agreement for advanced optics technologies development, manufacturing capacity, R&D, and a multi-billion-dollar purchase commitment; NVIDIA invested $2 billion via private placement.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/COHR/profile",
   "origin": {
-    "leaf": "f7a8bb77bc9425ac8731ec363359c880d15a20f241a24bf7655b1eda573d9048",
+    "leaf": "d2a74a9d3cea2538a1e74c6fed6eff5864628118b7a1227ba3f3dbc6294368a3",
     "parent": "85cca9955b561f65a334ec254275071ac4c5fd59dc2bae3bc911e3859e5d31fe",
-    "timestamp": "2026-04-12T03:12:54.794Z",
+    "timestamp": "2026-08-15T06:15:26.971Z",
     "source": "profile:0000820318",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f7a8bb77bc9425ac8731ec363359c880d15a20f241a24bf7655b1eda573d9048",
+    "verify": "https://origin.rootz.global/api/verify/d2a74a9d3cea2538a1e74c6fed6eff5864628118b7a1227ba3f3dbc6294368a3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.794Z",
+    "exported_at": "2026-08-15T06:15:26.971Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

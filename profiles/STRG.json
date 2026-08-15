@@ -3,20 +3,37 @@
   "ticker": "STRG",
   "name": "STARGUIDE GROUP, INC.",
   "cik": "0001803096",
-  "summary": "PART I ITEM 1BUSINESS FORWARD-LOOKING STATEMENTS This annual report contains forward-looking statements. These statements relate to future events or our future financial performance. These statements often can be identified by the use of terms such as may, will, expect, believe, anticipate, estimate, approximate or continue, or the negative thereof. We intend that such forward-looking statements be subject to the safe harbors for such statements. We wish to caution readers not to place undue rel...",
+  "summary": "Starguide Group, Inc. is a Nevada-incorporated company that transitioned from Indian traditional art distribution to becoming an incubator for Software as a Service (SaaS) startups. Its primary subsidiary, Live Lead Tech Ltd (acquired December 2022), develops LiveLead, a cloud-based lead generation software that collects verified leads via social sign-up APIs from sources including Amazon, Apple, Facebook, Google, LinkedIn, and Twitter.",
+  "products": [
+    {
+      "name": "LiveLead",
+      "type": "software",
+      "description": "Cloud-based lead generation software that collects verified leads via social sign-up APIs from Amazon, Apple, Facebook, Google, LinkedIn, and Twitter without coding."
+    },
+    {
+      "name": "Boost",
+      "type": "software",
+      "description": "Predecessor social opt-in lead generation product launched on AppSumo in 2020; sold one-time licenses and served as the foundation for LiveLead."
+    },
+    {
+      "name": "AI Lead Generation Chat Widget",
+      "type": "software",
+      "description": "Planned chat-based lead capture tool using AI to engage website visitors and collect contact information in real time."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/STRG/profile",
   "origin": {
-    "leaf": "362fe36d6b7963ff9657fea1053f23232c8e3f1236d1699805bc038b8d55e1fe",
+    "leaf": "62305043826488903b6792f6a36a63740597777fa50ebb9b3aa0e8cda27a09c1",
     "parent": "c4f7a44988aaeeec9a30a0f527147a601c9380ff4306631ea0989b295c0035a9",
-    "timestamp": "2026-04-12T03:12:59.311Z",
+    "timestamp": "2026-08-15T06:16:01.335Z",
     "source": "profile:0001803096",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/362fe36d6b7963ff9657fea1053f23232c8e3f1236d1699805bc038b8d55e1fe",
+    "verify": "https://origin.rootz.global/api/verify/62305043826488903b6792f6a36a63740597777fa50ebb9b3aa0e8cda27a09c1",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:59.311Z",
+    "exported_at": "2026-08-15T06:16:01.335Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

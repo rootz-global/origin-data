@@ -3,20 +3,95 @@
   "ticker": "INTA",
   "name": "Intapp, Inc.",
   "cik": "0001565687",
-  "summary": "PART I Item 1. B usiness. Overview Intapp is a leading global provider of AI-powered solutions for the worlds premier accounting, consulting, investment banking, legal, private capital and real assets firms. Intapps vertical software as a service (SaaS) solutions help professionals apply their collective expertise to make smarter decisions, manage risk, increase competitive advantage and drive new growth. Using the power of Applied AI, our purpose-built vertical SaaS solutions help firms acceler...",
+  "summary": "Intapp, Inc. is a leading global provider of AI-powered, vertically tailored software solutions for professional firms in accounting, consulting, investment banking, legal, private capital, and real assets industries. Its products include DealCloud for relationship and deal management, Intapp Celeste for agentic AI workflows, Intapp Conflicts, Intapp Time, Intapp Walls for AI, and Intapp Properties, serving over 1,400 enterprise clients including 97 of the Am Law 100 and 17 of the top 20 accounting firms.",
+  "products": [
+    {
+      "name": "Intapp Celeste",
+      "type": "platform",
+      "description": "Agentic AI coworker platform enabling AI agents and professionals to execute firm playbooks across business development, intake, due diligence, and work delivery."
+    },
+    {
+      "name": "DealCloud",
+      "type": "software",
+      "description": "CRM, deal management, and relationship intelligence solution for investment banks, advisory, and professional services firms."
+    },
+    {
+      "name": "Intapp Properties",
+      "type": "platform",
+      "description": "AI-powered platform for real assets firms managing the full investment lifecycle including deal evaluation, project execution, and portfolio intelligence."
+    },
+    {
+      "name": "Intapp Terms",
+      "type": "software",
+      "description": "Centrally stores and enforces client and vendor commitments, using AI to identify and categorize key terms of business."
+    },
+    {
+      "name": "Intapp Employee Compliance",
+      "type": "software",
+      "description": "Tracks outside business activities of employees for adherence to firm policies and regulatory requirements."
+    },
+    {
+      "name": "Intapp Intake",
+      "type": "software",
+      "description": "Streamlines new business acceptance with AI-powered workflows and data integrations."
+    },
+    {
+      "name": "Intapp Conflicts",
+      "type": "software",
+      "description": "AI-powered conflict checks for new business acceptance and risk management."
+    },
+    {
+      "name": "Intapp Walls for AI",
+      "type": "software",
+      "description": "Secures sensitive information and enforces ethical walls, information barriers, and access controls across firm systems."
+    },
+    {
+      "name": "Intapp Time",
+      "type": "software",
+      "description": "Streamlines time capture, enhances billing accuracy, and facilitates compliance with client requirements."
+    },
+    {
+      "name": "Intapp Billstream",
+      "type": "software",
+      "description": "Automates the prebilling process, generating accurate and compliant proforma invoices to improve realization rates."
+    },
+    {
+      "name": "Intapp Collaboration",
+      "type": "software",
+      "description": "Unified system integrating emails, documents, chats, and tasks across service lines with Microsoft 365 and SharePoint."
+    },
+    {
+      "name": "Intapp Workspaces",
+      "type": "software",
+      "description": "Enhances Microsoft Teams with engagement-focused hubs tailored for professional services firms."
+    },
+    {
+      "name": "Intapp Data Foundation",
+      "type": "platform",
+      "description": "Core data architecture managing, integrating, and analyzing proprietary and third-party data with connectivity to over 150 technology and data partners."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Integration with Microsoft 365, Teams, and SharePoint for collaboration and workspace products.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/INTA/profile",
   "origin": {
-    "leaf": "430293879dfda59ef0a4105a15ca859a5b7596507ad5536acb820d34eb958e99",
+    "leaf": "3e32d4535f6433dd42fd14a0b2103abee98c3435a34a6a48b22651ec6ed73ed3",
     "parent": "aa4e861c3cd583d69ec2301dd9962cf295067b7acf197c9b54eedd17b991a387",
-    "timestamp": "2026-04-12T03:12:55.632Z",
+    "timestamp": "2026-08-15T06:15:33.801Z",
     "source": "profile:0001565687",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/430293879dfda59ef0a4105a15ca859a5b7596507ad5536acb820d34eb958e99",
+    "verify": "https://origin.rootz.global/api/verify/3e32d4535f6433dd42fd14a0b2103abee98c3435a34a6a48b22651ec6ed73ed3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.632Z",
+    "exported_at": "2026-08-15T06:15:33.801Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

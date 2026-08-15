@@ -3,7 +3,7 @@
   "ticker": "TEAM",
   "name": "Atlassian Corp",
   "cik": "0001650372",
-  "summary": "Atlassian Corp develops team collaboration software enabling organizations to connect teams through a system of work. Its portfolio includes Jira, Confluence, Jira Service Management, Bitbucket, Loom, and Rovo (AI platform), all built on the Atlassian Cloud Platform. Serving over 300,000 customers worldwide, including over 80% of the Fortune 500, across 200+ countries, Atlassian targets software, IT operations, and business teams of all sizes.",
+  "summary": "Atlassian Corp develops team collaboration software enabling organizations to connect all teams through a system of work. Key products include Jira, Confluence, Jira Service Management, Loom, Bitbucket, Trello, Rovo (AI offering), and Compass. The company serves over 350,000 customers including over 85% of the Fortune 500 across 200+ countries, offering cloud, government cloud, isolated cloud, and data center deployment options.",
   "products": [
     {
       "name": "Jira",
@@ -74,6 +74,91 @@
       "name": "Atlassian Isolated Cloud",
       "type": "platform",
       "description": "Isolated cloud deployment option for customers with strict data residency and security needs."
+    },
+    {
+      "name": "Jira",
+      "type": "software",
+      "description": "Project and issue tracking for software and business teams to plan, build, and ship work."
+    },
+    {
+      "name": "Confluence",
+      "type": "software",
+      "description": "Team knowledge and collaboration platform for documentation and information sharing."
+    },
+    {
+      "name": "Jira Service Management",
+      "type": "software",
+      "description": "IT operations and service management platform for handling service requests and change management."
+    },
+    {
+      "name": "Loom",
+      "type": "software",
+      "description": "Video messaging and async communication tool for teams."
+    },
+    {
+      "name": "Bitbucket",
+      "type": "software",
+      "description": "Code collaboration and version control platform for software development teams."
+    },
+    {
+      "name": "Trello",
+      "type": "software",
+      "description": "Visual project management tool using boards, lists, and cards."
+    },
+    {
+      "name": "Rovo",
+      "type": "platform",
+      "description": "AI offering including enterprise search, conversational AI, AI agents, and a studio for building agents and automations."
+    },
+    {
+      "name": "Compass",
+      "type": "software",
+      "description": "Developer experience platform for managing software components and teams."
+    },
+    {
+      "name": "Jira Product Discovery",
+      "type": "software",
+      "description": "Product discovery and prioritization tool for product teams."
+    },
+    {
+      "name": "Guard",
+      "type": "software",
+      "description": "Security and compliance app for Atlassian cloud environments."
+    },
+    {
+      "name": "Focus",
+      "type": "software",
+      "description": "App included in Atlassian's portfolio for team collaboration workflows."
+    },
+    {
+      "name": "Talent",
+      "type": "software",
+      "description": "App included in Atlassian's portfolio for team-related functions."
+    },
+    {
+      "name": "Atlassian Cloud Platform",
+      "type": "platform",
+      "description": "Unified cloud foundation with shared data model (Teamwork Graph), AI gateway, and enterprise infrastructure for all Atlassian apps."
+    },
+    {
+      "name": "Teamwork Graph",
+      "type": "platform",
+      "description": "Intelligent unified data layer connecting contextualized teamwork data across Atlassian and non-Atlassian tools."
+    },
+    {
+      "name": "Atlassian Government Cloud",
+      "type": "platform",
+      "description": "Dedicated FedRAMP Moderate-compliant environment for U.S. government agencies and contractors."
+    },
+    {
+      "name": "Atlassian Isolated Cloud",
+      "type": "platform",
+      "description": "Single-tenant environment with dedicated compute, storage, and networking for enterprises with strict data protection needs."
+    },
+    {
+      "name": "Atlassian Marketplace",
+      "type": "platform",
+      "description": "Ecosystem marketplace offering over 6,000 third-party apps and integrations."
     }
   ],
   "partnerships": [
@@ -118,21 +203,69 @@
       "partnership_type": "strategic",
       "description": "Integration partner supporting actions such as scheduling Google Calendar meetings from Atlassian tools.",
       "start_date": null
+    },
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Integration and interoperability partnership mentioned as a key third-party platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Zoom",
+      "partnership_type": "strategic",
+      "description": "Integration partner for Atlassian's open and extensible platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Anthropic",
+      "partnership_type": "strategic",
+      "description": "AI model provider integrated through Atlassian's provider-agnostic AI Gateway.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cursor",
+      "partnership_type": "strategic",
+      "description": "Integration partner for Atlassian's open platform ecosystem.",
+      "start_date": null
+    },
+    {
+      "partner_name": "OpenAI",
+      "partnership_type": "strategic",
+      "description": "AI model provider integrated through Atlassian's provider-agnostic AI Gateway.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Salesforce",
+      "partnership_type": "strategic",
+      "description": "Integration partner for Atlassian's open and extensible platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Workday",
+      "partnership_type": "strategic",
+      "description": "Integration partner for Atlassian's open and extensible platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dropbox",
+      "partnership_type": "strategic",
+      "description": "Integration partner for Atlassian's open and extensible platform.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/TEAM/profile",
   "origin": {
-    "leaf": "b73daf1183b2f1c9992e504bacf6c3d110ff52bf599a818b3e9019fb1b6ef36c",
+    "leaf": "16eb716cbe29b60be47256dc87edfe1b1f5bbf463f15b4606f22e9c6b17cd713",
     "parent": "7095bb98d3edf2696d03a3cf8b87619fbf43b1a55904976ab7129f5816357e94",
-    "timestamp": "2026-04-12T03:12:54.923Z",
+    "timestamp": "2026-08-15T06:15:27.990Z",
     "source": "profile:0001650372",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b73daf1183b2f1c9992e504bacf6c3d110ff52bf599a818b3e9019fb1b6ef36c",
+    "verify": "https://origin.rootz.global/api/verify/16eb716cbe29b60be47256dc87edfe1b1f5bbf463f15b4606f22e9c6b17cd713",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.923Z",
+    "exported_at": "2026-08-15T06:15:27.990Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
