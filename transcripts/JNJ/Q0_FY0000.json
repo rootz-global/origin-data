@@ -311,17 +311,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/JNJ/transcripts",
   "origin": {
-    "leaf": "1129d05142f756b393917a6adf2df6fbbba2712838d907de65e7ea98bf0114d0",
+    "leaf": "7fcc78d7b69f39dec74c2b9fcfa10edbc65a13e4afc51c3729507e14681a7ec2",
     "parent": "cb8fa2bff26b58a15da6f1e60bc1ce4edfcfe31354a46e39c6d99be55beaf41ba81d953fe9b7a978aff93d9ee352f6ab",
-    "timestamp": "2026-08-15T06:16:09.925Z",
+    "timestamp": "2026-08-16T06:25:36.260Z",
     "source": "transcript:JNJ_JNJ-USQ_Transcript_2026-03-10.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/1129d05142f756b393917a6adf2df6fbbba2712838d907de65e7ea98bf0114d0",
+    "verify": "https://origin.rootz.global/api/verify/7fcc78d7b69f39dec74c2b9fcfa10edbc65a13e4afc51c3729507e14681a7ec2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-15T06:16:09.925Z",
+    "exported_at": "2026-08-16T06:25:36.260Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
