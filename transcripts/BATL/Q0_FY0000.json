@@ -98,17 +98,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BATL/transcripts",
   "origin": {
-    "leaf": "983078d6650278e7832f12ab9eae7c84f990583b41124b4fb994470d9792fc6e",
+    "leaf": "d4a88583e84cdedce65ae952859537127cb3ee13b7bc75a640b286f8b0251da5",
     "parent": "4062a656062fd151dfcda3c320919cde8c0429b9fbcc13ff9e1c5fa5082fff11d3d0d6eab06b1abc72babbdeeab98594",
-    "timestamp": "2026-08-16T06:25:21.485Z",
+    "timestamp": "2026-08-17T06:21:11.313Z",
     "source": "transcript:BATL_Battalion-Oil-Earnings-v5.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/983078d6650278e7832f12ab9eae7c84f990583b41124b4fb994470d9792fc6e",
+    "verify": "https://origin.rootz.global/api/verify/d4a88583e84cdedce65ae952859537127cb3ee13b7bc75a640b286f8b0251da5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-16T06:25:21.485Z",
+    "exported_at": "2026-08-17T06:21:11.313Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

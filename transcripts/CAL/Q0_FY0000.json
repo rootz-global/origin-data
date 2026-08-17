@@ -213,17 +213,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/CAL/transcripts",
   "origin": {
-    "leaf": "c31cb00c85bbae37029298851ceae710aa9fc2acd13bc42b2eae5dbe8e6804d4",
+    "leaf": "6c3637947a262c46f6cb8650099a82fbcfa8d6cc95f98cb76d37ce0224133899",
     "parent": "1c8531a4c866ee43829e5a11f1949296e8f0325a33ba086a218e2eece84c542f7c4554b4bc0c3a3fc0c1d869553890ff",
-    "timestamp": "2026-08-16T06:25:25.306Z",
+    "timestamp": "2026-08-17T06:21:12.755Z",
     "source": "transcript:CAL_Caleres-3Q25-Earnings-Script_FINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/c31cb00c85bbae37029298851ceae710aa9fc2acd13bc42b2eae5dbe8e6804d4",
+    "verify": "https://origin.rootz.global/api/verify/6c3637947a262c46f6cb8650099a82fbcfa8d6cc95f98cb76d37ce0224133899",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-16T06:25:25.306Z",
+    "exported_at": "2026-08-17T06:21:12.755Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

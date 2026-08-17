@@ -33,17 +33,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ILMN/transcripts",
   "origin": {
-    "leaf": "ef6c0cb064589b825ef1a7338d73d8add92a2e993e320305808e5210ef83989e",
+    "leaf": "242d35f3ae73c38d4dd0a00ac59d5dd4fff5ea467dcfd1e42d8a1244dca0e47a",
     "parent": "e84997b5d08e57deb02033ef05ba6e0ebd72902ce58a4cc2ec620990503a24ad200565f44a0473ddea2aece2feefe2d0",
-    "timestamp": "2026-08-16T06:25:34.860Z",
+    "timestamp": "2026-08-17T06:21:15.639Z",
     "source": "transcript:ILMN_ILMN-Q425-Earnings-Supplement.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ef6c0cb064589b825ef1a7338d73d8add92a2e993e320305808e5210ef83989e",
+    "verify": "https://origin.rootz.global/api/verify/242d35f3ae73c38d4dd0a00ac59d5dd4fff5ea467dcfd1e42d8a1244dca0e47a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-16T06:25:34.860Z",
+    "exported_at": "2026-08-17T06:21:15.639Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
