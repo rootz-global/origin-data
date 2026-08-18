@@ -3,20 +3,82 @@
   "ticker": "EXTR",
   "name": "EXTREME NETWORKS INC",
   "cik": "0001078271",
-  "summary": "PART I Item 1. B usiness Overview Extreme Networks, Inc. (EXTR) (collectively referred to as Extreme, Company, and as we, us and our) is a leader in AI-powered cloud networking, focused on delivering simple and secure solutions that help businesses address challenges and enable connections among devices, applications, and users. We push the boundaries of technology, leveraging the powers of artificial intelligence (AI), analytics, and automation and have industry leading support services. Tens o...",
+  "summary": "Extreme Networks (EXTR) is an AI-powered cloud-based networking company that designs, develops, and manufactures wired, wireless, and SD-WAN infrastructure equipment. It offers Extreme Platform ONE, a unified platform integrating networking, security, and AI; ExtremeCloud IQ for cloud management; universal switches and Wi-Fi 6/6E/7 access points; and fabric-based campus networking. The company serves enterprises across verticals including sports venues, hospitality, retail, education, government, healthcare, and manufacturing globally.",
+  "products": [
+    {
+      "name": "Extreme Platform ONE",
+      "type": "platform",
+      "description": "Unified enterprise platform integrating networking, security, analytics, and AI agents; generally available July 2025."
+    },
+    {
+      "name": "Extreme Agent ONE",
+      "type": "software",
+      "description": "Unified AI experience within Extreme Platform ONE with Coworker and Operator modes; announced May 2026."
+    },
+    {
+      "name": "ExtremeCloud IQ",
+      "type": "platform",
+      "description": "Cloud management platform conforming to ISO/IEC 27001, 27017, and 27701 standards; CSA STAR certified."
+    },
+    {
+      "name": "Universal Switches (8000/7000/5000/4000 Series, Industrial)",
+      "type": "hardware",
+      "description": "Enterprise-class switches supporting fabric or traditional networking with cloud or on-premises management."
+    },
+    {
+      "name": "Universal Wi-Fi 6/6E/7 APs (300/400 Series, 3000/4000/5000 Series)",
+      "type": "hardware",
+      "description": "Access points supporting campus or distributed deployments with cloud or on-premises management."
+    },
+    {
+      "name": "Extreme Platform ONE Security (Universal ZTNA)",
+      "type": "software",
+      "description": "Combines Cloud NAC and Zero Trust Network Access into a single SaaS security offering."
+    },
+    {
+      "name": "SD-WAN",
+      "type": "hardware",
+      "description": "Software-defined wide area network infrastructure equipment designed and manufactured by Extreme."
+    },
+    {
+      "name": "ExtremeCloud IQ (Subscription Tiers)",
+      "type": "service",
+      "description": "Value-based subscription tiers with poolable and portable licenses transferable between access points and switches."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Amazon Web Services (AWS)",
+      "partnership_type": "strategic",
+      "description": "ExtremeCloud IQ available on AWS as part of multi-cloud hosting options.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Google Cloud Platform (GCP)",
+      "partnership_type": "strategic",
+      "description": "ExtremeCloud IQ available on GCP as part of multi-cloud hosting options.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Microsoft Azure",
+      "partnership_type": "strategic",
+      "description": "ExtremeCloud IQ available on Microsoft Azure as part of multi-cloud hosting options.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/EXTR/profile",
   "origin": {
-    "leaf": "2d45def31043ca20511b77452c38806622ac44a9870f16c3621e94b36d832cc7",
+    "leaf": "734fd85c5245110e4909c8c66c16b82034a33cea5372ad0c17b3eaca8f345eaf",
     "parent": "d697a0a0843a4b920e31e5ddf0c0e398c3e1e6175a30ca6a789c03e131d09f7d",
-    "timestamp": "2026-04-12T03:12:55.650Z",
+    "timestamp": "2026-08-18T06:15:33.044Z",
     "source": "profile:0001078271",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2d45def31043ca20511b77452c38806622ac44a9870f16c3621e94b36d832cc7",
+    "verify": "https://origin.rootz.global/api/verify/734fd85c5245110e4909c8c66c16b82034a33cea5372ad0c17b3eaca8f345eaf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.650Z",
+    "exported_at": "2026-08-18T06:15:33.044Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

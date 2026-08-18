@@ -3,20 +3,65 @@
   "ticker": "SNDK",
   "name": "Sandisk Corp",
   "cik": "0002023554",
-  "summary": "PART I Separation from Western Digital Corporation Prior to February 21, 2025, we were wholly owned by Western Digital Corporation (WDC). As of February 21, 2025, we separated from WDC (the separation) and became a standalone publicly traded company, trading under the stock symbol SNDK on the Nasdaq Global Select Market. For more information about the separation, see Part II, Item 7., Managements Discussion and Analysis of Financial Condition and Results of Operation and Part II, Item 8., Note 1...",
+  "summary": "Sandisk Corp is a leading global semiconductor memory company with over 30 years of NAND flash technology innovation. It is a vertically integrated solutions provider offering solid-state drives (SSDs), embedded products, removable cards, USB drives, wafers, and components. Products serve Datacenter, Edge, and Consumer end markets, supporting AI workloads, cloud infrastructure, mobile devices, automotive, gaming, and consumer applications.",
+  "products": [
+    {
+      "name": "Enterprise SSDs",
+      "type": "hardware",
+      "description": "High-performance flash-based SSDs for datacenter servers, AI workloads, online transactions, and data analysis."
+    },
+    {
+      "name": "Client SSDs",
+      "type": "hardware",
+      "description": "SSDs for desktop and notebook PCs, gaming consoles, and set-top boxes."
+    },
+    {
+      "name": "Embedded Storage Products",
+      "type": "hardware",
+      "description": "Flash-based embedded storage for mobile phones, tablets, automotive, IoT, and industrial applications."
+    },
+    {
+      "name": "Removable Flash Cards",
+      "type": "hardware",
+      "description": "Memory cards for mobile phones, tablets, cameras, imaging systems, and gaming devices."
+    },
+    {
+      "name": "USB Flash Drives",
+      "type": "hardware",
+      "description": "High-performance, reliable USB drives for computing and consumer markets."
+    },
+    {
+      "name": "Wafers and Components",
+      "type": "hardware",
+      "description": "NAND flash wafers and components sold to OEM and channel customers."
+    },
+    {
+      "name": "Portable SSDs",
+      "type": "hardware",
+      "description": "Client portable SSDs with a range of capacities and performance characteristics for the consumer market."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Western Digital Corporation",
+      "partnership_type": "licensing",
+      "description": "Sandisk licenses the Western Digital, WD, and other brands from WDC for a limited transitional period post-separation.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/SNDK/profile",
   "origin": {
-    "leaf": "14eb8f270a95db6de27b1a7318beea8631a9b8eec85e01e91b07382d99e02fa7",
+    "leaf": "b848bd573eba8b0a77add1fad43612e816ec544dbb323bac29bc9a12572030e3",
     "parent": "6830e7dbbaeb6cb726583dd22a64f5aab6f98c0c179681e817e3e011325aae77",
-    "timestamp": "2026-04-12T03:12:54.728Z",
+    "timestamp": "2026-08-18T06:15:26.946Z",
     "source": "profile:0002023554",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/14eb8f270a95db6de27b1a7318beea8631a9b8eec85e01e91b07382d99e02fa7",
+    "verify": "https://origin.rootz.global/api/verify/b848bd573eba8b0a77add1fad43612e816ec544dbb323bac29bc9a12572030e3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.728Z",
+    "exported_at": "2026-08-18T06:15:26.946Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

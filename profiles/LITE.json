@@ -3,7 +3,7 @@
   "ticker": "LITE",
   "name": "Lumentum Holdings Inc.",
   "cik": "0001633978",
-  "summary": "Lumentum Holdings Inc. is a leading provider of optical and photonic products operating in two segments: Cloud & Networking and Industrial Tech. Its Cloud & Networking portfolio includes optical chips, components, modules, and subsystems for cloud data centers, AI/ML infrastructure, and telecom networks. Its Industrial Tech products include solid-state, fiber, diode, and gas lasers for 3D sensing, precision material processing, semiconductor fabrication, and electric vehicle production.",
+  "summary": "Lumentum Holdings Inc. is a global leader in optical and photonic technologies, providing components and systems for cloud, AI/ML, telecommunications, consumer, and industrial markets. Products include semiconductor laser chips, optical modules, optical circuit switches, wavelength management systems, and industrial lasers (short-pulse solid-state and kilowatt-class fiber lasers). These enable high-capacity optical links for data centers, DCI, telecom networks, and precision material processing for semiconductor fabrication, EV production, and advanced manufacturing.",
   "products": [
     {
       "name": "Optical and photonic chips, components, modules, subsystems",
@@ -44,21 +44,71 @@
       "name": "Coherent DSPs, ASICs, and optical transceivers",
       "type": "hardware",
       "description": "Products for telecommunications and datacenter infrastructure acquired from IPG Photonics telecom transmission product lines."
+    },
+    {
+      "name": "Semiconductor Laser Chips",
+      "type": "hardware",
+      "description": "Foundational laser chip components supplied to customers for integration into larger system solutions."
+    },
+    {
+      "name": "Laser Sub-assemblies",
+      "type": "hardware",
+      "description": "Sub-assembly components enabling system functionality in optical and photonic applications."
+    },
+    {
+      "name": "Line Subsystems",
+      "type": "hardware",
+      "description": "Subsystem components used in optical networking and communications infrastructure."
+    },
+    {
+      "name": "Wavelength Management Systems",
+      "type": "hardware",
+      "description": "Components for managing wavelengths in optical networking environments."
+    },
+    {
+      "name": "Optical Modules",
+      "type": "hardware",
+      "description": "Complete stand-alone optical modules for cloud data centers, AI/ML infrastructure, and network equipment."
+    },
+    {
+      "name": "Optical Circuit Switches",
+      "type": "hardware",
+      "description": "Complete switching systems for optical network infrastructure deployments."
+    },
+    {
+      "name": "Short-pulse Solid-state Lasers",
+      "type": "hardware",
+      "description": "Industrial ultrafast lasers used for micromachining and advanced material processing."
+    },
+    {
+      "name": "Kilowatt-class Fiber Lasers",
+      "type": "hardware",
+      "description": "High-power industrial lasers for metal cutting, welding, and advanced manufacturing applications."
+    },
+    {
+      "name": "Laser Emitters for 3D Sensing",
+      "type": "hardware",
+      "description": "Laser emitters used in 3D sensing applications for consumer electronics products."
+    },
+    {
+      "name": "Optical Chips and Subsystems",
+      "type": "hardware",
+      "description": "Optical chips supplied to cloud data center operators, AI/ML infrastructure providers, and network equipment manufacturers."
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/LITE/profile",
   "origin": {
-    "leaf": "fca21b373730292f2f504ee385e546bde11888247e563774c146f29e86eb3fc1",
+    "leaf": "9c793a982de5cb7f20005e2d3a515d7cb816c0b172e30efc4331b0bb09bed3b2",
     "parent": "582e8bc6d74af39e2d48210302da6a3fbec951899980332c28f9cd141e89fd2a",
-    "timestamp": "2026-04-12T03:12:54.785Z",
+    "timestamp": "2026-08-18T06:15:27.435Z",
     "source": "profile:0001633978",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/fca21b373730292f2f504ee385e546bde11888247e563774c146f29e86eb3fc1",
+    "verify": "https://origin.rootz.global/api/verify/9c793a982de5cb7f20005e2d3a515d7cb816c0b172e30efc4331b0bb09bed3b2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.785Z",
+    "exported_at": "2026-08-18T06:15:27.435Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

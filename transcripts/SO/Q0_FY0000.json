@@ -155,17 +155,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/SO/transcripts",
   "origin": {
-    "leaf": "56af0ed994d4dbafdb6d1c797e9097a60e5c680a567a6f5d5d3460d1d43171d2",
+    "leaf": "03fc5aa7d5b726b1395fc6e36051a626a404e481cf7056ab6b59c7e80cac738e",
     "parent": "66f7fe4d35a5efb75b82513b52ce94512bcc877cb4388d339606b1d0d40cd3ba8f4d5aa1525d73287b09ea1556bc4e91",
-    "timestamp": "2026-08-17T06:21:21.333Z",
+    "timestamp": "2026-08-18T06:16:04.346Z",
     "source": "transcript:SO_SO-2025-Q4-Earnings-Call-Final.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/56af0ed994d4dbafdb6d1c797e9097a60e5c680a567a6f5d5d3460d1d43171d2",
+    "verify": "https://origin.rootz.global/api/verify/03fc5aa7d5b726b1395fc6e36051a626a404e481cf7056ab6b59c7e80cac738e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-17T06:21:21.338Z",
+    "exported_at": "2026-08-18T06:16:04.346Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
