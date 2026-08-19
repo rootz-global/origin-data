@@ -3,20 +3,62 @@
   "ticker": "FN",
   "name": "Fabrinet",
   "cik": "0001408710",
-  "summary": "4 Item1A. Risk Factors 15 Item 1B. Unresolved Staff Comments 30 Item 1C. Cybersecurity 30 Item 2. Properties 32 Item 3. Legal Proceedings 32 Item 4. Mine Safety Disclosures 32 PART II Item 5. Market for Registrants Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 33 Item 6. [Reserved] 34 Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations 35 Item7A. Quantitative and Qualitative Disclosures about Market Risk 48 Item 8. F...",
+  "summary": "Fabrinet provides advanced optical packaging and precision optical, electro-mechanical, and electronic manufacturing services to OEMs of complex products including optical communication components, modules and sub-systems, industrial lasers, automotive components, medical devices, and sensors. The company offers process design and engineering, supply chain management, manufacturing, complex PCBA, advanced packaging, integration, final assembly, and testing. It also designs and fabricates customized optics, lenses, prisms, mirrors, laser components, and specialty glass products. Fiscal year 2026 revenues reached $4.64 billion, a 35.7% increase year-over-year.",
+  "products": [
+    {
+      "name": "ROADMs (Reconfigurable Optical Add-Drop Multiplexers)",
+      "type": "hardware",
+      "description": "Selective switching products enabling routing of voice, video, and data through fiber optic cables at various wavelengths and speeds."
+    },
+    {
+      "name": "Tunable Lasers, Transceivers, and Transponders",
+      "type": "hardware",
+      "description": "Eliminate need to stock individual fixed wavelength optical transceivers and transponders, providing cost savings to service providers."
+    },
+    {
+      "name": "Active Optical Cables",
+      "type": "hardware",
+      "description": "High-speed interconnect for data centers and computing clusters, supporting Infiniband, Ethernet, fiber channel, and optical backplane connectivity."
+    },
+    {
+      "name": "Industrial Lasers",
+      "type": "hardware",
+      "description": "Solid state, diode-pumped, gas, and fiber lasers for semiconductor processing, biotechnology, metrology, and material processing applications."
+    },
+    {
+      "name": "Automotive and Medical Sensors",
+      "type": "hardware",
+      "description": "Differential pressure, micro-gyro, fuel sensors for automobiles, and non-contact temperature measurement sensors for the medical industry."
+    },
+    {
+      "name": "Customized Optics",
+      "type": "hardware",
+      "description": "Application-specific crystals, lenses, prisms, mirrors, laser components, and substrates sold to OEM customers and in the merchant market."
+    },
+    {
+      "name": "Customized Glass",
+      "type": "hardware",
+      "description": "Custom and standard borosilicate, clear fused quartz, and synthetic fused silica glass products sold to OEM customers and in the merchant market."
+    },
+    {
+      "name": "Customized Manufacturing Software Platform",
+      "type": "software",
+      "description": "Proprietary platform allowing customers to remotely monitor yields, inventory, work-in-progress status, and vendor quality data in real time."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/FN/profile",
   "origin": {
-    "leaf": "e038c985d227c5ae6ec8482a2ef8e31e2959ad92809f70c3ec6e85e71228452e",
+    "leaf": "21213328165e6430d5fc36f14765160d62d7d4d34e73e0ceda42c0dede36c949",
     "parent": "f8a3b6b6a180dcdd4fdb9c2be727fdbd3b9fa1e8268d7dc0b1078d2e53094a8c",
-    "timestamp": "2026-04-12T03:12:54.915Z",
+    "timestamp": "2026-08-19T06:16:33.425Z",
     "source": "profile:0001408710",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/e038c985d227c5ae6ec8482a2ef8e31e2959ad92809f70c3ec6e85e71228452e",
+    "verify": "https://origin.rootz.global/api/verify/21213328165e6430d5fc36f14765160d62d7d4d34e73e0ceda42c0dede36c949",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.915Z",
+    "exported_at": "2026-08-19T06:16:33.425Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

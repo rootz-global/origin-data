@@ -3,20 +3,82 @@
   "ticker": "MRCY",
   "name": "MERCURY SYSTEMS INC",
   "cik": "0001049521",
-  "summary": "3 Item1A. Risk Factors 13 Item 1B. Unresolved Staff Comments 25 Item 1C. Cybersecurity 25 Item 2. Properties 26 Item 3. Legal Proceedings 26 Item 4. Mine Safety Disclosures 26 Item4.1. Information About Our Executive Officers 26 PART II 28 Item 5. Market for Registrants Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 28 Item 6. [Reserved] 28 Item 7. Managements Discussion and Analysis of Financial Condition and Results of Operations 29 Item7A. Quantitative an...",
+  "summary": "Mercury Systems is a global aerospace and defense electronics company headquartered in Andover, Massachusetts. It provides mission-critical signal and data processing solutions ranging from silicon to systems, including RF front ends, embedded processing boards, rugged servers, avionics mission computers, microwave components, and secure subsystems. It sells to top U.S. and European defense prime contractors, the U.S. government, and OEM commercial aerospace companies for applications including radar, electronic warfare, avionics, weapons, and C4I.",
+  "products": [
+    {
+      "name": "Mercury Processing Platform",
+      "type": "platform",
+      "description": "End-to-end suite of mission-critical processing technologies spanning signal, compute, data management, display, and secure capabilities."
+    },
+    {
+      "name": "BuiltSECURE",
+      "type": "hardware",
+      "description": "Technology providing advanced cryptography, secure boot, and physical protection to mitigate reverse engineering and cyber threats."
+    },
+    {
+      "name": "BuiltSAFE",
+      "type": "hardware",
+      "description": "Safety-certifiable processing systems designed up to the highest design assurance levels."
+    },
+    {
+      "name": "Embedded Processing Boards",
+      "type": "hardware",
+      "description": "Modules and sub-assemblies for processing, networking, and graphics display using open standards."
+    },
+    {
+      "name": "RF and Microwave Components",
+      "type": "hardware",
+      "description": "Components including power amplifiers, limiters, switches, oscillators, filters, MMICs, and digital/analog converters."
+    },
+    {
+      "name": "Rugged Servers and Avionics Mission Computers",
+      "type": "hardware",
+      "description": "Ruggedized compute hardware for harsh aerospace and defense environments."
+    },
+    {
+      "name": "Integrated Solutions/Subsystems",
+      "type": "hardware",
+      "description": "Pre-integrated subsystems combining components, modules, and software for sensor processing, aviation, and C4I applications."
+    },
+    {
+      "name": "Model-Based Systems Engineering (MBSE)",
+      "type": "service",
+      "description": "Design approach to decrease time and cost in developing and deploying military and aerospace platforms."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Altera",
+      "partnership_type": "OEM",
+      "description": "Uses latest Altera programmable solutions in embedded high-performance computing products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "AMD",
+      "partnership_type": "OEM",
+      "description": "Uses AMD FPGAs in embedded processing and computing products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NVIDIA",
+      "partnership_type": "OEM",
+      "description": "Uses NVIDIA GPU products in embedded high-performance computing solutions.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/MRCY/profile",
   "origin": {
-    "leaf": "2c77f1de10b50cc1e24990739174d95a418a033b12e99634a52454de5ec8d270",
+    "leaf": "7789fdb0fe0af5070bb2b89b821720fca3923e7c6121c2344dd22cfde82b15c2",
     "parent": "31374eb23480b5b3863d12a9541966485fbdb914c23104f3ac0cf854b830d85c",
-    "timestamp": "2026-04-12T03:12:55.325Z",
+    "timestamp": "2026-08-19T06:16:50.157Z",
     "source": "profile:0001049521",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/2c77f1de10b50cc1e24990739174d95a418a033b12e99634a52454de5ec8d270",
+    "verify": "https://origin.rootz.global/api/verify/7789fdb0fe0af5070bb2b89b821720fca3923e7c6121c2344dd22cfde82b15c2",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.325Z",
+    "exported_at": "2026-08-19T06:16:50.157Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

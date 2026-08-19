@@ -3,20 +3,82 @@
   "ticker": "AXIL",
   "name": "Axil Brands, Inc.",
   "cik": "0001718500",
-  "summary": "PART I . General AXIL is engaged in the manufacturing, marketing, sale, and distribution of innovative hearing and audio enhancement and protection products, as well as professional-grade hair and skin care products under various trademarks and brands. Previously, on June 16, 2022, the Company acquired substantially all of the assets of Axil & Associated Brands Corp. (A&A), a leader in hearing and audio enhancement and protection, which marked our initial entry into the hearing technology market...",
+  "summary": "AXIL Brands, Inc. manufactures, markets, and distributes high-tech hearing enhancement and protection products under the AXIL brand, as well as professional-grade hair and skin care products under the Reviv3 Procare brand, and provides marketing services. Key products include Bluetooth-enabled earbuds, earmuffs, and passive earplugs. The company sells direct-to-consumer via goaxil.com, third-party e-commerce platforms, and approximately 6,000 brick-and-mortar retail stores including Walmart locations.",
+  "products": [
+    {
+      "name": "GS Extreme 3.0",
+      "type": "hardware",
+      "description": "Bluetooth-enabled earbuds for sound enhancement and hearing protection."
+    },
+    {
+      "name": "AXIL X30 LT",
+      "type": "hardware",
+      "description": "Dual-mode in-ear hearing protection and enhancement device with up to 25 dB noise reduction."
+    },
+    {
+      "name": "XCOR",
+      "type": "hardware",
+      "description": "True wireless digital earbuds with touch control."
+    },
+    {
+      "name": "MX Series Earmuffs",
+      "type": "hardware",
+      "description": "Bluetooth earmuffs with HearPRO digital hearing protection technology."
+    },
+    {
+      "name": "X-PRO X20 passive plugs",
+      "type": "hardware",
+      "description": "Passive earplugs with SoundShield filter."
+    },
+    {
+      "name": "X30i passive plugs",
+      "type": "hardware",
+      "description": "Passive earplugs with SoundShield filter."
+    },
+    {
+      "name": "CRX digital hearing protection platform",
+      "type": "platform",
+      "description": "New digital hearing protection platform targeting public safety and security markets."
+    },
+    {
+      "name": "Reviv3 Procare hair and skin care products",
+      "type": "hardware",
+      "description": "Professional-grade shampoos, conditioners, scalp treatments, styling aids, and skin health solutions."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Walmart",
+      "partnership_type": "strategic",
+      "description": "Expanded retail partnership launching MX PRO and MX Passive models across approximately 1,250 Walmart stores.",
+      "start_date": null
+    },
+    {
+      "partner_name": "U.S. Marine Corps Exchange (MCX)",
+      "partnership_type": "strategic",
+      "description": "Distribution agreement providing AXIL full product line to MCX locations beginning fiscal Q1 2027.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Major national salon chain in Canada",
+      "partnership_type": "strategic",
+      "description": "Partnership entered during fiscal 2026 to distribute Reviv3 Procare hair and skin care products across Canada.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/AXIL/profile",
   "origin": {
-    "leaf": "76da57de8bd83ae3dc881cf9c723cdedcc7395e06a46afa88623b155e70f42f6",
+    "leaf": "c435a3cef38479a453fe9c482b58d973758207553767f5f6ba9c16ad8e6abfd5",
     "parent": "558c373450b62c6f47151da40d6b0db3f4168a1ffeb22c58bd2583f666a09aaf",
-    "timestamp": "2026-04-12T03:12:57.832Z",
+    "timestamp": "2026-08-19T06:18:02.639Z",
     "source": "profile:0001718500",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/76da57de8bd83ae3dc881cf9c723cdedcc7395e06a46afa88623b155e70f42f6",
+    "verify": "https://origin.rootz.global/api/verify/c435a3cef38479a453fe9c482b58d973758207553767f5f6ba9c16ad8e6abfd5",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.832Z",
+    "exported_at": "2026-08-19T06:18:02.639Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
