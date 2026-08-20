@@ -51,17 +51,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AXP/transcripts",
   "origin": {
-    "leaf": "56326255d0ee6a0ab41be2e6fcbd547b73f326d028906a5b0ecfb925027cd0ab",
+    "leaf": "b8f89a5f35f7412e62b4c58aca84f42ec8c3fc235616d97fed1c472c29ce218f",
     "parent": "ae280c3c253188360e1ba2b9db9d0dfd08917bbad986551341c0c9e6333563761e9f6d6909a9d5f234749d083691ed70",
-    "timestamp": "2026-08-19T06:18:53.960Z",
+    "timestamp": "2026-08-20T06:19:06.149Z",
     "source": "transcript:AXP_Q4-2025-Earnings-Tables.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/56326255d0ee6a0ab41be2e6fcbd547b73f326d028906a5b0ecfb925027cd0ab",
+    "verify": "https://origin.rootz.global/api/verify/b8f89a5f35f7412e62b4c58aca84f42ec8c3fc235616d97fed1c472c29ce218f",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-19T06:18:53.960Z",
+    "exported_at": "2026-08-20T06:19:06.149Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

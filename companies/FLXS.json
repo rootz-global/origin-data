@@ -12,12 +12,17 @@
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": "General Flexsteel Industries, Inc., and Subsidiaries (the Company) is one of the largest manufacturers, importers, and marketers of residential furniture products in the United States. Product offerings include a wide variety of furniture such as sofas, loveseats, chairs, reclining rocking chairs, swivel rockers, sofa beds, convertible bedding units, occasional tables, desks, dining tables and chairs, kitchen storage, bedroom furniture, and outdoor furniture. A featured component in most of the ...",
-  "tags": [],
+  "summary": "Flexsteel Industries, Inc. is one of the largest U.S. residential furniture manufacturers, importers, and marketers. The company offers stationary and motion sofas, loveseats, chairs, sectionals, bedroom furniture, dining tables, occasional tables, and kitchen storage under brands including Flexsteel, Zecliner, Statements, Zen, Perfect Match, and Pulse. Products feature its patented Blue Steel Spring technology and are distributed through retail partners and online channels nationwide.",
+  "tags": [
+    "residential-furniture",
+    "u.s.-retail-furniture-market",
+    "online-furniture-sales",
+    "blue-steel-spring-(patented-spring-technology)"
+  ],
   "peak_metrics": {
     "market_cap_usd": null,
     "market_cap_date": null,
-    "employees": 30,
+    "employees": 930,
     "employees_date": null,
     "rd_spend_usd": null,
     "rd_spend_year": null
@@ -25,17 +30,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FLXS",
   "origin": {
-    "leaf": "676e2569952569d3c43d486399e7989dc95c1673f1cbd002e771a89d6b0a399c",
-    "parent": "569c46be1c5995070c81a183caf5eb0e5261f239fc02b3074d8b6dd972796100",
-    "timestamp": "2026-04-12T03:12:51.811Z",
-    "source": "0000950170-25-110965",
+    "leaf": "31be0afd1bc532a711f8090178c2d1d832848f32cef67fb5b2f586803b4896cf",
+    "parent": "41aa6961b821b5c58b2a506354fa210bcc7c83b3fd37a08780d37f3661fc5eca",
+    "timestamp": "2026-08-20T06:15:41.091Z",
+    "source": "0000950170-25-110965, 0001193125-26-357097",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/676e2569952569d3c43d486399e7989dc95c1673f1cbd002e771a89d6b0a399c",
+    "verify": "https://origin.rootz.global/api/verify/31be0afd1bc532a711f8090178c2d1d832848f32cef67fb5b2f586803b4896cf",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:51.811Z",
+    "exported_at": "2026-08-20T06:15:41.091Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -125,17 +125,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/BDC/transcripts",
   "origin": {
-    "leaf": "bd0d406725470657b426b5373d757b7c23029d1546362454dc35a0287df03c1a",
+    "leaf": "188ecb4399352ac053a8e288afb36e7fe9dc77260435f258c6bcb1815ea87afe",
     "parent": "a893ea70cdb343d7c617fc645a93058861e3aa162124bcf7f7896887f72fc9550d06906280219e0c06e393a1ce25e02e",
-    "timestamp": "2026-08-19T06:18:54.083Z",
+    "timestamp": "2026-08-20T06:19:06.342Z",
     "source": "transcript:BDC_Belden-Q4-2025-Earnings-Transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bd0d406725470657b426b5373d757b7c23029d1546362454dc35a0287df03c1a",
+    "verify": "https://origin.rootz.global/api/verify/188ecb4399352ac053a8e288afb36e7fe9dc77260435f258c6bcb1815ea87afe",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-19T06:18:54.083Z",
+    "exported_at": "2026-08-20T06:19:06.342Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

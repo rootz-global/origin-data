@@ -3,20 +3,72 @@
   "ticker": "EL",
   "name": "ESTEE LAUDER COMPANIES INC",
   "cik": "0001001250",
-  "summary": "PARTI . The Este Lauder Companies Inc., founded in 1946 by Este and Joseph Lauder, is one of the worlds leading manufacturers, marketers and sellers of quality skin care, makeup, fragrance and hair care products. We are a steward of over 20 luxury and prestige brands globally.Since the initial launch of the Este Lauder brand in the United States, we have significantly expanded our consumer reach to approximately 150 countries and territories. We operate as a wholesaler, with our products sold in...",
+  "summary": "The Estée Lauder Companies Inc., founded in 1946, is a leading global manufacturer, marketer, and seller of prestige skin care, makeup, fragrance, and hair care products. Operating over 20 luxury and prestige brands, including Estée Lauder, MAC, Clinique, La Mer, and Jo Malone London, the company sells products in approximately 150 countries through wholesale channels, freestanding stores, brand websites, and third-party online platforms.",
+  "products": [
+    {
+      "name": "Skin Care",
+      "type": "hardware",
+      "description": "Moisturizers, serums, cleansers, toners, eye care, body care, exfoliators, acne correctors, facial masks and sun care products."
+    },
+    {
+      "name": "Makeup",
+      "type": "hardware",
+      "description": "Foundations, powders, concealers, lipsticks, mascaras, eyeshadows, eyeliners, brushes and related makeup tools."
+    },
+    {
+      "name": "Fragrance",
+      "type": "hardware",
+      "description": "Parfum, eau de parfum, eau de toilette, eau de cologne, body spray, lotions, creams, powders, candles and soaps."
+    },
+    {
+      "name": "Hair Care",
+      "type": "hardware",
+      "description": "Shampoos, conditioners, styling products, treatments, finishing sprays and hair color products."
+    },
+    {
+      "name": "TOM FORD Beauty",
+      "type": "hardware",
+      "description": "Luxury fragrance, color cosmetics, mens grooming products and skin care under licensed TOM FORD brand."
+    },
+    {
+      "name": "The Ordinary",
+      "type": "hardware",
+      "description": "Ingredient-focused skin care brand under DECIEM portfolio targeting functional beauty consumers."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Dr. Andrew Weil",
+      "partnership_type": "licensing",
+      "description": "Origins has a license agreement to develop and sell beauty products using Dr. Andrew Weil's name.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Balmain S.A.",
+      "partnership_type": "licensing",
+      "description": "License agreement established in 2022 to develop Balmain Beauty luxury fragrance and beauty products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Forest Essentials",
+      "partnership_type": "strategic",
+      "description": "Minority investment in India-based Ayurvedic skin care brand; agreement signed to acquire remaining interest subject to regulatory approvals.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/EL/profile",
   "origin": {
-    "leaf": "7304be9d625dd15f4e94d83c6f786b266988d0535e44c0a891dae0097b9d6fec",
+    "leaf": "fa0f766e8de6ebcfc2c500ba91fde024f5bc37b21f82c1e838e5f18ca6353b95",
     "parent": "81ec6b4715b401a55b47fcd8e6a1f106f044aed16b55872ee698ef591b5fb700",
-    "timestamp": "2026-04-12T03:12:54.863Z",
+    "timestamp": "2026-08-20T06:16:54.149Z",
     "source": "profile:0001001250",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/7304be9d625dd15f4e94d83c6f786b266988d0535e44c0a891dae0097b9d6fec",
+    "verify": "https://origin.rootz.global/api/verify/fa0f766e8de6ebcfc2c500ba91fde024f5bc37b21f82c1e838e5f18ca6353b95",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.863Z",
+    "exported_at": "2026-08-20T06:16:54.149Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

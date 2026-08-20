@@ -3,20 +3,61 @@
   "ticker": "EKSO",
   "name": "EKSO BIONICS HOLDINGS, INC.",
   "cik": "0001549084",
-  "summary": "PART I Company Background Founded in 2005, we are a Nevada corporation thatdesigns, develops, and markets exoskeleton products that augment human strength, endurance and mobility. The primary end market for ourexoskeleton technology ishealthcare, where our technology primarily serves peoplewith physical disabilities or impairmentsin both physical rehabilitation and mobility. The majority of our sales are generated from our Enterprise Health products, which includes the sales of products and serv...",
+  "summary": "ChronoScale Corporation (formerly Ekso Bionics Holdings, Inc.) operates a Cloud Business providing GPU computing solutions for AI, machine learning, rendering, and HPC workloads through NVIDIA H100 GPU infrastructure across colocation centers in Colorado, Minnesota, and Utah. The company has one primary customer, Together AI, with approximately 6,144 deployed GPUs. It is divesting its Legacy Ekso Business, which designs and markets exoskeleton products for healthcare rehabilitation and industrial applications.",
+  "products": [
+    {
+      "name": "GPU-as-a-Service",
+      "type": "service",
+      "description": "Dedicated GPU-accelerated infrastructure provided to customers on a contracted basis for AI, ML, and HPC workloads."
+    },
+    {
+      "name": "Token Factory",
+      "type": "platform",
+      "description": "Managed inference platform enabling usage-based AI compute consumption measured on a per-token basis."
+    },
+    {
+      "name": "NeoCloud Platform (NCP)",
+      "type": "platform",
+      "description": "Infrastructure layer comprising leased data centers, secured power capacity, and network connectivity for AI workloads."
+    },
+    {
+      "name": "ChronoScale Foundry",
+      "type": "platform",
+      "description": "Managed enterprise AI platform enabling organizations to build, run, and govern agentic AI workflows within their own environment."
+    },
+    {
+      "name": "Ekso Exoskeleton Products",
+      "type": "hardware",
+      "description": "Robotic exoskeleton products for neurological rehabilitation, personal mobility, and industrial applications (Legacy Ekso Business, held for sale)."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Two-year strategic partnership to support deployment of approximately 50 megawatts of AI compute capacity using NVIDIA GB300 systems.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Together AI",
+      "partnership_type": "strategic",
+      "description": "Primary customer under a master terms of service agreement providing access to 6,144 NVIDIA H100 GPUs across three colocation centers.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/EKSO/profile",
   "origin": {
-    "leaf": "3092cf594e12268325b225db757c958a8b48c102f51a0d78174b0e6f588ab7a2",
+    "leaf": "143dea2ea4a99a7584a4fae76cef570e024cf7786850a077e14bbddbafff756c",
     "parent": "0b3632cb7ec1f291e126942b29ada4548430caf85e8c3210924ca075e602d68b",
-    "timestamp": "2026-04-12T03:12:57.946Z",
+    "timestamp": "2026-08-20T06:18:19.017Z",
     "source": "profile:0001549084",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/3092cf594e12268325b225db757c958a8b48c102f51a0d78174b0e6f588ab7a2",
+    "verify": "https://origin.rootz.global/api/verify/143dea2ea4a99a7584a4fae76cef570e024cf7786850a077e14bbddbafff756c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:57.946Z",
+    "exported_at": "2026-08-20T06:18:19.017Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,20 +3,86 @@
   "ticker": "INBS",
   "name": "INTELLIGENT BIO SOLUTIONS INC.",
   "cik": "0001725430",
-  "summary": ". Intelligent Bio Solutions Inc. and its wholly owned Delaware subsidiary, GBS Operations Inc., were each formed on December 5, 2016, under the laws of the state of Delaware. The Companys Australian subsidiary, Intelligent Bio Solutions (APAC) Pty Ltd, was formed on August 4, 2016, under the laws of New South Wales, Australia and was renamed to Intelligent Bio Solutions (APAC) Pty Ltd on January 6, 2023. On October 4, 2022, INBS acquired Intelligent Fingerprinting Limited (IFP), a company regist...",
+  "summary": "Intelligent Bio Solutions Inc. (INBS) is a medical technology company focused on non-invasive testing and screening solutions. Its primary commercial product is the Intelligent Fingerprinting Drug Screening System (IFP System), a portable fingerprint sweat-based diagnostic tool that detects drugs of abuse including opiates, cocaine, methamphetamine, benzodiazepines, cannabis, methadone, and buprenorphine. The system uses a single-use cartridge and handheld reader, providing results in under ten minutes. INBS operates globally, serving safety-critical industries, rehabilitation, and judicial organizations, with commercial availability in select markets outside the United States.",
+  "products": [
+    {
+      "name": "Intelligent Fingerprinting Drug Screening System (IFP System)",
+      "type": "hardware",
+      "description": "Non-invasive fingerprint sweat-based drug screening system using a single-use cartridge and portable reader, detecting multiple drugs of abuse with results in under ten minutes."
+    },
+    {
+      "name": "Intelligent Fingerprinting DSR-Plus (IFP Reader)",
+      "type": "hardware",
+      "description": "Portable handheld analysis unit that reads IFP drug screening cartridges and provides on-screen results in under ten minutes."
+    },
+    {
+      "name": "Biosensor Platform Technology (BPT)",
+      "type": "platform",
+      "description": "Licensed biosensor platform using a printable modified organic thin-film transistor strip to detect multiple biological analytes; development currently postponed pending licensing resolution."
+    },
+    {
+      "name": "SmarTest Patch",
+      "type": "hardware",
+      "description": "Non-invasive drug detection patch product added to INBS portfolio, distributed internationally outside the U.S. and Canada via agreement with SMARTOX."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Syrma Johari MedTech Ltd.",
+      "partnership_type": "OEM",
+      "description": "Strategic manufacturing partnership to support and scale production of the IFP Reader, expected to support long-term margin improvement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "CenExel Clinical Research, Inc.",
+      "partnership_type": "development",
+      "description": "Clinical research partner engaged to conduct Method Comparison Study and Interference Study supporting FDA 510(k) submission for IFP System.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Cliantha Research",
+      "partnership_type": "development",
+      "description": "Clinical research partner engaged to support FDA 510(k) submission clinical study program for IFP System detection of opiate codeine.",
+      "start_date": null
+    },
+    {
+      "partner_name": "SMARTOX",
+      "partnership_type": "strategic",
+      "description": "Texas-based drug and alcohol screening company; global distribution agreement for SmarTest Patch in markets outside the U.S. and Canada.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Vlepis Pty Ltd",
+      "partnership_type": "strategic",
+      "description": "Non-exclusive strategic alliance with Australian medical technology company specializing in wearable patch technologies to enter consumer health monitoring market.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Bouygues UK",
+      "partnership_type": "strategic",
+      "description": "Partnership for deployment of INBS fingerprint drug screening technology across UK operations of this subsidiary of Bouygues Construction.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Life Science Biosensor Diagnostics Pty Ltd (LSBD)",
+      "partnership_type": "licensing",
+      "description": "Exclusive license in APAC Region for biosensor platform technology; licensing uncertain due to LSBD liquidation with IP reverting to University of Newcastle.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/INBS/profile",
   "origin": {
-    "leaf": "d9f9aceff40170cfcb27cc516513b666133546c5fbf3fd6459b89ed1451b16e3",
+    "leaf": "bb6f4b96b9cbcc4cd6f4a3cbf020291d6ccfd2b8277a276d56f656980f601e46",
     "parent": "96f6a60bba360765d76c767f47c1addab0fe0774d31ba15a0d44cbdf161c4273",
-    "timestamp": "2026-04-12T03:12:58.693Z",
+    "timestamp": "2026-08-20T06:18:37.413Z",
     "source": "profile:0001725430",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d9f9aceff40170cfcb27cc516513b666133546c5fbf3fd6459b89ed1451b16e3",
+    "verify": "https://origin.rootz.global/api/verify/bb6f4b96b9cbcc4cd6f4a3cbf020291d6ccfd2b8277a276d56f656980f601e46",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.693Z",
+    "exported_at": "2026-08-20T06:18:37.413Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
