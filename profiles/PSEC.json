@@ -3,20 +3,61 @@
   "ticker": "PSEC",
   "name": "PROSPECT CAPITAL CORP",
   "cik": "0001287032",
-  "summary": "PART I In this Annual Report, the terms Prospect, the Company, we, us and our mean Prospect Capital Corporation and all entities included in our consolidated financial statements, unless the context specifically requires otherwise. General Prospect is a financial services company that primarily lends to and invests in middle market privately-held companies. We are a closed-end investment company incorporated in Maryland. We have elected to be regulated as a business development company (BDC) und...",
+  "summary": "Prospect Capital Corporation is a closed-end, non-diversified business development company (BDC) incorporated in Maryland that primarily lends to and invests in U.S. middle market privately-held companies. It focuses on senior and secured first lien loans, second lien loans, and equity-linked investments. It also invests in REITs through National Property REIT Corp. (NPRC) and has historically invested in CLO equity tranches. As of June 30, 2026, it had approximately $6.4 billion in total assets.",
+  "products": [
+    {
+      "name": "Senior and Secured First Lien Loans",
+      "type": "service",
+      "description": "Primary lending product to U.S. middle market companies, typically less than $250 million per investment."
+    },
+    {
+      "name": "Second Lien Loans",
+      "type": "service",
+      "description": "Secondary secured lending to middle market companies as a lesser portion of the portfolio."
+    },
+    {
+      "name": "Equity and Equity-Linked Investments",
+      "type": "service",
+      "description": "Includes convertible debt, preferred equity, common equity, and warrants with capital-appreciation potential."
+    },
+    {
+      "name": "REIT Investments via NPRC",
+      "type": "service",
+      "description": "Investments in multi-family and tenant-diversified real estate properties through National Property REIT Corp."
+    },
+    {
+      "name": "CLO Investments",
+      "type": "service",
+      "description": "Historical investments in equity and junior debt tranches of collateralized loan obligations; significantly exited."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Prospect Capital Management L.P.",
+      "partnership_type": "strategic",
+      "description": "External investment adviser managing day-to-day operations and investment advisory services under the Investment Advisory Agreement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Prospect Administration LLC",
+      "partnership_type": "strategic",
+      "description": "Wholly-owned subsidiary of Investment Adviser providing administrative services, facilities, and managerial assistance to portfolio companies.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/PSEC/profile",
   "origin": {
-    "leaf": "b76ac53513c3038ae924a19fec3e4f4e52fcf2ccf551cdba22089326c765e563",
+    "leaf": "706453e57dc6d0911f2bd7d5d0fc483c628551a7e1e91c695008941bff787583",
     "parent": "6b1244a0950ce04cf1097359704795ad8d1553e6aa06d688b639c27c4b2d4ae9",
-    "timestamp": "2026-04-13T06:15:06.982Z",
+    "timestamp": "2026-08-21T06:18:12.518Z",
     "source": "profile:0001287032",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/b76ac53513c3038ae924a19fec3e4f4e52fcf2ccf551cdba22089326c765e563",
+    "verify": "https://origin.rootz.global/api/verify/706453e57dc6d0911f2bd7d5d0fc483c628551a7e1e91c695008941bff787583",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-13T06:15:06.982Z",
+    "exported_at": "2026-08-21T06:18:12.518Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

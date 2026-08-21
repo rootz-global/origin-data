@@ -3,7 +3,7 @@
   "ticker": "BILL",
   "name": "BILL Holdings, Inc.",
   "cik": "0001786352",
-  "summary": "BILL Holdings, Inc. is a leading financial operations platform for small and midsize businesses (SMBs), headquartered in San Jose, California. Its integrated, AI-enabled platform automates accounts payable, accounts receivable, and spend and expense management. Products include BILL Spend and Expense (corporate cards and expense management). As of June 30, 2025, approximately 493,800 businesses used its solutions, processing approximately $330 billion in Total Payment Volume during fiscal 2025, with 8.3 million network members.",
+  "summary": "BILL Holdings, Inc. is an intelligent finance platform serving nearly 479,300 small and midsize businesses, automating accounts payable, accounts receivable, spend and expense management, and payments. Products include AP/AR automation, BILL Spend and Expense (charge cards and budgeting), BILL AI with AI agents, and BILL Travel. The platform processed approximately $371.3 billion in Total Payment Volume in fiscal 2026 and supports over 9.2 million network members.",
   "products": [
     {
       "name": "BILL Accounts Payable Automation",
@@ -19,6 +19,41 @@
       "name": "BILL Spend and Expense",
       "type": "software",
       "description": "Provides smart corporate cards, budget monitoring, payment management, and eliminates manual expense reports."
+    },
+    {
+      "name": "BILL AP Automation",
+      "type": "platform",
+      "description": "Automates accounts payable from invoice receipt through approvals, payment, and accounting system sync."
+    },
+    {
+      "name": "BILL AR Automation",
+      "type": "platform",
+      "description": "Automates accounts receivable including invoice creation, delivery, funds collection, and accounting sync."
+    },
+    {
+      "name": "BILL Spend and Expense",
+      "type": "platform",
+      "description": "Spend and expense management with charge cards, budget controls, and reimbursement tools for SMBs."
+    },
+    {
+      "name": "BILL Divvy Card",
+      "type": "service",
+      "description": "Business-purpose Mastercard and Visa charge cards issued through partner banks for employee expense management."
+    },
+    {
+      "name": "BILL AI",
+      "type": "platform",
+      "description": "Suite of AI agents automating SMB workflows including W-9 filings, reconciliations, and invoice coding."
+    },
+    {
+      "name": "BILL Travel",
+      "type": "service",
+      "description": "Travel management offering enabling employees to book trips and track expenses through the BILL platform."
+    },
+    {
+      "name": "Supplier Payments Plus",
+      "type": "service",
+      "description": "Enhanced digital payment acceptance product with expanded controls and preferences for suppliers."
     }
   ],
   "partnerships": [
@@ -51,21 +86,51 @@
       "partnership_type": "strategic",
       "description": "BILL integrates with payment processors to facilitate ACH, check, card, and wire transactions.",
       "start_date": null
+    },
+    {
+      "partner_name": "Paychex",
+      "partnership_type": "strategic",
+      "description": "Embed 2.0 partnership to deploy BILL platform capabilities within Paychex's third-party platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Oracle NetSuite",
+      "partnership_type": "strategic",
+      "description": "Embed 2.0 partnership to deploy BILL platform capabilities within NetSuite's third-party platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Acumatica",
+      "partnership_type": "strategic",
+      "description": "Embed 2.0 partnership to deploy BILL platform capabilities within Acumatica's third-party platform.",
+      "start_date": null
+    },
+    {
+      "partner_name": "The Clearing House",
+      "partnership_type": "strategic",
+      "description": "Partnership enabling real-time payments (RTP) via The Clearing House RTP network for instant fund disbursement.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Issuing Banks",
+      "partnership_type": "strategic",
+      "description": "Card-issuing bank partners providing charge card lines for BILL Divvy Card program.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/BILL/profile",
   "origin": {
-    "leaf": "450bda34051e4a3e09f0d9d099fc24cbd978b9d0994b3567b049aa570bdad51f",
+    "leaf": "be10ea15fda55419966253828e468413be4acc19b1c3008d92d86b0c95d3d1f0",
     "parent": "9290f17d04895917ad7f165a05961ff52331a985ce3f1fa224ea6f4750f7a7d7",
-    "timestamp": "2026-04-12T03:12:55.374Z",
+    "timestamp": "2026-08-21T06:17:57.451Z",
     "source": "profile:0001786352",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/450bda34051e4a3e09f0d9d099fc24cbd978b9d0994b3567b049aa570bdad51f",
+    "verify": "https://origin.rootz.global/api/verify/be10ea15fda55419966253828e468413be4acc19b1c3008d92d86b0c95d3d1f0",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.374Z",
+    "exported_at": "2026-08-21T06:17:57.451Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

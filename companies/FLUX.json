@@ -8,18 +8,18 @@
   "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
   "state_of_incorporation": "NV",
   "headquarters": null,
-  "founded": null,
+  "founded": "1998",
   "ipo_date": null,
   "status": "active",
   "fiscal_year_end": "0630",
-  "summary": "Flux Power Holdings, Inc. designs, develops, manufactures, and sells advanced lithium-ion energy storage solutions for industrial and commercial electrification, primarily targeting material handling (forklifts) and airport ground support equipment (GSE). Products include modular, scalable lithium-ion battery packs paired with a proprietary wireless battery management system (BMS) and SkyBMS telemetry platform, offering alternatives to traditional lead acid and propane-based energy solutions for large fleet customers.",
+  "summary": "Flux Power Holdings, Inc. designs, develops, manufactures, and sells advanced lithium-ion energy storage solutions for industrial and commercial electrification, primarily targeting material handling (forklifts) and airport ground support equipment (GSE). Products include modular, scalable battery packs paired with a proprietary wireless battery management system and SkyEMS telemetry software. The company positions its solutions as reliable, cost-effective, and more environmentally friendly alternatives to traditional lead acid and propane-based systems.",
   "tags": [
     "material-handling-(forklifts)",
     "airport-ground-support-equipment-(gse)",
-    "industrial-mobile-energy-storage",
+    "industrial-electrification",
     "commercial-energy-storage",
     "ul-listings",
-    "ul-type-ee-certification"
+    "oem-approvals"
   ],
   "peak_metrics": {
     "market_cap_usd": null,
@@ -32,17 +32,17 @@
   "last_filing_date": null,
   "live_api": "https://origin.rootz.global/api/company/FLUX",
   "origin": {
-    "leaf": "238365e43cb1ca6f7f53a52561b030ec3e54dcfeaf357b8048191e4d4094a258",
-    "parent": "a728cfad195af0f7bb2c22fee9a668fb0c86719494996d0f50a8bda872963157",
-    "timestamp": "2026-04-12T03:12:52.837Z",
-    "source": "0001493152-25-013771",
+    "leaf": "e3dd189e3621bace6115a5fef7e22837f2a90859758aa4225d562584e192f9e3",
+    "parent": "617eee70917c720cb4752f43f40365d93959141244ae053b0a8d7eea24b492e0",
+    "timestamp": "2026-08-21T06:16:51.299Z",
+    "source": "0001493152-25-013771, 0001493152-26-039471",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/238365e43cb1ca6f7f53a52561b030ec3e54dcfeaf357b8048191e4d4094a258",
+    "verify": "https://origin.rootz.global/api/verify/e3dd189e3621bace6115a5fef7e22837f2a90859758aa4225d562584e192f9e3",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:52.837Z",
+    "exported_at": "2026-08-21T06:16:51.300Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

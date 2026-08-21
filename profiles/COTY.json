@@ -3,20 +3,217 @@
   "ticker": "COTY",
   "name": "COTY INC.",
   "cik": "0001024305",
-  "summary": "PART I . Overview Founded in 1904, Coty Inc. is one of the worlds largest beauty companies with an iconic portfolio of brands across fragrance, color cosmetics, and skin and body care. Over the past few years, we have implemented a comprehensive transformation agenda (the Transformation Plan), focusing on our core go-to-market competencies, simplifying our capital structure and deleveraging our balance sheet. Following this transformation, we continue to make progress on our strategic priorities...",
+  "summary": "Coty Inc., founded in 1904, is one of the world's largest beauty companies offering fragrances, color cosmetics, and skin and body care products. Operating through Prestige and Consumer Beauty segments, Coty markets iconic owned and licensed brands including CoverGirl, Rimmel, Sally Hansen, Kylie Cosmetics, Gucci, Burberry, and Calvin Klein across approximately 122 countries via mass retail, prestige, e-commerce, and travel retail channels.",
+  "products": [
+    {
+      "name": "CoverGirl",
+      "type": "hardware",
+      "description": "Mass market color cosmetics brand sold through hypermarkets, drug stores, and e-commerce retailers."
+    },
+    {
+      "name": "Rimmel",
+      "type": "hardware",
+      "description": "Mass market color cosmetics brand under Consumer Beauty segment."
+    },
+    {
+      "name": "Sally Hansen",
+      "type": "hardware",
+      "description": "Mass market nail care and color cosmetics brand under Consumer Beauty segment."
+    },
+    {
+      "name": "Kylie Cosmetics by Kylie Jenner",
+      "type": "hardware",
+      "description": "Celebrity-associated color cosmetics brand under Consumer Beauty segment."
+    },
+    {
+      "name": "Gucci Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand sold through department stores, perfumeries, and duty-free shops."
+    },
+    {
+      "name": "Burberry Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand distributed through prestige retail channels globally."
+    },
+    {
+      "name": "Calvin Klein Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand under the Prestige segment."
+    },
+    {
+      "name": "Lancaster",
+      "type": "hardware",
+      "description": "Owned prestige skincare and sun care brand under the Prestige segment."
+    },
+    {
+      "name": "philosophy",
+      "type": "hardware",
+      "description": "Owned prestige skincare brand sold through prestige retail and direct-to-consumer channels."
+    },
+    {
+      "name": "Hugo Boss Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand sold globally through prestige retailers."
+    },
+    {
+      "name": "Marc Jacobs Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand under the Prestige segment."
+    },
+    {
+      "name": "Tiffany & Co. Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand sold through prestige retail channels."
+    },
+    {
+      "name": "Davidoff",
+      "type": "hardware",
+      "description": "Licensed fragrance brand under the Prestige segment."
+    },
+    {
+      "name": "Chloe Fragrance",
+      "type": "hardware",
+      "description": "Licensed prestige fragrance brand distributed through prestige and duty-free channels."
+    },
+    {
+      "name": "Bourjois",
+      "type": "hardware",
+      "description": "Owned color cosmetics brand under Consumer Beauty segment."
+    },
+    {
+      "name": "Max Factor",
+      "type": "hardware",
+      "description": "Owned color cosmetics brand under Consumer Beauty segment."
+    },
+    {
+      "name": "Adidas",
+      "type": "hardware",
+      "description": "Licensed mass market fragrance and body care brand under Consumer Beauty segment."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Burberry",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Burberry-branded fragrance products under the Prestige segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Calvin Klein",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Calvin Klein-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Gucci",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Gucci-branded fragrance products sold globally.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hugo Boss",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Hugo Boss-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Marc Jacobs",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Marc Jacobs-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Tiffany & Co.",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Tiffany & Co.-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Chloe",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Chloe-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Davidoff",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Davidoff-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Escada",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Escada-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Vera Wang",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Vera Wang-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Nautica",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Nautica-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Etro",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Etro-branded fragrance products under the Prestige segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "David Beckham",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for David Beckham-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Adidas",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Adidas-branded fragrance and body care products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Jil Sander",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Jil Sander-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mexx",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Mexx-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Joop!",
+      "partnership_type": "licensing",
+      "description": "Licensing agreement for Joop!-branded fragrance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Kylie Jenner",
+      "partnership_type": "licensing",
+      "description": "Licensing/partnership for Kylie Cosmetics by Kylie Jenner brand under Consumer Beauty.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/COTY/profile",
   "origin": {
-    "leaf": "5d6a008532ef7dc5e6857f3db2a890ab1e00eafea40dfab2496b6519df57b6b0",
+    "leaf": "0088de1df94f3fe7bba6e05be1f8ee85ab396128467d4eaedc9f39475e03fd09",
     "parent": "4ff40c770a94ee9a8ced1895a1ba1f96f54d2d99bd40e65eb89d66835acb1eec",
-    "timestamp": "2026-04-12T03:12:55.717Z",
+    "timestamp": "2026-08-21T06:18:08.285Z",
     "source": "profile:0001024305",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/5d6a008532ef7dc5e6857f3db2a890ab1e00eafea40dfab2496b6519df57b6b0",
+    "verify": "https://origin.rootz.global/api/verify/0088de1df94f3fe7bba6e05be1f8ee85ab396128467d4eaedc9f39475e03fd09",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.717Z",
+    "exported_at": "2026-08-21T06:18:08.285Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "ticker": "SCSC",
   "name": "SCANSOURCE, INC.",
   "cik": "0000918965",
-  "summary": "ScanSource, Inc. is a leading technology distributor incorporated in South Carolina in 1992, connecting devices to the cloud for approximately 25,000 channel sales partners. It distributes hardware, SaaS, connectivity, and cloud services from over 500 suppliers including Cisco, Zebra, Microsoft, and Verizon. Operating through two segments—Specialty Technology Solutions and Intelisys & Advisory—it serves markets in the United States, Canada, and Brazil, with fiscal year 2025 net sales of $3.04 billion.",
+  "summary": "ScanSource, Inc. is a leading technology distributor operating primarily in the United States and Brazil, serving approximately 25,000 channel sales partners. The company distributes hardware, SaaS, connectivity, and cloud services from over 500 suppliers including Cisco, Zebra, Microsoft, and Honeywell. Products span mobility and barcode, POS, payment terminals, physical security, networking, communications, and connectivity. ScanSource operates two segments: Specialty Technology Solutions and Intelisys & Advisory. Net sales for fiscal year ended June 30, 2026 totaled $3.23 billion.",
   "products": [
     {
       "name": "Mobility and Barcode Solutions",
@@ -59,6 +59,66 @@
       "name": "Integrated Solutions Group",
       "type": "service",
       "description": "Solution selling service enabling flexible, multi-supplier technology bundles for channel partners."
+    },
+    {
+      "name": "Mobility and Barcode Solutions",
+      "type": "hardware",
+      "description": "Mobile computing, barcode scanners, imagers, RFID devices, barcode printing and related services."
+    },
+    {
+      "name": "Point of Sale Systems",
+      "type": "hardware",
+      "description": "POS systems and integrated POS software platforms for retail and other end users."
+    },
+    {
+      "name": "Payment Terminals",
+      "type": "hardware",
+      "description": "Self-service kiosks including self-checkout, payment terminals and mobile payment devices."
+    },
+    {
+      "name": "Physical Security Solutions",
+      "type": "hardware",
+      "description": "Video surveillance and analytics, video management software and access control products."
+    },
+    {
+      "name": "Networking Products",
+      "type": "hardware",
+      "description": "Switching, routing, wireless products and software from leading suppliers."
+    },
+    {
+      "name": "Communications Solutions",
+      "type": "service",
+      "description": "Voice, video, communication platform integration and contact center solutions."
+    },
+    {
+      "name": "Connectivity Services",
+      "type": "service",
+      "description": "Managed connectivity and wireless enablement solutions distributed to channel sales partners."
+    },
+    {
+      "name": "SaaS and Subscription Services",
+      "type": "software",
+      "description": "Software as a service and subscription-based technology services offered through proprietary tools and platforms."
+    },
+    {
+      "name": "Channel Exchange (formerly intY USA)",
+      "type": "platform",
+      "description": "Platform for SaaS and subscription-based services within the Intelisys & Advisory segment."
+    },
+    {
+      "name": "RPM Software",
+      "type": "software",
+      "description": "Proprietary software tool within the Intelisys & Advisory segment supporting channel sales partners."
+    },
+    {
+      "name": "Intelisys TSD Platform",
+      "type": "platform",
+      "description": "Technology services distributor platform for connectivity, cloud and next-generation technologies via agency sales model."
+    },
+    {
+      "name": "Integrated Solutions Group",
+      "type": "service",
+      "description": "Solution selling service offering customized technology configurations for channel sales partners."
     }
   ],
   "partnerships": [
@@ -139,21 +199,171 @@
       "partnership_type": "strategic",
       "description": "Key supplier providing connectivity services through ScanSource distribution channels.",
       "start_date": null
+    },
+    {
+      "partner_name": "Cisco",
+      "partnership_type": "OEM",
+      "description": "Three non-exclusive agreements covering US distribution, Brazil distribution, and North America agency contract, each with two-year terms.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Zebra Technologies",
+      "partnership_type": "OEM",
+      "description": "Three non-exclusive agreements covering EVM and AIT products in North America and Brazil with one-year auto-renewing terms.",
+      "start_date": null
+    },
+    {
+      "partner_name": "AT&T",
+      "partnership_type": "strategic",
+      "description": "Key supplier providing connectivity and telecom services distributed through ScanSource's channel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Avaya",
+      "partnership_type": "strategic",
+      "description": "Key supplier of communications solutions distributed to channel sales partners.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Axis",
+      "partnership_type": "strategic",
+      "description": "Key supplier of physical security and video surveillance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Comcast Business",
+      "partnership_type": "strategic",
+      "description": "Key supplier providing connectivity services through ScanSource's distribution channel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Dell",
+      "partnership_type": "strategic",
+      "description": "Key supplier of technology hardware distributed to channel sales partners.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Fortinet",
+      "partnership_type": "strategic",
+      "description": "Key supplier of networking and security products distributed through ScanSource.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Microsoft",
+      "partnership_type": "strategic",
+      "description": "Key supplier of software and cloud services distributed through ScanSource's channel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "RingCentral",
+      "partnership_type": "strategic",
+      "description": "Key supplier of unified communications as a service solutions in the Intelisys segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Verizon",
+      "partnership_type": "strategic",
+      "description": "Key supplier providing connectivity and wireless services through ScanSource's distribution.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Zoom",
+      "partnership_type": "strategic",
+      "description": "Key supplier of video communications solutions distributed through ScanSource's channel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Five9",
+      "partnership_type": "strategic",
+      "description": "Key supplier of cloud contact center solutions distributed through the Intelisys segment.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Lumen",
+      "partnership_type": "strategic",
+      "description": "Key supplier providing connectivity and network services through ScanSource's distribution.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Honeywell",
+      "partnership_type": "OEM",
+      "description": "Key supplier of mobility, barcode and scanning hardware products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "HPE/Aruba",
+      "partnership_type": "OEM",
+      "description": "Key supplier of networking and wireless products distributed by ScanSource.",
+      "start_date": null
+    },
+    {
+      "partner_name": "HPE/Juniper",
+      "partnership_type": "OEM",
+      "description": "Key supplier of networking products distributed by ScanSource.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ingenico",
+      "partnership_type": "OEM",
+      "description": "Key supplier of payment terminal hardware products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Verifone",
+      "partnership_type": "OEM",
+      "description": "Key supplier of payment terminals and related solutions.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Hanwha",
+      "partnership_type": "OEM",
+      "description": "Key supplier of physical security and video surveillance products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "HP Poly",
+      "partnership_type": "OEM",
+      "description": "Key supplier of communications and collaboration hardware.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Ubiquiti",
+      "partnership_type": "OEM",
+      "description": "Key supplier of networking products distributed through ScanSource's channel.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Elo",
+      "partnership_type": "OEM",
+      "description": "Key supplier of POS and touch technology hardware products.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Extreme",
+      "partnership_type": "OEM",
+      "description": "Key supplier of networking and switching products distributed by ScanSource.",
+      "start_date": null
+    },
+    {
+      "partner_name": "NiCE",
+      "partnership_type": "OEM",
+      "description": "Key supplier of communications and contact center solutions distributed through ScanSource.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/SCSC/profile",
   "origin": {
-    "leaf": "42fc2ad7a90958887444a697e3835177a59fef611db6405974e88812b08f0ceb",
+    "leaf": "3d2c3d6401da8a9372fe80e62661223e5b2c2d2ad86c213fb9bd14ec9041a385",
     "parent": "d77058cd5035fb3f5f1d30e4bf8325479891f78e1487aec762f452f7bb0cc9ce",
-    "timestamp": "2026-04-12T03:12:56.109Z",
+    "timestamp": "2026-08-21T06:18:18.180Z",
     "source": "profile:0000918965",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/42fc2ad7a90958887444a697e3835177a59fef611db6405974e88812b08f0ceb",
+    "verify": "https://origin.rootz.global/api/verify/3d2c3d6401da8a9372fe80e62661223e5b2c2d2ad86c213fb9bd14ec9041a385",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.109Z",
+    "exported_at": "2026-08-21T06:18:18.180Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

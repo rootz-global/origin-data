@@ -3,7 +3,7 @@
   "ticker": "FLUX",
   "name": "Flux Power Holdings, Inc.",
   "cik": "0001083743",
-  "summary": "Flux Power Holdings, Inc. designs, develops, manufactures, and sells advanced lithium-ion energy storage solutions for industrial and commercial electrification, primarily targeting material handling (forklifts) and airport ground support equipment (GSE). Products include modular, scalable lithium-ion battery packs paired with a proprietary wireless battery management system (BMS) and SkyBMS telemetry platform, offering alternatives to traditional lead acid and propane-based energy solutions for large fleet customers.",
+  "summary": "Flux Power Holdings, Inc. designs, develops, manufactures, and sells advanced lithium-ion energy storage solutions for industrial and commercial electrification, primarily targeting material handling (forklifts) and airport ground support equipment (GSE). Products include modular, scalable battery packs paired with a proprietary wireless battery management system and SkyEMS telemetry software. The company positions its solutions as reliable, cost-effective, and more environmentally friendly alternatives to traditional lead acid and propane-based systems.",
   "products": [
     {
       "name": "Lithium-ion Energy Storage Solutions",
@@ -24,6 +24,26 @@
       "name": "Mobile Energy Storage Systems",
       "type": "hardware",
       "description": "Modular battery packs adapted for broader industrial and commercial mobile energy storage applications beyond forklifts and GSE."
+    },
+    {
+      "name": "Lithium-ion Energy Storage Solutions",
+      "type": "hardware",
+      "description": "Modular and scalable lithium-ion battery packs for material handling forklifts and airport ground support equipment."
+    },
+    {
+      "name": "Wireless Battery Management System",
+      "type": "hardware",
+      "description": "Proprietary system providing real-time monitoring of battery pack performance and state of health."
+    },
+    {
+      "name": "SkyEMS",
+      "type": "software",
+      "description": "Telemetry solution offering monitoring and value-added software features integrated across the battery portfolio."
+    },
+    {
+      "name": "Mobile Energy Storage Systems",
+      "type": "hardware",
+      "description": "Modular packs adapted for industrial and commercial mobile energy storage applications beyond forklifts."
     }
   ],
   "partnerships": [
@@ -44,21 +64,27 @@
       "partnership_type": "OEM",
       "description": "Second tier one OEM private label battery program added to supplement existing OEM relationships, covering the S-Series line.",
       "start_date": null
+    },
+    {
+      "partner_name": "Gibraltar Business Capital, LLC (GBC)",
+      "partnership_type": "strategic",
+      "description": "Credit facility provider that Flux has historically relied on to fund operations and meet capital resource needs.",
+      "start_date": null
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/FLUX/profile",
   "origin": {
-    "leaf": "d2886e2e5caf1251211b3b99a09b099635f00bb7ceddf8907aa66bd6a3814bbb",
+    "leaf": "6b481c01a9bd3cbd5b089808903b8f44dfc76a61613d04c239835228e8983df8",
     "parent": "c921c1f436bcdcd1ea82b76ee48b818b17244e06a0615d83ee7326b6d58e874a",
-    "timestamp": "2026-04-12T03:12:58.193Z",
+    "timestamp": "2026-08-21T06:19:08.893Z",
     "source": "profile:0001083743",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d2886e2e5caf1251211b3b99a09b099635f00bb7ceddf8907aa66bd6a3814bbb",
+    "verify": "https://origin.rootz.global/api/verify/6b481c01a9bd3cbd5b089808903b8f44dfc76a61613d04c239835228e8983df8",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:58.193Z",
+    "exported_at": "2026-08-21T06:19:08.893Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

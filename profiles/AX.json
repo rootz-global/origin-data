@@ -3,20 +3,97 @@
   "ticker": "AX",
   "name": "Axos Financial, Inc.",
   "cik": "0001299709",
-  "summary": "PART I Overview Our Company is a technology-driven, diversified financial services company with approximately $24.8billion in assets and approximately $39.4billion of assets under custody and/or administration at Axos Clearing LLC (Axos Clearing). Our client-centric, technology-enabled services model provides secure and scalable banking, clearing and custody, and investment advisory solutions to retail and business customers. Axos Bank (the Bank) provides consumer and commercial banking products...",
+  "summary": "Axos Financial, Inc. is a technology-driven diversified financial services company with approximately $30.0 billion in assets. Through its Bank, it offers consumer and commercial banking products including mortgages, commercial real estate loans, auto loans, and deposit accounts via digital platforms. It also provides securities clearing and custody services to RIAs and broker-dealers through Axos Clearing and AAS, and digital investment management through Axos Invest.",
+  "products": [
+    {
+      "name": "Consumer and Business Banking",
+      "type": "service",
+      "description": "Checking, savings, and time deposit accounts offered via digital online and mobile banking platforms."
+    },
+    {
+      "name": "Single Family Mortgage & Warehouse Loans",
+      "type": "service",
+      "description": "Fixed- and adjustable-rate mortgages and home equity lines secured by 1-4 unit residential properties."
+    },
+    {
+      "name": "Multifamily and Commercial Mortgage Loans",
+      "type": "service",
+      "description": "Loans secured by multifamily or commercial real estate with fixed/variable rate periods."
+    },
+    {
+      "name": "Commercial Real Estate Loans",
+      "type": "service",
+      "description": "CRE specialty loans, real estate lender finance, and other CRE loans in various structures."
+    },
+    {
+      "name": "Commercial & Industrial Non-RE Loans",
+      "type": "service",
+      "description": "Asset-based loans, lender finance, equipment loans/leases, capital call facilities, and floor plan loans."
+    },
+    {
+      "name": "Auto & Consumer Loans",
+      "type": "service",
+      "description": "Prime-quality auto loans sourced through indirect channels and unsecured consumer loans."
+    },
+    {
+      "name": "Axos Clearing",
+      "type": "platform",
+      "description": "Fully disclosed clearing, custody, margin lending, and securities lending services to broker-dealers and RIAs."
+    },
+    {
+      "name": "Axos Advisor Services (AAS)",
+      "type": "platform",
+      "description": "Proprietary turnkey technology platform providing custody, trading, and account servicing for RIAs."
+    },
+    {
+      "name": "Axos Invest",
+      "type": "platform",
+      "description": "Retail self-directed securities trading and digital wealth management services direct to consumers."
+    },
+    {
+      "name": "Axos Fiduciary Services",
+      "type": "service",
+      "description": "Full-service fiduciary banking and software support for bankruptcy and non-bankruptcy trustees."
+    },
+    {
+      "name": "Zenith Information Systems, Inc.",
+      "type": "software",
+      "description": "Business management, entertainment accounting, and payroll software with dedicated service team."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Software company affiliates",
+      "partnership_type": "strategic",
+      "description": "Used as deposit generation channels for the Bank.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Financial advisory firms",
+      "partnership_type": "strategic",
+      "description": "Source of consumer sweep deposits for the Bank.",
+      "start_date": null
+    },
+    {
+      "partner_name": "Mortgage brokers and bankers",
+      "partnership_type": "strategic",
+      "description": "Loan sourcing channels for single family mortgage originations.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/AX/profile",
   "origin": {
-    "leaf": "8ae466b52279e8be34134464a22c48ab82227d918f0431e94cca7ff494ee560f",
+    "leaf": "fb9ab0990be1312c5434c7b1dd18f44bcd495cda24b2f51b1e35eefe03ec14dd",
     "parent": "cb94f8d05bfcd2710500ad666b36e54844aa000f4cf0ab97458f304b83d5a172",
-    "timestamp": "2026-04-12T03:12:55.288Z",
+    "timestamp": "2026-08-21T06:17:53.305Z",
     "source": "profile:0001299709",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/8ae466b52279e8be34134464a22c48ab82227d918f0431e94cca7ff494ee560f",
+    "verify": "https://origin.rootz.global/api/verify/fb9ab0990be1312c5434c7b1dd18f44bcd495cda24b2f51b1e35eefe03ec14dd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.288Z",
+    "exported_at": "2026-08-21T06:17:53.305Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

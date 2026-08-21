@@ -283,17 +283,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/KLAC/transcripts",
   "origin": {
-    "leaf": "127a1415df3818b309d231b87048e486d241bc9a345749fe2909cf858220574f",
+    "leaf": "3e282dd31b7149ce7030752e28683c47e9a54cc0455247e346360d49a2842418",
     "parent": "219f66e269dc3bbfc0143e28adfc9100195b751e01f128788d660706b21413924e13e33dd632cd2a5aea7a2fd48430fc",
-    "timestamp": "2026-08-20T06:19:08.381Z",
+    "timestamp": "2026-08-21T06:19:50.551Z",
     "source": "transcript:KLAC_KLAC_Q2FY23_LetterToShareholders_01.26.2023-FINAL.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/127a1415df3818b309d231b87048e486d241bc9a345749fe2909cf858220574f",
+    "verify": "https://origin.rootz.global/api/verify/3e282dd31b7149ce7030752e28683c47e9a54cc0455247e346360d49a2842418",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-20T06:19:08.381Z",
+    "exported_at": "2026-08-21T06:19:50.551Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,20 +3,60 @@
   "ticker": "WOLF",
   "name": "WOLFSPEED, INC.",
   "cik": "0000895419",
-  "summary": "PART I Overview Wolfspeed, Inc. (Wolfspeed, we, our, or us) is an innovator of wide bandgap semiconductors, focused on silicon carbide materials and devices for power applications. Our product families include power devices and silicon carbide and gallium nitride (GaN) materials. Our products are targeted for various applications such as electric vehicles, fast charging and renewable energy and storage. Our materials products and power devices are used in electric vehicles, motor drives, power s...",
+  "summary": "Wolfspeed, Inc. is a wide bandgap semiconductor company focused on silicon carbide materials and power devices. Products include silicon carbide bare wafers, epitaxial wafers, GaN epitaxial layers, Schottky diodes, MOSFETs, and power modules. These are targeted at automotive (electric vehicles, fast charging) and industrial/energy applications (AI data centers, grid modernization, renewable energy, aerospace and defense). Manufacturing occurs in North Carolina, New York, and Arkansas.",
+  "products": [
+    {
+      "name": "Silicon Carbide Bare Wafers",
+      "type": "hardware",
+      "description": "Silicon carbide substrate wafers sold for RF, power, and R&D applications."
+    },
+    {
+      "name": "Silicon Carbide Epitaxial Wafers",
+      "type": "hardware",
+      "description": "Silicon carbide wafers with epitaxial layers for power and RF device manufacturing."
+    },
+    {
+      "name": "GaN Epitaxial Layers on SiC Wafers",
+      "type": "hardware",
+      "description": "Gallium nitride epitaxial layers on silicon carbide wafers for RF and power applications."
+    },
+    {
+      "name": "Silicon Carbide Schottky Diodes",
+      "type": "hardware",
+      "description": "Power diodes offering higher efficiency than comparable silicon devices."
+    },
+    {
+      "name": "Silicon Carbide MOSFETs",
+      "type": "hardware",
+      "description": "Metal oxide semiconductor field effect transistors for power switching applications."
+    },
+    {
+      "name": "Silicon Carbide Power Modules",
+      "type": "hardware",
+      "description": "Packaged power semiconductor modules for industrial and automotive applications."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Renesas Electronics America Inc.",
+      "partnership_type": "strategic",
+      "description": "Renesas was a key stakeholder in Wolfspeed's Restructuring Support Agreement during Chapter 11 reorganization.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/WOLF/profile",
   "origin": {
-    "leaf": "68a3da5566f4f77bf3a45c17abe80bb5b33b88a4ea82f42723a9f6dcb74852ea",
+    "leaf": "5b98ef78d64bce35ef6add65d129da08487866908d1adc5a2c625847a4586094",
     "parent": "1d33d81a8baf8f652834344b9d7f5860d48a8509d558b495131ce6426dc1a3b1",
-    "timestamp": "2026-04-12T03:12:56.117Z",
+    "timestamp": "2026-08-21T06:18:18.323Z",
     "source": "profile:0000895419",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/68a3da5566f4f77bf3a45c17abe80bb5b33b88a4ea82f42723a9f6dcb74852ea",
+    "verify": "https://origin.rootz.global/api/verify/5b98ef78d64bce35ef6add65d129da08487866908d1adc5a2c625847a4586094",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.117Z",
+    "exported_at": "2026-08-21T06:18:18.323Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
