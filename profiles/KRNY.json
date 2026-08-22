@@ -3,20 +3,67 @@
   "ticker": "KRNY",
   "name": "Kearny Financial Corp.",
   "cik": "0001617242",
-  "summary": "PART I Forward-Looking Statements This Annual Report on Form 10-K contains forward-looking statements, which can be identified by the use of words such as estimate, project, believe, intend, anticipate, plan, seek, expect and words of similar meaning. These forward-looking statements include, but are not limited to: statements of our goals, intentions and expectations; statements regarding our business plans, prospects, growth and operating strategies; statements regarding the quality of our loa...",
+  "summary": "Kearny Financial Corp. is a Maryland-based unitary savings and loan holding company for Kearny Bank, a New Jersey-chartered savings bank. The Bank attracts deposits from the general public and originates or purchases loans, primarily collateralized by commercial and residential real estate. It also maintains a portfolio of investment securities including U.S. agency mortgage-backed securities, corporate bonds, asset-backed securities, and collateralized loan obligations. As of June 30, 2026, the Bank operated 40 branch offices across New Jersey and New York.",
+  "products": [
+    {
+      "name": "Multi-family Mortgage Loans",
+      "type": "service",
+      "description": "Loans secured by multi-family residential properties, comprising 42.52% of total loan portfolio."
+    },
+    {
+      "name": "Nonresidential Mortgage Loans",
+      "type": "service",
+      "description": "Loans secured by nonresidential commercial real estate properties."
+    },
+    {
+      "name": "Commercial and Industrial Loans",
+      "type": "service",
+      "description": "C&I loans to small and middle-market businesses and professionals."
+    },
+    {
+      "name": "Construction Loans",
+      "type": "service",
+      "description": "Loans for real estate construction projects."
+    },
+    {
+      "name": "One- to Four-Family Residential Mortgage Loans",
+      "type": "service",
+      "description": "Mortgage loans secured by one- to four-family residential properties."
+    },
+    {
+      "name": "Home Equity Loans",
+      "type": "service",
+      "description": "Consumer loans secured by home equity."
+    },
+    {
+      "name": "Treasury Management Services",
+      "type": "service",
+      "description": "Treasury management and deposit relationship services for commercial clients."
+    },
+    {
+      "name": "Investment Securities Portfolio",
+      "type": "service",
+      "description": "Portfolio including U.S. agency mortgage-backed securities, municipal obligations, corporate bonds, ABS, and CLOs."
+    },
+    {
+      "name": "Digital Banking",
+      "type": "platform",
+      "description": "Digital banking platform enabling customers to interact with the Bank through multiple channels."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/KRNY/profile",
   "origin": {
-    "leaf": "377c86e72aec33165489729d7e94d268b6453bd7fffd57bf9f8647ff0f53f750",
+    "leaf": "81a25cfcd50c9e63ebeeb55e61e4443ed8edc5f48d8d11ee6b33da979ce4cf20",
     "parent": "f7c34bdec8848eeeef04f4f72486316c70fa4b5503dfd7e7f644812a181f843f",
-    "timestamp": "2026-04-12T03:12:56.399Z",
+    "timestamp": "2026-08-22T06:16:39.528Z",
     "source": "profile:0001617242",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/377c86e72aec33165489729d7e94d268b6453bd7fffd57bf9f8647ff0f53f750",
+    "verify": "https://origin.rootz.global/api/verify/81a25cfcd50c9e63ebeeb55e61e4443ed8edc5f48d8d11ee6b33da979ce4cf20",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:56.399Z",
+    "exported_at": "2026-08-22T06:16:39.528Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

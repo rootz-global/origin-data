@@ -3,20 +3,72 @@
   "ticker": "SYY",
   "name": "SYSCO CORP",
   "cik": "0000096021",
-  "summary": "PART I Unless this Form 10-K indicates otherwise or the context otherwise requires, the terms we, our, us, Sysco, or the company as used in this Form 10-K refer to Sysco Corporation together with its consolidated subsidiaries and divisions. Overview Sysco Corporation, acting through its subsidiaries and divisions, is the largest global distributor of food and related products primarily to the foodservice or food-away-from-home industry.Our purpose is Connecting the World to Share Food and Care f...",
+  "summary": "Sysco Corporation is the global leader in selling, marketing, and distributing food and related products to customers who prepare meals away from home, including restaurants, healthcare and educational facilities, lodging establishments, and entertainment venues. Products include frozen foods, fresh meats, seafood, dairy, produce, beverages, and non-food items such as paper products, tableware, cookware, and cleaning supplies. Founded in 1969, Sysco reported all-time high annual sales of $84.6 billion in fiscal 2026.",
+  "products": [
+    {
+      "name": "Frozen Foods",
+      "type": "service",
+      "description": "Meats, seafood, fully prepared entrees, fruits, vegetables, and desserts distributed to foodservice customers."
+    },
+    {
+      "name": "Fresh Meats and Seafood",
+      "type": "service",
+      "description": "Custom-cut meat and seafood distributed through broadline and specialty protein operations."
+    },
+    {
+      "name": "Fresh Produce",
+      "type": "service",
+      "description": "Fresh produce distributed via FreshPoint fresh produce distribution business."
+    },
+    {
+      "name": "Dairy Products",
+      "type": "service",
+      "description": "Dairy products distributed to restaurants, healthcare, education, and other foodservice customers."
+    },
+    {
+      "name": "Canned and Dry Products",
+      "type": "service",
+      "description": "Canned and dry food products distributed across Sysco's operating sites."
+    },
+    {
+      "name": "Paper and Disposables",
+      "type": "service",
+      "description": "Disposable napkins, plates, cups, and other paper products for foodservice operators."
+    },
+    {
+      "name": "Restaurant Equipment and Supplies",
+      "type": "service",
+      "description": "Cookware, glassware, silverware, and restaurant equipment distributed via Edward Don business."
+    },
+    {
+      "name": "Private Brand Products",
+      "type": "service",
+      "description": "Products manufactured to Sysco specifications and packaged under Sysco's private brand labels."
+    },
+    {
+      "name": "Hotel Supply Products",
+      "type": "service",
+      "description": "Textiles, amenities, and supplies for hotels distributed through Guest Worldwide operations."
+    },
+    {
+      "name": "Italian Specialty Products",
+      "type": "service",
+      "description": "Specialty Italian food products distributed through Greco & Sons, Inc. platform."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/SYY/profile",
   "origin": {
-    "leaf": "831a08d3588019670d5db881db3b8f0b52d1ddff13806f95c2209b96e035f70a",
+    "leaf": "5a5ed7c23f0b2f4c907232bd25eedaedc31d6c41b7ce3dcaac34f48c73572532",
     "parent": "f4fd10f25f31e3f567587428500bc006590e49d9349eb7e94081d70bf0f51fee",
-    "timestamp": "2026-04-12T03:12:54.825Z",
+    "timestamp": "2026-08-22T06:15:48.083Z",
     "source": "profile:0000096021",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/831a08d3588019670d5db881db3b8f0b52d1ddff13806f95c2209b96e035f70a",
+    "verify": "https://origin.rootz.global/api/verify/5a5ed7c23f0b2f4c907232bd25eedaedc31d6c41b7ce3dcaac34f48c73572532",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.825Z",
+    "exported_at": "2026-08-22T06:15:48.083Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

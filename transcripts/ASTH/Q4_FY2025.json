@@ -231,17 +231,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/ASTH/transcripts",
   "origin": {
-    "leaf": "ca1072bda03a83be1fd519b99eaddc2ccae9db085a90fe9bd573533d52513b7b",
+    "leaf": "b7c7d5a9c87dec0060ddfe7f41011d4b9284946ed825c68bd9cebd935ec8943b",
     "parent": "42b8fb7e03b93a97ed3b14b70e3b335644ab3049385896d7e95205fdaaec13a6e89533476c4174c3d30f5a3244046cbc",
-    "timestamp": "2026-08-21T06:19:47.155Z",
+    "timestamp": "2026-08-22T06:18:09.680Z",
     "source": "transcript:ASTH_ASTH+Q4-YE2025+Earnings+Transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/ca1072bda03a83be1fd519b99eaddc2ccae9db085a90fe9bd573533d52513b7b",
+    "verify": "https://origin.rootz.global/api/verify/b7c7d5a9c87dec0060ddfe7f41011d4b9284946ed825c68bd9cebd935ec8943b",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-21T06:19:47.155Z",
+    "exported_at": "2026-08-22T06:18:09.680Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

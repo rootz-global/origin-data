@@ -12,17 +12,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/AVD/transcripts",
   "origin": {
-    "leaf": "996aa2d55bb133fc36810a828c1870ae3250e628caeee535976165cb11cdee68",
+    "leaf": "b6ab9d7ad8f82c5d5bd616918f8ab1bd9d03dcdb9e3798d85fe1e624efffe67c",
     "parent": "86ca8d419c9a82054119eedb1a96f298adfe9f5ea6bce0c935120b31fe046cfb79ce1e8d2796bc68789ca57f899edafa",
-    "timestamp": "2026-08-21T06:19:47.175Z",
+    "timestamp": "2026-08-22T06:18:09.731Z",
     "source": "transcript:AVD_AVD3Q_transcript.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/996aa2d55bb133fc36810a828c1870ae3250e628caeee535976165cb11cdee68",
+    "verify": "https://origin.rootz.global/api/verify/b6ab9d7ad8f82c5d5bd616918f8ab1bd9d03dcdb9e3798d85fe1e624efffe67c",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-21T06:19:47.175Z",
+    "exported_at": "2026-08-22T06:18:09.731Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

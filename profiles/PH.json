@@ -3,20 +3,152 @@
   "ticker": "PH",
   "name": "Parker-Hannifin Corp",
   "cik": "0000076334",
-  "summary": "PART I Parker-Hannifin Corporation was incorporated in Ohio in 1938. As used in this Annual Report on Form 10-K, unless the context otherwise requires, the terms \"Company\", \"Parker\", \"we\" or \"us\" refer to Parker-Hannifin Corporation and its subsidiaries, and the term \"year\" and references to specific years refer to the applicable fiscal year. Parker is a global leader in motion and control technologies. Leveraging a unique combination of interconnected technologies, we design, manufacture, and p...",
+  "summary": "Parker-Hannifin Corporation, incorporated in Ohio in 1938, is a global leader in motion and control technologies. The company designs, manufactures, and provides aftermarket support for highly engineered solutions across two segments: Diversified Industrial (67% of $21.5B net sales) and Aerospace Systems (33%). Products include hydraulic/pneumatic systems, filtration, electromechanical actuators, seals, fluid conveyance, avionics, fuel systems, and flight control systems, serving aerospace & defense, industrial, transportation, off-highway, energy, and HVAC & refrigeration markets.",
+  "products": [
+    {
+      "name": "Electromechanical & Hydraulic Actuators",
+      "type": "hardware",
+      "description": "Motion control actuators for industrial and aerospace applications"
+    },
+    {
+      "name": "Electric & Hydraulic Pumps & Motors",
+      "type": "hardware",
+      "description": "Fluid power pumps and motors for industrial and aerospace use"
+    },
+    {
+      "name": "Pneumatic Actuators, Regulators & Valves",
+      "type": "hardware",
+      "description": "Pneumatic motion control components for industrial applications"
+    },
+    {
+      "name": "Industrial Air & Gas Filtration",
+      "type": "hardware",
+      "description": "Filtration solutions for industrial air and gas systems"
+    },
+    {
+      "name": "Engine Filtration Solutions",
+      "type": "hardware",
+      "description": "Filtration products for engine applications"
+    },
+    {
+      "name": "Process Filtration Solutions",
+      "type": "hardware",
+      "description": "Filtration systems for process industries"
+    },
+    {
+      "name": "Fluid Conveyance Hose & Tubing",
+      "type": "hardware",
+      "description": "Hose and tubing systems for fluid transfer in industrial settings"
+    },
+    {
+      "name": "Electronics, Drives & Controllers",
+      "type": "hardware",
+      "description": "Electronic motion control drives and controllers"
+    },
+    {
+      "name": "Thermal Management",
+      "type": "hardware",
+      "description": "Thermal management systems for industrial and aerospace platforms"
+    },
+    {
+      "name": "Seals (Elastomeric, Fabric, Metal, Precision Cut)",
+      "type": "hardware",
+      "description": "Engineered sealing solutions for diverse industrial and aerospace applications"
+    },
+    {
+      "name": "Electromagnetic Interface Shielding",
+      "type": "hardware",
+      "description": "Shielding products to protect against electromagnetic interference"
+    },
+    {
+      "name": "HVAC/R Controls & Monitoring",
+      "type": "hardware",
+      "description": "Control and monitoring systems for HVAC and refrigeration markets"
+    },
+    {
+      "name": "Flight Control Systems",
+      "type": "hardware",
+      "description": "Aerospace flight control systems for commercial and defense aircraft"
+    },
+    {
+      "name": "Fuel Systems & Components",
+      "type": "hardware",
+      "description": "Fuel system components for airframe and engine programs"
+    },
+    {
+      "name": "Electric & Hydraulic Braking Systems",
+      "type": "hardware",
+      "description": "Braking systems for aerospace applications"
+    },
+    {
+      "name": "Hydraulic Valves & Actuators",
+      "type": "hardware",
+      "description": "Hydraulic control components for aerospace platforms"
+    },
+    {
+      "name": "Fire Detection & Suppression",
+      "type": "hardware",
+      "description": "Aerospace fire detection and suppression systems"
+    },
+    {
+      "name": "Avionics",
+      "type": "hardware",
+      "description": "Avionics systems and components for commercial and defense aircraft"
+    },
+    {
+      "name": "Fuel Tank Inerting Systems",
+      "type": "hardware",
+      "description": "Systems to inert fuel tanks and reduce fire risk in aircraft"
+    },
+    {
+      "name": "Sensors & Diagnostics",
+      "type": "hardware",
+      "description": "Sensors and diagnostic tools for industrial fluid condition monitoring"
+    },
+    {
+      "name": "High Pressure Connectors, Fittings, Valves & Regulators",
+      "type": "hardware",
+      "description": "High pressure fluid handling components for industrial use"
+    },
+    {
+      "name": "Hydrogen & Natural Gas Filters",
+      "type": "hardware",
+      "description": "Filtration products for hydrogen and natural gas applications"
+    },
+    {
+      "name": "Cryogenic Valves & Fittings",
+      "type": "hardware",
+      "description": "Valves and fittings designed for cryogenic fluid handling"
+    },
+    {
+      "name": "Structural Adhesives & Rubber to Substrate Adhesives",
+      "type": "hardware",
+      "description": "Adhesive solutions for industrial bonding applications"
+    },
+    {
+      "name": "Active & Passive Vibration Control",
+      "type": "hardware",
+      "description": "Vibration control products for industrial and aerospace applications"
+    },
+    {
+      "name": "Power Take Offs",
+      "type": "hardware",
+      "description": "Mechanical power transfer devices for industrial equipment"
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/PH/profile",
   "origin": {
-    "leaf": "bc992d735314c3c8907a64c49e8c402ba6525256688ae1dc1e978c9b730f63a5",
+    "leaf": "22415d6f54b1472b7a8607deede860d9d7926a2ccd21dc1b2a861f8bfb4488e9",
     "parent": "f7a847f4f535316f8f0015a787cf48229d4988a3caf7b67f9bd150a01d2537ed",
-    "timestamp": "2026-04-12T03:12:54.719Z",
+    "timestamp": "2026-08-22T06:15:45.677Z",
     "source": "profile:0000076334",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/bc992d735314c3c8907a64c49e8c402ba6525256688ae1dc1e978c9b730f63a5",
+    "verify": "https://origin.rootz.global/api/verify/22415d6f54b1472b7a8607deede860d9d7926a2ccd21dc1b2a861f8bfb4488e9",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:54.719Z",
+    "exported_at": "2026-08-22T06:15:45.677Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

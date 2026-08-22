@@ -3,20 +3,102 @@
   "ticker": "OSIS",
   "name": "OSI SYSTEMS INC",
   "cik": "0001039065",
-  "summary": "General OSI Systems,Inc., together with our subsidiaries, is a vertically integrated designer and manufacturer of specialized electronic systems and components for critical applications. We sell our products and provide related services in diversified markets, including homeland security, healthcare, defense and aerospace. Our company is incorporated in the State of Delaware and our principal office is located at 12525 Chadron Avenue, Hawthorne, California 90250. We have three operating division...",
+  "summary": "OSI Systems, Inc. is a vertically integrated designer and manufacturer of specialized electronic systems and components for critical applications. Operating through three divisions, it provides security and inspection systems (X-ray, CT, radiation detection), turnkey security screening solutions, and high-power RF systems; optoelectronic components and electronics manufacturing services for defense, aerospace, and medical OEMs; and patient monitoring, cardiology, and remote monitoring healthcare devices.",
+  "products": [
+    {
+      "name": "Transmission and Backscatter X-ray Inspection Systems",
+      "type": "hardware",
+      "description": "Non-intrusive security inspection systems used at airports, borders, seaports, and other facilities."
+    },
+    {
+      "name": "3-D Computed Tomography Systems",
+      "type": "hardware",
+      "description": "Advanced CT-based security screening systems for cargo and passenger baggage inspection."
+    },
+    {
+      "name": "Radiation Monitoring Systems",
+      "type": "hardware",
+      "description": "Systems for detecting radiological and nuclear threats at security checkpoints."
+    },
+    {
+      "name": "Millimeter Wave Imaging Systems",
+      "type": "hardware",
+      "description": "Passenger screening technology used in airport and security environments."
+    },
+    {
+      "name": "High-Power Radio Frequency (RF) Systems",
+      "type": "hardware",
+      "description": "Includes over-the-horizon radar and secure long-range digital communication systems."
+    },
+    {
+      "name": "Turnkey Security Screening Solutions",
+      "type": "service",
+      "description": "End-to-end security checkpoint construction, staffing, and operation services for customers."
+    },
+    {
+      "name": "SaaS Security Screening Platform",
+      "type": "platform",
+      "description": "Cloud-based platform integrating inspection data with license plates, cargo IDs, and government databases for remote adjudication."
+    },
+    {
+      "name": "Optoelectronic Devices",
+      "type": "hardware",
+      "description": "Specialized components for aerospace, defense, medical imaging, diagnostics, and homeland security applications."
+    },
+    {
+      "name": "Value-Added Subsystems",
+      "type": "hardware",
+      "description": "Custom electronic subsystems designed and manufactured for OEM customers across multiple markets."
+    },
+    {
+      "name": "Electronics Manufacturing Services",
+      "type": "service",
+      "description": "PCB assembly, cable and harness assembly, LCD, and box-build manufacturing for OEM and internal customers."
+    },
+    {
+      "name": "Flexible and Rigid Circuit Boards",
+      "type": "hardware",
+      "description": "Designed and fabricated for industrial, medical, military, and consumer applications in North America."
+    },
+    {
+      "name": "Patient Monitoring Systems",
+      "type": "hardware",
+      "description": "Wired and wireless monitoring solutions for critical, sub-acute, and perioperative hospital care areas."
+    },
+    {
+      "name": "Holter Recorders and Analyzers",
+      "type": "hardware",
+      "description": "Ambulatory cardiac monitoring devices for cardiology and remote monitoring applications."
+    },
+    {
+      "name": "Ambulatory Blood Pressure Monitors",
+      "type": "hardware",
+      "description": "Portable devices for continuous blood pressure monitoring in clinical and ambulatory settings."
+    },
+    {
+      "name": "ECG Devices and Management Software",
+      "type": "software",
+      "description": "Resting and stress ECG systems with software for cardiology data management and reporting."
+    },
+    {
+      "name": "Connected Care Systems",
+      "type": "platform",
+      "description": "Solutions enabling remote patient data acquisition and distribution within healthcare environments."
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/OSIS/profile",
   "origin": {
-    "leaf": "9a4d32673d0b31f6ce06b7b92eec7b48fe955f63e993ea052add81dc8aaa2740",
+    "leaf": "14c1c92dfa74b147473488c0df9e3f9fdeb36a7a861963a7820743e544b08f9a",
     "parent": "e1cba17ee26c67cd4604753058eae5c37fb858ca0e7d1f2991b6977f772ebef3",
-    "timestamp": "2026-04-12T03:12:55.315Z",
+    "timestamp": "2026-08-22T06:16:04.648Z",
     "source": "profile:0001039065",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/9a4d32673d0b31f6ce06b7b92eec7b48fe955f63e993ea052add81dc8aaa2740",
+    "verify": "https://origin.rootz.global/api/verify/14c1c92dfa74b147473488c0df9e3f9fdeb36a7a861963a7820743e544b08f9a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.315Z",
+    "exported_at": "2026-08-22T06:16:04.648Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
