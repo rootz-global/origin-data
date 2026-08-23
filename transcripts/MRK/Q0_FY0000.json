@@ -208,17 +208,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/MRK/transcripts",
   "origin": {
-    "leaf": "47b2f567c9c68d87210be0226706bfc866a82c68cd34b2d713e324ef8b6ef079",
+    "leaf": "4847be04301586ee16a4a483748dc103ef135025d534977ef949de32f1c4cc5a",
     "parent": "5702dea3c349403c598ede00a5fdbc9ef361345215f7ce989a0882195c6ffa04676182de2cb94ddd36c1154161f5a5ee",
-    "timestamp": "2026-08-22T06:18:14.446Z",
+    "timestamp": "2026-08-23T06:16:11.092Z",
     "source": "transcript:MRK_MRK-USQ_Transcript_2026-03-25.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/47b2f567c9c68d87210be0226706bfc866a82c68cd34b2d713e324ef8b6ef079",
+    "verify": "https://origin.rootz.global/api/verify/4847be04301586ee16a4a483748dc103ef135025d534977ef949de32f1c4cc5a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-22T06:18:14.446Z",
+    "exported_at": "2026-08-23T06:16:11.092Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
