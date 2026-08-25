@@ -3,20 +3,35 @@
   "ticker": "TECH",
   "name": "BIO-TECHNE Corp",
   "cik": "0000842023",
-  "summary": "Bio-Techne Corporation is a life sciences company that develops and manufactures biological reagents, instruments, and clinical controls. The company provides proteins, antibodies, assays, and analytical instruments used in research and clinical diagnostics. Its products serve academic researchers, biopharmaceutical companies, and clinical laboratories globally across its multiple business segments.",
+  "summary": "Bio-Techne Corp is a life sciences company that develops and sells biological reagents, instruments, and services used in scientific research and clinical diagnostics. The company operates internationally, with approximately 33% of fiscal 2026 net sales in foreign currencies including euro, British pound sterling, Chinese yuan, Canadian dollars, and Swiss francs. Products support research across multiple scientific disciplines.",
+  "products": [
+    {
+      "name": "Biological Reagents",
+      "type": "hardware",
+      "description": "Research-grade biological reagents sold to scientific and clinical customers globally."
+    }
+  ],
+  "partnerships": [
+    {
+      "partner_name": "Wilson Wolf",
+      "partnership_type": "strategic",
+      "description": "Equity method investment in Wilson Wolf, which the company states is certain to be acquired in the future.",
+      "start_date": null
+    }
+  ],
   "live_api": "https://origin.rootz.global/api/company/TECH/profile",
   "origin": {
-    "leaf": "f6c4950e76320526161564007870aa82bed2e0750bcc0f982f4667b78442c47b",
+    "leaf": "323e821e77c121fe8638b7119647f528332e0e0acda8bf4dd17392ef093f42cd",
     "parent": "f45d7e882928130a0a8b22070dc4f8f10a716120e5161544cf6a65f054979f06",
-    "timestamp": "2026-04-12T03:12:55.100Z",
+    "timestamp": "2026-08-25T06:16:08.256Z",
     "source": "profile:0000842023",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/f6c4950e76320526161564007870aa82bed2e0750bcc0f982f4667b78442c47b",
+    "verify": "https://origin.rootz.global/api/verify/323e821e77c121fe8638b7119647f528332e0e0acda8bf4dd17392ef093f42cd",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.100Z",
+    "exported_at": "2026-08-25T06:16:08.256Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

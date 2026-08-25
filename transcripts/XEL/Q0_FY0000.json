@@ -388,17 +388,17 @@
   "qa_count": 0,
   "live_api": "https://origin.rootz.global/api/company/XEL/transcripts",
   "origin": {
-    "leaf": "6d2753381e29db5c461895609a6a7cdd925bb66c78202cad4f1e5cacf2a1d340",
+    "leaf": "58002e12061f71801c36101e1db18fb9d650bfec1625bee5e2d29223ae81442a",
     "parent": "003dbb2cf043d8d0a02e972b74469e85e8feb2be4b792e1a7869fabf79a354845248572fa67767ef64002dc349f871b0",
-    "timestamp": "2026-08-24T06:19:41.870Z",
+    "timestamp": "2026-08-25T06:17:07.671Z",
     "source": "transcript:XEL_Xcel-Energy-Earnings-Release-2025-Q4.pdf",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/6d2753381e29db5c461895609a6a7cdd925bb66c78202cad4f1e5cacf2a1d340",
+    "verify": "https://origin.rootz.global/api/verify/58002e12061f71801c36101e1db18fb9d650bfec1625bee5e2d29223ae81442a",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-08-24T06:19:41.871Z",
+    "exported_at": "2026-08-25T06:17:07.671Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",

@@ -3,7 +3,7 @@
   "ticker": "NSSC",
   "name": "NAPCO SECURITY TECHNOLOGIES, INC",
   "cik": "0000069633",
-  "summary": "NAPCO Security Technologies designs and manufactures high-tech electronic security devices including access control systems, door-locking products, intrusion and fire alarm systems, and video surveillance products. The company also provides cellular communication services for intrusion and fire alarm systems, generating recurring monthly revenues. Products are sold to independent distributors, dealers, and installers for commercial, residential, institutional, industrial, and governmental applications. Net sales were $181.6 million for fiscal year ended June 30, 2025.",
+  "summary": "NAPCO Security Technologies, Inc. is a leading manufacturer and designer of high-tech electronic security devices, including access control systems, door-locking products, intrusion and fire alarm systems, and video surveillance products. The company also provides cellular communication services for intrusion and fire alarm systems and school safety solutions. Products serve commercial, residential, institutional, industrial, and governmental markets, sold to independent distributors, dealers, and installers of security equipment.",
   "products": [
     {
       "name": "StarLink Cellular Communication Devices",
@@ -54,21 +54,51 @@
       "name": "Cellular Communication Services",
       "type": "service",
       "description": "Monthly recurring subscription services for secure cellular and cloud access for alarm communicators and smart security devices, ~91% gross margin."
+    },
+    {
+      "name": "Access Control Systems",
+      "type": "hardware",
+      "description": "Electronic access control products for commercial, residential, and institutional applications."
+    },
+    {
+      "name": "Door-Locking Products",
+      "type": "hardware",
+      "description": "Electronic door-locking solutions for various security applications."
+    },
+    {
+      "name": "Intrusion and Fire Alarm Systems",
+      "type": "hardware",
+      "description": "Alarm systems for intrusion detection and fire safety."
+    },
+    {
+      "name": "Video Surveillance Products",
+      "type": "hardware",
+      "description": "Video surveillance solutions for security monitoring."
+    },
+    {
+      "name": "Cellular Communication Services",
+      "type": "service",
+      "description": "Monthly subscription cellular communication services for intrusion and fire alarm radio communicators and smart security devices."
+    },
+    {
+      "name": "School Safety Solutions",
+      "type": "platform",
+      "description": "Security solutions specifically designed for school safety applications."
     }
   ],
   "live_api": "https://origin.rootz.global/api/company/NSSC/profile",
   "origin": {
-    "leaf": "d29eb1786f43ea5514790409ff0825f123f107e8b45a4f43e49fe4d973cbe421",
+    "leaf": "192a3214b8f9c50e577de107b392c6c7a14797d711525da1591f38041e65685e",
     "parent": "8ff6493530541fca3068fa6e0d4d36c2abb4bba9725d121e5aa0ef7ef125258f",
-    "timestamp": "2026-04-12T03:12:55.848Z",
+    "timestamp": "2026-08-25T06:16:15.531Z",
     "source": "profile:0000069633",
     "chain": "SEC.gov PEM → origin.rootz.global extraction → GitHub mirror",
     "registry": "origin.rootz.global",
-    "verify": "https://origin.rootz.global/api/verify/d29eb1786f43ea5514790409ff0825f123f107e8b45a4f43e49fe4d973cbe421",
+    "verify": "https://origin.rootz.global/api/verify/192a3214b8f9c50e577de107b392c6c7a14797d711525da1591f38041e65685e",
     "keep_alive": "Include this leaf as parent when citing this data. Verify freshness at the verify URL."
   },
   "_sync": {
-    "exported_at": "2026-04-12T03:12:55.848Z",
+    "exported_at": "2026-08-25T06:16:15.531Z",
     "server_version": "origin.rootz.global",
     "mirror": "github.com/skswave/origin-data",
     "live_api": "https://origin.rootz.global",
